@@ -1,0 +1,1031 @@
+{
+ "project": "bresar-derivations",
+ "title": "Open Questions and Conjectures of Matej Bresar and Related Authors on Derivations",
+ "nodes": [
+  {
+   "id": "ax_mathlib",
+   "kind": "axiom",
+   "name": "Mathlib foundations",
+   "statement": "The definitions and theorems of Mathlib for rings, algebras, derivations and related structures.",
+   "status": "proved",
+   "lean": "Mathlib"
+  },
+  {
+   "id": "def_derivation",
+   "kind": "definition",
+   "name": "Derivation",
+   "statement": "A linear map D on an associative algebra with D(xy)=D(x)y+xD(y).",
+   "status": "cited",
+   "depends_on": [
+    "ax_mathlib"
+   ],
+   "refs": [
+    "Leibniz1684",
+    "Jacobson1937"
+   ]
+  },
+  {
+   "id": "def_jordan_derivation",
+   "kind": "definition",
+   "name": "Jordan derivation",
+   "statement": "An additive map d with d(x o y)=d(x) o y + x o d(y), where x o y = xy + yx.",
+   "status": "cited",
+   "depends_on": [
+    "ax_mathlib"
+   ],
+   "refs": [
+    "Herstein1957"
+   ]
+  },
+  {
+   "id": "def_lie_derivation",
+   "kind": "definition",
+   "name": "Lie derivation",
+   "statement": "A map d with d([x,y])=[d(x),y]+[x,d(y)].",
+   "status": "cited",
+   "depends_on": [
+    "ax_mathlib"
+   ],
+   "refs": [
+    "Martindale1964"
+   ]
+  },
+  {
+   "id": "def_local_derivation",
+   "kind": "definition",
+   "name": "Local derivation",
+   "statement": "A linear map D such that for each x there is a derivation D_x with D(x)=D_x(x).",
+   "status": "cited",
+   "depends_on": [
+    "ax_mathlib"
+   ],
+   "refs": [
+    "Kadison1990Local"
+   ]
+  },
+  {
+   "id": "def_2local_derivation",
+   "kind": "definition",
+   "name": "2-local derivation",
+   "statement": "A map D such that for each pair x,y there is a derivation D_{x,y} agreeing with D at x and y.",
+   "status": "cited",
+   "depends_on": [
+    "ax_mathlib"
+   ],
+   "refs": [
+    "AyupovYusupov2020"
+   ]
+  },
+  {
+   "id": "def_biderivation",
+   "kind": "definition",
+   "name": "Biderivation",
+   "statement": "A biadditive map that is a derivation in each variable when the other is fixed.",
+   "status": "cited",
+   "depends_on": [
+    "ax_mathlib"
+   ],
+   "refs": [
+    "Vukman1990Two"
+   ]
+  },
+  {
+   "id": "def_functional_identity",
+   "kind": "definition",
+   "name": "Functional identity",
+   "statement": "An identity on a ring with unknown functions in the coefficients.",
+   "status": "cited",
+   "depends_on": [
+    "ax_mathlib"
+   ],
+   "refs": [
+    "BresarChebotarMartindale2007"
+   ]
+  },
+  {
+   "id": "def_dfree",
+   "kind": "definition",
+   "name": "d-free set",
+   "statement": "A subset S of a ring where all functional identities of degree at most d have only standard solutions.",
+   "status": "cited",
+   "depends_on": [
+    "ax_mathlib"
+   ],
+   "refs": [
+    "BresarDfree2003"
+   ]
+  },
+  {
+   "id": "def_commuting_map",
+   "kind": "definition",
+   "name": "Commuting map",
+   "statement": "A map f with [f(x),x]=0 for all x.",
+   "status": "cited",
+   "depends_on": [
+    "ax_mathlib"
+   ],
+   "refs": [
+    "Bresar1993Centralizing"
+   ]
+  },
+  {
+   "id": "def_zpd",
+   "kind": "definition",
+   "name": "Zero product determined algebra",
+   "statement": "Every bilinear functional that vanishes on zero products has the form phi(x,y)=tau(xy).",
+   "status": "cited",
+   "depends_on": [
+    "ax_mathlib"
+   ],
+   "refs": [
+    "BresarGrasicSanchezOrtega2009ZPDMatrix",
+    "BresarZPDBook2021"
+   ]
+  },
+  {
+   "id": "def_zjpd",
+   "kind": "definition",
+   "name": "Zero Jordan product determined algebra",
+   "statement": "Every bilinear functional that vanishes on x o y = 0 has the form phi(x,y)=tau(x o y).",
+   "status": "cited",
+   "depends_on": [
+    "ax_mathlib"
+   ],
+   "refs": [
+    "BresarGrasicSanchezOrtega2009ZPDMatrix"
+   ]
+  },
+  {
+   "id": "bd_01",
+   "kind": "conjecture",
+   "name": "Noncommutative Singer-Wermer conjecture",
+   "statement": "Every (possibly discontinuous) derivation of a Banach algebra leaves every primitive ideal invariant.",
+   "status": "open",
+   "depends_on": [
+    "def_derivation"
+   ],
+   "refs": [
+    "BresarVillena2002",
+    "BresarCommutingSurvey2004"
+   ],
+   "lean": null
+  },
+  {
+   "id": "bd_02",
+   "kind": "conjecture",
+   "name": "phi-derivation quasinilpotent question",
+   "statement": "If a is in the radical and Delta^2(a)=0, is Delta(a) quasinilpotent for a phi-derivation Delta?",
+   "status": "open",
+   "depends_on": [
+    "def_derivation"
+   ],
+   "refs": [
+    "BresarVillena2002"
+   ],
+   "lean": null
+  },
+  {
+   "id": "bd_03",
+   "kind": "conjecture",
+   "name": "Jordan derivation from a C*-algebra into a Banach bimodule",
+   "statement": "Is every Jordan derivation from a C*-algebra into a Banach bimodule a derivation (equivalently continuous)?",
+   "status": "open",
+   "depends_on": [
+    "def_jordan_derivation"
+   ],
+   "refs": [
+    "BresarJordanDerivations2005",
+    "AlaminosBresarVillena2004StrongDegree"
+   ],
+   "lean": null
+  },
+  {
+   "id": "bd_04",
+   "kind": "conjecture",
+   "name": "Degree hypothesis in commuting traces",
+   "statement": "The degree hypothesis deg(A) <= n can be removed from Theorem 4.2(ii) of the 2004 survey.",
+   "status": "open",
+   "depends_on": [
+    "def_commuting_map"
+   ],
+   "refs": [
+    "BresarCommutingSurvey2004"
+   ],
+   "lean": null
+  },
+  {
+   "id": "bd_05",
+   "kind": "conjecture",
+   "name": "d-free conditions equivalent in prime rings",
+   "statement": "(a), (b), (a'), (b') are equivalent in prime (and probably semiprime) rings.",
+   "status": "open",
+   "depends_on": [
+    "def_dfree",
+    "def_functional_identity"
+   ],
+   "refs": [
+    "BresarDfree2003"
+   ],
+   "lean": null
+  },
+  {
+   "id": "bd_06",
+   "kind": "conjecture",
+   "name": "Equality in the strong-degree inequality",
+   "statement": "The inequalities of Lemma 4.4 are equalities: s-deg(M_n(A)) = s-deg([M_n(A),M_n(A)]) = n s-deg(A).",
+   "status": "open",
+   "depends_on": [
+    "def_functional_identity"
+   ],
+   "refs": [
+    "BresarBeidarChebotar2002FIRevised",
+    "AlaminosBresarVillena2004StrongDegree"
+   ],
+   "lean": null
+  },
+  {
+   "id": "bd_07",
+   "kind": "conjecture",
+   "name": "Improve the 5-freeness hypothesis",
+   "statement": "The 5-freeness in Theorem 6.7 of the 2002 paper can be improved to 3-freeness.",
+   "status": "open",
+   "depends_on": [
+    "def_dfree"
+   ],
+   "refs": [
+    "BresarBeidarChebotar2002FIRevised"
+   ],
+   "lean": null
+  },
+  {
+   "id": "bd_08",
+   "kind": "conjecture",
+   "name": "Only noncommutative example of locally linearly dependent derivations",
+   "statement": "Is the 2x2 example the only possible noncommutative example in general algebras?",
+   "status": "open",
+   "depends_on": [
+    "def_derivation"
+   ],
+   "refs": [
+    "BresarSemrl1999"
+   ],
+   "lean": null
+  },
+  {
+   "id": "bd_09",
+   "kind": "conjecture",
+   "name": "Two-sided ideal in the subring generated by a derivation",
+   "statement": "Does U contain a nonzero two-sided ideal?",
+   "status": "open",
+   "depends_on": [
+    "def_derivation"
+   ],
+   "refs": [
+    "BresarVukman1993Subrings"
+   ],
+   "lean": null
+  },
+  {
+   "id": "bd_10",
+   "kind": "conjecture",
+   "name": "Remove the S4 hypothesis from commuting traces",
+   "statement": "Can the assumption that the rings do not satisfy S4 be removed?",
+   "status": "open",
+   "depends_on": [
+    "def_commuting_map"
+   ],
+   "refs": [
+    "Bresar1993CommutingTraces"
+   ],
+   "lean": null
+  },
+  {
+   "id": "bd_11",
+   "kind": "conjecture",
+   "name": "Real case of Jordan *-derivations of compact operators",
+   "statement": "Does Corollary 2.4 hold for real Hilbert spaces?",
+   "status": "open",
+   "depends_on": [
+    "def_jordan_derivation"
+   ],
+   "refs": [
+    "BresarZalar1992"
+   ],
+   "lean": null
+  },
+  {
+   "id": "bd_12",
+   "kind": "conjecture",
+   "name": "Sharp constant 1/6 for two derivations",
+   "statement": "Can the constant 1/6 be improved?",
+   "status": "open",
+   "depends_on": [
+    "def_derivation"
+   ],
+   "refs": [
+    "Bresar1991Distance"
+   ],
+   "lean": null
+  },
+  {
+   "id": "bd_13",
+   "kind": "conjecture",
+   "name": "L1(G) is zero Jordan product determined",
+   "statement": "Is L1(G) zero Jordan product determined for every locally compact group G?",
+   "status": "open",
+   "depends_on": [
+    "def_zjpd"
+   ],
+   "refs": [
+    "AlaminosBresarExtremeraVillena2021ZJPD"
+   ],
+   "lean": null
+  },
+  {
+   "id": "bd_14",
+   "kind": "conjecture",
+   "name": "Exact value of N(d)",
+   "statement": "Find the maximal N(d) in the multilinear Nullstellensatz.",
+   "status": "open",
+   "depends_on": [
+    "def_zpd"
+   ],
+   "refs": [
+    "BresarBajukFagundesIoppolo2024FZPD"
+   ],
+   "lean": null
+  },
+  {
+   "id": "bd_15",
+   "kind": "conjecture",
+   "name": "Range-kernel inclusion conjecture",
+   "statement": "(i) and (iii) of Theorem 5.1 are equivalent in prime rings with sufficiently many nontrivial idempotents.",
+   "status": "open",
+   "depends_on": [
+    "def_derivation",
+    "def_commuting_map"
+   ],
+   "refs": [
+    "Bresar2005RangeKernel"
+   ],
+   "lean": null
+  },
+  {
+   "id": "bd_16",
+   "kind": "conjecture",
+   "name": "3-free Lie algebras conjecture",
+   "statement": "Many other types of Lie algebras are 3-free subsets of their associative envelopes.",
+   "status": "open",
+   "depends_on": [
+    "def_dfree",
+    "def_lie_derivation"
+   ],
+   "refs": [
+    "BresarGuoLiuLuZhao2019ZPDLie"
+   ],
+   "lean": null
+  },
+  {
+   "id": "bd_17",
+   "kind": "conjecture",
+   "name": "Local derivations of L1(G) for general locally compact G",
+   "statement": "Is every continuous local derivation of L1(G) a derivation for every locally compact G?",
+   "status": "open",
+   "depends_on": [
+    "def_local_derivation"
+   ],
+   "refs": [
+    "AlaminosBresarExtremeraGodoyVillena2023CommutatorSimple"
+   ],
+   "lean": null
+  },
+  {
+   "id": "bd_18",
+   "kind": "conjecture",
+   "name": "Symmetric biderivations on simple Lie algebras",
+   "statement": "Does a simple Lie algebra over a field of characteristic not 2 admit a nonzero symmetric biderivation L x L -> L?",
+   "status": "open",
+   "depends_on": [
+    "def_biderivation"
+   ],
+   "refs": [
+    "BresarZhao2018Biderivations",
+    "Bajo2025"
+   ],
+   "lean": null
+  },
+  {
+   "id": "bd_19",
+   "kind": "conjecture",
+   "name": "Surjectivity in Brešar-Zelmanov",
+   "statement": "Is the surjectivity assumption in Theorem 2.10 necessary?",
+   "status": "proved",
+   "depends_on": [
+    "def_jordan_derivation"
+   ],
+   "refs": [
+    "BresarZelmanov2025T"
+   ],
+   "lean": null
+  },
+  {
+   "id": "bd_20",
+   "kind": "conjecture",
+   "name": "The n=2 case of the zero Jordan product determined matrix theorem",
+   "statement": "Does Theorem 3.1 of the 2009 paper hold for n=2?",
+   "status": "proved",
+   "depends_on": [
+    "def_zjpd"
+   ],
+   "refs": [
+    "BresarGrasicSanchezOrtega2009ZPDMatrix"
+   ],
+   "lean": null
+  },
+  {
+   "id": "bd_21",
+   "kind": "conjecture",
+   "name": "Infinite-dimensional zpd algebra without idempotent generation",
+   "statement": "Does an infinite-dimensional unital zpd algebra exist that is not generated by idempotents?",
+   "status": "proved",
+   "depends_on": [
+    "def_zpd"
+   ],
+   "refs": [
+    "Bresar2016FiniteDimZPD"
+   ],
+   "lean": null
+  },
+  {
+   "id": "bd_22",
+   "kind": "conjecture",
+   "name": "Unital zpd or zJpd algebra not generated by idempotents",
+   "statement": "Does such an example exist?",
+   "status": "open",
+   "depends_on": [
+    "def_zpd",
+    "def_zjpd"
+   ],
+   "refs": [
+    "AlaminosBresarExtremeraVillena2021ZJPD"
+   ],
+   "lean": null
+  },
+  {
+   "id": "bd_23",
+   "kind": "conjecture",
+   "name": "Kaplansky invertibility-preserving question for semisimple Banach algebras",
+   "statement": "Must a unital surjective linear invertibility preserving map between semisimple Banach algebras be a Jordan homomorphism?",
+   "status": "open",
+   "depends_on": [
+    "def_derivation"
+   ],
+   "refs": [
+    "Bresar1998Invertibility"
+   ],
+   "lean": null
+  },
+  {
+   "id": "bd_24",
+   "kind": "conjecture",
+   "name": "Functional identities in superalgebras",
+   "statement": "Study general functional identities in superalgebras.",
+   "status": "open",
+   "depends_on": [
+    "def_functional_identity"
+   ],
+   "refs": [
+    "BresarCommutingSurvey2004"
+   ],
+   "lean": null
+  },
+  {
+   "id": "bd_25",
+   "kind": "conjecture",
+   "name": "One general phenomenon behind two commuting results",
+   "statement": "The two results [f(x),d(x)]=0 and d([f(x),x])=0 are corollaries of one phenomenon.",
+   "status": "open",
+   "depends_on": [
+    "def_commuting_map",
+    "def_derivation"
+   ],
+   "refs": [
+    "BresarCommutingSurvey2004"
+   ],
+   "lean": null
+  },
+  {
+   "id": "r_03",
+   "kind": "conjecture",
+   "name": "Herstein Problem 3",
+   "statement": "Is every Lie derivation of a simple ring a derivation plus a map into the centre?",
+   "status": "open",
+   "depends_on": [
+    "def_lie_derivation"
+   ],
+   "refs": [
+    "Herstein1961Lie",
+    "BresarHersteinIII2002"
+   ],
+   "lean": null
+  },
+  {
+   "id": "r_04",
+   "kind": "conjecture",
+   "name": "Benkovic Problem 1.2",
+   "statement": "Classify the f-derivations of a triangular algebra when the coefficients of f sum to 0.",
+   "status": "open",
+   "depends_on": [
+    "def_derivation"
+   ],
+   "refs": [
+    "Benkovic2014"
+   ],
+   "lean": null
+  },
+  {
+   "id": "r_05",
+   "kind": "conjecture",
+   "name": "Vukman conjecture",
+   "statement": "If the trace f of a symmetric biderivation satisfies [f(x),x]_n in the centre, is D=0?",
+   "status": "open",
+   "depends_on": [
+    "def_biderivation"
+   ],
+   "refs": [
+    "Vukman1990Two"
+   ],
+   "lean": null
+  },
+  {
+   "id": "r_06",
+   "kind": "conjecture",
+   "name": "Larson question",
+   "statement": "For which algebras is the space of bounded derivations reflexive?",
+   "status": "open",
+   "depends_on": [
+    "def_derivation"
+   ],
+   "refs": [
+    "HadwinLi2004"
+   ],
+   "lean": null
+  },
+  {
+   "id": "r_07",
+   "kind": "conjecture",
+   "name": "Semrl 2-local derivation question for Lie algebras",
+   "statement": "Is every 2-local derivation of an infinite-dimensional Lie algebra over a field of characteristic 0 a derivation?",
+   "status": "open",
+   "depends_on": [
+    "def_2local_derivation"
+   ],
+   "refs": [
+    "AyupovYusupov2020"
+   ],
+   "lean": null
+  },
+  {
+   "id": "r_08",
+   "kind": "conjecture",
+   "name": "Lee question on n-commuting maps",
+   "statement": "Does [f(x),x]_n=0 force f(x)=lambda x + mu(x) in a semiprime ring?",
+   "status": "open",
+   "depends_on": [
+    "def_commuting_map"
+   ],
+   "refs": [
+    "LeeTK1997Centralizing"
+   ],
+   "lean": null
+  },
+  {
+   "id": "r_09",
+   "kind": "conjecture",
+   "name": "Dixmier conjecture",
+   "statement": "Is every endomorphism of the n-th Weyl algebra an automorphism?",
+   "status": "open",
+   "depends_on": [
+    "def_derivation"
+   ],
+   "refs": [
+    "BelovKanelKontsevich2007",
+    "Bavula2017"
+   ],
+   "lean": null
+  },
+  {
+   "id": "r_10",
+   "kind": "conjecture",
+   "name": "Zariski-Lipman conjecture",
+   "statement": "If the module of derivations of a local ring is free, is the variety smooth at the point?",
+   "status": "open",
+   "depends_on": [
+    "def_derivation"
+   ],
+   "refs": [
+    "BiswasGurjarKolte2014"
+   ],
+   "lean": null
+  },
+  {
+   "id": "r_12",
+   "kind": "conjecture",
+   "name": "Homogeneous Dependence Problem",
+   "statement": "Is the rank of a standard homogeneous locally nilpotent derivation with D^2 x_i = 0 always below n?",
+   "status": "open",
+   "depends_on": [
+    "def_derivation"
+   ],
+   "refs": [
+    "Freudenburg2017"
+   ],
+   "lean": null
+  },
+  {
+   "id": "r_13",
+   "kind": "conjecture",
+   "name": "Bass triangularization problem",
+   "statement": "Can a unipotent group action on affine space be triangularized in the rational sense?",
+   "status": "open",
+   "depends_on": [
+    "def_derivation"
+   ],
+   "refs": [
+    "Freudenburg2017"
+   ],
+   "lean": null
+  },
+  {
+   "id": "r_14",
+   "kind": "conjecture",
+   "name": "Jacobian conjecture",
+   "statement": "Is a polynomial map with nonzero constant Jacobian an automorphism?",
+   "status": "open",
+   "depends_on": [
+    "def_derivation"
+   ],
+   "refs": [
+    "Freudenburg2017"
+   ],
+   "lean": null
+  },
+  {
+   "id": "r_16",
+   "kind": "conjecture",
+   "name": "Lvov-Kaplansky conjecture",
+   "statement": "Is the image of a multilinear polynomial on M_d(F) a vector space?",
+   "status": "open",
+   "depends_on": [
+    "def_derivation"
+   ],
+   "refs": [
+    "BresarBajukFagundesIoppolo2024FZPD"
+   ],
+   "lean": null
+  },
+  {
+   "id": "r_17",
+   "kind": "conjecture",
+   "name": "Minimal degree of a central polynomial",
+   "statement": "The minimal degree m_d of a central polynomial of M_d(F) is open, 2d <= m_d <= d^2.",
+   "status": "open",
+   "depends_on": [
+    "def_derivation"
+   ],
+   "refs": [
+    "BresarBajukFagundesIoppolo2024FZPD"
+   ],
+   "lean": null
+  },
+  {
+   "id": "ref_AlaminosBresarExtremeraGodoyVillena2023CommutatorSimple",
+   "kind": "reference",
+   "key": "AlaminosBresarExtremeraGodoyVillena2023CommutatorSimple",
+   "title": "Alaminos, Bresar, Extremera, Godoy and Villena, Derivations and homomorphisms in commutator-simple algebras (2023)",
+   "status": "cited",
+   "source": "Alaminos, Bresar, Extremera, Godoy and Villena, Derivations and homomorphisms in commutator-simple algebras (2023)"
+  },
+  {
+   "id": "ref_AlaminosBresarExtremeraVillena2021ZJPD",
+   "kind": "reference",
+   "key": "AlaminosBresarExtremeraVillena2021ZJPD",
+   "title": "Alaminos, Bresar, Extremera and Villena, Zero Jordan product determined Banach algebras (2021)",
+   "status": "cited",
+   "source": "Alaminos, Bresar, Extremera and Villena, Zero Jordan product determined Banach algebras (2021)"
+  },
+  {
+   "id": "ref_AlaminosBresarVillena2004StrongDegree",
+   "kind": "reference",
+   "key": "AlaminosBresarVillena2004StrongDegree",
+   "title": "Alaminos, Bresar and Villena, The strong degree of von Neumann algebras (2004)",
+   "status": "cited",
+   "source": "Alaminos, Bresar and Villena, The strong degree of von Neumann algebras (2004)"
+  },
+  {
+   "id": "ref_AyupovYusupov2020",
+   "kind": "reference",
+   "key": "AyupovYusupov2020",
+   "title": "Ayupov and Yusupov, 2-Local derivations of infinite-dimensional Lie algebras (2020)",
+   "status": "cited",
+   "source": "Ayupov and Yusupov, 2-Local derivations of infinite-dimensional Lie algebras (2020)"
+  },
+  {
+   "id": "ref_Bajo2025",
+   "kind": "reference",
+   "key": "Bajo2025",
+   "title": "Bajo et al., Non-existence of symmetric biderivations (2025)",
+   "status": "cited",
+   "unverified": true,
+   "source": "Bajo et al., Non-existence of symmetric biderivations (2025)"
+  },
+  {
+   "id": "ref_Bavula2017",
+   "kind": "reference",
+   "key": "Bavula2017",
+   "title": "Bavula, The group of automorphisms of the Lie algebra of derivations (2017)",
+   "status": "cited",
+   "source": "Bavula, The group of automorphisms of the Lie algebra of derivations (2017)"
+  },
+  {
+   "id": "ref_BelovKanelKontsevich2007",
+   "kind": "reference",
+   "key": "BelovKanelKontsevich2007",
+   "title": "Belov-Kanel and Kontsevich, The Jacobian conjecture is stably equivalent to the Dixmier conjecture (2007)",
+   "status": "cited",
+   "source": "Belov-Kanel and Kontsevich, The Jacobian conjecture is stably equivalent to the Dixmier conjecture (2007)"
+  },
+  {
+   "id": "ref_Benkovic2014",
+   "kind": "reference",
+   "key": "Benkovic2014",
+   "title": "Benkovic, A note on f-derivations of triangular algebras (2014)",
+   "status": "cited",
+   "source": "Benkovic, A note on f-derivations of triangular algebras (2014)"
+  },
+  {
+   "id": "ref_BiswasGurjarKolte2014",
+   "kind": "reference",
+   "key": "BiswasGurjarKolte2014",
+   "title": "Biswas, Gurjar and Kolte, On the Zariski-Lipman conjecture (2014)",
+   "status": "cited",
+   "source": "Biswas, Gurjar and Kolte, On the Zariski-Lipman conjecture (2014)"
+  },
+  {
+   "id": "ref_Bresar1991Distance",
+   "kind": "reference",
+   "key": "Bresar1991Distance",
+   "title": "Bresar, On the distance of the composition of two derivations (1991)",
+   "status": "cited",
+   "source": "Bresar, On the distance of the composition of two derivations (1991)"
+  },
+  {
+   "id": "ref_Bresar1993Centralizing",
+   "kind": "reference",
+   "key": "Bresar1993Centralizing",
+   "title": "Bresar1993Centralizing",
+   "status": "cited",
+   "source": "M. Brešar, Centralizing mappings and derivations in prime rings (1993)"
+  },
+  {
+   "id": "ref_Bresar1993CommutingTraces",
+   "kind": "reference",
+   "key": "Bresar1993CommutingTraces",
+   "title": "Bresar1993CommutingTraces",
+   "status": "cited",
+   "source": "M. Brešar, Commuting traces of biadditive mappings, commutativity-preserving mappings and Lie mappings (1993)"
+  },
+  {
+   "id": "ref_Bresar1998Invertibility",
+   "kind": "reference",
+   "key": "Bresar1998Invertibility",
+   "title": "Bresar and Semrl, Invertibility preserving maps preserve idempotents (1998)",
+   "status": "cited",
+   "source": "Bresar and Semrl, Invertibility preserving maps preserve idempotents (1998)"
+  },
+  {
+   "id": "ref_Bresar2005RangeKernel",
+   "kind": "reference",
+   "key": "Bresar2005RangeKernel",
+   "title": "Bresar, The range and kernel inclusion of algebraic derivations and commuting maps (2005)",
+   "status": "cited",
+   "source": "Bresar, The range and kernel inclusion of algebraic derivations and commuting maps (2005)"
+  },
+  {
+   "id": "ref_Bresar2016FiniteDimZPD",
+   "kind": "reference",
+   "key": "Bresar2016FiniteDimZPD",
+   "title": "Bresar, Finite dimensional zero product determined algebras are generated by idempotents (2016)",
+   "status": "cited",
+   "source": "Bresar, Finite dimensional zero product determined algebras are generated by idempotents (2016)"
+  },
+  {
+   "id": "ref_BresarBajukFagundesIoppolo2024FZPD",
+   "kind": "reference",
+   "key": "BresarBajukFagundesIoppolo2024FZPD",
+   "title": "Bajuk, Bresar, Fagundes and Ioppolo, f-zpd algebras and a multilinear Nullstellensatz (2024)",
+   "status": "cited",
+   "source": "Bajuk, Bresar, Fagundes and Ioppolo, f-zpd algebras and a multilinear Nullstellensatz (2024)"
+  },
+  {
+   "id": "ref_BresarBeidarChebotar2002FIRevised",
+   "kind": "reference",
+   "key": "BresarBeidarChebotar2002FIRevised",
+   "title": "Beidar, Bresar and Chebotar, Functional identities revised (2002)",
+   "status": "cited",
+   "source": "Beidar, Bresar and Chebotar, Functional identities revised (2002)"
+  },
+  {
+   "id": "ref_BresarChebotarMartindale2007",
+   "kind": "reference",
+   "key": "BresarChebotarMartindale2007",
+   "title": "BresarChebotarMartindale2007",
+   "status": "cited",
+   "source": "M. Brešar, Functional identities-Birkhäuser Verlag (2007)"
+  },
+  {
+   "id": "ref_BresarCommutingSurvey2004",
+   "kind": "reference",
+   "key": "BresarCommutingSurvey2004",
+   "title": "Bresar, Commuting maps: a survey (2004)",
+   "status": "cited",
+   "source": "Bresar, Commuting maps: a survey (2004)"
+  },
+  {
+   "id": "ref_BresarDfree2003",
+   "kind": "reference",
+   "key": "BresarDfree2003",
+   "title": "Bresar, On d-free rings (2003)",
+   "status": "cited",
+   "source": "Bresar, On d-free rings (2003)"
+  },
+  {
+   "id": "ref_BresarGrasicSanchezOrtega2009ZPDMatrix",
+   "kind": "reference",
+   "key": "BresarGrasicSanchezOrtega2009ZPDMatrix",
+   "title": "Bresar, Grasic and Sanchez Ortega, Zero product determined matrix algebras (2009)",
+   "status": "cited",
+   "source": "Bresar, Grasic and Sanchez Ortega, Zero product determined matrix algebras (2009)"
+  },
+  {
+   "id": "ref_BresarGuoLiuLuZhao2019ZPDLie",
+   "kind": "reference",
+   "key": "BresarGuoLiuLuZhao2019ZPDLie",
+   "title": "Bresar, Guo, Liu, Lu and Zhao, Zero product determined Lie algebras (2019)",
+   "status": "cited",
+   "source": "Bresar, Guo, Liu, Lu and Zhao, Zero product determined Lie algebras (2019)"
+  },
+  {
+   "id": "ref_BresarHersteinIII2002",
+   "kind": "reference",
+   "key": "BresarHersteinIII2002",
+   "title": "BresarHersteinIII2002",
+   "status": "cited",
+   "source": "M. Brešar with K.I. Beidar, M. A. Chebotar, and W. S. Martindale, On Herstein's Lie map conjectures, III (2002)"
+  },
+  {
+   "id": "ref_BresarJordanDerivations2005",
+   "kind": "reference",
+   "key": "BresarJordanDerivations2005",
+   "title": "Bresar, Jordan derivations revisited (2005)",
+   "status": "cited",
+   "source": "Bresar, Jordan derivations revisited (2005)"
+  },
+  {
+   "id": "ref_BresarSemrl1999",
+   "kind": "reference",
+   "key": "BresarSemrl1999",
+   "title": "Bresar and Semrl, On locally linearly dependent operators and derivations (1999)",
+   "status": "cited",
+   "source": "Bresar and Semrl, On locally linearly dependent operators and derivations (1999)"
+  },
+  {
+   "id": "ref_BresarVillena2002",
+   "kind": "reference",
+   "key": "BresarVillena2002",
+   "title": "Bresar and Villena, The noncommutative Singer-Wermer conjecture and phi-derivations (2002)",
+   "status": "cited",
+   "source": "Bresar and Villena, The noncommutative Singer-Wermer conjecture and phi-derivations (2002)"
+  },
+  {
+   "id": "ref_BresarVukman1993Subrings",
+   "kind": "reference",
+   "key": "BresarVukman1993Subrings",
+   "title": "Bresar and Vukman, On certain subrings of prime rings with derivations (1993)",
+   "status": "cited",
+   "source": "Bresar and Vukman, On certain subrings of prime rings with derivations (1993)"
+  },
+  {
+   "id": "ref_BresarZPDBook2021",
+   "kind": "reference",
+   "key": "BresarZPDBook2021",
+   "title": "BresarZPDBook2021",
+   "status": "cited",
+   "source": "M. Brešar, Zero product determined algebras (2021)"
+  },
+  {
+   "id": "ref_BresarZalar1992",
+   "kind": "reference",
+   "key": "BresarZalar1992",
+   "title": "Bresar and Zalar, On the structure of Jordan *-derivations (1992)",
+   "status": "cited",
+   "source": "Bresar and Zalar, On the structure of Jordan *-derivations (1992)"
+  },
+  {
+   "id": "ref_BresarZelmanov2025T",
+   "kind": "reference",
+   "key": "BresarZelmanov2025T",
+   "title": "Bresar and Zelmanov, Jordan homomorphisms and T-ideals (2025)",
+   "status": "cited",
+   "source": "Bresar and Zelmanov, Jordan homomorphisms and T-ideals (2025)"
+  },
+  {
+   "id": "ref_BresarZhao2018Biderivations",
+   "kind": "reference",
+   "key": "BresarZhao2018Biderivations",
+   "title": "Bresar and Zhao, Biderivations and commuting linear maps on Lie algebras (2018)",
+   "status": "cited",
+   "source": "Bresar and Zhao, Biderivations and commuting linear maps on Lie algebras (2018)"
+  },
+  {
+   "id": "ref_Freudenburg2017",
+   "kind": "reference",
+   "key": "Freudenburg2017",
+   "title": "Freudenburg, Algebraic theory of locally nilpotent derivations (2017)",
+   "status": "cited",
+   "source": "Freudenburg, Algebraic theory of locally nilpotent derivations (2017)"
+  },
+  {
+   "id": "ref_HadwinLi2004",
+   "kind": "reference",
+   "key": "HadwinLi2004",
+   "title": "Hadwin and Li, Local derivations and local automorphisms (2004)",
+   "status": "cited",
+   "source": "Hadwin and Li, Local derivations and local automorphisms (2004)"
+  },
+  {
+   "id": "ref_Herstein1957",
+   "kind": "reference",
+   "key": "Herstein1957",
+   "title": "Herstein, Jordan derivations of prime rings (1957)",
+   "status": "cited",
+   "source": "Herstein, Jordan derivations of prime rings (1957)"
+  },
+  {
+   "id": "ref_Herstein1961Lie",
+   "kind": "reference",
+   "key": "Herstein1961Lie",
+   "title": "Herstein, Lie and Jordan structures in simple associative rings (1961)",
+   "status": "cited",
+   "source": "Herstein, Lie and Jordan structures in simple associative rings (1961)"
+  },
+  {
+   "id": "ref_Jacobson1937",
+   "kind": "reference",
+   "key": "Jacobson1937",
+   "title": "Jacobson, Abstract derivation and Lie algebras (1937)",
+   "status": "cited",
+   "source": "Jacobson, Abstract derivation and Lie algebras (1937)"
+  },
+  {
+   "id": "ref_Kadison1990Local",
+   "kind": "reference",
+   "key": "Kadison1990Local",
+   "title": "Kadison, Local derivations (1990)",
+   "status": "cited",
+   "source": "Kadison, Local derivations (1990)"
+  },
+  {
+   "id": "ref_LeeTK1997Centralizing",
+   "kind": "reference",
+   "key": "LeeTK1997Centralizing",
+   "title": "Lee, Derivations and centralizing mappings in prime rings (1997)",
+   "status": "cited",
+   "source": "Lee, Derivations and centralizing mappings in prime rings (1997)"
+  },
+  {
+   "id": "ref_Leibniz1684",
+   "kind": "reference",
+   "key": "Leibniz1684",
+   "title": "Leibniz, Nova methodus pro maximis et minimis (1684)",
+   "status": "cited",
+   "source": "Leibniz, Nova methodus pro maximis et minimis (1684)"
+  },
+  {
+   "id": "ref_Martindale1964",
+   "kind": "reference",
+   "key": "Martindale1964",
+   "title": "Martindale, Lie derivations of primitive rings (1964)",
+   "status": "cited",
+   "source": "Martindale, Lie derivations of primitive rings (1964)"
+  },
+  {
+   "id": "ref_Vukman1990Two",
+   "kind": "reference",
+   "key": "Vukman1990Two",
+   "title": "Vukman, Two results concerning symmetric bi-derivations on prime rings (1990)",
+   "status": "cited",
+   "source": "Vukman, Two results concerning symmetric bi-derivations on prime rings (1990)"
+  }
+ ]
+}

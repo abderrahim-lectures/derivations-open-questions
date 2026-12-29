@@ -1,0 +1,84 @@
+# Special-algebra proof strategy
+
+Owner directive (2026-12-29): when a proof or a disproof of a general item is stuck, start with these algebras and families:
+
+- path algebras $kQ$ and bound quiver algebras $kQ/I$;
+- Leavitt path algebras $L_K(E)$;
+- matrix algebras $M_n(B)$ and their variants: upper triangular and block upper triangular matrix algebras, generalized matrix algebras, full matrix-unit models;
+- incidence algebras $I(P,k)$ and their variants;
+- trivial extension algebras $T(A,M)$ and their variants (one-point extensions);
+- the other algebras the field works on: triangular algebras, group algebras $L^1(G)$ and Banach algebras, $C^*$-algebras and von Neumann algebras, Weyl and polynomial algebras, free algebras, finite-dimensional algebras, Lie algebras and Jordan algebras.
+
+Where possible, link the argument to representation theory: quiver representations, Auslander--Reiten theory, torsion pairs, simple modules, the radical, projective covers, derived and Morita invariants.
+
+A result proved on one family is a lead until it is verified locally. A counterexample on one member settles the general statement in the negative. Record every test and its outcome in the ledger.
+
+## Order of attack
+
+1. State the item for the family. The general class is the later step.
+2. Take the smallest nontrivial members first:
+   - matrix algebras: $M_2(F)$, $M_3(F)$, upper triangular $T_2(F)$, $T_3(F)$;
+   - path algebras: $kA_2$, $kA_3$, the Kronecker quiver;
+   - incidence algebras: posets with 2, 3 and 4 elements, the two 4-element posets with a diamond;
+   - trivial extensions: $T(k, k)$ and $T(kQ, kQ)$;
+   - Leavitt path algebras: $L_K(E)$ for a graph with one vertex and one loop, and the line graph of two edges.
+3. If the item fails on a member, write down the exact counterexample and check it with a finite Lean computation (`#eval`/`decide`) where the data are finite. That settles the general item.
+4. If the item holds on a member, record it as a lemma for that family and look for the proof. The proof may transfer to a larger family.
+5. Record every test in the ledger: family, member, statement, outcome, exact data, Lean declaration.
+
+## Mapping from the register to the families
+
+The following table names the families to try first for each open item. The IDs are those of `conjectures.md`.
+
+| Item | First families to test |
+|---|---|
+| BD-01 noncommutative Singer--Wermer | group algebras $L^1(G)$, commutative and radical Banach algebras, $C^*$-algebras |
+| BD-02 $\varphi$-derivation quasinilpotent | group algebras, $C^*$-algebras, finite-dimensional Banach algebras |
+| BD-03 Jordan derivation on a $C^*$-algebra | $C^*$-algebras, $M_n$, von Neumann algebras |
+| BD-04 degree hypothesis in commuting traces | $M_n(F)$, upper triangular $T_n(F)$, path algebras $kQ$ |
+| BD-05 $d$-free conditions in prime rings | $M_n(F)$, free algebras, path algebras of connected quivers, Weyl algebra $A_1$ |
+| BD-06 strong-degree equality | matrix algebras $M_n(A)$ (this is the question), prime rings |
+| BD-07 $5$-freeness improvement | matrix algebras $M_n(F)$, prime rings |
+| BD-08 locally linearly dependent derivations | $M_n(F)$ (n = 2, 3, 4 are known), triangular algebras, standard operator algebras |
+| BD-09 subring $U$ contains a two-sided ideal | $M_n(F)$, prime rings |
+| BD-10 remove the $S_4$ hypothesis | $M_2(F)$ and its subrings; the $S_4$ rings are commutative or subrings of $M_2(F)$ (Brešar 1993, Lemma 1, p. 530) |
+| BD-11 Jordan $*$-derivations in the real case | compact operators on a real Hilbert space, $C^*$-algebras |
+| BD-12 the $1/6$ constant | prime $C^*$-algebras, $M_n(\mathbb C)$ for $n=2,3$ |
+| BD-13 $L^1(G)$ is zJpd | group algebras of finite, abelian and discrete groups, $C^*$-algebras |
+| BD-14 the $N(d)$ bound | $M_d(F)$ (the main setting of the paper) |
+| BD-15 range-kernel inclusion conjecture | $M_n(F)$, upper triangular and incidence algebras, prime rings with idempotents |
+| BD-16 $3$-free Lie algebras | $\mathfrak{sl}_n(F)$, $\mathfrak{gl}_n(F)$, Lie algebras of skew elements, Lie algebras from path and incidence algebras |
+| BD-17 local derivations of $L^1(G)$ | $L^1(G)$ for unimodular and non-unimodular groups, commutative Banach algebras |
+| BD-18 symmetric biderivations on simple Lie algebras | $\mathfrak{sl}_2$, $\mathfrak{sl}_n$, simple Lie algebras of matrix type |
+| BD-24 functional identities in superalgebras | matrix superalgebras $M_{m,n}(F)$, exterior and Grassmann algebras |
+| BD-25 one general phenomenon behind two commuting results | $M_n(F)$, upper triangular algebras, path algebras |
+| R-04 Benkovič $f$-derivations | triangular algebras (the setting), incidence algebras, $M_n(F)$ |
+| R-05 Vukman symmetric biderivation | prime rings $M_n(F)$, polynomial algebra |
+| R-06 Larson reflexivity | $M_n(F)$, nest algebras, von Neumann algebras |
+| R-07 Šemrl 2-local question | Witt algebras, $\mathfrak{sl}_n$, finite-dimensional Lie algebras, Lie algebras from quivers |
+| R-08 Lee $n$-commuting maps | $M_n(F)$, triangular and incidence algebras, path algebras |
+| R-09 Dixmier | $A_1(k)$, $A_n(k)$ (the setting) |
+| R-10, R-11 Zariski--Lipman | polynomial local rings, hypersurfaces, invariant rings |
+| R-12, R-13, R-14 | $k[x_1,\dots,x_n]$ for small $n$ |
+| R-16, R-17 | $M_d(F)$ for $d=2,3,4$ |
+| R-18 Kissin--Shulman | $M_n$, $C^*$-algebras, group algebras |
+| R-20 Mathieu norm question | prime $C^*$-algebras, $M_n(\mathbb C)$ |
+| R-22 Kaplansky--Aupetit | $M_n$, $C^*$-algebras, commutative semisimple Banach algebras |
+
+## Existing Lean machinery in the repository
+
+These layers exist in the shared layer `lean/Research/` (paths relative to the repository root):
+
+- `lean/Research/PathAlgebra/Basic.lean`, `Convolution.lean` -- path algebras and convolution.
+- `lean/Research/Incidence/` -- 10 files, including `Basic.lean`, `JordanDerivation.lean`, `JordanProduct.lean`, `Graph.lean`, `Subalgebra.lean`.
+- `lean/Research/TrivialExt/` -- 8 files, including `Basic.lean`, `DiagLift.lean`, `Primitive.lean`, `StarInvolution.lean`.
+- `lean/Research/Derivations/` -- 4 files: `DerInnder.lean`, `DerivableAtZero.lean`, `LieDerivations.lean`, `TrivialExtDerivation.lean`.
+- `lean/Research/Zpd/` -- the zero-product-determined layer, including matrix and nonunital matrix files.
+- `lean/Research/JordanLieSymmetrized/Triangular.lean` -- triangular algebras.
+- `lean/Research/TwistedMatrix/` -- twisted matrix algebras.
+
+No Leavitt path algebra layer was found under `lean/Research/` on 2026-12-29 (a text search for "leavitt" returned no file). Matrix algebras use Mathlib `Matrix`. A first test on one of the families above records the family, the member and the exact data.
+
+## The first candidate
+
+**BD-10 ($S_4$ hypothesis).** Brešar leaves the $S_4$ case of the Lie derivation form open (Brešar 1993, p. 528). By his Lemma 1 (p. 530) a prime $S_4$-ring is commutative or a subring of $M_2(F)$. The test family is therefore $M_2(F)$ and its subrings. The commutative case is expected to be easy. A counterexample in $M_2(F)$ would settle the item in the negative. Keep this as a lead until a check is run.

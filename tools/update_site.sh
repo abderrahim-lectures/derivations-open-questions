@@ -1,0 +1,30 @@
+#!/usr/bin/env bash
+# Rebuild the bresar-derivations program site.
+# Usage: bash tools/update_site.sh [--no-sync] [--push]
+set -euo pipefail
+
+REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+LEDGER="${BRESAR_LEDGER:-/home/adrabi/dev/research-ideas/ledger/projects/bresar-derivations}"
+cd "$REPO"
+
+if [ "${1:-}" != "--no-sync" ] && [ -d "$LEDGER" ]; then
+  python3 -I tools/sync_data.py "$LEDGER"
+fi
+
+python3 -I tools/axiom-path.py build data
+mv data/axiom-path.html docs/axiom-path.html
+python3 -I tools/make_site.py
+python3 -I tools/make_readme.py
+node tools/check-page-layout.mjs docs/index.html
+
+if [ "${1:-}" = "--push" ]; then
+  if [ -n "$(git status --porcelain)" ]; then
+    git add README.md docs data tools
+    if ! git diff --cached --quiet; then
+      git -c user.name="Abderrahim Adrabi" \
+          -c user.email="184391033+abderrahim-lectures@users.noreply.github.com" \
+          commit -m "site: rebuild program page"
+      git push origin main
+    fi
+  fi
+fi

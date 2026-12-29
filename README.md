@@ -1,0 +1,418 @@
+# Open Questions and Conjectures of Matej Brešar and Related Authors on Derivations
+
+Author: Abderrahim Adrabi.
+Year: 2026.
+
+Website: <https://abderrahim-lectures.github.io/bresar-derivations/>
+
+Site development: see [DEVELOPMENT.md](DEVELOPMENT.md) for the generator modules, build commands, and tests.
+
+Supported by the Open Math Model (OMM) platform, team 1337_M4th.
+
+The program uses the Open Math OS project `bresar-derivations` and a question register built from Matej Brešar's papers, his books and the related literature.
+
+## Problem and notation
+
+This program searches and registers the open questions and conjectures of Matej Brešar and related authors about derivations and related topics: derivations of rings and algebras, Lie and Jordan derivations, local and 2-local derivations, biderivations, higher and generalized derivations, functional identities, $d$-free sets, commuting maps and zero product determined algebras. Everything rests on located sources: every item carries a source, its state and what is needed to close it.
+
+The deepest live question of the register is the noncommutative Singer--Wermer conjecture (BD-01): every (possibly discontinuous) derivation of a Banach algebra leaves every primitive ideal invariant.
+
+### The objects
+
+- **Derivation.** A linear map $D\colon A\to A$ on an associative algebra with $D(xy)=D(x)y+xD(y)$. The product rule is Leibniz's rule (Leibniz 1684, p. 467). The definition on an abstract algebra appears in Jacobson 1937, p. 206. In the handbook: Chapter 1, Section 1.1.
+- **Jordan derivation.** An additive map $d$ with $d(x\circ y)=d(x)\circ y+x\circ d(y)$, where $x\circ y=xy+yx$ (Herstein 1957, p. 1104). Every derivation is a Jordan derivation (same page).
+- **Lie derivation.** A map $d$ with $d([x,y])=[d(x),y]+[x,d(y)]$ (Martindale 1964, p. 183).
+- **Local derivation.** A linear map $D$ with the property that for each $x$ there is a derivation $D_x$ with $D(x)=D_x(x)$ (Kadison 1990, p. 494; the term is also in Brešar--Šemrl 1993, p. 483).
+- **2-local derivation.** A map $D$ (not assumed linear) such that for each pair $x,y$ there is a derivation $D_{x,y}$ with $D(x)=D_{x,y}(x)$ and $D(y)=D_{x,y}(y)$. The notion is Šemrl's (quoted in Ayupov--Kudaybergenov 2012, p. 15).
+- **Biderivation.** A biadditive map $B$ that is a derivation in each argument when the other is fixed. In the Lie setting: $B([x,y],z)=[B(x,z),y]+[x,B(y,z)]$. Vukman 1989 starts the ring-theoretic theory (p. 245).
+- **Generalized derivation.** A map of the form $F(x)=d(x)+T(x)$ with $d$ a derivation and $T$ a multiplier, in one of several inequivalent conventions. Brešar 1995, *On generalized biderivations and related maps*.
+- **Higher derivation.** A sequence $d_0,d_1,\dots$ with $d_n(xy)=\sum_{i+j=n}d_i(x)d_j(y)$ (Hasse--Schmidt; handbook Chapter 7).
+- **Functional identity (FI).** An identity on a ring of the form $\sum_i E_i(x_1,\dots,\hat x_i,\dots,x_m)x_i+\sum_j x_jF_j(\dots)=0$, or the same with the sum in the centre, where the $E_i,F_j$ are unknown functions. The theory is set out in Brešar--Chebotar--Martindale 2007, p. 9.
+- **$d$-free set.** A subset $S$ of a ring such that the two families of FIs of degree at most $d$ have only the standard solutions. Introduced by Beidar and Chebotar (Beidar--Chebotar 2000, I and II). Brešar 2003, Definition 2.1 (p. 2290) gives the ring version.
+- **Commuting map.** A map $f$ with $[f(x),x]=0$ for all $x$. Brešar's survey (2004) covers the theory.
+- **Zero product determined (zpd) algebra.** Every bilinear functional that vanishes on pairs with $xy=0$ has the form $\varphi(x,y)=\tau(xy)$. The term starts in Brešar--Grašič--Sánchez Ortega 2009 (p. 1486). The Lie and Jordan variants are zLpd and zJpd. Brešar's book *Zero Product Determined Algebras* (2021) is the monograph.
+
+### Main known results
+
+- **Posner's theorem.** Let $R$ be a prime ring of characteristic not $2$. If $d_1d_2$ is a derivation, then $d_1=0$ or $d_2=0$ (Posner 1957). Brešar 1991 extends the result to $C^*$-algebras and to distances from inner derivations.
+- **Jordan derivations.** Herstein 1957 proves that every Jordan derivation of a prime ring of characteristic not $2$ is a derivation (p. 1104). Brešar 1988 extends this to semiprime rings (p. 1003). Brešar 2005 studies Jordan derivations into a module and leaves the $C^*$-algebra case open (Section 5, p. 421).
+- **Lie derivations and Herstein's conjectures.** Martindale 1964 classifies Lie derivations of primitive rings with a nontrivial idempotent (p. 183). Brešar 1993 extends this to prime rings of characteristic not $2$ that do not satisfy $S_4$ (p. 529). The full series *On Herstein's Lie map conjectures* I--III (Beidar--Brešar--Chebotar--Martindale 2001, 2001, 2002) solves the Lie map conjectures of Herstein. The 2023 survey reports that all of them are settled (p. 1).
+- **Functional identities.** The general theory is in Brešar--Chebotar--Martindale 2007. The survey *Functional identities and their applications* (2023) covers the theory of $d$-free sets (Section 3) and its applications (Section 4). The fundamental theorem says that a prime ring $R$ with $\deg(R)\ge d$ is a $d$-free subset of its maximal left ring of quotients (Brešar 2016, Abstract).
+- **Singer--Wermer.** Singer and Wermer (1955) prove that a continuous derivation on a commutative Banach algebra maps into the radical, and conjecture that continuity is not needed. Thomas (1988) proves the conjecture for all commutative Banach algebras. Sinclair (1969) shows that a continuous derivation of any Banach algebra leaves primitive ideals invariant. The noncommutative form without continuity is the noncommutative Singer--Wermer conjecture (Brešar--Villena 2002, p. 710).
+- **2-local derivations.** Ayupov and Kudaybergenov 2012: every 2-local derivation of $B(H)$ is a derivation (Theorem 2.3, p. 16). Ayupov and Arzikulov 2014 extend this to semi-finite von Neumann algebras. Ayupov and Kudaybergenov 2015 cover all von Neumann algebras. Ayupov and Yusupov 2020 show that the Witt algebra and the positive Witt algebra satisfy the property, but a thin Lie algebra does not (Theorems 4.1, 4.4, 4.8).
+- **Range-inclusive maps.** Brešar 2009 proves that in a prime ring with a nontrivial idempotent every range-inclusive additive map into itself is commuting (Corollary, p. 154). Wang 2009 removes the unitality condition.
+- **Zero product determined algebras.** Brešar 2016: a finite-dimensional unital algebra is zpd if and only if it is generated by idempotents (p. 130). Brešar--Grašič--Sánchez Ortega 2009: matrix algebras $M_n(B)$ are zpd for $n\ge 2$; the case $n=2$ over a field is left open there (p. 1492). The Lie analogue holds for $M_n(B)$ for every $n\ge 2$ (Theorem 4.1 of the same paper).
+- **Commutator-simple algebras.** Alaminos--Brešar--Extremera--Godoy--Villena 2023 define commutator-simple algebras and prove that every continuous local derivation of $L^1(G)$ is a derivation for a unimodular locally compact group $G$ (Theorem 3.3).
+
+## Timeline of discoveries
+
+- **1684.** Leibniz: the product rule. The product rule for differentiation appears in Leibniz 1684, p. 467.
+- **1937.** Jacobson: derivations on an abstract algebra. The definition of a derivation on an abstract algebra appears in Jacobson 1937, p. 206.
+- **1957.** Herstein: Jordan derivations of prime rings. Herstein 1957 proves that every Jordan derivation of a prime ring of characteristic not 2 is a derivation (p. 1104).
+- **1964.** Martindale: Lie derivations of primitive rings. Martindale 1964 classifies the Lie derivations of primitive rings with a nontrivial idempotent (p. 183).
+- **1988.** Brešar: Jordan derivations on semiprime rings. Brešar 1988 extends Herstein's theorem to semiprime rings (p. 1003).
+- **1990.** Kadison: local derivations. Kadison 1990 introduces local derivations (p. 494); Brešar and Šemrl 1993 study local automorphisms and local derivations (p. 483).
+- **1991.** Brešar: the distance of a product of two derivations. Brešar 1991 extends Posner's theorem to $C^*$-algebras and proves the $1/6$ bound for the composition of two derivations (p. 92).
+- **1993.** Brešar: commuting traces and the $S_4$ hypothesis. Brešar 1993 classifies commuting traces of biadditive mappings and extends the Lie derivation classification to prime rings that do not satisfy $S_4$ (p. 528).
+- **2001–2002.** Herstein's Lie map conjectures solved. Beidar, Brešar, Chebotar and Martindale solve Herstein's Lie map conjectures in three papers (2001, 2001, 2002).
+- **2002.** Brešar and Villena: the noncommutative Singer–Wermer conjecture. Brešar and Villena 2002 state the noncommutative form of the Singer–Wermer conjecture without a continuity assumption (p. 710) and prove it equivalent to a statement about invertible values (Theorem 5.2, pp. 719–720).
+- **2007.** Functional Identities (book). Brešar, Chebotar and Martindale, Functional Identities, Birkhäuser, 2007.
+- **2009.** Zero product determined algebras. Brešar, Grašič and Sánchez Ortega define zero product determined algebras and prove the matrix algebra results (p. 1486, p. 1492).
+- **2016.** Finite-dimensional zpd algebras are generated by idempotents. Brešar 2016 proves that a finite-dimensional unital algebra is zero product determined if and only if it is generated by idempotents (p. 130).
+- **2021.** Zero Product Determined Algebras (monograph). Brešar's monograph Zero Product Determined Algebras, Birkhäuser/Springer, 2021.
+- **2023.** Functional identities and their applications (survey). Brešar's survey, Bulletin of Mathematical Sciences 13 (2023), 2330002.
+- **2024.** f-zpd algebras and a multilinear Nullstellensatz. Bajuk, Brešar, Fagundes and Ioppolo introduce $f$-zpd algebras and prove a multilinear Nullstellensatz (p. 618).
+- **2025–2026.** Recent answers to questions of the register. Bajo et al. 2025 answer the symmetric biderivation question for finite-dimensional perfect Lie algebras; Nam 2026 removes the surjectivity hypothesis of Brešar and Zelmanov; Jia and Xiao 2026 prove the finite-dimensional zJpd converse; Gogić et al. 2026 and Aznay et al. 2026 give partial answers to Kaplansky's question.
+- **2026-12-28.** The program starts. The question register is built from Brešar's papers and the books: BD-01 to BD-25, R-01 to R-22 and SD-01 to SD-12.
+- **2026-12-29.** Hub, strategy and author graph. The related-author hub, the special-algebra strategy and the full author graph (1,100 authors and 1,308 edges) are added. The Open Math OS project opens with three Ultramath chats.
+
+## Results in simple terms
+
+The program is a search program: its current result is the question register. No new theorem is proved yet. The boards below list every register item by its state; the SD list holds the questions that later work settles, with the paper that settles each one.
+
+| Board | Items |
+|---|---|
+| Settled in the literature | 16 |
+| Partly settled | 9 |
+| Still open | 34 |
+
+### Settled in the literature
+
+- **SD-01. Range-inclusive maps.** Question: do range-inclusive additive maps into a prime ring with a nontrivial idempotent coincide with commuting maps? (Brešar 2004, p. 375). Answer: yes. Brešar 2009, Corollary, p. 154 (read in full); Wang 2009 removes unitality (read in full).
+- **SD-02. Herstein's Lie map conjectures.** Answer: Beidar--Brešar--Chebotar--Martindale, *On Herstein's Lie map conjectures* I (2001), II (2001), III (2002). Part III states that it removes the high-dimension restriction and solves the problems in full generality under char $\ne 2$ (read in full, p. 59). The handbook still records the char 2 and $S_4$ cases as open (R-03).
+- **SD-03. The $n$-commuting problem.** Question (Lee 1997, p. 334; Beidar 1998). Answer: Liu 2019 for semiprime rings (abstract), Liu--Pu 2021 for Lie ideals of prime rings (abstract). The one-sided-ideal form stays open (R-08).
+- **SD-04. The zJpd converse.** Question: is every finite-dimensional zJpd algebra generated by idempotents? Answer: yes, Jia--Xiao 2026 (abstract). The paper also states related open problems at the end.
+- **SD-05. Brešar--Zhao symmetric biderivations.** Question BD-18. Answer for finite-dimensional perfect Lie algebras: no nonzero symmetric biderivations (Bajo et al. 2025, abstract). The infinite-dimensional case is open.
+- **SD-06. Brešar--Zelmanov surjectivity.** Question BD-19. Answer: Nam 2026 (abstract; arXiv).
+- **SD-07. The $n=2$ case of the zJpd matrix theorem.** Question BD-20. Answer: An--Li--He 2015 (abstract), for $n\ge 2$ over a field of characteristic not $2$.
+- **SD-08. Infinite-dimensional zpd algebra.** Question BD-21. Answer: the zpd programme's paper `zpd-infinite-unital` (2026-12-24) over $\mathbb R$ and $\mathbb C$.
+- **SD-09. Kaplansky's invertibility-preserving question.** Question BD-23. Partial answers: Gogić et al. 2026 (the $C^*$-algebra case) and Aznay et al. 2026 (spectrum-preserving form), both abstracts.
+- **SD-10. Local derivations on $L^1(G)$ for unimodular $G$.** Question BD-17. Answer: Alaminos--Brešar--Extremera--Godoy--Villena 2023, Theorem 3.3 (read in full).
+- **SD-11. Local Jordan automorphisms of finite-dimensional simple algebras.** Answer: Brešar 2022, Theorem 3.11 (read in full): every local Jordan automorphism of a finite-dimensional simple algebra over a field with char $\ne 2,3$ is a Jordan automorphism.
+- **SD-12. Functional identities for symmetric rings of quotients.** Question in Brešar 2016 (Algebr. Represent. Theory): does the fundamental theorem hold for symmetric rings of quotients? Answer: yes for $Q_{ms}(R)$, no for $Q_s(R)$; the paper proves it (read in full, Abstract).
+
+- **BD-19** (settled (abstract)). Is the assumption that $\varphi$ is surjective necessary in Theorem 2.10 of Brešar--Zelmanov? Source: Brešar--Zelmanov 2025, Section 2, p. 9. Needed: Nam 2026 removes the surjectivity hypothesis. Full text not read.
+- **BD-20** (settled (abstract)). Does Theorem 3.1 of the 2009 paper (if $B$ is unital and contains $2\cdot1$, then $M_n(B)$ is zero Jordan product determined for $n\ge 3$) hold also for $n=2$? Source: Brešar--Grašič--Sánchez Ortega 2009, p. 1492. Needed: An--Li--He 2015 prove $M_n(B)$ is zJpd for $n\ge 2$ when $B$ is unital over a field of characteristic not $2$; their abstract names p. 1492.
+- **BD-21** (settled). Does an infinite-dimensional unital zero product determined algebra exist that is not generated by idempotents? Source: Brešar 2016, p. 131. Needed: The zpd programme proves a positive answer over $\mathbb R$ and $\mathbb C$ (paper `zpd-infinite-unital`, 2026-12-24).
+- **R-19** (settled (abstract)). Beidar's 1998 problem: describe additive maps of a prime ring satisfying a functional identity of degree $m$. Source: Beidar 1998, abstract and introduction. Needed: Liu--Pu 2021 answer the Lie-ideal form; Liu 2019 answers the semiprime ring form.
+
+### Partly settled
+
+- **BD-17** (partly settled). Is every continuous local derivation of $L^1(G)$ a derivation for every locally compact group $G$? Source: Alaminos--Brešar--Extremera--Godoy--Villena 2023, Section 1, p. 1. Needed: The unimodular case is Theorem 3.3. The general case is open.
+- **BD-18** (partly settled). Does there exist a simple Lie algebra $L$ over a field of characteristic not $2$ with a nonzero symmetric biderivation $L\times L\to L$? Source: Brešar--Zhao 2018, p. 895. Needed: Bajo et al. 2025 answer no for finite-dimensional perfect Lie algebras. The infinite-dimensional case is open.
+- **BD-22** (partly settled). Does a unital algebra that is zJpd or zpd exist without being generated by idempotents? (The 2021 paper records that no such example is known.) Source: Alaminos--Brešar--Extremera--Villena 2021, p. 156. Needed: The zpd example over $\mathbb R$ and $\mathbb C$ answers the zpd part. The zJpd part is open.
+- **BD-23** (partly settled). Kaplansky's question: must a unital surjective linear invertibility preserving map between semisimple Banach algebras be a Jordan homomorphism? Source: Brešar--Šemrl 1998, p. 483. Needed: Gogić et al. 2026 and Aznay et al. 2026 settle the $C^*$-algebra case and the spectrum-preserving form (abstracts). The general semisimple case is open.
+- **R-03** (mostly settled). Herstein's Problem 3: is every Lie derivation of a simple ring a derivation plus an additive map into the centre? Source: Herstein 1961, Problem 3, p. 529; handbook `prob:open:herstein`. Needed: Beidar--Brešar--Chebotar--Martindale I--III solve the prime-ring conjectures under char $\ne 2$. The handbook records char $2$ and $S_4$ rings as open.
+- **R-08** (partly settled). Lee's question: in a semiprime ring, is an additive map with $[f(x),x]_n=0$ of the form $\lambda x+\mu(x)$? Source: Lee 1997, p. 334; handbook `prob:open:commuting`. Needed: Liu 2019 answers the whole-ring form; Liu--Pu 2021 answer the Lie-ideal form. The one-sided-ideal form of Lee's Conjecture (p. 334) stays open.
+- **R-20** (partly settled). Mathieu's question: what is the norm of the composition of two derivations of a prime $C^*$-algebra? Source: Mathieu 1990; Brešar 1991, p. 92. Needed: Brešar proves the $1/6$ bound and leaves its sharpness open (BD-12).
+- **R-21** (settled for finite-dimensional central simple algebras). Shulman--Shulman's question: does every $T$ of the form $Tx=\sum a_kxb_k$ with $\sum a_kb_k=\sum b_ka_k=0$ lie in the algebra generated by inner derivations? Source: Brešar 2012, p. 7 (Corollary 3.6). Needed: Corollary 3.6 for finite-dimensional central simple $F$-algebras with char $F=0$.
+- **R-22** (partly settled). Kaplansky--Aupetit conjecture: every unital invertibility-preserving linear surjection between semisimple Banach algebras is a Jordan homomorphism. Source: Gogić et al. 2026, abstract; Aznay et al. 2026, abstract. Needed: Settled when either algebra is a $C^*$-algebra (Gogić et al. 2026) and in the spectrum-preserving form (Aznay et al. 2026).
+
+### Still open
+
+- **BD-01** (open). Every (possibly discontinuous) derivation of a Banach algebra leaves every primitive ideal invariant. Source: Brešar--Villena 2002, p. 710 and Theorem 5.2, pp. 719--720; Brešar 2004, pp. 367--368. Needed: A proof for all Banach algebras, or a counterexample: a radical Banach algebra $R$ and a discontinuous derivation on $R^1$ with $D(a)\notin R$ for some $a\in R$.
+- **BD-02** (open). Let $A$ be a unital Banach algebra, $\varphi$ an inner automorphism and $\Delta$ a $\varphi$-derivation. If $a$ is in the radical and $\Delta^2(a)=0$, is $\Delta(a)$ quasinilpotent? Source: Brešar--Villena 2002, Remark 5.3, p. 720. Needed: A proof for $\varphi$-derivations, or a counterexample. The case of derivations is Thomas 1993.
+- **BD-03** (open). Is every Jordan derivation from a $C^*$-algebra $A$ into a Banach $A$-bimodule a derivation? Equivalently, is it continuous? Source: Brešar 2005, Section 5, p. 421--422; Alaminos--Brešar--Villena 2004, p. 442. Needed: A proof or a counterexample. The continuous case is Johnson (Theorem 6.3).
+- **BD-04** (open). The exclusion of rings with $\deg(A)\le n$ in Theorem 4.2(ii) of the 2004 survey is not necessary: the coefficients $\lambda_i$ of a commuting trace should be traces of $i$-additive maps with no degree restriction. Source: Brešar 2004, p. 377. Needed: A proof for $n\ge 3$, or a counterexample. The $n=2$ case is the result of Brešar [49] that the theorem generalises.
+- **BD-05** (open). The four conditions $(a)$, $(b)$, $(a')$, $(b')$ of $d$-freeness are equivalent in every prime ring, and probably in every semiprime ring. Source: Brešar 2003, p. 2296. Needed: A proof for prime rings, or a counterexample to one implication.
+- **BD-06** (open). The inequalities in Lemma 4.4 of the 2002 paper are equalities: $s\text{-}\deg(M_n(A))=s\text{-}\deg([M_n(A),M_n(A)])=n\,s\text{-}\deg(A)$. Source: Beidar--Brešar--Chebotar 2002, Lemma 4.4 p. 951 and p. 952; repeated in Alaminos--Brešar--Villena 2004, p. 447. Needed: A proof of the equality in general, or a counterexample.
+- **BD-07** (open). The $5$-freeness hypothesis in Theorem 6.7 of the 2002 paper can be improved to $3$-freeness. The authors say they used $5$-freeness at one point only. Source: Beidar--Brešar--Chebotar 2002, p. 965. Needed: A proof that $3$-free is enough, or a counterexample.
+- **BD-08** (open). On dense algebras of linear operators, is the $2\times2$ example the only possible noncommutative example of two derivations whose product has nilpotent range? Source: Brešar--Šemrl 1999, p. 1274. Needed: A classification for general (or dense) algebras, or a new example.
+- **BD-09** (open). Does the subring $U$ generated by the values of a derivation on a prime ring contain a nonzero two-sided ideal? Source: Brešar--Vukman 1993, p. 141. Needed: A proof that $U$ contains a nonzero two-sided ideal, or a counterexample.
+- **BD-10** (open). Can the assumption that the rings do not satisfy $S_4$ be removed from Theorem 3 and from other results of the 1993 paper? Source: Brešar 1993 (TAMS), p. 528. Needed: A proof for $S_4$-rings, or a counterexample.
+- **BD-11** (open). Does Corollary 2.4 of the 1992 paper (every Jordan $*$-derivation of the compact operators on a complex Hilbert space is $x\mapsto ax^*-xa$) hold for a real Hilbert space? Source: Brešar--Zalar 1992, p. 166. Needed: A proof in the real case, or a counterexample.
+- **BD-12** (open). Can the constant $1/6$ in the lower bound $\frac16\|d_1\|\,\|d_2\|\le\|d_1d_2\|$ for two derivations of a prime $C^*$-algebra be improved? Source: Brešar 1991, p. 92. Needed: A sharp bound or a counterexample.
+- **BD-13** (open). Is the group algebra $L^1(G)$ a zero Jordan product determined Banach algebra for every locally compact group $G$? Source: Alaminos--Brešar--Extremera--Villena 2021, Question 3.7, p. 152. Needed: A proof for all $G$, or a counterexample. The amenable groups and all $C^*$-algebras are known (Theorem 3.6).
+- **BD-14** (open). The bound $2d-3$ in the multilinear Nullstellensatz may not be optimal. Find the maximal $N(d)$ such that $m<N(d)$ forces $g$ to be a linear combination of $f$ and a polynomial identity. Source: Bajuk--Brešar--Fagundes--Ioppolo 2024, p. 618. Needed: The exact value of $N(d)$, or a sharper bound.
+- **BD-15** (open). In a prime ring with sufficiently many nontrivial idempotents, the range-inclusion condition (i) and the commuting condition (iii) of Theorem 5.1 are equivalent. Source: Brešar 2005 (Quart. J. Math.), p. 39. Needed: A proof for prime rings with idempotents, or a counterexample.
+- **BD-16** (open (conjectural)). Many other types of Lie algebras are $3$-free subsets of their associative envelopes. Source: Brešar--Guo--Liu--Lü--Zhao 2019, Section 9, p. 22 (arXiv preprint). Needed: New families of $3$-free Lie algebras, or a proof for a class.
+- **BD-24** (open (problem)). The study of more general functional identities in superalgebras is a problem that now appears. Source: Brešar 2004, p. 374. Needed: A theory of $d$-free sets in superalgebras and its applications.
+- **BD-25** (open (meta-conjecture)). The two results $[f(x),d(x)]=0\Rightarrow f=\lambda d+\mu$ and $d([f(x),x])=0\Rightarrow f$ commuting are special cases of one more general phenomenon. Source: Brešar 2004, p. 374. Needed: A common theorem that yields both as corollaries.
+- **R-01** (open). Handbook `prob:class:phi-quasinilpotent`: same as BD-02. Source: Brešar--Villena 2002, Remark 5.3, p. 720. Needed: See BD-02.
+- **R-02** (open). Handbook `prob:open:jordan-cstar`: same as BD-03. Source: Brešar 2005, Section 5, p. 421. Needed: See BD-03.
+- **R-04** (open). Benkovič's Problem 1.2: classify the $f$-derivations of a triangular algebra when the coefficients of $f$ sum to $0$. Source: Benkovič 2014, Problem 1.2; handbook `prob:open:fderiv`. Needed: Conditions on $A$ and $f$ under which every such $d$ is $\delta+\gamma$. The other case is Theorem 1.1.
+- **R-05** (open for $n\ge 3$). Vukman's conjecture: if a symmetric biderivation of a prime ring has trace $f$ with $[f(x),x]_n$ central for all $x$, is $D=0$? Source: Vukman 1990, pp. 188--189; handbook `prob:open:vukman`. Needed: Vukman proves $n\le 2$ (Theorem 2, p. 184).
+- **R-06** (open in general). Larson's question: for which algebras is the space of bounded derivations reflexive? Source: Hadwin--Li 2004, p. 703; handbook `prob:open:larson`. Needed: Settled for completely distributive commutative subspaces and $J$-subspace lattices (Theorem 2.15).
+- **R-07** (open in general). Šemrl's question: is every 2-local derivation of an infinite-dimensional Lie algebra over a field of characteristic $0$ a derivation? Source: Ayupov--Yusupov 2020, p. 1; handbook `prob:open:twolocal`. Needed: Yes for the Witt and positive Witt algebras; no for a thin Lie algebra (Theorems 4.1, 4.4, 4.8).
+- **R-09** (open). Dixmier's conjecture: is every endomorphism of the $n$-th Weyl algebra an automorphism? Source: Belov-Kanel--Kontsevich 2007, p. 1; Bavula 2017, pp. 1--2; handbook `prob:open:dixmier`. Needed: A proof or a counterexample for some $n\ge1$.
+- **R-10** (open). Zariski--Lipman conjecture: if the module of derivations of a local ring is free, is the variety smooth at the point? Source: Biswas--Gurjar--Kolte 2014, Conjecture 1.1, p. 270; handbook `prob:open:zl`. Needed: Settled for positively graded domains, hypersurfaces, complete intersections, log canonical singularities; open in general.
+- **R-11** (open). Handbook `prob:open:zl-projective`: is the projective surface of Remark 1.3 of Biswas--Gurjar--Kolte smooth? Source: Biswas--Gurjar--Kolte 2014, Remark 1.3, p. 271. Needed: A proof or a counterexample.
+- **R-12** (open in dimension 5). Freudenburg's Homogeneous Dependence Problem: is the rank of a standard homogeneous locally nilpotent derivation with $D^2x_i=0$ always below $n$? Source: Freudenburg 2017, Section 3.9, p. 107; handbook `prob:open:hdp`. Needed: Known in other dimensions (p. 108).
+- **R-13** (open in general). Bass's triangularization problem for unipotent group actions on affine space. Source: Freudenburg 2017, Question 11.4, p. 288; handbook `prob:open:bass`. Needed: A proof or a counterexample.
+- **R-14** (open for every $n\ge2$). Jacobian conjecture. Source: Freudenburg 2017, p. 81; handbook `prob:open:jc`. Needed: A proof or a counterexample.
+- **R-15** (open). Handbook `prob:open:sw`: same as BD-01. Source: Brešar--Villena 2002, p. 710. Needed: See BD-01.
+- **R-16** (open). L'vov--Kaplansky conjecture: the image of a multilinear polynomial on $M_d(F)$ is a vector space. Source: Bajuk--Brešar--Fagundes--Ioppolo 2024, p. 587. Needed: Partial solutions only (survey [5] there).
+- **R-17** (open). The minimal degree $m_d$ of a central polynomial of $M_d(F)$ is open; $2d\le m_d\le d^2$. Source: Bajuk--Brešar--Fagundes--Ioppolo 2024, p. 587. Needed: The exact value of $m_d$ for $d\ge 3$.
+- **R-18** (open). Kissin--Shulman Problem 3.10: does the range-inclusion theorem hold for prime $C^*$-algebras? Source: Brešar 2005 (Quart. J. Math.), p. 37. Needed: A proof or a counterexample.
+
+### Conflicts and checks
+
+- The handbook states `prob:open:herstein` as open in characteristic 2 and for $S_4$ rings. Part III of the series assumes char $\ne 2$ throughout. The two statements agree on the characteristic not 2 case. The characteristic 2 case stays open in the handbook.
+- The handbook (2024) lists `prob:open:commuting` as open. Liu 2019 and Liu--Pu 2021 answer forms of this problem. The one-sided ideal form is not covered by those papers; check the exact statement before calling the handbook row settled.
+
+## Conjectures of other authors and their state
+
+The questions and conjectures of related authors are kept in one hub. Fifteen come from the open-problem list of the Handbook of Derivations of Rings and Algebras; seven come from the Consensus search of 2026-12-28. The hub groups the 22 items of Part B of the register by theme and names the author of each one.
+
+### Named hub items
+
+| Author | Question | Hub item | State |
+|---|---|---|---|
+| Herstein | Lie derivation of a simple ring is a derivation plus a central map | R-03 | char not 2 solved (three papers); char 2 and $S_4$ rings open |
+| Benkovič | $f$-derivations of triangular algebras, coefficient sum zero | R-04 | open |
+| Vukman | symmetric biderivation with commuting power of its trace | R-05 | open for $n\ge3$; $n\le2$ proved |
+| Larson | algebras whose space of bounded derivations is reflexive | R-06 | open in general |
+| Šemrl | 2-local derivation of an infinite-dimensional Lie algebra | R-07 | open in general |
+| Lee | additive map with $[f(x),x]_n=0$ in a semiprime ring | R-08 | partly settled (Liu 2019; Liu--Pu 2021) |
+| Dixmier | every endomorphism of the Weyl algebra is an automorphism | R-09 | open |
+| Zariski--Lipman | free module of derivations forces smoothness | R-10, R-11 | open |
+| Jacobian | nonvanishing constant Jacobian forces automorphism | R-14 | open for every $n\ge2$ |
+| Bass | triangularization of unipotent actions on affine space | R-13 | open in general |
+| Freudenburg | Homogeneous Dependence Problem | R-12 | open in dimension 5 |
+| L'vov--Kaplansky | the image of a multilinear polynomial on $M_d(F)$ is a vector space | R-16 | open |
+| Kaplansky--Aupetit | invertibility-preserving maps between semisimple Banach algebras | R-22 | partly settled |
+| Shulman--Shulman | algebra generated by inner derivations | R-21 | settled for finite-dimensional central simple |
+| Beidar | functional identity of degree $m$ in a prime ring | R-19 | settled (abstract) |
+| Mathieu | norm of the composition of two derivations | R-20 | partly settled; sharpness open (BD-12) |
+| Kissin--Shulman | range-inclusion theorem on prime $C^*$-algebras | R-18 | open |
+
+### Group G1. Lie and Jordan derivations on rings
+
+| ID | Author | Question | State |
+|---|---|---|---|
+| R-03 | Herstein 1961 | Is every Lie derivation of a simple ring an ordinary derivation plus a map into the centre? | char not 2 solved by Beidar--Brešar--Chebotar--Martindale; char 2 and $S_4$ rings open |
+| R-19 | Beidar 1998 | Describe additive maps of a prime ring that satisfy a functional identity of degree $m$. | settled (abstract) |
+| R-21 | Shulman--Shulman | Does every $T$ of the form $Tx=\sum a_kxb_k$ with $\sum a_kb_k=\sum b_ka_k=0$ lie in the algebra generated by inner derivations? | settled for finite-dimensional central simple algebras |
+
+### Group G2. Local and 2-local maps
+
+| ID | Author | Question | State |
+|---|---|---|---|
+| R-06 | Larson; Hadwin--Li 2004 | For which algebras is the space of bounded derivations reflexive? | open in general |
+| R-07 | Šemrl 1997; Ayupov--Yusupov 2020 | Is every 2-local derivation of an infinite-dimensional Lie algebra a derivation? | open in general |
+| R-18 | Kissin--Shulman; Brešar 2005 | Does the range-inclusion theorem hold for prime $C^*$-algebras? | open |
+
+### Group G3. Functional identities and commuting maps
+
+| ID | Author | Question | State |
+|---|---|---|---|
+| R-04 | Benkovič 2014 | Classify the $f$-derivations of a triangular algebra when the coefficients of $f$ sum to $0$. | open |
+| R-05 | Vukman 1990 | If the trace $f$ of a symmetric biderivation has $[f(x),x]_n$ in the centre, is $D=0$? | open for $n\ge3$ |
+| R-08 | Lee 1997 | Does $[f(x),x]_n=0$ force $f(x)=\lambda x+\mu(x)$ in a semiprime ring? | partly settled |
+
+### Group G4. Commutative algebra and differential operators
+
+| ID | Author | Question | State |
+|---|---|---|---|
+| R-09 | Dixmier | Is every endomorphism of the $n$-th Weyl algebra an automorphism? | open |
+| R-10 | Zariski--Lipman | If the module of derivations of a local ring is free, is the variety smooth at the point? | open in general |
+| R-11 | Zariski--Lipman projective case | Is the projective surface of Remark 1.3 of Biswas--Gurjar--Kolte smooth? | open |
+| R-12 | Freudenburg 2017 | Is the rank of a standard homogeneous locally nilpotent derivation with $D^2x_i=0$ below $n$? | open in dimension 5 |
+| R-13 | Bass; Freudenburg 2017 | Can a unipotent group action on affine space be triangularized in the rational sense? | open in general |
+| R-14 | Jacobian conjecture | Is a polynomial map with nonzero constant Jacobian an automorphism? | open for every $n\ge2$ |
+
+### Group G5. Polynomial identities, images and preservers
+
+| ID | Author | Question | State |
+|---|---|---|---|
+| R-16 | L'vov--Kaplansky | Is the image of a multilinear polynomial on $M_d(F)$ a vector space? | open |
+| R-17 | (classical) | Minimal degree $m_d$ of a central polynomial of $M_d(F)$, $2d\le m_d\le d^2$. | open |
+| R-22 | Kaplansky--Aupetit | Every unital invertibility-preserving linear surjection between semisimple Banach algebras is a Jordan homomorphism. | partly settled |
+
+### Group G6. Derivations on Banach algebras
+
+| ID | Author | Question | State |
+|---|---|---|---|
+| R-01 (= BD-02) | Brešar--Villena 2002 | $\varphi$-derivation with $\Delta^2(a)=0$ on the radical: is $\Delta(a)$ quasinilpotent? | open |
+| R-02 (= BD-03) | Brešar 2005 | Is every Jordan derivation from a $C^*$-algebra into a Banach bimodule a derivation? | open |
+| R-15 (= BD-01) | Brešar--Villena 2002; Mathieu 1994 | Does every (possibly discontinuous) derivation of a Banach algebra leave every primitive ideal invariant? | open |
+| R-20 | Mathieu 1990; Brešar 1991 | What is the norm of the composition of two derivations of a prime $C^*$-algebra? | partly settled; the $1/6$ constant is open |
+
+### The hub in numbers
+
+- 17 named authors or sources in the table above.
+- 22 R items in six groups: G1 3, G2 3, G3 3, G4 6, G5 3, G6 4.
+- Open: 16. Partly settled: 5 (R-03, R-08, R-20, R-21, R-22). Settled: 1 (R-19).
+
+## Progress
+
+### Numbers
+
+- **183** papers and **6** books on Brešar's homepage.
+- 64 papers matched to local text (similarity at least 0.92) and 30 read for open-problem wording.
+- **62** sources in the reference list; 43 mapped library files.
+- Papergraph database: 167 Brešar records, 2,761 citing edges from 1,381 works and 1,303 reference edges to 773 references.
+- Author graph: **1,100** canonical authors and **1,308** edges (875 cites-bresar, 313 cited-by-bresar, 120 coauthor).
+- Citation network: the top 60 citing authors and the top 60 referenced authors. The full data are in `data/citation-network.tsv`, `data/author-graph-nodes.tsv` and `data/author-graph-edges.tsv`.
+- Register: 25 BD items, 22 R items and 12 SD items; states: 34 open, 9 partly settled, 4 settled in the register, plus 12 settled items in the literature.
+- Axiom path: 91 nodes; kinds axiom 1, conjecture 38, definition 11, reference 41; status cited 52, open 35, proved 4.
+- Lean: 0 of 38 results and conjectures naming a Lean check.
+
+### Search log
+
+- Brešar's homepage: 183 papers and 6 books. The list is parsed into `data/bresar-bibliography.tsv`.
+- Local library and corpus: 9,881 titles in the corpus index; 64 Brešar papers matched; 30 papers with open-problem wording read with their printed page numbers.
+- Papergraph database: 167 Brešar records; cached edges read directly (2,761 citing edges from 1,381 works; 1,303 reference edges to 773 references).
+- Consensus: 24 queries (2026-12-28). The key is set, and the hybrid search returns up to 300 results per query.
+- Fetches: five citing papers have no local copy and stay recorded as leads; the rest of the recent citers are leads in the citation network.
+
+### Special-algebra proof strategy
+
+Owner directive (2026-12-29): when a proof or a disproof of a general item is stuck, start with these algebras and families:
+
+- path algebras $kQ$ and bound quiver algebras $kQ/I$;
+- Leavitt path algebras $L_K(E)$;
+- matrix algebras $M_n(B)$ and their variants: upper triangular and block upper triangular matrix algebras, generalized matrix algebras, full matrix-unit models;
+- incidence algebras $I(P,k)$ and their variants;
+- trivial extension algebras $T(A,M)$ and their variants (one-point extensions);
+- the other algebras the field works on: triangular algebras, group algebras $L^1(G)$ and Banach algebras, $C^*$-algebras and von Neumann algebras, Weyl and polynomial algebras, free algebras, finite-dimensional algebras, Lie algebras and Jordan algebras.
+
+**BD-10 ($S_4$ hypothesis).** Brešar leaves the $S_4$ case of the Lie derivation form open (Brešar 1993, p. 528). By his Lemma 1 (p. 530) a prime $S_4$-ring is commutative or a subring of $M_2(F)$. The test family is therefore $M_2(F)$ and its subrings. The commutative case is expected to be easy. A counterexample in $M_2(F)$ would settle the item in the negative. Keep this as a lead until a check is run.
+
+### Phase log
+
+- **2026-12-28, Phase 0.** The ledger skeleton. The register and the literature search start.
+- **2026-12-28, Phase 1.** Brešar's homepage parsed (183 papers and 6 books); 64 papers matched to local text and 30 read for open-problem wording; 58 sources; the papergraph citation network; the register BD-01 to BD-25, R-01 to R-22 and SD-01 to SD-12.
+- **2026-12-29, Phase 1b.** The related-author hub page: 22 questions in six groups.
+- **2026-12-29, Phase 1c.** The special-algebra proof strategy. The full author graph: 1,100 canonical authors and 1,308 edges.
+- **2026-12-29, Phase 1d.** The program starts on Open Math OS: the standard files, the sources, the books and three Ultramath chats.
+
+## Axiom path
+
+Every definition, result and conjecture of the register has a node in the axiom path of the program. The path runs from the Mathlib foundations and eleven definitions to the conjectures.
+
+- **91** nodes: axiom 1, conjecture 38, definition 11, reference 41.
+- Status: cited 52, open 35, proved 4.
+- Results and conjectures naming a Lean check: 0 of 38.
+
+Open the interactive debugger: <https://abderrahim-lectures.github.io/bresar-derivations/axiom-path.html> (source: `docs/axiom-path.html`).
+
+## Lean checks
+
+### Existing declarations
+
+- `lean/Research/Derivations/LieDerivations.lean`: `IsLieDerivation`, `IsJordanDerivation`, `IsDerivation`, `assoc`, `assoc_symm`, `isJordanDerivation_of_isDerivation`, `isDerivation_iff_isJordanDerivation`.
+- `lean/Research/Derivations/DerInnder.lean`: `Der`, `Der.mem`, `Der.leibniz`, `innerDerivation`, `innerDerivation_mem_Der`, `Der.add_mem`, `Der.neg_mem`, `Der.zero_mem`, `Inner.subset_Der`, `Cohomologous`, `HH1`, `HH1Trivial`, `zero_isInner`.
+- `lean/Research/Derivations/DerivableAtZero.lean`: `IsDerivableAtZero`, `IsDerivation`, `id_isDerivableAtZero`, `id_not_isDerivation`.
+- `lean/Research/Derivations/TrivialExtDerivation.lean`: `centralDeriv_leibniz_snd`, `centralDerivation_mem_Der`, `HH1_ne_zero`.
+- `lean/Research/Incidence/JordanDerivation.lean`: an incidence-algebra Jordan derivation file.
+
+### Coverage of the register
+
+| Node | Statement | Lean declaration | Status |
+|---|---|---|---|
+| `def_derivation` | $D(xy)=D(x)y+xD(y)$ | `IsDerivation` (LieDerivations.lean); `Der` (DerInnder.lean) | exists |
+| `def_jordan_derivation` | Jordan product rule | `IsJordanDerivation` (LieDerivations.lean) | exists |
+| `def_lie_derivation` | Lie product rule | `IsLieDerivation` (LieDerivations.lean) | exists |
+| `def_local_derivation` | local witness at each point | none | missing |
+| `def_2local_derivation` | local witness at each pair | none | missing |
+| `def_biderivation` | biderivation | none | missing |
+| `def_functional_identity` | functional identity | none | missing |
+| `def_dfree` | d-free set | none | missing |
+| `def_commuting_map` | $[f(x),x]=0$ | none | missing |
+| `def_zpd` | zpd algebra | existing in `lean/Research/Zpd/` (cross-programme layer) | exists outside this project |
+| `def_zjpd` | zJpd algebra | existing in `lean/Research/Zpd/` (cross-programme layer) | exists outside this project |
+
+### Counts
+
+- 91 nodes: 1 axiom, 11 definitions, 38 conjectures, 41 references.
+- Status: proved 4, cited 52, open 35.
+- Results and conjectures with a Lean check: 0 of 38.
+
+When the programme picks its first open node, the definitions it needs go into a project Lean file that imports `lean/Research/Derivations/`. The target statement goes in as a `theorem` node with a Lean check and the status `checked`.
+
+## References
+
+62 sources of the register, the hub and the axiom path (`data/sources.tsv`).
+
+1. Alaminos, Bresar and Villena, The strong degree of von Neumann algebras (2004)
+2. Alaminos, Bresar, Extremera and Villena, Zero Jordan product determined Banach algebras (2021)
+3. Alaminos, Bresar, Extremera, Godoy and Villena, Derivations and homomorphisms in commutator-simple algebras (2023)
+4. Ayupov and Yusupov, 2-Local derivations of infinite-dimensional Lie algebras (2020)
+5. Bajo et al., Non-existence of symmetric biderivations (2025)
+6. Bajuk, Bresar, Fagundes and Ioppolo, f-zpd algebras and a multilinear Nullstellensatz (2024)
+7. Bavula, The group of automorphisms of the Lie algebra of derivations (2017)
+8. Beidar, Bresar and Chebotar, Functional identities revised (2002)
+9. Belov-Kanel and Kontsevich, The Jacobian conjecture is stably equivalent to the Dixmier conjecture (2007)
+10. Benkovic, A note on f-derivations of triangular algebras (2014)
+11. Biswas, Gurjar and Kolte, On the Zariski-Lipman conjecture (2014)
+12. Bresar and Semrl, Invertibility preserving maps preserve idempotents (1998)
+13. Bresar and Semrl, On locally linearly dependent operators and derivations (1999)
+14. Bresar and Villena, The noncommutative Singer-Wermer conjecture and phi-derivations (2002)
+15. Bresar and Vukman, On certain subrings of prime rings with derivations (1993)
+16. Bresar and Zalar, On the structure of Jordan *-derivations (1992)
+17. Bresar and Zelmanov, Jordan homomorphisms and T-ideals (2025)
+18. Bresar and Zhao, Biderivations and commuting linear maps on Lie algebras (2018)
+19. Bresar, Commuting maps: a survey (2004)
+20. Bresar, Finite dimensional zero product determined algebras are generated by idempotents (2016)
+21. Bresar, Grasic and Sanchez Ortega, Zero product determined matrix algebras (2009)
+22. Bresar, Guo, Liu, Lu and Zhao, Zero product determined Lie algebras (2019)
+23. Bresar, Jordan derivations revisited (2005)
+24. Bresar, On d-free rings (2003)
+25. Bresar, On the distance of the composition of two derivations (1991)
+26. Bresar, The range and kernel inclusion of algebraic derivations and commuting maps (2005)
+27. Derivations in prime rings (1958)
+28. Freudenburg, Algebraic theory of locally nilpotent derivations (2017)
+29. Hadwin and Li, Local derivations and local automorphisms (2004)
+30. Herstein, Jordan derivations of prime rings (1957)
+31. Herstein, Lie and Jordan structures in simple associative rings (1961)
+32. Jacobson, Abstract derivation and Lie algebras (1937)
+33. Kadison, Local derivations (1990)
+34. Lee, Derivations and centralizing mappings in prime rings (1997)
+35. Leibniz, Nova methodus pro maximis et minimis (1684)
+36. M. Brešar with A. Fernandez Lopez, On a class of finitary Lie algebras characterized through derivations (2010)
+37. M. Brešar with B. Magajna and Š. Špenko, Identifying derivations through the spectra of their values (2012)
+38. M. Brešar with C. Procesi and Š. Špenko, Quasi-identities on matrices and the Cayley-Hamilton polynomial (2015)
+39. M. Brešar with I. Klep, A local-global principle for linear dependence of noncommutative polynomials (2012)
+40. M. Brešar with J. Alaminos, J. Extremera, Š. Špenko, and A. R. Villena, Derivations preserving quasinilpotent elements (2014)
+41. M. Brešar with K.I. Beidar, M. A. Chebotar, and W. S. Martindale, On Herstein's Lie map conjectures, I (2001)
+42. M. Brešar with K.I. Beidar, M. A. Chebotar, and W. S. Martindale, On Herstein's Lie map conjectures, II (2001)
+43. M. Brešar with K.I. Beidar, M. A. Chebotar, and W. S. Martindale, On Herstein's Lie map conjectures, III (2002)
+44. M. Brešar with P. Šemrl, Mappings which preserve idempotents, local automorphisms, and local derivations (1993)
+45. M. Brešar with Y. Turovskii, Polynomially compact derivations on Banach algebras (2009)
+46. M. Brešar with Š. Špenko, Functional identities in one variable, J. Algebra 401 (2014), 234-244 (with Š. Špenko) ([pdf](https://users.fmf.uni-lj.si/bresar/documents/FIonevar.pdf)) (2014)
+47. M. Brešar with Š. Špenko, On Lie and associative algebras containing inner derivations (2012)
+48. M. Brešar, Automorphisms and derivations of finite-dimensional algebras (2022)
+49. M. Brešar, Centralizing mappings and derivations in prime rings (1993)
+50. M. Brešar, Commuting traces of biadditive mappings, commutativity-preserving mappings and Lie mappings (1993)
+51. M. Brešar, Derivations of tensor products of nonassociative algebras (2017)
+52. M. Brešar, Functional identities and rings of quotients (2016)
+53. M. Brešar, Functional identities and their applications (2023)
+54. M. Brešar, Functional identities on tensor products of algebras (2016)
+55. M. Brešar, Functional identities-Birkhäuser Verlag (2007)
+56. M. Brešar, Functional identities: A survey (2000)
+57. M. Brešar, Jordan derivations on semiprime rings (1988)
+58. M. Brešar, Jordan {g, h}-derivations on tensor products of algebras (2016)
+59. M. Brešar, Near-derivations in Lie algebras (2008)
+60. M. Brešar, Zero product determined algebras (2021)
+61. Martindale, Lie derivations of primitive rings (1964)
+62. Vukman, Two results concerning symmetric bi-derivations on prime rings (1990)
+
+## Cite
+
+```bibtex
+@misc{AdrabiBresarDerivationsProgram,
+  author = {Adrabi, Abderrahim},
+  title = {Open Questions and Conjectures of Matej Bre{\v s}ar and Related Authors on Derivations},
+  year = {2026},
+  howpublished = {\url{https://github.com/abderrahim-lectures/bresar-derivations}}
+}
+```
+
+## Repository layout
+
+- `data/` — the register (`conjectures.md`), the hub (`hub.md`), the big picture, the strategy, the Lean coverage, the axiom path (`axiom-path.json`), the references (`sources.tsv`), the citation network and the author graph.
+- `docs/` — the built site: `index.html` and the axiom-path debugger `axiom-path.html`.
+- `tools/` — `sync_data.py`, `make_site.py`, `make_readme.py`, `site_data.py`, `site_render.py`, `site_assets.py`, `axiom-path.py`, the layout checker and the vendored KaTeX.
+
+## Build
+
+```bash
+python3 -I tools/sync_data.py        # copy the ledger data
+python3 -I tools/axiom-path.py build data && mv data/axiom-path.html docs/
+python3 -I tools/make_site.py        # rebuild docs/index.html
+python3 -I tools/make_readme.py      # rebuild README.md
+node tools/check-page-layout.mjs docs/index.html
+bash tools/update_site.sh            # all of the above
+bash tools/update_site.sh --push     # rebuild, commit and push
+```

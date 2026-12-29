@@ -1,0 +1,7 @@
+# Contributors
+
+- Abderrahim Adrabi
+
+Mohammed V University in Rabat.
+
+Supported by the Open Math Model (OMM) platform, team 1337_M4th.
