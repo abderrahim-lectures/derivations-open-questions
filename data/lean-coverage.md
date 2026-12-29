@@ -2,6 +2,8 @@
 
 This table relates the nodes of `axiom-path.json` to existing Lean declarations and to the gaps. The first pass is a literature pass. No theorem of the register is formalized yet.
 
+A foundation file `lean/BresarDerivations/Basic.lean` was built in the Open Math OS project (namespace `BresarDerivations`, imports Mathlib only, 34 theorems, no `sorry`, clean axiom check). It defines the 11 definitions of the register and the basic tying lemmas. It is not yet mirrored into this repository. The shared layer `lean/Research/` holds related declarations.
+
 ## Existing declarations in the repository
 
 These are in the shared layer `lean/Research/`. This turn reused them without a new Lean check.
@@ -16,17 +18,17 @@ These are in the shared layer `lean/Research/`. This turn reused them without a 
 
 | Node | Statement | Lean declaration | Status |
 |---|---|---|---|
-| `def_derivation` | $D(xy)=D(x)y+xD(y)$ | `IsDerivation` (LieDerivations.lean); `Der` (DerInnder.lean) | exists |
-| `def_jordan_derivation` | Jordan product rule | `IsJordanDerivation` (LieDerivations.lean) | exists |
-| `def_lie_derivation` | Lie product rule | `IsLieDerivation` (LieDerivations.lean) | exists |
-| `def_local_derivation` | local witness at each point | none | missing |
-| `def_2local_derivation` | local witness at each pair | none | missing |
-| `def_biderivation` | biderivation | none | missing |
-| `def_functional_identity` | functional identity | none | missing |
-| `def_dfree` | d-free set | none | missing |
-| `def_commuting_map` | $[f(x),x]=0$ | none | missing |
-| `def_zpd` | zpd algebra | existing in `lean/Research/Zpd/` (cross-programme layer) | exists outside this project |
-| `def_zjpd` | zJpd algebra | existing in `lean/Research/Zpd/` (cross-programme layer) | exists outside this project |
+| `def_derivation` | $D(xy)=D(x)y+xD(y)$ | `IsDerivation` (LieDerivations.lean); `Der` (DerInnder.lean); `BresarDerivations.IsDerivation` (foundation file) | exists |
+| `def_jordan_derivation` | Jordan product rule | `IsJordanDerivation` (LieDerivations.lean); `BresarDerivations.IsJordanDerivation` | exists |
+| `def_lie_derivation` | Lie product rule | `IsLieDerivation` (LieDerivations.lean); `BresarDerivations.IsLieDerivation` | exists |
+| `def_local_derivation` | local witness at each point | `BresarDerivations.IsLocalDerivation` (foundation file) | exists in the foundation file |
+| `def_2local_derivation` | local witness at each pair | `BresarDerivations.IsTwoLocalDerivation` (foundation file) | exists in the foundation file |
+| `def_biderivation` | biderivation | `BresarDerivations.IsBiderivation`, `IsLieBiderivation`, `IsSymmetricBiderivation`, `IsSymmetricLieBiderivation` | exists in the foundation file |
+| `def_functional_identity` | functional identity | `BresarDerivations.fiSum`, `IsFunctionalIdentity`, `IsCentralFunctionalIdentity`, `IsStandardSolution` | exists in the foundation file |
+| `def_dfree` | d-free set | `BresarDerivations.IsDFreeSubset`, `IsDFreeRing` | exists in the foundation file |
+| `def_commuting_map` | $[f(x),x]=0$ | `BresarDerivations.IsCommutingMap`, `IsCentralizingMap` | exists in the foundation file |
+| `def_zpd` | zpd algebra | existing in `lean/Research/Zpd/` (cross-programme layer); `BresarDerivations.IsZeroProductDetermined`, `IsZeroProductDeterminedRing` | exists outside this project |
+| `def_zjpd` | zJpd algebra | existing in `lean/Research/Zpd/` (cross-programme layer); `BresarDerivations.IsZeroJordanProductDetermined`, `IsZeroJordanProductDeterminedRing` | exists outside this project |
 
 ## Counts
 
@@ -38,4 +40,4 @@ From `python3 tools/scripts/axiom-path.py status ledger/projects/derivations-ope
 
 ## Next step
 
-When the programme picks its first open node, the definitions it needs go into a project Lean file that imports `lean/Research/Derivations/`. The target statement goes in as a `theorem` node with a Lean check and the status `checked`.
+The foundation file stays in the Open Math OS project until the first open node is picked. At that point its definitions are adapted to `lean/Research/Derivations/` and the target statement goes in as a `theorem` node with a Lean check and the status `checked`.

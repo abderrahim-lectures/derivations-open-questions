@@ -41,14 +41,15 @@ The 183 papers on his homepage run from 1988 to 2026. They fall into five connec
 
 ## 4. Where the frontier lies
 
-The register `conjectures.md` holds 68 questions and conjectures in Part A and 28 in Part B. A second pass (the P1 audit) added 43 questions (BD-26 to BD-68) from the books and surveys, with quotes, pages and notes. The main live clusters are:
+The register `conjectures.md` holds 68 questions and conjectures in Part A, 28 in Part B and 14 settled items in Part C. A second pass added 43 questions (BD-26 to BD-68) from the books and surveys, with quotes, pages and notes. The main live clusters are:
 
-- **Banach-algebra derivations.** The noncommutative Singer--Wermer conjecture (BD-01) is the deepest open question. Three smaller questions sit around it: the $\varphi$-derivation quasinilpotent problem (BD-02), the constant $1/6$ in the composition bound (BD-13), and the local derivation question for group algebras (BD-19).
-- **Jordan derivations.** The $C^*$-algebra into a Banach bimodule question (BD-03) is open. The real case of the Jordan $*$-derivation classification is open (BD-12).
-- **Functional identities.** The equivalence of the four $d$-free conditions in prime rings (BD-06), the equality in Lemma 4.4 (BD-07), the improvement of the $5$-free hypothesis (BD-08), and the strong degree equality (BD-17).
-- **Commuting maps and traces.** The degree conjecture for commuting traces (BD-05), the $S_4$ hypothesis (BD-11), the range-kernel inclusion conjecture (BD-16), the n-commuting maps problem for one-sided ideals (BD-04), and the subring question (BD-10).
-- **Zero product determined and $f$-zpd.** The $n=2$ matrix case (BD-22), the $N(d)$ bound (BD-15), the zJpd group algebra question (BD-14).
-- **Lie algebras.** The 3-free Lie algebra question (BD-18), the symmetric biderivation question (BD-20, settled in finite dimension by Bajo et al. 2025).
+- **Banach-algebra derivations.** The noncommutative Singer--Wermer conjecture (BD-01) is the deepest open question. Smaller questions sit around it: the $\varphi$-derivation quasinilpotent problem (BD-02), the constant $1/6$ in the composition bound (BD-12), the local derivation question for group algebras (BD-17, partly settled by SD-10), the cyclic derivation questions (BD-48, BD-49) and the Lie derivation question for $C^*$-algebras into their Banach bimodule without continuity (BD-55).
+- **Jordan derivations.** The $C^*$-algebra into a Banach bimodule question (BD-03) is settled by Peralta--Russo 2014 (SD-13), and the real case of the Jordan $*$-derivation classification (BD-11) is settled by Šemrl 1994 (SD-14).
+- **Functional identities.** The equivalence of the four $d$-free conditions in prime rings (BD-05), the strong degree equality of Lemma 4.4 (BD-06), the improvement of the $5$-free hypothesis (BD-07), the functional identities in superalgebras (BD-24) and the hidden functional identities programme (BD-60).
+- **Commuting maps and traces.** The degree conjecture for commuting traces (BD-04, partly settled), the $S_4$ hypothesis (BD-10, partly settled), the subring question (BD-09, partly settled), the n-commuting maps problem for one-sided ideals (R-08, partly settled), and the range-inclusive map question (BD-15, settled by SD-01).
+- **Zero product determined and $f$-zpd.** The $n=2$ matrix case (BD-20, partly settled), the $N(d)$ bound (BD-14, partly settled), the zJpd group algebra question (BD-13), the question of zpd algebras without idempotent generation (BD-22, partly settled), the removal of $f(1,\dots,1)=0$ (BD-29), and the Lipschitz function algebras (BD-38).
+- **Lie algebras.** The 3-free Lie algebra question (BD-16), the symmetric biderivation question (BD-18, settled in finite dimension by Bajo et al. 2025, SD-05), and the question of which Lie algebras are zpd (BD-34, BD-35).
+- **Special-algebra tests.** A finite check in `checks/bd04-bd08-bd10-finite-checks/` tested BD-04, BD-08 and BD-10 on matrix algebras and their subrings. In characteristic not $2$, every tested Lie derivation of $M_2(\mathbb F_p)$ and its subrings is a derivation plus a central map, and the full $M_2(\mathbb F_2)$ fails in characteristic $2$ outside the hypothesis. Every tested commuting trace decomposes when $\operatorname{char}>n$, and the literal formula fails when $\operatorname{char}\le n$. For BD-08 the small full-matrix solutions are all of base type, and $T_2(F)$ gives a new non-base example.
 
 ## 5. How to read the register
 
