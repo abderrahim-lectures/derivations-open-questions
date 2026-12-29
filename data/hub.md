@@ -11,7 +11,7 @@ Count: 28 items, BD-69 to BD-96. 15 come from the open-problem list of the handb
 | Herstein | Lie derivation of a simple ring is a derivation plus a central map | BD-71 | char not 2 solved (three papers); char 2 and $S_4$ rings open |
 | Benkovič | $f$-derivations of triangular algebras, coefficient sum zero | BD-72 | open |
 | Benkovič, Eremita | multiplicative Lie $n$-derivations of triangular rings: the 2012 conjecture | BD-91 | open |
-| Benkovič | Lie triple derivations of unital algebras with idempotents | BD-92, BD-93, BD-94 | open |
+| Benkovič | Lie triple derivations of unital algebras with idempotents | BD-92, BD-93, BD-94 | BD-94 settled; BD-92, BD-93 open |
 | Khrypchenko, Wei | Lie-type derivations of finitary incidence algebras | BD-95 | open |
 | Fornaroli, Khrypchenko, Santulo | strong commutativity preservers of incidence algebras | BD-96 | open |
 | Vukman | symmetric biderivation with commuting power of its trace | BD-73 | open for $n\ge3$; $n\le2$ proved |
@@ -40,7 +40,7 @@ Count: 28 items, BD-69 to BD-96. 15 come from the open-problem list of the handb
 | BD-91 | Benkovič--Eremita 2012 | Benkovič--Eremita conjecture: Corollary 6.3 holds also in the case $B_m^k(R)=M_m(R)$, and Corollary 6.4 holds also when $N$ is a trivial nest. | open |
 | BD-92 | Benkovič 2015 | Does there exist a unital 2-torsion free algebra $A$ with a nontrivial idempotent $e$ satisfying (2), satisfying assumptions (A)--(D) of Theorem 5.1, with a Lie triple derivation of the nonstandard form from Theorem 5.1? | open |
 | BD-93 | Benkovič 2015 | Does there exist such an algebra $A$ satisfying assumptions (i), (ii) of Theorem 5.3 that admits a Lie derivation of nonstandard form? | open |
-| BD-94 | Benkovič 2015 | Does there exist a unital 2-torsion free algebra $A$ with a nonstandard-form Lie triple derivation of $M_2(A)$? | open |
+| BD-94 | Benkovič 2015 | Does there exist a unital 2-torsion free algebra $A$ with a nonstandard-form Lie triple derivation of $M_2(A)$? | settled (yes): $M_2(B)$, $B$ the exterior algebra over $\mathbb F_3$; see `checks/r26-m2-lie-triple-derivations/` |
 | BD-95 | Khrypchenko--Wei 2020 | Does Theorem 2.13 hold without the additivity assumption, for multiplicative Lie-type derivations of finitary incidence algebras? | open |
 
 ## Group G2. Local and 2-local maps
@@ -92,7 +92,7 @@ Count: 28 items, BD-69 to BD-96. 15 come from the open-problem list of the handb
 
 - 21 named entries (authors or sources) in the table above.
 - 28 items (BD-69 to BD-96) in six groups: G1 8, G2 3, G3 3, G4 6, G5 4, G6 4.
-- Open: 22. Partly settled: 5 (BD-71, BD-76, BD-88, BD-89, BD-90). Settled: 1 (BD-87).
+- Open: 21. Partly settled: 5 (BD-71, BD-76, BD-88, BD-89, BD-90). Settled: 2 (BD-87, BD-94).
 
 ## Candidate authors
 

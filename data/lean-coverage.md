@@ -41,3 +41,9 @@ From `python3 tools/scripts/axiom-path.py status ledger/projects/derivations-ope
 ## Next step
 
 The foundation file stays in the Open Math OS project until the first open node is picked. At that point its definitions are adapted to `lean/Research/Derivations/` and the target statement goes in as a `theorem` node with a Lean check and the status `checked`.
+
+## New results not yet formalized in Lean
+
+These results are settled in the register but have no Lean declaration yet; see `formalization-debt.md`.
+
+- **BD-94 (settled, own result; formerly R-26).** The exterior algebra $B$ on two generators over $\mathbb F_3$ and $A=M_2(B)$ carry a nonstandard Lie triple derivation; $\dim L=25$ against $\dim S=24$. The finite certificate is `checks/r26-m2-lie-triple-derivations/`. A Lean formalization would define $B$ and $M_2(B)$ over $\mathbb F_3$, state the formula for $\delta$, prove $\delta(\delta$-identity) on all basis triples and prove $\delta$ is not of the form $d+\gamma$ (the direct argument in the check README).

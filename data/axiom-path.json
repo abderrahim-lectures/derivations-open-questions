@@ -1683,7 +1683,7 @@
    "kind": "conjecture",
    "name": "Nonstandard Lie triple derivations of M_2(A)",
    "statement": "Does there exist a unital 2-torsion free algebra A with a nonstandard-form Lie triple derivation of M_2(A)?",
-   "status": "open",
+   "status": "proved",
    "depends_on": [
     "def_lie_derivation"
    ],
