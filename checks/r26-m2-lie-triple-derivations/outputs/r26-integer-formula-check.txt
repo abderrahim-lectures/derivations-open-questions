@@ -1,0 +1,25 @@
+Exact integer check of the LTD identity on all 16^3 basis triples: PASS
+  mod 3: PASS
+  mod 5: PASS
+  mod 7: PASS
+  mod 101: PASS
+
+Integer value table on the basis of M_2(B_Z):
+delta(E11*1) = [[0, 0], [0, 0]]
+delta(E11*x) = [[-1*x, 0], [0, -1*x]]
+delta(E11*y) = [[0, 0], [0, -1*y]]
+delta(E11*xy) = [[0, 0], [0, xy]]
+delta(E12*1) = [[0, -1*1], [0, 0]]
+delta(E12*x) = [[0, -1*x], [0, 0]]
+delta(E12*y) = [[0, 0], [0, 0]]
+delta(E12*xy) = [[0, -2*xy], [0, 0]]
+delta(E21*1) = [[0, 0], [1, 0]]
+delta(E21*x) = [[0, 0], [x, 0]]
+delta(E21*y) = [[0, 0], [2*y, 0]]
+delta(E21*xy) = [[0, 0], [0, 0]]
+delta(E22*1) = [[0, 0], [0, 0]]
+delta(E22*x) = [[-1*x, 0], [0, -1*x]]
+delta(E22*y) = [[-1*y, 0], [0, 0]]
+delta(E22*xy) = [[xy, 0], [0, 0]]
+
+ALL INTEGER CHECKS PASSED

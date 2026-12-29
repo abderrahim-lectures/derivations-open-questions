@@ -1,0 +1,9 @@
+LTD identity failures over 16^3 basis triples: 0
+dim Der(A) = 18
+dim [[A,A],A] = 13
+dim Z(A) = 2
+dim Cent(A) = 6
+dim S = 24 ; rank(S + delta) = 25 ; delta in S: False
+f delta(E11*x) f == -E22*x and E22*x outside E22*Z(B): True
+x not central in B: True
+ALL INDEPENDENT CHECKS PASSED

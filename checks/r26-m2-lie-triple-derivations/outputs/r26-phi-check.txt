@@ -1,0 +1,23 @@
+Exact integer check of Phi on all 16^3 basis triples: PASS
+  mod 3: PASS
+  mod 5: PASS
+  mod 7: PASS
+Key values over Z: Phi(E11) = -I, Phi(E11*x) = E22*x
+F_3 value table of Phi:
+Phi(E11*1) = [[2*1, 0], [0, 2*1]]
+Phi(E11*x) = [[0, 0], [0, x]]
+Phi(E11*y) = [[0, 0], [0, y]]
+Phi(E11*xy) = [[2*xy, 0], [0, 2*xy]]
+Phi(E12*1) = [[0, 2*1], [0, 0]]
+Phi(E12*x) = [[0, x], [0, 0]]
+Phi(E12*y) = [[0, y], [0, 0]]
+Phi(E12*xy) = [[0, 2*xy], [0, 0]]
+Phi(E21*1) = [[0, 0], [1, 0]]
+Phi(E21*x) = [[0, 0], [0, 0]]
+Phi(E21*y) = [[0, 0], [0, 0]]
+Phi(E21*xy) = [[0, 0], [xy, 0]]
+Phi(E22*1) = [[2*1, 0], [0, 2*1]]
+Phi(E22*x) = [[x, 0], [0, 0]]
+Phi(E22*y) = [[y, 0], [0, 0]]
+Phi(E22*xy) = [[2*xy, 0], [0, 2*xy]]
+ALL PHI CHECKS PASSED

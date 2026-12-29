@@ -1,0 +1,50 @@
+CHECK delta on all 16^3 basis triples: PASS (trilinear => all triples)
+dim Der(A) = 18
+dim Z(A) = 2
+dim [[A,A],A] = 13
+dim Cent(A) = 6  (= (dim A - dim W)*dim Z(A) = 6 )
+dim S = Der + Cent = 24
+dim(Der ∩ Cent) = 0
+dim L = Lie triple derivations = 25
+rank(S + delta) = 25 => delta NOT in S: PASS
+dim LieDer(A) = 24
+delta in LieDer(A)? False
+Der subset L and Cent subset L (every derivation / central map is an LTD): PASS
+
+COMPLETE WITNESS TABLE (mod 3; 2 means -1):
+delta(E11*1) = 0
+delta(E11*x) = 2*E11*x + 2*E22*x
+delta(E11*y) = 2*E22*y
+delta(E11*xy) = 1*E22*xy
+delta(E12*1) = 2*E12*1
+delta(E12*x) = 2*E12*x
+delta(E12*y) = 0
+delta(E12*xy) = 1*E12*xy
+delta(E21*1) = 1*E21*1
+delta(E21*x) = 1*E21*x
+delta(E21*y) = 2*E21*y
+delta(E21*xy) = 0
+delta(E22*1) = 0
+delta(E22*x) = 2*E11*x + 2*E22*x
+delta(E22*y) = 2*E11*y
+delta(E22*xy) = 1*E11*xy
+
+WITNESS AS 2x2 MATRICES OVER B (basis of B: 1,x,y,xy; 2 means -1):
+delta(E11*1) = [[0, 0], [0, 0]]
+delta(E11*x) = [[2*x, 0], [0, 2*x]]
+delta(E11*y) = [[0, 0], [0, 2*y]]
+delta(E11*xy) = [[0, 0], [0, xy]]
+delta(E12*1) = [[0, 2*1], [0, 0]]
+delta(E12*x) = [[0, 2*x], [0, 0]]
+delta(E12*y) = [[0, 0], [0, 0]]
+delta(E12*xy) = [[0, xy], [0, 0]]
+delta(E21*1) = [[0, 0], [1, 0]]
+delta(E21*x) = [[0, 0], [x, 0]]
+delta(E21*y) = [[0, 0], [2*y, 0]]
+delta(E21*xy) = [[0, 0], [0, 0]]
+delta(E22*1) = [[0, 0], [0, 0]]
+delta(E22*x) = [[2*x, 0], [0, 2*x]]
+delta(E22*y) = [[2*y, 0], [0, 0]]
+delta(E22*xy) = [[xy, 0], [0, 0]]
+
+ALL CHECKS PASSED

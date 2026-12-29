@@ -1,0 +1,15 @@
+4e460844efaabeb4e1d122a90b7d366defe77f6c6d9f341f3e0291eafa1aa7d1  ./independent_check.py
+4a3351835ff98811617d1c9fb58a6802f52da44fe8140ff4a993462faca35538  ./outputs/independent-check.txt
+d7a15edc29dd06d62e1fa79fba0d7f465fd6ad60d5141654b36222b6fa6fcd95  ./outputs/r26-b-exterior-hypotheses.txt
+8ad3a98814c94b8c123ecaa04f85e3c1b230758c78998da6c3b00a74ac411111  ./outputs/r26-cpp-crosscheck.txt
+fd87015b3aedea610a9643662f9970933d00f75d51809afb56459e22df4b9bfb  ./outputs/r26-exterior-f3-output.txt
+b677a315fa5f2fd45ea0a88e261a01779fd3ef1c679eee84feaf600d53a30d7d  ./outputs/r26-integer-formula-check.txt
+55c0e182b23b198f9ef146b3d331f701c5a6f1abeffb56b6300045c279c2ab6a  ./outputs/r26-phi-check.txt
+7727b940daa608e8179b76ad2c45e1b4be5f3ff6f86dfd438bcabe7a7552b124  ./README.md
+321e3e05b42bed895b03b79d1910bb90df6a228c50027e858798eb66fdea1ce7  ./research/r26/b_hypotheses.py
+9a4193bd6503c4a33e40b7170afc806bf1353a07b0e0b48e2b21334ebf63c64d  ./research/r26/integer_formula_check.py
+5f08fe478713ebd90c2afd13cf45d1239e67f421ef2dc5b7c7e32907d15c7c2c  ./research/r26/phi_check.py
+245ecda5ba158b120eb722981f3389925f557f108b167900fc334425e282f1ba  ./research/r26/r26.cpp
+ec2c1544c62e8da7d2766fa84de5fe8751bbe098a41fef23da1b876a6c66c83a  ./research/r26/reproduce.sh
+f13a4203ad2fa8b56a9c7cebc903713ab9e546d74a096d2bf40008581d514c6c  ./research/r26/verify_ext3.py
+e7ea2611f56d1a2a0306d8d748b56fd49723bccb0cf687ba76e53b0b33fe7ed3  ./run_checks.sh
