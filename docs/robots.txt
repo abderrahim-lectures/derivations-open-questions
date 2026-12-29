@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://abderrahim-lectures.github.io/bresar-derivations/sitemap.xml
+Sitemap: https://abderrahim-lectures.github.io/derivations-open-questions/sitemap.xml

@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Build the bresar-derivations program site. Run with python3 -I tools/make_site.py."""
+"""Build the derivations-open-questions program site. Run with python3 -I tools/make_site.py."""
 from __future__ import annotations
 
 import html
 import json
 import sys
 from collections import Counter
+from datetime import date
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -13,7 +14,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import site_data as D
 from site_assets import CSS, THEME_JS
 from site_render import (check_katex_output, collect_math, esc, md_text,
-                         render_all, render_mixed, table)
+                         plain_text, render_all, render_mixed, table)
 
 REPO = D.REPO
 DOCS = REPO / "docs"
@@ -25,7 +26,43 @@ EXTRA_CSS = """
 """
 
 
-def head_html() -> str:
+def schema_json(counts: dict, reg: dict) -> str:
+    base = D.SITE_URL
+    items = reg["bd"] + reg["r"]
+    item_list = [
+        {"@type": "ListItem", "position": i,
+         "url": f"{base}#{item['id']}",
+         "name": f"{item['id']}: {plain_text(item['question'])}"}
+        for i, item in enumerate(items, 1)
+    ]
+    data = {
+        "@context": "https://schema.org",
+        "@graph": [
+            {"@type": "WebSite", "@id": base + "#website", "url": base,
+             "name": D.TITLE, "description": D.META_DESC,
+             "author": {"@id": base + "#person"}},
+            {"@type": "Person", "@id": base + "#person", "name": D.AUTHORS,
+             "url": base,
+             "sameAs": [D.ORCID, "https://github.com/abderrahim-lectures"],
+             "affiliation": [
+                 {"@type": "CollegeOrUniversity",
+                  "name": "Faculty of Sciences, Mohammed V University in Rabat"},
+                 {"@type": "CollegeOrUniversity",
+                  "name": "Faculty of Educational Sciences, Mohammed V University in Rabat"}]},
+            {"@type": "CollectionPage", "@id": base + "#page", "url": base,
+             "name": D.TITLE, "description": D.META_DESC,
+             "isPartOf": {"@id": base + "#website"},
+             "about": {"@type": "Thing", "name": "Derivations"},
+             "mainEntity": {"@type": "ItemList", "numberOfItems": len(item_list),
+                            "itemListElement": item_list}},
+        ],
+    }
+    return json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
+
+
+def head_html(schema: str = "") -> str:
+    ld = (f'\n<script type="application/ld+json">{schema}</script>'
+          if schema else "")
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -35,21 +72,27 @@ def head_html() -> str:
 <meta name="theme-color" content="#080c0a">
 <title>{esc(D.TITLE)}</title>
 <meta name="description" content="{esc(D.META_DESC)}">
+<meta name="author" content="{esc(D.AUTHORS)}">
+<meta name="keywords" content="{esc(D.KEYWORDS)}">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="{esc(D.SITE_URL)}">
 <meta property="og:title" content="{esc(D.TITLE)}">
 <meta property="og:description" content="{esc(D.META_DESC)}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{esc(D.SITE_URL)}">
-<meta property="og:site_name" content="Bresar derivations question register">
-<meta name="twitter:card" content="summary">
+<meta property="og:site_name" content="Derivations: open questions and conjectures">
+<meta property="og:image" content="{esc(D.SITE_URL)}assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{esc(D.TITLE)}">
 <meta name="twitter:description" content="{esc(D.META_DESC)}">
+<meta name="twitter:image" content="{esc(D.SITE_URL)}assets/og-image.png">
 <link rel="stylesheet" href="assets/katex/katex.min.css">
 <style>
 {CSS}
 {EXTRA_CSS}
-</style>
+</style>{ld}
 </head>
 <body>
 """
@@ -63,7 +106,7 @@ def nav_html() -> str:
     ]
     nav = "".join(f'<a href="{href}">{label}</a>' for href, label in links)
     return f"""<nav><div class="wrap">
-  <a class="brand" href="#top"><span class="prompt">❯</span> bresar-derivations <span class="brand-dim">/ question register</span></a>
+  <a class="brand" href="#top"><span class="prompt">❯</span> derivations <span class="brand-dim">/ open questions</span></a>
   <div class="navlinks">
     {nav}
     <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light theme">light</button>
@@ -85,8 +128,8 @@ def hero_html(counts: dict) -> str:
     <a class="btn" href="{esc(D.GITHUB)}" target="_blank" rel="noopener">Source on GitHub</a>
   </div>
   <ul class="status-list">
-    <li><strong>{counts["bd"]} questions and conjectures of Brešar</strong> (BD-01 to BD-{counts["bd"]:02d}).</li>
-    <li><strong>{counts["r"]} questions of related authors</strong> (R-01 to R-{counts["r"]:02d}), in the hub.</li>
+    <li><strong>{counts["bd"]} questions and conjectures</strong> (BD-01 to BD-{counts["bd"]:02d}).</li>
+    <li><strong>{counts["r"]} questions of other authors</strong> (R-01 to R-{counts["r"]:02d}), in the hub.</li>
     <li><strong>{counts["sd"]} questions settled in the literature</strong> (SD-01 to SD-{counts["sd"]:02d}).</li>
     <li><strong>{counts["graph_nodes"]:,} authors and {counts["graph_edges"]:,} edges</strong> in the citation graph.</li>
   </ul>
@@ -152,26 +195,26 @@ def build(cache: dict) -> str:
     counts = dict(bd=len(bd), r=len(r), sd=len(sd),
                   graph_nodes=graph["nodes"], graph_edges=graph["edges"])
 
-    parts = [head_html(), nav_html(), hero_html(counts)]
+    parts = [head_html(schema_json(counts, reg)), nav_html(), hero_html(counts)]
 
     # Problem and notation
     intro = (
         "This program searches and registers the open questions and conjectures "
-        "of Matej Brešar and related authors about derivations and related "
-        "topics: derivations of rings and algebras, Lie and Jordan derivations, "
+        "on derivations and related topics from the research literature: "
+        "derivations of rings and algebras, Lie and Jordan derivations, "
         "local and 2-local derivations, biderivations, higher and generalized "
         "derivations, functional identities, $d$-free sets, commuting maps and "
-        "zero product determined algebras. The topics are the ones of Brešar's "
-        "homepage and of the books and surveys cited in the register. Every "
-        "item carries a located source, its state and what is needed to close it."
+        "zero product determined algebras. The topics follow the books, surveys "
+        "and papers cited in the register. Every item carries a located source, "
+        "its state and what is needed to close it."
     )
     intro2 = (
         "The deepest live question of the register is the noncommutative "
         "Singer--Wermer conjecture (BD-01): every (possibly discontinuous) "
         "derivation of a Banach algebra leaves every primitive ideal invariant. "
         "The register is the record of the program: "
-        f"{len(bd)} questions and conjectures of Matej Brešar (BD-01 to BD-{len(bd):02d}), "
-        f"{len(r)} questions of related authors (R-01 to R-{len(r):02d}) in the hub, and "
+        f"{len(bd)} questions and conjectures (BD-01 to BD-{len(bd):02d}), "
+        f"{len(r)} questions of other authors (R-01 to R-{len(r):02d}) in the hub, and "
         f"{len(sd)} questions that later work settles (SD-01 to SD-{len(sd):02d})."
     )
     problem_body = (
@@ -241,7 +284,7 @@ def build(cache: dict) -> str:
     hub_body = (
         '<div class="prose"><p>'
         + render_mixed(
-            "The questions and conjectures of related authors are kept in one hub. "
+            "The questions and conjectures of other authors are kept in one hub. "
             "Fifteen come from the open-problem list of the Handbook of Derivations "
             "of Rings and Algebras; seven come from the Consensus search of "
             "2026-12-28. The hub groups the 22 items of Part B of the register by "
@@ -252,7 +295,7 @@ def build(cache: dict) -> str:
         + '<h3>The hub in numbers</h3>' + bullets(hub["numbers"], cache)
     )
     parts.append(section("conjectures", "Conjectures of other authors and their state",
-                         "The questions of related authors, by author and by theme.",
+                         "The questions of other authors, by author and by theme.",
                          hub_body))
 
     # Progress
@@ -291,7 +334,7 @@ def build(cache: dict) -> str:
         + '<h3>Search log</h3>'
         + '<ul class="progress-list">'
         + "<li>Brešar's homepage: 183 papers and 6 books. The list is parsed into "
-          "<code>data/bresar-bibliography.tsv</code>.</li>"
+          "<code>data/bibliography.tsv</code>.</li>"
         + "<li>Local library and corpus: 9,881 titles in the corpus index; 64 Brešar "
           "papers matched; 30 papers with open-problem wording read with their "
           "printed page numbers.</li>"
@@ -365,12 +408,11 @@ def build(cache: dict) -> str:
 
     # Cite
     bib = (
-        "@misc{AdrabiBresarDerivationsProgram,\n"
+        "@misc{AdrabiDerivationsOpenQuestions,\n"
         "  author = {Adrabi, Abderrahim},\n"
-        "  title = {Open Questions and Conjectures of Matej Bre{\\v s}ar and "
-        "Related Authors on Derivations},\n"
+        "  title = {Open Questions and Conjectures on Derivations},\n"
         "  year = {2026},\n"
-        "  howpublished = {\\url{https://github.com/abderrahim-lectures/bresar-derivations}}\n"
+        "  howpublished = {\\url{https://github.com/abderrahim-lectures/derivations-open-questions}}\n"
         "}\n"
     )
     cite_body = (
@@ -383,7 +425,7 @@ def build(cache: dict) -> str:
     footer = (
         '<footer><div class="wrap">'
         f'<span>Supported by Open Math Model (OMM) · team 1337_M4th</span>'
-        f'<span><a href="{esc(D.GITHUB)}">github.com/abderrahim-lectures/bresar-derivations</a></span>'
+        f'<span><a href="{esc(D.GITHUB)}">github.com/abderrahim-lectures/derivations-open-questions</a></span>'
         '</div></footer>\n'
     )
     tail = f"<script>\n{THEME_JS}\n</script>\n</body>\n</html>\n"
@@ -407,14 +449,14 @@ def main() -> int:
     DOCS.mkdir(exist_ok=True)
     (DOCS / "index.html").write_text(page, encoding="utf-8")
     (DOCS / "robots.txt").write_text(
-        "User-agent: *\nAllow: /\nSitemap: "
-        "https://abderrahim-lectures.github.io/bresar-derivations/sitemap.xml\n",
+        "User-agent: *\nAllow: /\nSitemap: " + D.SITE_URL + "sitemap.xml\n",
         encoding="utf-8")
+    today = date.today().isoformat()
     (DOCS / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-        f'<url><loc>{D.SITE_URL}</loc></url>'
-        f'<url><loc>{D.SITE_URL}axiom-path.html</loc></url>'
+        f'<url><loc>{D.SITE_URL}</loc><lastmod>{today}</lastmod></url>'
+        f'<url><loc>{D.SITE_URL}axiom-path.html</loc><lastmod>{today}</lastmod></url>'
         '</urlset>\n', encoding="utf-8")
     print(f"make_site: wrote {DOCS / 'index.html'} ({len(page):,} bytes, "
           f"{len(formulas)} formulas)")

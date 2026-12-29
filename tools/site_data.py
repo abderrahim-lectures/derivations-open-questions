@@ -1,4 +1,4 @@
-"""Content and parsing for the bresar-derivations site."""
+"""Content and parsing for the derivations-open-questions site."""
 from __future__ import annotations
 
 import csv
@@ -10,19 +10,23 @@ REPO = Path(__file__).resolve().parent.parent
 DATA = REPO / "data"
 KATEX_JS = REPO / "tools" / "vendor" / "katex.min.js"
 
-TITLE = ("Open Questions and Conjectures of Matej Brešar and Related Authors "
-         "on Derivations")
-SITE_URL = "https://abderrahim-lectures.github.io/bresar-derivations/"
-META_DESC = ("Open questions and conjectures of Matej Brešar and related authors on "
-             "derivations: a sourced question register, a related-author hub, a "
-             "citation graph and Lean coverage.")
-SUBTITLE = ("A research program that registers the open questions and conjectures of "
-            "Matej Brešar and related authors about derivations and related topics, "
-            "each with a located source, its state and what is needed to close it.")
+TITLE = "Open Questions and Conjectures on Derivations"
+SITE_URL = "https://abderrahim-lectures.github.io/derivations-open-questions/"
+META_DESC = ("Open questions and conjectures on derivations from the research "
+             "literature: 47 sourced questions with their state, a related-author "
+             "hub, 62 references, an author graph and Lean coverage.")
+SUBTITLE = ("A research program that registers the open questions and conjectures on "
+            "derivations and related topics from the research literature, each with "
+            "a located source, its state and what is needed to close it.")
 AUTHORS = "Abderrahim Adrabi"
+ORCID = "https://orcid.org/0000-0001-5003-4047"
 AFFILIATION = ("Faculty of Sciences, Mohammed V University in Rabat · "
                "Faculty of Educational Sciences, Mohammed V University in Rabat")
-GITHUB = "https://github.com/abderrahim-lectures/bresar-derivations"
+GITHUB = "https://github.com/abderrahim-lectures/derivations-open-questions"
+KEYWORDS = ("derivations, open questions, conjectures, Lie derivations, Jordan "
+            "derivations, local derivations, 2-local derivations, biderivations, "
+            "functional identities, commuting maps, zero product determined "
+            "algebras, Matej Brešar, Lean")
 
 MATH_RE = re.compile(r"\$\$(.+?)\$\$|\$([^$]+?)\$", re.S)
 
@@ -195,7 +199,7 @@ def load_author_graph() -> dict:
 
 
 def load_bibliography_count() -> int:
-    with (DATA / "bresar-bibliography.tsv").open(encoding="utf-8", newline="") as handle:
+    with (DATA / "bibliography.tsv").open(encoding="utf-8", newline="") as handle:
         return sum(1 for _ in csv.DictReader(handle, delimiter="\t"))
 
 

@@ -1,6 +1,6 @@
 # Big picture: derivations and related maps around Matej Brešar
 
-Scope: the open questions and conjectures of Matej Brešar and related authors about derivations and related topics. The register of the questions is `conjectures.md`. This file holds the objects, the main known results and the map of the field, each with a located citation.
+Scope: the open questions and conjectures on derivations and related topics. The register of the questions is `conjectures.md`. This file holds the objects, the main known results and the map of the field, each with a located citation.
 
 ## 1. The objects
 
@@ -41,7 +41,7 @@ The 183 papers on his homepage run from 1988 to 2026. They fall into five connec
 
 ## 4. Where the frontier lies
 
-The register `conjectures.md` holds 24 questions and conjectures of Brešar and 16 of related authors. The main live clusters are:
+The register `conjectures.md` holds 25 questions and conjectures in Part A and 22 in Part B. The main live clusters are:
 
 - **Banach-algebra derivations.** The noncommutative Singer--Wermer conjecture (BD-01) is the deepest open question. Three smaller questions sit around it: the $\varphi$-derivation quasinilpotent problem (BD-02), the constant $1/6$ in the composition bound (BD-13), and the local derivation question for group algebras (BD-19).
 - **Jordan derivations.** The $C^*$-algebra into a Banach bimodule question (BD-03) is open. The real case of the Jordan $*$-derivation classification is open (BD-12).

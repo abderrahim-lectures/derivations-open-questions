@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Rebuild the bresar-derivations program site.
+# Rebuild the derivations-open-questions program site.
 # Usage: bash tools/update_site.sh [--no-sync] [--push]
 set -euo pipefail
 

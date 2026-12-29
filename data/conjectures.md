@@ -1,12 +1,12 @@
-# Question and conjecture register: Matej Brešar and related authors on derivations
+# Question and conjecture register: open questions and conjectures on derivations
 
-This register is the record of the open questions and conjectures of the programme. Part A lists the questions and conjectures of Matej Brešar. Part B lists the questions of related authors. Part C lists the questions that the search shows are settled, with the paper that settles each one. Status values: **open**, **partly settled**, **settled**, **lead**. A lead rests on an abstract or a record only. Every item names the source and what is needed to close it.
+This register is the record of the open questions and conjectures of the programme. Part A lists the questions and conjectures from the papers of Matej Brešar. Part B lists the questions of other authors. Part C lists the questions that the search shows are settled, with the paper that settles each one. Status values: **open**, **partly settled**, **settled**, **lead**. A lead rests on an abstract or a record only. Every item names the source and what is needed to close it.
 
 The page numbers are the printed pages of the sources in `sources.tsv`. The section numbers are those of the printed paper. Where a source is a preprint, the page is the page of the preprint. The special-algebra strategy in `special-algebras-strategy.md` maps each open item to the first families to test (path algebras, Leavitt path algebras, matrix algebras and variants, incidence algebras, trivial extensions).
 
 ## Central target
 
-The programme is a search programme. Its target is a complete, sourced register of the open questions and conjectures of Matej Brešar and related authors about derivations and related topics. The deepest live question of the register is the noncommutative Singer--Wermer conjecture (BD-01).
+The programme is a search programme. Its target is a complete, sourced register of the open questions and conjectures on derivations and related topics. The deepest live question of the register is the noncommutative Singer--Wermer conjecture (BD-01).
 
 ## Part A. Questions and conjectures of Matej Brešar
 
@@ -50,7 +50,7 @@ The programme is a search programme. Its target is a complete, sourced register 
 - **BD-18.** The authors note that the answer is positive for modules: $\mathrm{sl}_2$ has nonzero symmetric biderivations into $M(a,b)$ (Example 2.15). The question is for the adjoint case $L\times L\to L$.
 - **BD-23.** Brešar and Šemrl write "it is tempting to conjecture that the answer to Kaplansky's question is affirmative if $A$ and $B$ are semisimple Banach algebras" (p. 483).
 
-## Part B. Questions and conjectures of related authors
+## Part B. Questions and conjectures of other authors
 
 These include the open problems recorded as `\begin{problem}` environments in the handbook (with the keys of the handbook's problem labels), and questions found by the Consensus search. Items that duplicate a Brešar item give the BD number. The same 22 items are grouped by theme in `hub.md`.
 

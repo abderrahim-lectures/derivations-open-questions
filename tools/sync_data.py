@@ -5,7 +5,8 @@ Usage: python3 -I tools/sync_data.py [LEDGER_DIR]
 
 LEDGER_DIR is a checkout of the research ledger entry
 ledger/projects/bresar-derivations (default: the local research-ideas tree).
-The public files carry no local machine paths.
+The public files carry no local machine paths; the public name is
+derivations-open-questions.
 """
 from __future__ import annotations
 
@@ -19,6 +20,7 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 DATA = REPO / "data"
+PUBLIC_NAME = "derivations-open-questions"
 DEFAULT_LEDGER = Path(os.environ.get(
     "BRESAR_LEDGER",
     "/home/adrabi/dev/research-ideas/ledger/projects/bresar-derivations"))
@@ -31,8 +33,10 @@ COPY_MD = [
     "special-algebras-strategy.md", "lean-coverage.md",
 ]
 COPY_TSV = [
-    "citation-network.tsv", "author-graph-nodes.tsv",
-    "author-graph-edges.tsv", "bresar-bibliography.tsv",
+    ("citation-network.tsv", "citation-network.tsv"),
+    ("author-graph-nodes.tsv", "author-graph-nodes.tsv"),
+    ("author-graph-edges.tsv", "author-graph-edges.tsv"),
+    ("bresar-bibliography.tsv", "bibliography.tsv"),
 ]
 
 
@@ -76,12 +80,20 @@ def main() -> int:
         return 1
     DATA.mkdir(exist_ok=True)
 
-    for name in COPY_MD + COPY_TSV:
+    for name in COPY_MD:
         src = ledger / name
         if not src.exists():
             print(f"sync_data: missing {src}", file=sys.stderr)
             return 1
-        (DATA / name).write_bytes(src.read_bytes())
+        text = src.read_text(encoding="utf-8")
+        (DATA / name).write_text(text.replace("bresar-derivations", PUBLIC_NAME),
+                                 encoding="utf-8")
+    for src_name, dst_name in COPY_TSV:
+        src = ledger / src_name
+        if not src.exists():
+            print(f"sync_data: missing {src}", file=sys.stderr)
+            return 1
+        (DATA / dst_name).write_bytes(src.read_bytes())
 
     sources = {r[0]: r[1] for r in
                csv.reader((ledger / "sources.tsv").open(encoding="utf-8"), delimiter="\t")
@@ -103,6 +115,7 @@ def main() -> int:
         return max(hits, key=lambda pair: len(pair[0]))[1] if hits else None
 
     path_json = json.loads((ledger / "axiom-path.json").read_text(encoding="utf-8"))
+    path_json["project"] = PUBLIC_NAME
     ref_nodes = {n["key"]: n for n in path_json["nodes"] if n.get("kind") == "reference"}
 
     def resolve_base(key: str) -> str:

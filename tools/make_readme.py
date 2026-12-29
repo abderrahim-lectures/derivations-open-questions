@@ -53,14 +53,13 @@ def build() -> str:
     out.append("Site development: see [DEVELOPMENT.md](DEVELOPMENT.md) for the "
                "generator modules, build commands, and tests.\n")
     out.append("Supported by the Open Math Model (OMM) platform, team 1337_M4th.\n")
-    out.append("The program uses the Open Math OS project `bresar-derivations` and "
-               "a question register built from Matej Brešar's papers, his books and "
-               "the related literature.\n")
+    out.append("The program uses the Open Math OS project `derivations-open-questions` "
+               "and a question register built from the literature on derivations.\n")
 
     out.append("## Problem and notation\n")
     out.append(
-        "This program searches and registers the open questions and conjectures of "
-        "Matej Brešar and related authors about derivations and related topics: "
+        "This program searches and registers the open questions and conjectures on "
+        "derivations and related topics from the research literature: "
         "derivations of rings and algebras, Lie and Jordan derivations, local and "
         "2-local derivations, biderivations, higher and generalized derivations, "
         "functional identities, $d$-free sets, commuting maps and zero product "
@@ -114,7 +113,7 @@ def build() -> str:
 
     out.append("## Conjectures of other authors and their state\n")
     out.append(
-        "The questions and conjectures of related authors are kept in one hub. "
+        "The questions and conjectures of other authors are kept in one hub. "
         "Fifteen come from the open-problem list of the Handbook of Derivations "
         "of Rings and Algebras; seven come from the Consensus search of "
         "2026-12-28. The hub groups the 22 items of Part B of the register by "
@@ -158,7 +157,7 @@ def build() -> str:
     out.append("### Search log\n")
     out.append(bullets([
         "Brešar's homepage: 183 papers and 6 books. The list is parsed into "
-        "`data/bresar-bibliography.tsv`.",
+        "`data/bibliography.tsv`.",
         "Local library and corpus: 9,881 titles in the corpus index; 64 Brešar "
         "papers matched; 30 papers with open-problem wording read with their "
         "printed page numbers.",
@@ -193,7 +192,7 @@ def build() -> str:
         f"{ap['conjecture_total']}.",
     ]))
     out.append("Open the interactive debugger: "
-               "<https://abderrahim-lectures.github.io/bresar-derivations/axiom-path.html> "
+               "<https://abderrahim-lectures.github.io/derivations-open-questions/axiom-path.html> "
                "(source: `docs/axiom-path.html`).\n")
 
     out.append("## Lean checks\n")
@@ -215,12 +214,11 @@ def build() -> str:
 
     out.append("## Cite\n")
     out.append("```bibtex")
-    out.append("@misc{AdrabiBresarDerivationsProgram,")
+    out.append("@misc{AdrabiDerivationsOpenQuestions,")
     out.append("  author = {Adrabi, Abderrahim},")
-    out.append("  title = {Open Questions and Conjectures of Matej Bre{\\v s}ar and "
-               "Related Authors on Derivations},")
+    out.append("  title = {Open Questions and Conjectures on Derivations},")
     out.append("  year = {2026},")
-    out.append("  howpublished = {\\url{https://github.com/abderrahim-lectures/bresar-derivations}}")
+    out.append("  howpublished = {\\url{https://github.com/abderrahim-lectures/derivations-open-questions}}")
     out.append("}")
     out.append("```\n")
 

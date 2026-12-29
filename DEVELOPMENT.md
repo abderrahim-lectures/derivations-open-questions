@@ -46,7 +46,7 @@ bash tools/update_site.sh --push
   `tools/axiom-path.py build data` writes the debugger `docs/axiom-path.html`.
 - `data/sources.tsv` — the numbered reference list.
 - `data/citation-network.tsv`, `data/author-graph-nodes.tsv`,
-  `data/author-graph-edges.tsv`, `data/bresar-bibliography.tsv` — the search data.
+  `data/author-graph-edges.tsv`, `data/bibliography.tsv` — the search data.
 
 `sync_data.py` copies the ledger files into `data/` and builds
 `data/sources.tsv` from the source keys and the reference titles. The public

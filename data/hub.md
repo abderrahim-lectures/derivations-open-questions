@@ -1,6 +1,6 @@
 # The related-author open-problem hub
 
-The programme keeps the conjectures and open questions of the related authors in one hub. Every item has an R-ID in `conjectures.md`, Part B. The two pages are one record: `conjectures.md` holds the full statement and the source locator, and this page groups the items by theme and names the author of each one.
+The programme keeps the conjectures and open questions of the other authors in one hub. Every item has an R-ID in `conjectures.md`, Part B. The two pages are one record: `conjectures.md` holds the full statement and the source locator, and this page groups the items by theme and names the author of each one.
 
 Count: 22 R items. 15 come from the open-problem list of the handbook *Handbook of Derivations of Rings and Algebras* (its `\begin{problem}` entries). 7 come from the Consensus search of 2026-12-28. Where the same question appears in Part A, the BD-ID is given.
 

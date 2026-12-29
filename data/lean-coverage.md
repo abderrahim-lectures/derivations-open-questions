@@ -1,4 +1,4 @@
-# Lean coverage: bresar-derivations
+# Lean coverage: derivations-open-questions
 
 This table relates the nodes of `axiom-path.json` to existing Lean declarations and to the gaps. The first pass is a literature pass. No theorem of the register is formalized yet.
 
@@ -30,7 +30,7 @@ These are in the shared layer `lean/Research/`. This turn reused them without a 
 
 ## Counts
 
-From `python3 tools/scripts/axiom-path.py status ledger/projects/bresar-derivations`:
+From `python3 tools/scripts/axiom-path.py status ledger/projects/derivations-open-questions`:
 
 - 91 nodes: 1 axiom, 11 definitions, 38 conjectures, 41 references.
 - Status: proved 4, cited 52, open 35.

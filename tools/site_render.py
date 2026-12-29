@@ -71,6 +71,28 @@ def render_mixed(text: str, cache: dict) -> str:
     return out.strip()
 
 
+def plain_text(text: str) -> str:
+    """Turn a register statement into readable text for titles and JSON-LD."""
+    text = re.sub(r"\*\*(.+?)\*\*", r"\1", text)
+    text = re.sub(r"(?<!\*)\*([^*\n]+)\*(?!\*)", r"\1", text)
+    text = re.sub(r"`([^`]+)`", r"\1", text)
+    text = re.sub(r"\\(?:operatorname|mathrm|text|mathcal)\s*\{([^{}]*)\}", r"\1", text)
+    for letter, symbol in (("F", "𝔽"), ("R", "ℝ"), ("C", "ℂ"), ("Q", "ℚ"), ("Z", "ℤ")):
+        text = re.sub(r"(?:\\mathbb|\bmathbb)\s*\{?" + letter + r"\}?", symbol, text)
+    replacements = {
+        r"\dim": "dim", r"\ker": "ker", r"\oplus": "⊕", r"\otimes": "⊗",
+        r"\times": "×", r"\ge": "≥", r"\le": "≤", r"\to": "→",
+        r"\Rightarrow": "⇒", r"\lambda": "λ", r"\varphi": "φ", r"\alpha": "α",
+        r"\beta": "β", r"\tau": "τ", r"\pi": "π", r"\infty": "∞",
+    }
+    for source, replacement in replacements.items():
+        text = text.replace(source, replacement)
+    text = re.sub(r"\\([A-Za-z]+)", r"\1", text)
+    text = text.replace("{", "").replace("}", "").replace("\\", "")
+    text = text.replace("$", "").replace("_", "").replace("^", "")
+    return re.sub(r"\s+", " ", text).strip()
+
+
 def table(headers: list[str], rows: list[list[str]], cls: str = "tbl") -> str:
     th = "".join(f"<th>{h}</th>" for h in headers)
     trs = "".join("<tr>" + "".join(f"<td>{c}</td>" for c in r) + "</tr>" for r in rows)

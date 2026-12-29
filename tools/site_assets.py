@@ -178,13 +178,13 @@ THEME_JS = r"""
     if(meta) meta.setAttribute('content',theme==='light'?'#f7f9f7':'#080c0a');
   }
   var saved=null;
-  try{saved=localStorage.getItem('bresar-derivations-theme');}catch(e){}
+  try{saved=localStorage.getItem('derivations-open-questions-theme');}catch(e){}
   apply(saved==='light'?'light':'dark');
   var btn=document.getElementById('theme-toggle');
   if(btn) btn.addEventListener('click',function(){
     var next=root.dataset.theme==='light'?'dark':'light';
     apply(next);
-    try{localStorage.setItem('bresar-derivations-theme',next);}catch(e){}
+    try{localStorage.setItem('derivations-open-questions-theme',next);}catch(e){}
   });
 })();
 """

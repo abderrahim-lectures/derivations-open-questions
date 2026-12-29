@@ -1,19 +1,19 @@
-# Open Questions and Conjectures of Matej Brešar and Related Authors on Derivations
+# Open Questions and Conjectures on Derivations
 
 Author: Abderrahim Adrabi.
 Year: 2026.
 
-Website: <https://abderrahim-lectures.github.io/bresar-derivations/>
+Website: <https://abderrahim-lectures.github.io/derivations-open-questions/>
 
 Site development: see [DEVELOPMENT.md](DEVELOPMENT.md) for the generator modules, build commands, and tests.
 
 Supported by the Open Math Model (OMM) platform, team 1337_M4th.
 
-The program uses the Open Math OS project `bresar-derivations` and a question register built from Matej Brešar's papers, his books and the related literature.
+The program uses the Open Math OS project `derivations-open-questions` and a question register built from the literature on derivations.
 
 ## Problem and notation
 
-This program searches and registers the open questions and conjectures of Matej Brešar and related authors about derivations and related topics: derivations of rings and algebras, Lie and Jordan derivations, local and 2-local derivations, biderivations, higher and generalized derivations, functional identities, $d$-free sets, commuting maps and zero product determined algebras. Everything rests on located sources: every item carries a source, its state and what is needed to close it.
+This program searches and registers the open questions and conjectures on derivations and related topics from the research literature: derivations of rings and algebras, Lie and Jordan derivations, local and 2-local derivations, biderivations, higher and generalized derivations, functional identities, $d$-free sets, commuting maps and zero product determined algebras. Everything rests on located sources: every item carries a source, its state and what is needed to close it.
 
 The deepest live question of the register is the noncommutative Singer--Wermer conjecture (BD-01): every (possibly discontinuous) derivation of a Banach algebra leaves every primitive ideal invariant.
 
@@ -152,7 +152,7 @@ The program is a search program: its current result is the question register. No
 
 ## Conjectures of other authors and their state
 
-The questions and conjectures of related authors are kept in one hub. Fifteen come from the open-problem list of the Handbook of Derivations of Rings and Algebras; seven come from the Consensus search of 2026-12-28. The hub groups the 22 items of Part B of the register by theme and names the author of each one.
+The questions and conjectures of other authors are kept in one hub. Fifteen come from the open-problem list of the Handbook of Derivations of Rings and Algebras; seven come from the Consensus search of 2026-12-28. The hub groups the 22 items of Part B of the register by theme and names the author of each one.
 
 ### Named hub items
 
@@ -250,7 +250,7 @@ The questions and conjectures of related authors are kept in one hub. Fifteen co
 
 ### Search log
 
-- Brešar's homepage: 183 papers and 6 books. The list is parsed into `data/bresar-bibliography.tsv`.
+- Brešar's homepage: 183 papers and 6 books. The list is parsed into `data/bibliography.tsv`.
 - Local library and corpus: 9,881 titles in the corpus index; 64 Brešar papers matched; 30 papers with open-problem wording read with their printed page numbers.
 - Papergraph database: 167 Brešar records; cached edges read directly (2,761 citing edges from 1,381 works; 1,303 reference edges to 773 references).
 - Consensus: 24 queries (2026-12-28). The key is set, and the hybrid search returns up to 300 results per query.
@@ -285,7 +285,7 @@ Every definition, result and conjecture of the register has a node in the axiom 
 - Status: cited 52, open 35, proved 4.
 - Results and conjectures naming a Lean check: 0 of 38.
 
-Open the interactive debugger: <https://abderrahim-lectures.github.io/bresar-derivations/axiom-path.html> (source: `docs/axiom-path.html`).
+Open the interactive debugger: <https://abderrahim-lectures.github.io/derivations-open-questions/axiom-path.html> (source: `docs/axiom-path.html`).
 
 ## Lean checks
 
@@ -391,11 +391,11 @@ When the programme picks its first open node, the definitions it needs go into a
 ## Cite
 
 ```bibtex
-@misc{AdrabiBresarDerivationsProgram,
+@misc{AdrabiDerivationsOpenQuestions,
   author = {Adrabi, Abderrahim},
-  title = {Open Questions and Conjectures of Matej Bre{\v s}ar and Related Authors on Derivations},
+  title = {Open Questions and Conjectures on Derivations},
   year = {2026},
-  howpublished = {\url{https://github.com/abderrahim-lectures/bresar-derivations}}
+  howpublished = {\url{https://github.com/abderrahim-lectures/derivations-open-questions}}
 }
 ```
 
