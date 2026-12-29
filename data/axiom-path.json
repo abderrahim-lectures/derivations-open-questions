@@ -189,7 +189,7 @@
    "kind": "conjecture",
    "name": "Jordan derivation from a C*-algebra into a Banach bimodule",
    "statement": "Is every Jordan derivation from a C*-algebra into a Banach bimodule a derivation (equivalently continuous)?",
-   "status": "open",
+   "status": "proved",
    "depends_on": [
     "def_jordan_derivation"
    ],
@@ -304,7 +304,7 @@
    "kind": "conjecture",
    "name": "Real case of Jordan *-derivations of compact operators",
    "statement": "Does Corollary 2.4 hold for real Hilbert spaces?",
-   "status": "open",
+   "status": "proved",
    "depends_on": [
     "def_jordan_derivation"
    ],
@@ -360,7 +360,7 @@
    "kind": "conjecture",
    "name": "Range-kernel inclusion conjecture",
    "statement": "(i) and (iii) of Theorem 5.1 are equivalent in prime rings with sufficiently many nontrivial idempotents.",
-   "status": "open",
+   "status": "proved",
    "depends_on": [
     "def_derivation",
     "def_commuting_map"
@@ -1026,6 +1026,586 @@
    "title": "Vukman, Two results concerning symmetric bi-derivations on prime rings (1990)",
    "status": "cited",
    "source": "Vukman, Two results concerning symmetric bi-derivations on prime rings (1990)"
+  },
+  {
+   "id": "ref_BresarFISurvey2000",
+   "kind": "reference",
+   "key": "BresarFISurvey2000",
+   "title": "Bresar, Functional identities: a survey (2000)",
+   "status": "cited",
+   "source": "Bresar, Functional identities: a survey (2000)"
+  },
+  {
+   "id": "ref_BresarFiApp2023",
+   "kind": "reference",
+   "key": "BresarFiApp2023",
+   "title": "Bresar, Functional identities and their applications (2023)",
+   "status": "cited",
+   "source": "Bresar, Functional identities and their applications (2023)"
+  },
+  {
+   "id": "bd_26",
+   "kind": "conjecture",
+   "name": "Closure in the zJpd theorem",
+   "statement": "Is the closure unnecessary in Theorem 4.2? The purely algebraic version of zero Jordan product determination is a natural route.",
+   "status": "open",
+   "depends_on": [
+    "def_zjpd"
+   ],
+   "refs": [
+    "AlaminosBresarExtremeraVillena2021ZJPD"
+   ]
+  },
+  {
+   "id": "bd_27",
+   "kind": "conjecture",
+   "name": "Non-symmetric bilinear maps on zpd algebras",
+   "statement": "Without assuming that f is symmetric the problem is much more complicated; solutions are known only in some special cases (bilinear maps f with f(x,y)=0 whenever xy=0 on a zpd algebra).",
+   "status": "open",
+   "depends_on": [
+    "def_zpd"
+   ],
+   "refs": [
+    "Bresar2016FiniteDimZPD"
+   ]
+  },
+  {
+   "id": "bd_28",
+   "kind": "conjecture",
+   "name": "Algebras satisfying Theorem 3.7",
+   "statement": "Which other classes of algebras satisfy the characterization of Theorem 3.7?",
+   "status": "open",
+   "depends_on": [
+    "def_zpd"
+   ],
+   "refs": [
+    "Bresar2016FiniteDimZPD"
+   ]
+  },
+  {
+   "id": "bd_29",
+   "kind": "conjecture",
+   "name": "The f(1,...,1)=0 assumption",
+   "statement": "Can the assumption f(1,\\dots,1)=0 in Proposition 4.1 be removed?",
+   "status": "open",
+   "depends_on": [
+    "def_zpd"
+   ],
+   "refs": [
+    "BresarBajukFagundesIoppolo2024FZPD"
+   ]
+  },
+  {
+   "id": "bd_30",
+   "kind": "conjecture",
+   "name": "Functional identities with E x F summands",
+   "statement": "Study functional identities with summands such as E(x_1,\\dots,x_{i-1})x_iF(x_{i+1},\\dots,x_m), where E and F are unknown functions.",
+   "status": "open",
+   "depends_on": [
+    "def_functional_identity"
+   ],
+   "refs": [
+    "BresarChebotarMartindale2007"
+   ]
+  },
+  {
+   "id": "bd_31",
+   "kind": "conjecture",
+   "name": "Skew-symmetry in Theorem 8.6",
+   "statement": "Can the skew-symmetry assumption on f in Theorem 8.6 be removed?",
+   "status": "open",
+   "depends_on": [
+    "def_functional_identity"
+   ],
+   "refs": [
+    "BresarChebotarMartindale2007"
+   ]
+  },
+  {
+   "id": "bd_32",
+   "kind": "conjecture",
+   "name": "Functional identities with E x F summands II",
+   "statement": "Treat functional identities with summands such as E(x_1,\\dots,x_{i-1})x_iF(x_{i+1},\\dots,x_r).",
+   "status": "open",
+   "depends_on": [
+    "def_functional_identity"
+   ],
+   "refs": [
+    "BresarFISurvey2000"
+   ]
+  },
+  {
+   "id": "bd_33",
+   "kind": "conjecture",
+   "name": "Locally linearly dependent operators for n>3",
+   "statement": "Describe the locally linearly dependent operators for n>3.",
+   "status": "open",
+   "depends_on": [
+    "def_derivation"
+   ],
+   "refs": [
+    "BresarSemrl1999"
+   ]
+  },
+  {
+   "id": "bd_34",
+   "kind": "conjecture",
+   "name": "Which Lie algebras are zpd",
+   "statement": "Determine which Lie algebras are zpd and which are not.",
+   "status": "open",
+   "depends_on": [
+    "def_zpd",
+    "def_lie_derivation"
+   ],
+   "refs": [
+    "BresarZPDBook2021"
+   ]
+  },
+  {
+   "id": "bd_35",
+   "kind": "conjecture",
+   "name": "zpd Lie algebras in infinite dimension",
+   "statement": "For infinite-dimensional Lie algebras, as well as for other finite-dimensional Lie algebras, the question (which are zpd) is largely open.",
+   "status": "open",
+   "depends_on": [
+    "def_zpd"
+   ],
+   "refs": [
+    "BresarGuoLiuLuZhao2019ZPDLie"
+   ]
+  },
+  {
+   "id": "bd_36",
+   "kind": "conjecture",
+   "name": "A connection between zpd and zJpd",
+   "statement": "Is there some direct connection between the classes of zpd and zJpd algebras?",
+   "status": "open",
+   "depends_on": [
+    "def_zpd",
+    "def_zjpd"
+   ],
+   "refs": [
+    "BresarZPDBook2021"
+   ]
+  },
+  {
+   "id": "bd_37",
+   "kind": "conjecture",
+   "name": "Jordan derivations from L1(G) to its dual",
+   "statement": "Is every continuous Jordan derivation from L^1(G) to L^1(G)^* a derivation for any locally compact group G (the general case of Corollary 6.13)?",
+   "status": "open",
+   "depends_on": [
+    "def_jordan_derivation"
+   ],
+   "refs": [
+    "BresarZPDBook2021"
+   ]
+  },
+  {
+   "id": "bd_38",
+   "kind": "conjecture",
+   "name": "Lipschitz algebras and zpd",
+   "statement": "Is the algebra of Lipschitz functions \\mathrm{lip}_\\alpha(K), 0<\\alpha<1, zpd for every 0<\\alpha<1?",
+   "status": "open",
+   "depends_on": [
+    "def_zpd"
+   ],
+   "refs": [
+    "BresarZPDBook2021"
+   ]
+  },
+  {
+   "id": "bd_39",
+   "kind": "conjecture",
+   "name": "Invertible range in Theorem 7.2",
+   "statement": "Can the assumption in Theorem 7.2 that the range of T contains an invertible element be removed?",
+   "status": "open",
+   "depends_on": [
+    "def_zpd"
+   ],
+   "refs": [
+    "BresarZPDBook2021"
+   ]
+  },
+  {
+   "id": "bd_40",
+   "kind": "conjecture",
+   "name": "Rank inequalities r(ax)<=r(bx)",
+   "statement": "Find connections between elements a,b\\in A satisfying r(ax)\\le r(bx) for all x\\in A.",
+   "status": "open",
+   "depends_on": [
+    "def_derivation"
+   ],
+   "refs": [
+    "BresarZPDBook2021"
+   ]
+  },
+  {
+   "id": "bd_41",
+   "kind": "conjecture",
+   "name": "Commutators as sums of square-zero elements",
+   "statement": "Does there exist a positive integer N such that every commutator in A is a sum of at most N square-zero elements?",
+   "status": "open",
+   "depends_on": [
+    "def_derivation"
+   ],
+   "refs": [
+    "BresarZPDBook2021"
+   ]
+  },
+  {
+   "id": "bd_42",
+   "kind": "conjecture",
+   "name": "Orthogonally additive polynomials on zpd Banach algebras",
+   "statement": "Does every continuous orthogonally additive n-homogeneous polynomial on a zpd Banach algebra have the form P(x)=T(x^n)?",
+   "status": "open",
+   "depends_on": [
+    "def_zpd"
+   ],
+   "refs": [
+    "BresarZPDBook2021"
+   ]
+  },
+  {
+   "id": "bd_43",
+   "kind": "conjecture",
+   "name": "Orthogonally additive 3-homogeneous polynomials at arbitrary n",
+   "statement": "Can the description of continuous orthogonally additive 3-homogeneous polynomials on a commutative unital zpd Banach algebra be extended to an arbitrary n?",
+   "status": "open",
+   "depends_on": [
+    "def_zpd"
+   ],
+   "refs": [
+    "BresarZPDBook2021"
+   ]
+  },
+  {
+   "id": "bd_44",
+   "kind": "conjecture",
+   "name": "Degree of functional identities in a ring",
+   "statement": "For a given ring A, can one show for an appropriate d\\in\\mathbb N that condition (a) of the functional identity theory holds?",
+   "status": "open",
+   "depends_on": [
+    "def_functional_identity",
+    "def_dfree"
+   ],
+   "refs": [
+    "BresarChebotarMartindale2007"
+   ]
+  },
+  {
+   "id": "bd_45",
+   "kind": "conjecture",
+   "name": "Semiprime Banning-Mathieu theorem",
+   "statement": "Can the Banning--Mathieu theorem on semiprime rings, read with the later results, be improved?",
+   "status": "open",
+   "depends_on": [
+    "def_commuting_map"
+   ],
+   "refs": [
+    "BresarCommutingSurvey2004"
+   ]
+  },
+  {
+   "id": "bd_46",
+   "kind": "conjecture",
+   "name": "Functional identities not separated by a variable",
+   "statement": "Treat functional identities in which the maps are not separated by a variable (for instance, expressions such as f(x)g(y) appear in the identity).",
+   "status": "open",
+   "depends_on": [
+    "def_functional_identity"
+   ],
+   "refs": [
+    "BresarFISurvey2000"
+   ]
+  },
+  {
+   "id": "bd_47",
+   "kind": "conjecture",
+   "name": "Conditions on a symmetric n-linear functional",
+   "statement": "Which other conditions on a symmetric n-linear functional \\varphi imply that the n-homogeneous polynomial P(x)=\\varphi(x,\\dots,x) is of the form (9.2)?",
+   "status": "open",
+   "depends_on": [
+    "def_zpd"
+   ],
+   "refs": [
+    "BresarZPDBook2021"
+   ]
+  },
+  {
+   "id": "bd_48",
+   "kind": "conjecture",
+   "name": "Continuous cyclic Jordan derivations to the dual",
+   "statement": "Is every continuous cyclic Jordan derivation from A to A^* a derivation?",
+   "status": "open",
+   "depends_on": [
+    "def_jordan_derivation"
+   ],
+   "refs": [
+    "BresarZPDBook2021"
+   ]
+  },
+  {
+   "id": "bd_49",
+   "kind": "conjecture",
+   "name": "Continuous cyclic derivations to the dual",
+   "statement": "Is every continuous cyclic derivation from A to A^* inner?",
+   "status": "open",
+   "depends_on": [
+    "def_derivation"
+   ],
+   "refs": [
+    "BresarZPDBook2021"
+   ]
+  },
+  {
+   "id": "bd_50",
+   "kind": "conjecture",
+   "name": "Commutators and the linear span of square-zero elements",
+   "statement": "Does the connection between commutators and the (non-closed) linear span of square-zero elements follow from another method than the proof of Theorem 9.4?",
+   "status": "open",
+   "depends_on": [
+    "def_derivation"
+   ],
+   "refs": [
+    "BresarZPDBook2021"
+   ]
+  },
+  {
+   "id": "bd_51",
+   "kind": "conjecture",
+   "name": "Jordan maps from zero Jordan product preserving maps",
+   "statement": "Extend the description of Jordan maps from zero Jordan product preserving maps to the case where T(1) is not 1.",
+   "status": "open",
+   "depends_on": [
+    "def_zjpd"
+   ],
+   "refs": [
+    "BresarZPDBook2021"
+   ]
+  },
+  {
+   "id": "bd_52",
+   "kind": "conjecture",
+   "name": "Intermediate cases of Theorem 9.11",
+   "statement": "Compute the intermediate cases k of Theorem 9.11.",
+   "status": "open",
+   "depends_on": [
+    "def_zpd"
+   ],
+   "refs": [
+    "BresarZPDBook2021"
+   ]
+  },
+  {
+   "id": "bd_53",
+   "kind": "conjecture",
+   "name": "Nonassociative products of matrices",
+   "statement": "Extend the nonassociative product results of Section 9.3 to more general algebras.",
+   "status": "open",
+   "depends_on": [
+    "def_zpd"
+   ],
+   "refs": [
+    "BresarZPDBook2021"
+   ]
+  },
+  {
+   "id": "bd_54",
+   "kind": "conjecture",
+   "name": "zpd and local automorphisms",
+   "statement": "Can the zpd condition be useful in the treatment of local automorphisms?",
+   "status": "open",
+   "depends_on": [
+    "def_zpd",
+    "def_local_derivation"
+   ],
+   "refs": [
+    "BresarZPDBook2021"
+   ]
+  },
+  {
+   "id": "bd_55",
+   "kind": "conjecture",
+   "name": "Lie derivations from a C*-algebra into its bimodule",
+   "statement": "Is every Lie derivation from a C^*-algebra into its Banach bimodule standard without the continuity assumption?",
+   "status": "open",
+   "depends_on": [
+    "def_lie_derivation"
+   ],
+   "refs": [
+    "BresarChebotarMartindale2007"
+   ]
+  },
+  {
+   "id": "bd_56",
+   "kind": "conjecture",
+   "name": "Beidar-Fong ideas for arbitrary polynomials",
+   "statement": "Do the Beidar--Fong ideas extend to arbitrary polynomials?",
+   "status": "open",
+   "depends_on": [
+    "def_functional_identity"
+   ],
+   "refs": [
+    "BresarChebotarMartindale2007"
+   ]
+  },
+  {
+   "id": "bd_57",
+   "kind": "conjecture",
+   "name": "The spaces C_L, K_L and M_L",
+   "statement": "Describe and compare the spaces \\operatorname{span} C_L, \\operatorname{span} K_L and M_L for a Lie algebra L.",
+   "status": "open",
+   "depends_on": [
+    "def_zpd",
+    "def_lie_derivation"
+   ],
+   "refs": [
+    "BresarGuoLiuLuZhao2019ZPDLie"
+   ]
+  },
+  {
+   "id": "bd_58",
+   "kind": "conjecture",
+   "name": "Proper Jordan derivations into a general bimodule",
+   "statement": "Can the result of [1] (no proper Jordan derivations from a commutative C^*-algebra into a Banach bimodule) be generalized to more general algebras?",
+   "status": "open",
+   "depends_on": [
+    "def_jordan_derivation"
+   ],
+   "refs": [
+    "BresarJordanDerivations2005"
+   ]
+  },
+  {
+   "id": "bd_59",
+   "kind": "conjecture",
+   "name": "Gradings of a Lie subalgebra induced from the algebra",
+   "statement": "Let L be a Lie subalgebra of an associative algebra A and suppose that L is graded (as a Lie algebra) by a group G. Is this grading induced from a grading of A, i.e. is A graded by G and L_g=A_g\\cap L?",
+   "status": "open",
+   "depends_on": [
+    "def_lie_derivation"
+   ],
+   "refs": [
+    "BresarFiApp2023"
+   ]
+  },
+  {
+   "id": "bd_60",
+   "kind": "conjecture",
+   "name": "Functional identities hidden behind problems",
+   "statement": "Discover the functional identities hidden behind mathematical problems; the main problem of the FI theory.",
+   "status": "open",
+   "depends_on": [
+    "def_functional_identity"
+   ],
+   "refs": [
+    "BresarFiApp2023"
+   ]
+  },
+  {
+   "id": "bd_61",
+   "kind": "conjecture",
+   "name": "Zero divisors and zero product determination",
+   "statement": "Conjecture: an algebra should have plenty of zero divisors in order to be zero product determined.",
+   "status": "open",
+   "depends_on": [
+    "def_zpd"
+   ],
+   "refs": [
+    "Bresar2016FiniteDimZPD"
+   ]
+  },
+  {
+   "id": "bd_62",
+   "kind": "conjecture",
+   "name": "Equivalence of conditions (a)-(d) in general algebras",
+   "statement": "For which more general algebras A are the conditions (a)--(d) of the 2009 paper equivalent?",
+   "status": "open",
+   "depends_on": [
+    "def_zpd"
+   ],
+   "refs": [
+    "BresarGrasicSanchezOrtega2009ZPDMatrix"
+   ]
+  },
+  {
+   "id": "bd_63",
+   "kind": "conjecture",
+   "name": "Maximal zero-determinant matrix spaces",
+   "statement": "Classify the maximal vector spaces of n\\times n matrices with zero determinant.",
+   "status": "open",
+   "depends_on": [
+    "def_derivation"
+   ],
+   "refs": [
+    "BresarSemrl1999"
+   ]
+  },
+  {
+   "id": "bd_64",
+   "kind": "conjecture",
+   "name": "Maps preserving zero Jordan products",
+   "statement": "Describe the maps \\alpha between algebras (or rings) that preserve anticommutativity, i.e. x\\circ y=0\\Rightarrow x^\\alpha\\circ y^\\alpha=0 (maps that preserve zero Jordan products).",
+   "status": "open",
+   "depends_on": [
+    "def_zjpd"
+   ],
+   "refs": [
+    "BresarFiApp2023"
+   ]
+  },
+  {
+   "id": "bd_65",
+   "kind": "conjecture",
+   "name": "The strong degree of a ring",
+   "statement": "Compute the strong degree of a ring and of some of its subsets.",
+   "status": "open",
+   "depends_on": [
+    "def_functional_identity"
+   ],
+   "refs": [
+    "BresarBeidarChebotar2002FIRevised"
+   ]
+  },
+  {
+   "id": "bd_66",
+   "kind": "conjecture",
+   "name": "Strengthening Theorem 4.3 of the commuting survey",
+   "statement": "Can Theorem 4.3 of the commuting survey be strengthened?",
+   "status": "open",
+   "depends_on": [
+    "def_commuting_map"
+   ],
+   "refs": [
+    "BresarCommutingSurvey2004"
+   ]
+  },
+  {
+   "id": "bd_67",
+   "kind": "conjecture",
+   "name": "Dirac maps",
+   "statement": "Describe the Dirac maps (Lie homomorphisms from a commutative Poisson algebra A to the algebra of linear operators on a Hilbert space).",
+   "status": "open",
+   "depends_on": [
+    "def_lie_derivation"
+   ],
+   "refs": [
+    "BresarFiApp2023"
+   ]
+  },
+  {
+   "id": "bd_68",
+   "kind": "conjecture",
+   "name": "Additive commuting maps in arbitrary rings",
+   "statement": "Describe the structure of additive commuting maps in arbitrary rings.",
+   "status": "open",
+   "depends_on": [
+    "def_commuting_map"
+   ],
+   "refs": [
+    "BresarCommutingSurvey2004"
+   ]
   }
  ]
 }

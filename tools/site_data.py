@@ -13,7 +13,7 @@ KATEX_JS = REPO / "tools" / "vendor" / "katex.min.js"
 TITLE = "Open Questions and Conjectures on Derivations"
 SITE_URL = "https://abderrahim-lectures.github.io/derivations-open-questions/"
 META_DESC = ("Open questions and conjectures on derivations from the research "
-             "literature: 47 sourced questions with their state, a related-author "
+             "literature: 90 sourced questions with their state, a related-author "
              "hub, 62 references, an author graph and Lean coverage.")
 SUBTITLE = ("A research program that registers the open questions and conjectures on "
             "derivations and related topics from the research literature, each with "

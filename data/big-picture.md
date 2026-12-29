@@ -41,7 +41,7 @@ The 183 papers on his homepage run from 1988 to 2026. They fall into five connec
 
 ## 4. Where the frontier lies
 
-The register `conjectures.md` holds 25 questions and conjectures in Part A and 22 in Part B. The main live clusters are:
+The register `conjectures.md` holds 68 questions and conjectures in Part A and 22 in Part B. A second pass (the P1 audit) added 43 questions (BD-26 to BD-68) from the books and surveys, with quotes, pages and notes. The main live clusters are:
 
 - **Banach-algebra derivations.** The noncommutative Singer--Wermer conjecture (BD-01) is the deepest open question. Three smaller questions sit around it: the $\varphi$-derivation quasinilpotent problem (BD-02), the constant $1/6$ in the composition bound (BD-13), and the local derivation question for group algebras (BD-19).
 - **Jordan derivations.** The $C^*$-algebra into a Banach bimodule question (BD-03) is open. The real case of the Jordan $*$-derivation classification is open (BD-12).
