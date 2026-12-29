@@ -190,6 +190,12 @@ def build(cache: dict) -> str:
     biblio = D.load_bibliography_count()
 
     bd, r, sd = reg["bd"], reg["r"], reg["sd"]
+    for phrase in (f"{len(bd) + len(r)} sourced questions",
+                   f"{len(sources)} references"):
+        if phrase not in D.META_DESC:
+            raise SystemExit(
+                f"make_site: META_DESC is stale: expected '{phrase}' "
+                "in tools/site_data.py")
     bd_cls = Counter(i["cls"] for i in bd)
     r_cls = Counter(i["cls"] for i in r)
     counts = dict(bd=len(bd), r=len(r), sd=len(sd),
@@ -287,8 +293,9 @@ def build(cache: dict) -> str:
             "The questions and conjectures of other authors are kept in one hub. "
             "Fifteen come from the open-problem list of the Handbook of Derivations "
             "of Rings and Algebras; seven come from the Consensus search of "
-            "2026-12-28. The hub groups the 22 items of Part B of the register by "
-            "theme and names the author of each one.", cache)
+            "2026-12-28; six come from the papers of Benkovič and Khrypchenko. "
+            "The hub groups the 28 items of Part B of the register by theme and "
+            "names the author of each one.", cache)
         + '</p></div>'
         + '<h3>Named hub items</h3>' + named
         + "".join(group_blocks)
