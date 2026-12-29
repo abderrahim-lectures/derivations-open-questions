@@ -1,0 +1,43 @@
+=== BD-04: dimension of commuting traces vs decomposition subspace S in W_n ===
+k=matrix size, p=field char, n=additivity degree; dim_commuting=dim C, dim_decomposition=dim S
+M_2(F_2), n=2, char<=n (outside Thm 4.2 char hypothesis): dimC=15, dimS=14, FAILS
+M_2(F_2), n=3, char<=n (outside Thm 4.2 char hypothesis): dimC=28, dimS=24, FAILS
+M_2(F_3), n=2, char>n: dimC=14, dimS=14, ALL_DECOMPOSE
+M_2(F_3), n=3, char<=n (outside Thm 4.2 char hypothesis): dimC=31, dimS=30, FAILS
+M_2(F_5), n=2, char>n: dimC=14, dimS=14, ALL_DECOMPOSE
+M_2(F_5), n=3, char>n: dimC=30, dimS=30, ALL_DECOMPOSE
+M_2(F_7), n=2, char>n: dimC=14, dimS=14, ALL_DECOMPOSE
+M_2(F_7), n=3, char>n: dimC=30, dimS=30, ALL_DECOMPOSE
+M_2(F_5), n=4, char>n: dimC=55, dimS=55, ALL_DECOMPOSE
+M_2(F_7), n=4, char>n: dimC=55, dimS=55, ALL_DECOMPOSE
+M_2(F_11), n=3, char>n: dimC=30, dimS=30, ALL_DECOMPOSE
+M_3(F_2), n=2, char<=n (outside Thm 4.2 char hypothesis): dimC=56, dimS=55, FAILS
+M_3(F_2), n=3, char<=n (outside Thm 4.2 char hypothesis): dimC=185, dimS=183, FAILS
+M_3(F_3), n=2, char>n: dimC=55, dimS=55, ALL_DECOMPOSE
+M_3(F_3), n=3, char<=n (outside Thm 4.2 char hypothesis): dimC=220, dimS=219, FAILS
+M_3(F_5), n=2, char>n: dimC=55, dimS=55, ALL_DECOMPOSE
+M_3(F_5), n=3, char>n: dimC=219, dimS=219, ALL_DECOMPOSE
+M_3(F_7), n=2, char>n: dimC=55, dimS=55, ALL_DECOMPOSE
+M_3(F_7), n=3, char>n: dimC=219, dimS=219, ALL_DECOMPOSE
+M_3(F_11), n=3, char>n: dimC=219, dimS=219, ALL_DECOMPOSE
+M_3(F_13), n=3, char>n: dimC=219, dimS=219, ALL_DECOMPOSE
+M_2(F_13), n=3, char>n: dimC=30, dimS=30, ALL_DECOMPOSE
+
+=== BD-04: explicit failure outside char>n, M_2(F_3), n=3 ===
+dim ambient W_3 = 80 dim C = 31 dim S = 30
+one t in C \ S:
+  t_11 += 2 * x22
+  t_21 += 1 * x21
+  t_12 += 1 * x12
+  t_11 += 1 * x11
+In matrix terms t(X)=X-x22 I. It is the trace of the trilinear map
+  M(a,b,c) = Hadamard(a,b,c) - (a22*b22*c22) I  over F_3,
+and commutes with X for all X in M_2(F_3), but lies outside S.
+
+=== BD-04: explicit failure outside char>n, M_2(F_2), n=2 ===
+dim ambient W_2 = 40 dim C = 15 dim S = 14
+  t_11 += 1 * x22
+  t_21 += 1 * x21
+  t_12 += 1 * x12
+  t_11 += 1 * x11
+In matrix terms over F_2: t(X)=X+x22 I; it commutes with X and is outside S.

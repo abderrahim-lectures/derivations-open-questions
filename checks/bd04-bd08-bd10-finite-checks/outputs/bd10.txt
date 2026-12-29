@@ -1,0 +1,32 @@
+=== BD-10: full matrix algebras M_n(F_p) ===
+{"n":2,"p":2,"dim":4,"dim_lie":7,"dim_der":3,"dim_inner":3,"dim_central":1,"dim_inner_plus_central":4,"dim_all":7,"all_lie_are_inner_plus_central":false,"dir_equals_inner_plus_central":false,"lie_equals_der_plus_central":false}
+{"n":2,"p":3,"dim":4,"dim_lie":4,"dim_der":3,"dim_inner":3,"dim_central":1,"dim_inner_plus_central":4,"dim_all":4,"all_lie_are_inner_plus_central":true,"dir_equals_inner_plus_central":false,"lie_equals_der_plus_central":true}
+{"n":2,"p":5,"dim":4,"dim_lie":4,"dim_der":3,"dim_inner":3,"dim_central":1,"dim_inner_plus_central":4,"dim_all":4,"all_lie_are_inner_plus_central":true,"dir_equals_inner_plus_central":false,"lie_equals_der_plus_central":true}
+{"n":2,"p":7,"dim":4,"dim_lie":4,"dim_der":3,"dim_inner":3,"dim_central":1,"dim_inner_plus_central":4,"dim_all":4,"all_lie_are_inner_plus_central":true,"dir_equals_inner_plus_central":false,"lie_equals_der_plus_central":true}
+{"n":3,"p":2,"dim":9,"dim_lie":9,"dim_der":8,"dim_inner":8,"dim_central":1,"dim_inner_plus_central":9,"dim_all":9,"all_lie_are_inner_plus_central":true,"dir_equals_inner_plus_central":false,"lie_equals_der_plus_central":true}
+{"n":3,"p":3,"dim":9,"dim_lie":9,"dim_der":8,"dim_inner":8,"dim_central":1,"dim_inner_plus_central":9,"dim_all":9,"all_lie_are_inner_plus_central":true,"dir_equals_inner_plus_central":false,"lie_equals_der_plus_central":true}
+{"n":3,"p":5,"dim":9,"dim_lie":9,"dim_der":8,"dim_inner":8,"dim_central":1,"dim_inner_plus_central":9,"dim_all":9,"all_lie_are_inner_plus_central":true,"dir_equals_inner_plus_central":false,"lie_equals_der_plus_central":true}
+{"n":4,"p":2,"dim":16,"dim_lie":16,"dim_der":15,"dim_inner":15,"dim_central":1,"dim_inner_plus_central":16,"dim_all":16,"all_lie_are_inner_plus_central":true,"dir_equals_inner_plus_central":false,"lie_equals_der_plus_central":true}
+{"n":4,"p":3,"dim":16,"dim_lie":16,"dim_der":15,"dim_inner":15,"dim_central":1,"dim_inner_plus_central":16,"dim_all":16,"all_lie_are_inner_plus_central":true,"dir_equals_inner_plus_central":false,"lie_equals_der_plus_central":true}
+
+=== BD-10: explicit extra Lie derivation of M_2(F_2) ===
+basis order [E11,E12,E21,E22]; D table rows output, cols input:
+[[0, 0, 0, 0], [0, 0, 1, 0], [0, 0, 0, 0], [0, 0, 0, 0]]
+D additive: True ; D Lie derivation: True ; D derivation: False
+D(E21)=E12, D(other basis elements)=0; not inner+central by the rank test above.
+
+=== BD-10: Lie algebra sl_2(F_3) ===
+bracket table (basis e,f,h): [[[0, 0, 0], [0, 0, 1], [1, 0, 0]], [[0, 0, 2], [0, 0, 0], [0, 2, 0]], [[2, 0, 0], [0, 1, 0], [0, 0, 0]]]
+dim Der(sl_2(F_3)) = 3
+
+=== BD-10: subrings of M_2(F_p), exhaustive additive-subspace enumeration ===
+F_2: total subrings=28, by dim={0: 1, 1: 10, 2: 13, 3: 3, 4: 1}
+F_2: nonzero prime subrings=9, commutative=8, noncommutative=1
+F_2: subrings failing LieDer=Der+Cent: 1; dimensions=[4]
+  failure dim 4 prime True id True dimLie 7 dimDer 3 dimCent 1 dimSum 4
+F_3: total subrings=44, by dim={0: 1, 1: 17, 2: 21, 3: 4, 4: 1}
+F_3: nonzero prime subrings=17, commutative=16, noncommutative=1
+F_3: subrings failing LieDer=Der+Cent: 0; dimensions=[]
+F_5: total subrings=88, by dim={0: 1, 1: 37, 2: 43, 3: 6, 4: 1}
+F_5: nonzero prime subrings=42, commutative=41, noncommutative=1
+F_5: subrings failing LieDer=Der+Cent: 0; dimensions=[]

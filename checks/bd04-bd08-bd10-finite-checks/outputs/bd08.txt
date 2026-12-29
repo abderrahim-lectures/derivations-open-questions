@@ -1,0 +1,31 @@
+=== BD-08: re-check base example A=E11, B=E12 ===
+For any n>=2 and any T in M_n, X=[[T,B],A] has only possible nonzero entries in row 1,
+columns 2..n: X=(t22-t11)E12 + sum_{j=3}^n t2j E1j. Hence X^2=0 (so X^3=0).
+  n=2: exhaustive over all 16 matrices T in M_2(F_2): X^2=0 -> True
+  n=3: exhaustive over all 512 matrices T in M_3(F_2): X^2=0 -> True
+  n=4: checked exhaustively over all 65536 matrices in M_4(F_2) by research/p2/Lean/p2_finite_checks.lean (checkBase4 = true)
+
+=== BD-08: full matrix exhaustive searches ===
+M_2(F_2): noncommuting nonzero pairs with [[T,B],A] nilpotent all T: 24
+M_2(F_2): noncommuting nonzero ordered pairs with [[T,B],A] nilpotent for all T: 24; base-type after scalar shifts/scales/optional swap: 24; non-base: 0
+M_2(F_3): noncommuting nonzero pairs with [[T,B],A] nilpotent all T: 432
+M_2(F_3): noncommuting nonzero ordered pairs with [[T,B],A] nilpotent for all T: 432; base-type after scalar shifts/scales/optional swap: 432; non-base: 0
+M_3(F_2): noncommuting nonzero ordered pairs with image all nilpotent (C++ exhaustive): 1344; base-type: 1344; non-base: 0
+
+=== BD-08: upper triangular T_n(F) ===
+T_2(F_2): |ring|=8, noncommuting nonzero pairs with [[T,B],A] nilpotent all T: 24
+T_2(F_2): |T_n|=8; noncommuting nonzero ordered pairs with [[T,B],A] nilpotent for all T in T_n: 24; base-type: 16; non-base: 8
+T_2(F_3): |ring|=27, noncommuting nonzero pairs with [[T,B],A] nilpotent all T: 432
+T_2(F_3): |T_n|=27; noncommuting nonzero ordered pairs with [[T,B],A] nilpotent for all T in T_n: 432; base-type: 216; non-base: 216
+
+=== BD-08: explicit new example in upper triangular T_2(F_3) (works over any field) ===
+A=E11=[[1,0],[0,0]], B=E11+E12=[[1,1],[0,0]]. d=ad_B, g=ad_A.
+For T=[[x,y],[0,z]]:
+  d(T)=[T,B]=(x-y-z)E12
+  g(T)=[T,A]=-y E12
+  d(g(T))=y E12, g(d(T))=-(x-y-z)E12; both square zero.
+Noncommuting: g(d(E11))=-E12 != 0 = d(g(E11)).
+Not base-type under scalar shifts/scales/swap: for all a,b in F_3,
+  (A+aI)^2 != 0 and (B+bI)^2 != 0 (checked by Lean: bd08_t2_neither_shift_nilpotent).
+In fact every derivation of T_2(F) is inner and maps T_2 into the square-zero radical F E12,
+so every pair of derivations of T_2 has nilpotent product range.
