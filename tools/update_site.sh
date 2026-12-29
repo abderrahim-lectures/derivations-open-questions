@@ -7,7 +7,11 @@ REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 LEDGER="${BRESAR_LEDGER:-/home/adrabi/dev/research-ideas/ledger/projects/bresar-derivations}"
 cd "$REPO"
 
-if [ "${1:-}" != "--no-sync" ] && [ -d "$LEDGER" ]; then
+if [ "${1:-}" != "--no-sync" ]; then
+  if [ ! -d "$LEDGER" ]; then
+    echo "update_site: ledger directory not found: $LEDGER (set BRESAR_LEDGER)" >&2
+    exit 1
+  fi
   python3 -I tools/sync_data.py "$LEDGER"
 fi
 
