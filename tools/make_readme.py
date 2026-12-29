@@ -111,13 +111,14 @@ def build() -> str:
     out.append("### Conflicts and checks\n")
     out.append(bullets(reg["conflicts"]))
 
-    out.append("## Conjectures of other authors and their state\n")
+    out.append("## Questions and conjectures by author\n")
     out.append(
-        "The questions and conjectures of other authors are kept in one hub. "
+        "The questions and conjectures of the authors are kept in one hub. "
         "Fifteen come from the open-problem list of the Handbook of Derivations "
         "of Rings and Algebras; seven come from the Consensus search of "
-        "2026-12-28. The hub groups the 22 items of Part B of the register by "
-        "theme and names the author of each one.\n")
+        "2026-12-28; six come from the papers of Benkovič and Khrypchenko. "
+        "The hub groups 28 items of the register (BD-69 to BD-96) by theme and "
+        "names the author of each one.\n")
     out.append("### Named hub items\n")
     out.append(table(["Author", "Question", "Hub item", "State"], hub["named"]))
     for g in hub["groups"]:
@@ -142,7 +143,7 @@ def build() -> str:
         "Citation network: the top 60 citing authors and the top 60 referenced "
         "authors. The full data are in `data/citation-network.tsv`, "
         "`data/author-graph-nodes.tsv` and `data/author-graph-edges.tsv`.",
-        f"Register: {len(bd)} BD items, {len(r)} R items and {len(sd)} SD items; "
+        f"Register: {len(bd) + len(r)} BD items and {len(sd)} SD items; "
         f"states: {bd_cls.get('open', 0) + r_cls.get('open', 0)} open, "
         f"{bd_cls.get('partly', 0) + r_cls.get('partly', 0)} partly settled, "
         f"{bd_cls.get('settled', 0) + r_cls.get('settled', 0)} settled in the "

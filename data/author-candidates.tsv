@@ -1,19 +1,19 @@
 rank	tier	author	key	deriv_papers	cites_bresar	cited_by_bresar	coauthor_papers	evidence	hub_status
 1	T1	Wenhua Zhao	zhao|w	6	4	0	0	Zhao 2018 (Commun. Contemp. Math. 20, 1750056): LFNED Problem 1.4; LFED Conjecture 1.5; LNED Conjecture 1.6; Idempotent Conjecture 1.7; Conjectures 4.1, 4.4. Zhao 2017 (Linear Algebra Appl.) LNED/LFED for algebraic algebras; Zhao 2023 (J. Algebra Appl.) images of ideals	new
 2	T1	Zhankui Xiao	xiao|z	30	13	0	0	Xiao--Wei 2012 (Lie triple derivations of triangular algebras): Question 4.4, Conjecture 4.5. Fošner--Wei--Xiao 2013: Questions 4.1, 4.3. Jia--Xiao 2020: Conjecture 3.5. Xiao--Yang 2019 answers the Wang--Xiao Conjecture 3.7	new
-3	T1	Feng Wei	wei|f	62	23	0	0	Xiao--Wei 2012: Question 4.4, Conjecture 4.5. Fošner--Wei--Xiao 2013: Questions 4.1, 4.3. Li--Wei--Fošner 2019: Questions 5.1--5.6. Li--van Wyk--Wei 2012: Question 3.4. Li--Wei 2012: Question 1.1. Khrypchenko--Wei 2020: Problem 2.15 (R-27)	new
+3	T1	Feng Wei	wei|f	62	23	0	0	Xiao--Wei 2012: Question 4.4, Conjecture 4.5. Fošner--Wei--Xiao 2013: Questions 4.1, 4.3. Li--Wei--Fošner 2019: Questions 5.1--5.6. Li--van Wyk--Wei 2012: Question 3.4. Li--Wei 2012: Question 1.1. Khrypchenko--Wei 2020: Problem 2.15 (BD-95)	new
 4	T1	Ajda Fošner	fosner|a	40	31	0	3	Fošner--Wei--Xiao 2013: Questions 4.1, 4.3. Li--Wei--Fošner 2019: Questions 5.1--5.6	new
 5	T1	Yanbo Li	li|y	16	6	0	0	Li--Wei--Fošner 2019: Questions 5.1--5.6. Li--van Wyk--Wei 2012: Question 3.4. Li--Wei 2012: Question 1.1	new
 6	T1	Leon van Wyk	vanwyk|l	1	0	0	0	Li--van Wyk--Wei 2012: Question 3.4	new
-7	T1	Tsiu-Kwen Lee	lee|tk	65	27	15	0	Lee 2015 (Functional identities and Jordan sigma-derivations): Questions 2.8, 2.9. Lee 1997: R-08 source	named (R-08)
+7	T1	Tsiu-Kwen Lee	lee|tk	65	27	15	0	Lee 2015 (Functional identities and Jordan sigma-derivations): Questions 2.8, 2.9. Lee 1997: BD-76 source	named (BD-76)
 8	T1	Cheng-Kai Liu	liu|ck	36	34	3	0	Liu 2020 (Additive n-commuting maps on semiprime rings): open problem whether the characteristic restriction of Theorem Br or the degree restriction of Theorem Be is superfluous	new
-9	T1	Dominik Benkovič	benkovic|d	14	12	5	0	R-23 to R-26. Benkovič--Širovnik 2012: question on singular Jordan derivations. Benkovič 2020: question on Lie sigma-derivations of T_n(A)	named (R-23 to R-26)
+9	T1	Dominik Benkovič	benkovic|d	14	12	5	0	BD-91 to BD-94. Benkovič--Širovnik 2012: question on singular Jordan derivations. Benkovič 2020: question on Lie sigma-derivations of T_n(A)	named (BD-91 to BD-94)
 10	T1	Nejc Širovnik	sirovnik|n	7	5	1	0	Benkovič--Širovnik 2012: question on singular Jordan derivations; Kosi-Ulbl--Širovnik 2021 (abstract)	new
-11	T1	Martin Mathieu	mathieu|m	15	4	12	1	Mathieu 1994 (Where to find the image of a derivation): Conjectures 1, 2, 3, 10; open problem on spectrum-preserving linear surjections; Mathieu--Murphy 1991 questions	named (R-15, R-20)
+11	T1	Martin Mathieu	mathieu|m	15	4	12	1	Mathieu 1994 (Where to find the image of a derivation): Conjectures 1, 2, 3, 10; open problem on spectrum-preserving linear surjections; Mathieu--Murphy 1991 questions	named (BD-83, BD-88)
 12	T1	Marc P. Thomas	thomas|mp	3	0	2	0	Thomas 1988: open question on topologically simple Banach algebras and the image conjecture. Thomas 1993: non-commutative Singer--Wermer conjecture	new
 13	T1	B. E. Johnson	johnson|be	6	0	4	0	Johnson 1996: questions (a), (b) on contractible and symmetrically contractible Banach algebras	new
 14	T1	J. P. Williams	williams|jp	2	0	1	0	Williams 1971: is there an operator A with the identity in the norm closure of the range of delta_A?	new
-15	T1	Shavkat Ayupov	ayupov|s	57	4	2	0	Ayupov--Kudaybergenov--Omirov 2020: local automorphisms of finite-dimensional Lie algebras stay open; R-07 source (Ayupov--Yusupov 2020)	named (R-07)
+15	T1	Shavkat Ayupov	ayupov|s	57	4	2	0	Ayupov--Kudaybergenov--Omirov 2020: local automorphisms of finite-dimensional Lie algebras stay open; BD-75 source (Ayupov--Yusupov 2020)	named (BD-75)
 16	T1	Karimbergen Kudaybergenov	kudaybergenov|k	49	6	0	0	Ayupov--Kudaybergenov--Omirov 2020: local automorphisms of finite-dimensional Lie algebras; 2-local derivations of simple Leibniz algebras	new
 17	T1	Bakhrom Omirov	omirov|ba	7	1	0	0	Ayupov--Kudaybergenov--Omirov 2020: local automorphisms of finite-dimensional Lie algebras	new
 18	T1	Farhodjon Arzikulov	arzikulov|f	18	0	0	0	Arzikulov--Nuriddinov 2024 (abstract): the description of local derivations of nilpotent Jordan algebras is an open problem	new
@@ -36,7 +36,7 @@ rank	tier	author	key	deriv_papers	cites_bresar	cited_by_bresar	coauthor_papers	e
 35	T1	Cándido Martín González	gonzalez|cm	3	1	0	0	Kaygorodov--Martín González--Viruel 2026 (arXiv:2610.22248): evolution algebras survey with a list of open problems (abstract)	new
 36	T1	Antonio Viruel	viruel|a	0	0	0	0	Kaygorodov--Martín González--Viruel 2026 (arXiv:2610.22248): evolution algebras survey with a list of open problems (abstract)	new
 37	T1	Oswaldo Lezama	lezama|o	0	0	0	0	Lezama 2021: Some open problems in the context of skew PBW extensions and semi-graded rings (abstract)	new
-38	T1	Joso Vukman	vukman|j	63	32	5	8	Vukman 2008: Conjectures 1 and 2 on (m,n)-Jordan derivations. Vukman 1990: R-05	named (R-05)
+38	T1	Joso Vukman	vukman|j	63	32	5	8	Vukman 2008: Conjectures 1 and 2 on (m,n)-Jordan derivations. Vukman 1990: BD-73	named (BD-73)
 39	T2	A. R. Villena	villena|ar	30	7	8	20	coauthor of Bresar	named
 40	T2	Peter Šemrl	semrl|p	15	10	9	23	coauthor of Bresar	named
 41	T2	M. A. Chebotar	chebotar|ma	18	6	18	12	coauthor of Bresar	candidate

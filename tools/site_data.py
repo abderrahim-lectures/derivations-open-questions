@@ -79,8 +79,8 @@ def slice_between(text: str, start: str, end: str | None) -> str:
 def parse_register() -> dict:
     text = read_text("conjectures.md")
     part_a = slice_between(text, "## Part A", "## Part B")
-    part_b = slice_between(text, "## Part B", "## Part C")
-    part_c = slice_between(text, "## Part C", "## Conflicts and checks")
+    part_b = ""
+    part_c = slice_between(text, "## Part B", "## Conflicts and checks")
     conflicts = slice_between(text, "## Conflicts and checks", None)
 
     def items(part: str, prefix: str) -> list[dict]:
@@ -94,7 +94,7 @@ def parse_register() -> dict:
         return out
 
     bd = items(part_a, "BD-")
-    r = items(part_b, "R-")
+    r = items(part_b, "BD-")
     sd = []
     for line in part_c.splitlines():
         m = re.match(r"- \*\*(SD-\d+)\.\s*(.+?)\*\*\s*(.*)$", line.strip())
@@ -258,7 +258,7 @@ TIMELINE = [
      "give partial answers to Kaplansky's question."),
     ("2026-12-28", "The program starts",
      "The question register is built from Brešar's papers and the books: "
-     "BD-01 to BD-25, R-01 to R-22 and SD-01 to SD-12."),
+     "25 questions and 22 hub items, with SD-01 to SD-12 settled."),
     ("2026-12-29", "Hub, strategy and author graph",
      "The related-author hub, the special-algebra strategy and the full author "
      "graph (1,100 authors and 1,308 edges) are added. The Open Math OS project "
@@ -271,7 +271,7 @@ PHASE_LOG = [
     ("2026-12-28", "Phase 1",
      "Brešar's homepage parsed (183 papers and 6 books); 64 papers matched to "
      "local text and 30 read for open-problem wording; 58 sources; the "
-     "papergraph citation network; the register BD-01 to BD-25, R-01 to R-22 "
+     "papergraph citation network; the register of 25 questions, 22 hub items "
      "and SD-01 to SD-12."),
     ("2026-12-29", "Phase 1b",
      "The related-author hub page: 22 questions in six groups."),

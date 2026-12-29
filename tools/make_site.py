@@ -101,7 +101,7 @@ def head_html(schema: str = "") -> str:
 def nav_html() -> str:
     links = [
         ("#problem", "Problem"), ("#timeline", "Timeline"), ("#results", "Results"),
-        ("#conjectures", "Conjectures"), ("#progress", "Progress"),
+        ("#conjectures", "By author"), ("#progress", "Progress"),
         ("#axiom-path", "Axiom path"), ("#lean", "Lean"), ("#references", "References"),
     ]
     nav = "".join(f'<a href="{href}">{label}</a>' for href, label in links)
@@ -128,8 +128,7 @@ def hero_html(counts: dict) -> str:
     <a class="btn" href="{esc(D.GITHUB)}" target="_blank" rel="noopener">Source on GitHub</a>
   </div>
   <ul class="status-list">
-    <li><strong>{counts["bd"]} questions and conjectures</strong> (BD-01 to BD-{counts["bd"]:02d}).</li>
-    <li><strong>{counts["r"]} questions of other authors</strong> (R-01 to R-{counts["r"]:02d}), in the hub.</li>
+    <li><strong>{counts["bd"] + counts["r"]} questions and conjectures</strong> (BD-01 to BD-{counts["bd"] + counts["r"]:02d}).</li>
     <li><strong>{counts["sd"]} questions settled in the literature</strong> (SD-01 to SD-{counts["sd"]:02d}).</li>
     <li><strong>{counts["graph_nodes"]:,} authors and {counts["graph_edges"]:,} edges</strong> in the citation graph.</li>
   </ul>
@@ -219,8 +218,7 @@ def build(cache: dict) -> str:
         "Singer--Wermer conjecture (BD-01): every (possibly discontinuous) "
         "derivation of a Banach algebra leaves every primitive ideal invariant. "
         "The register is the record of the program: "
-        f"{len(bd)} questions and conjectures (BD-01 to BD-{len(bd):02d}), "
-        f"{len(r)} questions of other authors (R-01 to R-{len(r):02d}) in the hub, and "
+        f"{len(bd) + len(r)} questions and conjectures (BD-01 to BD-{len(bd) + len(r):02d}), and "
         f"{len(sd)} questions that later work settles (SD-01 to SD-{len(sd):02d})."
     )
     problem_body = (
@@ -281,7 +279,7 @@ def build(cache: dict) -> str:
                          "register of the program, in plain words.",
                          res_body))
 
-    # Conjectures of other authors (hub)
+    # Questions and conjectures by author (hub)
     named = render_table(hub["named"], cache, ["Author", "Question", "Hub item", "State"])
     group_blocks = []
     for g in hub["groups"]:
@@ -290,19 +288,19 @@ def build(cache: dict) -> str:
     hub_body = (
         '<div class="prose"><p>'
         + render_mixed(
-            "The questions and conjectures of other authors are kept in one hub. "
+            "The questions and conjectures of the authors are kept in one hub. "
             "Fifteen come from the open-problem list of the Handbook of Derivations "
             "of Rings and Algebras; seven come from the Consensus search of "
             "2026-12-28; six come from the papers of Benkovič and Khrypchenko. "
-            "The hub groups the 28 items of Part B of the register by theme and "
+            "The hub groups 28 items of the register (BD-69 to BD-96) by theme and "
             "names the author of each one.", cache)
         + '</p></div>'
         + '<h3>Named hub items</h3>' + named
         + "".join(group_blocks)
         + '<h3>The hub in numbers</h3>' + bullets(hub["numbers"], cache)
     )
-    parts.append(section("conjectures", "Conjectures of other authors and their state",
-                         "The questions of other authors, by author and by theme.",
+    parts.append(section("conjectures", "Questions and conjectures by author",
+                         "The questions of the authors, by author and by theme.",
                          hub_body))
 
     # Progress
@@ -319,7 +317,7 @@ def build(cache: dict) -> str:
         f"({rel.get('cites-bresar', 0)} cites-bresar, {rel.get('cited-by-bresar', 0)} "
         f"cited-by-bresar, {rel.get('coauthor', 0)} coauthor).",
         f"Citation network: the top 60 citing authors and the top 60 referenced authors.",
-        f"Register: {len(bd)} BD items, {len(r)} R items and {len(sd)} SD items; "
+        f"Register: {len(bd) + len(r)} BD items and {len(sd)} SD items; "
         f"states: {bd_cls.get('open', 0) + r_cls.get('open', 0)} open, "
         f"{bd_cls.get('partly', 0) + r_cls.get('partly', 0)} partly settled, "
         f"{bd_cls.get('settled', 0) + r_cls.get('settled', 0)} settled in the register, "

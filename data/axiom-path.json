@@ -1,6 +1,6 @@
 {
  "project": "derivations-open-questions",
- "title": "Open Questions and Conjectures of Matej Bresar and Related Authors on Derivations",
+ "title": "Open Questions and Conjectures on Derivations",
  "nodes": [
   {
    "id": "ax_mathlib",
@@ -515,7 +515,7 @@
    "lean": null
   },
   {
-   "id": "r_03",
+   "id": "bd_71",
    "kind": "conjecture",
    "name": "Herstein Problem 3",
    "statement": "Is every Lie derivation of a simple ring a derivation plus a map into the centre?",
@@ -530,7 +530,7 @@
    "lean": null
   },
   {
-   "id": "r_04",
+   "id": "bd_72",
    "kind": "conjecture",
    "name": "Benkovic Problem 1.2",
    "statement": "Classify the f-derivations of a triangular algebra when the coefficients of f sum to 0.",
@@ -544,7 +544,7 @@
    "lean": null
   },
   {
-   "id": "r_05",
+   "id": "bd_73",
    "kind": "conjecture",
    "name": "Vukman conjecture",
    "statement": "If the trace f of a symmetric biderivation satisfies [f(x),x]_n in the centre, is D=0?",
@@ -558,7 +558,7 @@
    "lean": null
   },
   {
-   "id": "r_06",
+   "id": "bd_74",
    "kind": "conjecture",
    "name": "Larson question",
    "statement": "For which algebras is the space of bounded derivations reflexive?",
@@ -572,7 +572,7 @@
    "lean": null
   },
   {
-   "id": "r_07",
+   "id": "bd_75",
    "kind": "conjecture",
    "name": "Semrl 2-local derivation question for Lie algebras",
    "statement": "Is every 2-local derivation of an infinite-dimensional Lie algebra over a field of characteristic 0 a derivation?",
@@ -586,7 +586,7 @@
    "lean": null
   },
   {
-   "id": "r_08",
+   "id": "bd_76",
    "kind": "conjecture",
    "name": "Lee question on n-commuting maps",
    "statement": "Does [f(x),x]_n=0 force f(x)=lambda x + mu(x) in a semiprime ring?",
@@ -600,7 +600,7 @@
    "lean": null
   },
   {
-   "id": "r_09",
+   "id": "bd_77",
    "kind": "conjecture",
    "name": "Dixmier conjecture",
    "statement": "Is every endomorphism of the n-th Weyl algebra an automorphism?",
@@ -615,7 +615,7 @@
    "lean": null
   },
   {
-   "id": "r_10",
+   "id": "bd_78",
    "kind": "conjecture",
    "name": "Zariski-Lipman conjecture",
    "statement": "If the module of derivations of a local ring is free, is the variety smooth at the point?",
@@ -629,7 +629,7 @@
    "lean": null
   },
   {
-   "id": "r_12",
+   "id": "bd_80",
    "kind": "conjecture",
    "name": "Homogeneous Dependence Problem",
    "statement": "Is the rank of a standard homogeneous locally nilpotent derivation with D^2 x_i = 0 always below n?",
@@ -643,7 +643,7 @@
    "lean": null
   },
   {
-   "id": "r_13",
+   "id": "bd_81",
    "kind": "conjecture",
    "name": "Bass triangularization problem",
    "statement": "Can a unipotent group action on affine space be triangularized in the rational sense?",
@@ -657,7 +657,7 @@
    "lean": null
   },
   {
-   "id": "r_14",
+   "id": "bd_82",
    "kind": "conjecture",
    "name": "Jacobian conjecture",
    "statement": "Is a polynomial map with nonzero constant Jacobian an automorphism?",
@@ -671,7 +671,7 @@
    "lean": null
   },
   {
-   "id": "r_16",
+   "id": "bd_84",
    "kind": "conjecture",
    "name": "Lvov-Kaplansky conjecture",
    "statement": "Is the image of a multilinear polynomial on M_d(F) a vector space?",
@@ -685,7 +685,7 @@
    "lean": null
   },
   {
-   "id": "r_17",
+   "id": "bd_85",
    "kind": "conjecture",
    "name": "Minimal degree of a central polynomial",
    "statement": "The minimal degree m_d of a central polynomial of M_d(F) is open, 2d <= m_d <= d^2.",
@@ -1640,7 +1640,7 @@
    "source": "Fornaroli, Khrypchenko and Santulo, Commutativity preservers of incidence algebras (2022)"
   },
   {
-   "id": "r_23",
+   "id": "bd_91",
    "kind": "conjecture",
    "name": "Benkovic-Eremita conjecture on multiplicative Lie n-derivations",
    "statement": "Benkovič--Eremita conjecture: Corollary 6.3 of the 2012 paper holds also in the case B_m^k(R)=M_m(R), and Corollary 6.4 holds also when N is a trivial nest.",
@@ -1653,7 +1653,7 @@
    ]
   },
   {
-   "id": "r_24",
+   "id": "bd_92",
    "kind": "conjecture",
    "name": "Nonstandard Lie triple derivations on unital algebras with idempotents",
    "statement": "Does there exist a unital 2-torsion free algebra A with a nontrivial idempotent e satisfying (2), which satisfies assumptions (A)--(D) of Theorem 5.1 and has a Lie triple derivation of the nonstandard form from Theorem 5.1?",
@@ -1666,7 +1666,7 @@
    ]
   },
   {
-   "id": "r_25",
+   "id": "bd_93",
    "kind": "conjecture",
    "name": "Nonstandard Lie derivations on unital algebras with idempotents",
    "statement": "Does there exist a unital 2-torsion free algebra A satisfying assumptions (i), (ii) of Theorem 5.3 that admits a Lie derivation of nonstandard form?",
@@ -1679,7 +1679,7 @@
    ]
   },
   {
-   "id": "r_26",
+   "id": "bd_94",
    "kind": "conjecture",
    "name": "Nonstandard Lie triple derivations of M_2(A)",
    "statement": "Does there exist a unital 2-torsion free algebra A with a nonstandard-form Lie triple derivation of M_2(A)?",
@@ -1692,7 +1692,7 @@
    ]
   },
   {
-   "id": "r_27",
+   "id": "bd_95",
    "kind": "conjecture",
    "name": "Multiplicative Lie-type derivations of finitary incidence algebras",
    "statement": "Khrypchenko--Wei Problem 2.15: does Theorem 2.13 (standard form of Lie-type derivations of finitary incidence algebras) hold without the additivity assumption, for multiplicative Lie-type derivations?",
@@ -1705,7 +1705,7 @@
    ]
   },
   {
-   "id": "r_28",
+   "id": "bd_96",
    "kind": "conjecture",
    "name": "Strong commutativity preservers of incidence algebras",
    "statement": "Fornaroli--Khrypchenko--Santulo conjecture: if X is a finite connected poset and \\varphi:I(X,K)\\to I(X,K) is a bijective strong commutativity preserver, then there are a bijective strong commutativity preserver of shift type S_\\alpha and an inner automorphism \\psi such that \\psi\\circ S_\\alpha\\circ\\varphi preserves D(X,K).",
