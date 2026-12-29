@@ -1,0 +1,210 @@
+rank	tier	author	key	deriv_papers	cites_bresar	cited_by_bresar	coauthor_papers	evidence	hub_status
+1	T1	Wenhua Zhao	zhao|w	6	4	0	0	Zhao 2018 (Commun. Contemp. Math. 20, 1750056): LFNED Problem 1.4; LFED Conjecture 1.5; LNED Conjecture 1.6; Idempotent Conjecture 1.7; Conjectures 4.1, 4.4. Zhao 2017 (Linear Algebra Appl.) LNED/LFED for algebraic algebras; Zhao 2023 (J. Algebra Appl.) images of ideals	new
+2	T1	Zhankui Xiao	xiao|z	30	13	0	0	Xiao--Wei 2012 (Lie triple derivations of triangular algebras): Question 4.4, Conjecture 4.5. Fošner--Wei--Xiao 2013: Questions 4.1, 4.3. Jia--Xiao 2020: Conjecture 3.5. Xiao--Yang 2019 answers the Wang--Xiao Conjecture 3.7	new
+3	T1	Feng Wei	wei|f	62	23	0	0	Xiao--Wei 2012: Question 4.4, Conjecture 4.5. Fošner--Wei--Xiao 2013: Questions 4.1, 4.3. Li--Wei--Fošner 2019: Questions 5.1--5.6. Li--van Wyk--Wei 2012: Question 3.4. Li--Wei 2012: Question 1.1. Khrypchenko--Wei 2020: Problem 2.15 (R-27)	new
+4	T1	Ajda Fošner	fosner|a	40	31	0	3	Fošner--Wei--Xiao 2013: Questions 4.1, 4.3. Li--Wei--Fošner 2019: Questions 5.1--5.6	new
+5	T1	Yanbo Li	li|y	16	6	0	0	Li--Wei--Fošner 2019: Questions 5.1--5.6. Li--van Wyk--Wei 2012: Question 3.4. Li--Wei 2012: Question 1.1	new
+6	T1	Leon van Wyk	vanwyk|l	1	0	0	0	Li--van Wyk--Wei 2012: Question 3.4	new
+7	T1	Tsiu-Kwen Lee	lee|tk	65	27	15	0	Lee 2015 (Functional identities and Jordan sigma-derivations): Questions 2.8, 2.9. Lee 1997: R-08 source	named (R-08)
+8	T1	Cheng-Kai Liu	liu|ck	36	34	3	0	Liu 2020 (Additive n-commuting maps on semiprime rings): open problem whether the characteristic restriction of Theorem Br or the degree restriction of Theorem Be is superfluous	new
+9	T1	Dominik Benkovič	benkovic|d	14	12	5	0	R-23 to R-26. Benkovič--Širovnik 2012: question on singular Jordan derivations. Benkovič 2020: question on Lie sigma-derivations of T_n(A)	named (R-23 to R-26)
+10	T1	Nejc Širovnik	sirovnik|n	7	5	1	0	Benkovič--Širovnik 2012: question on singular Jordan derivations; Kosi-Ulbl--Širovnik 2021 (abstract)	new
+11	T1	Martin Mathieu	mathieu|m	15	4	12	1	Mathieu 1994 (Where to find the image of a derivation): Conjectures 1, 2, 3, 10; open problem on spectrum-preserving linear surjections; Mathieu--Murphy 1991 questions	named (R-15, R-20)
+12	T1	Marc P. Thomas	thomas|mp	3	0	2	0	Thomas 1988: open question on topologically simple Banach algebras and the image conjecture. Thomas 1993: non-commutative Singer--Wermer conjecture	new
+13	T1	B. E. Johnson	johnson|be	6	0	4	0	Johnson 1996: questions (a), (b) on contractible and symmetrically contractible Banach algebras	new
+14	T1	J. P. Williams	williams|jp	2	0	1	0	Williams 1971: is there an operator A with the identity in the norm closure of the range of delta_A?	new
+15	T1	Shavkat Ayupov	ayupov|s	57	4	2	0	Ayupov--Kudaybergenov--Omirov 2020: local automorphisms of finite-dimensional Lie algebras stay open; R-07 source (Ayupov--Yusupov 2020)	named (R-07)
+16	T1	Karimbergen Kudaybergenov	kudaybergenov|k	49	6	0	0	Ayupov--Kudaybergenov--Omirov 2020: local automorphisms of finite-dimensional Lie algebras; 2-local derivations of simple Leibniz algebras	new
+17	T1	Bakhrom Omirov	omirov|ba	7	1	0	0	Ayupov--Kudaybergenov--Omirov 2020: local automorphisms of finite-dimensional Lie algebras	new
+18	T1	Farhodjon Arzikulov	arzikulov|f	18	0	0	0	Arzikulov--Nuriddinov 2024 (abstract): the description of local derivations of nilpotent Jordan algebras is an open problem	new
+19	T1	Driss Bennis	bennis|d	12	9	0	0	Bennis--Fahid 2017: Question (does H^1(A x M)=0 imply that A x M has a triangular matrix representation?)	new
+20	T1	Brahim Fahid	fahid|b	17	10	0	0	Bennis--Fahid 2017: Question (does H^1(A x M)=0 imply that A x M has a triangular matrix representation?)	new
+21	T1	Hamid Reza Ebrahimi Vishki	vishki|hre	9	2	0	0	Ebrahimi Vishki--Mirzavaziri--Moafian 2016: Conjecture 3.2. Mokhtari--Vishki 2015: strong faithfulness in Theorem 3.3	new
+22	T1	Majid Mirzavaziri	mirzavaziri|m	28	3	0	0	Ebrahimi Vishki--Mirzavaziri--Moafian 2016: Conjecture 3.2	new
+23	T1	Fahimeh Moafian	moafian|f	4	1	0	0	Ebrahimi Vishki--Mirzavaziri--Moafian 2016: Conjecture 3.2	new
+24	T1	Amir Hosein Mokhtari	mokhtari|ah	4	3	0	0	Mokhtari--Vishki 2015: can strong faithfulness in Theorem 3.3 be dropped?	new
+25	T1	Jinchuan Hou	hou|j	25	17	2	0	Hou--An 2010: can the assumptions char not 3 and 1/2 in A be deleted?	new
+26	T1	Runling An	an|r	10	1	0	0	Hou--An 2010: can the assumptions char not 3 and 1/2 in A be deleted?	new
+27	T1	Leonid Makar-Limanov	makar-limanov|l	7	0	0	0	Makar-Limanov--Turusbekova--Umirbaev 2009: Problem 1 (tameness of Poisson automorphisms; implies the Jacobian conjecture in two variables)	new
+28	T1	Umut Turusbekova	turusbekova|u	1	0	0	0	Makar-Limanov--Turusbekova--Umirbaev 2009: Problem 1	new
+29	T1	Ualbai Umirbaev	umirbaev|u	4	0	0	0	Makar-Limanov--Turusbekova--Umirbaev 2009: Problem 1	new
+30	T1	Andrzej Nowicki	nowicki|a	30	0	0	0	Nowicki--Zieliński 2006: Question 12.3. Moulin Ollagnier--Nowicki 2011: 4-variable question and Darboux polynomials	new
+31	T1	Janusz Zieliński	zielinski|j	9	0	0	0	Nowicki--Zieliński 2006: Question 12.3	new
+32	T1	Jean Moulin Ollagnier	ollagnier|j	3	0	0	0	Moulin Ollagnier--Nowicki 2011: open questions on monomial derivations in 4 variables and Darboux polynomials	new
+33	T1	V. K. Kharchenko	kharchenko|vk	7	0	4	0	Kharchenko 1991 (book): open problems on identities with skew derivations and on the algebra structure of skew derivations	new
+34	T1	Ivan Kaygorodov	kaygorodov|i	26	4	1	0	Kaygorodov--Martín González--Viruel 2026 (arXiv:2610.22248): evolution algebras survey with a list of open problems (abstract)	new
+35	T1	Cándido Martín González	gonzalez|cm	3	1	0	0	Kaygorodov--Martín González--Viruel 2026 (arXiv:2610.22248): evolution algebras survey with a list of open problems (abstract)	new
+36	T1	Antonio Viruel	viruel|a	0	0	0	0	Kaygorodov--Martín González--Viruel 2026 (arXiv:2610.22248): evolution algebras survey with a list of open problems (abstract)	new
+37	T1	Oswaldo Lezama	lezama|o	0	0	0	0	Lezama 2021: Some open problems in the context of skew PBW extensions and semi-graded rings (abstract)	new
+38	T1	Joso Vukman	vukman|j	63	32	5	8	Vukman 2008: Conjectures 1 and 2 on (m,n)-Jordan derivations. Vukman 1990: R-05	named (R-05)
+39	T2	A. R. Villena	villena|ar	30	7	8	20	coauthor of Bresar	named
+40	T2	Peter Šemrl	semrl|p	15	10	9	23	coauthor of Bresar	named
+41	T2	M. A. Chebotar	chebotar|ma	18	6	18	12	coauthor of Bresar	candidate
+42	T2	K. I. Beidar	beidar|ki	17	6	14	12	coauthor of Bresar	named
+43	T2	Maja Fošner	fosner|m	26	23	1	4	coauthor of Bresar	candidate
+44	T2	Jerónimo Alaminos	alaminos|j	8	4	2	15	coauthor of Bresar	candidate
+45	T2	Wallace S. Martindale	martindale|ws	8	1	18	7	coauthor of Bresar	candidate
+46	T2	J. Extremera	extremera|j	6	4	2	11	coauthor of Bresar	candidate
+47	T2	Špela Špenko	spenko|s	6	0	0	12	coauthor of Bresar	candidate
+48	T2	Kaiming Zhao	zhao|k	13	4	4	3	coauthor of Bresar	candidate
+49	T2	C. Robert Miers	miers|cr	5	0	12	4	coauthor of Bresar	candidate
+50	T2	Daniel Eremita	eremita|d	10	8	3	2	coauthor of Bresar	named
+51	T2	Edward Kissin	kissin|e	21	0	2	1	coauthor of Bresar	named
+52	T2	Tsai-Lien Wong	wong|tl	9	4	7	1	coauthor of Bresar	candidate
+53	T2	Lajos Molnár	molnar|l	7	8	4	1	coauthor of Bresar	candidate
+54	T2	Y. Fong	fong|y	7	1	4	1	coauthor of Bresar	candidate
+55	T2	Borut Zalar	zalar|b	7	2	1	1	coauthor of Bresar	candidate
+56	T2	Mateja Grašič	grasic|m	2	5	3	1	coauthor of Bresar	candidate
+57	T2	Victor Shulman	shulman|v	10	0	1	0	coauthor of Bresar	named
+58	T2	Bojan Hvala	hvala|b	2	1	1	2	coauthor of Bresar	candidate
+59	T2	Bojan Magajna	magajna|b	5	2	0	1	coauthor of Bresar	candidate
+60	T2	Efim Zelmanov	zelmanov|e	2	1	1	2	coauthor of Bresar	candidate
+61	T2	M. Cabrera	cabrera|m	5	1	1	1	coauthor of Bresar	candidate
+62	T2	Yuri Bahturin	bahturin|y	0	0	0	3	coauthor of Bresar	candidate
+63	T2	Žan Bajuk	bajuk|z	0	0	0	3	coauthor of Bresar	candidate
+64	T2	Hannes Thiel	thiel|h	0	4	1	1	coauthor of Bresar	candidate
+65	T2	Mikhail Kochetov	kochetov|m	1	2	2	1	coauthor of Bresar	candidate
+66	T2	Xiangqian Guo	guo|x	3	1	1	1	coauthor of Bresar	candidate
+67	T2	Antonio Ioppolo	ioppolo|a	0	1	0	2	coauthor of Bresar	candidate
+68	T2	Claudio Procesi	procesi|c	0	0	4	1	coauthor of Bresar	candidate
+69	T2	Genqiang Liu	liu|g	4	0	0	1	coauthor of Bresar	candidate
+70	T2	M. L. C. Godoy	godoy|mlc	1	0	0	2	coauthor of Bresar	candidate
+71	T2	Yuri Turovskii	turovskii|y	4	0	0	1	coauthor of Bresar	candidate
+72	T2	Eusebio Gardella	gardella|e	0	2	1	1	coauthor of Bresar	candidate
+73	T2	Igor Klep	klep|i	0	0	0	2	coauthor of Bresar	candidate
+74	T2	Ivan Pavlovich Shestakov	shestakov|ip	2	0	1	1	coauthor of Bresar	candidate
+75	T2	Pedro Fagundes	fagundes|p	0	0	0	2	coauthor of Bresar	candidate
+76	T2	Ilja Gogić	gogic|i	4	1	0	0	coauthor of Bresar	candidate
+77	T2	Rencai Lu	lu|r	0	1	1	1	coauthor of Bresar	candidate
+78	T2	V. Drensky	drensky|v	5	0	0	0	coauthor of Bresar	candidate
+79	T2	Francesc Perera	perera|f	0	1	0	1	coauthor of Bresar	candidate
+80	T2	Christoph Hanselka	hanselka|c	0	0	0	1	coauthor of Bresar	candidate
+81	T2	Jurij Volčič	volcic|j	0	0	0	1	coauthor of Bresar	candidate
+82	T2	Miran Černe	cerne|m	0	0	0	1	coauthor of Bresar	candidate
+83	T2	Juana Sánchez Ortega	sanchez|j	2	0	0	0	coauthor of Bresar	candidate
+84	T2	Leonel Robert	robert|l	0	2	0	0	coauthor of Bresar	candidate
+85	T2	Antonio Fernández López	lopez|af	0	1	0	0	coauthor of Bresar	candidate
+86	T2	H. Bierwirth	bierwirth|h	0	0	0	0	coauthor of Bresar	candidate
+87	T2	H.-Y. Jang	jang|h	0	0	0	0	coauthor of Bresar	candidate
+88	T2	Mercedes Siles Molina	siles|m	0	0	0	0	coauthor of Bresar	candidate
+89	T3	Nadeem Ur Rehman	rehman|nu	144	32	0	0		candidate
+90	T3	Basudeb Dhara	dhara|b	130	40	0	0		candidate
+91	T3	Mohammad Ashraf	ashraf|m	132	23	0	0		candidate
+92	T3	Shakir Ali	ali|s	84	36	0	0		candidate
+93	T3	Yu Wang	wang|y	60	26	4	0		candidate
+94	T3	Lahcen Oukhtite	oukhtite|l	72	14	0	0		candidate
+95	T3	Abdelkarim Boua	boua|a	65	18	0	0		candidate
+96	T3	Jiankui Li	li|j	47	27	4	0		candidate
+97	T3	Asma Ali	ali|a	60	12	0	0		candidate
+98	T3	Hoger Ghahramani	ghahramani|h	27	39	1	0		candidate
+99	T3	Amin Hosseini	hosseini|a	43	23	0	0		candidate
+100	T3	Shuliang Huang	huang|s	52	14	0	0		candidate
+101	T3	Mohd Arif Raza	raza|ma	40	20	0	0		candidate
+102	T3	Xiaofei Qi	qi|x	37	20	0	0		candidate
+103	T3	Gurninder S. Sandhu	sandhu|gs	36	20	0	0		candidate
+104	T3	Liangyun Chen	chen|l	44	12	0	0		candidate
+105	T3	Jianhua Zhang	zhang|j	44	10	0	0		candidate
+106	T3	Nurcan Argaç	argac|n	44	10	0	0		candidate
+107	T3	Muzibur Rahman Mozumder	mozumder|mr	40	12	0	0		candidate
+108	T3	R. K. Sharma	sharma|rk	32	20	0	0		candidate
+109	T3	Abdellah Mamouni	mamouni|a	31	17	0	0		candidate
+110	T3	Abdul Nadim Khan	khan|an	36	12	0	0		candidate
+111	T3	Mohammad Aslam Siddeeque	siddeeque|ma	31	16	0	0		candidate
+112	T3	Mohammad Salahuddin Khan	khan|ms	36	8	0	0		candidate
+113	T3	Öznur Gölbaşi	golbasi|o	38	6	0	0		candidate
+114	T3	Faiza Shujat	shujat|f	31	10	0	0		candidate
+115	T3	S. K. Tiwari	tiwari|sk	22	18	0	0		candidate
+116	T3	Giovanni Scudo	scudo|g	33	6	0	0		candidate
+117	T3	Sukhendu Kar	kar|s	31	8	0	0		candidate
+118	T3	Chen-Lian Chuang	chuang|cl	31	4	2	0		candidate
+119	T3	Fangyan Lu	lu|f	16	21	0	0		candidate
+120	T3	Abu Zaid Ansari	ansari|az	25	10	0	0		candidate
+121	T3	Xiaomin Tang	tang|x	26	9	0	0		candidate
+122	T3	Xiaowei Xu	xu|x	29	5	0	0		candidate
+123	T3	Bruno Leonardo Macedo Ferreira	ferreira|blm	24	9	0	0		candidate
+124	T3	Zhengxin Chen	chen|z	17	13	3	0		candidate
+125	T3	Öznur Gölbaşı	golbas|o	28	5	0	0		candidate
+126	T3	Emine Koç	koc|e	24	7	0	0		candidate
+127	T3	Adnan Abbasi	abbasi|a	20	10	0	0		candidate
+128	T3	Deepak Kumar	kumar|d	21	9	0	0		candidate
+129	T3	Howard E. Bell	bell|he	25	3	2	0		candidate
+130	T3	B. Prajapati	prajapati|b	17	12	0	0		candidate
+131	T3	Bilal Ahmad Wani	wani|ba	23	6	0	0		candidate
+132	T3	Dengyin Wang	wang|d	18	7	4	0		candidate
+133	T3	Antonio M. Peralta	peralta|am	15	10	2	0		candidate
+134	T3	Changjing Li	li|c	18	8	0	0		candidate
+135	T3	Jianhua Zhou	zhou|j	20	6	0	0		candidate
+136	T3	Pjek-Hwee Lee	lee|ph	8	5	13	0		candidate
+137	T3	Shahoor Khan	khan|s	20	6	0	0		candidate
+138	T3	Lei Liu	liu|l	16	9	0	0		candidate
+139	T3	Guangyu An	an|g	13	9	1	0		candidate
+140	T3	Jeffrey Bergen	bergen|j	21	0	2	0		candidate
+141	T3	Wu Jing	jing|w	14	8	1	0		candidate
+142	T3	Bijan Davvaz	davvaz|b	17	5	0	0		candidate
+143	T3	I. N. Herstein	herstein|in	9	0	12	0		named
+144	T3	Charles Lanski	lanski|c	12	2	6	0		candidate
+145	T3	Jun Zhu	zhu|j	6	12	1	0		candidate
+146	T3	Motoshi Hongan	hongan|m	14	5	0	0		candidate
+147	T3	Wai Leong Chooi	chooi|wl	7	11	1	0		candidate
+148	T3	Xinfeng Liang	liang|x	14	5	0	0		candidate
+149	T3	Yiqiang Zhou	zhou|y	9	7	3	0		candidate
+150	T3	Nadeem Ahmad Dar	dar|na	9	9	0	0		candidate
+151	T3	Jiancai Sun	sun|j	9	8	0	0		candidate
+152	T3	Jun He	he|j	9	7	1	0		candidate
+153	T3	Behrooz Fadaee	fadaee|b	6	10	0	0		candidate
+154	T3	Evrim Guven	guven|e	11	5	0	0		candidate
+155	T3	Mykola Khrypchenko	khrypchenko|m	8	7	1	0		named
+156	T3	Quanyuan Chen	chen|q	11	5	0	0		candidate
+157	T3	S. Sakai	sakai|s	14	0	2	0		candidate
+158	T3	Abbas Hussain Shikeh	shikeh|ah	7	8	0	0		candidate
+159	T3	Benjamin Marcen	marcen|b	6	9	0	0		candidate
+160	T3	Weiyan Yu	yu|w	10	5	0	0		candidate
+161	T3	Pengtong Li	li|p	7	6	1	0		candidate
+162	T3	Yiqiu Du	du|y	9	5	0	0		candidate
+163	T3	Husain Alhazmi	alhazmi|h	7	6	0	0		candidate
+164	T3	Ahmed Aboubakr	aboubakr|a	7	5	0	0		candidate
+165	T3	Allan M. Sinclair	sinclair|am	6	0	6	0		candidate
+166	T3	Muhammad Aslam	aslam|m	7	5	0	0		candidate
+167	T3	Wen-Fong Ke	ke|wf	2	3	7	0		candidate
+168	T3	Zhidong Pan	pan|z	7	5	0	0		candidate
+169	T3	Ebrahim Samei	samei|e	4	4	3	0		candidate
+170	T3	Georgia M. Benkart	benkart|gm	9	0	2	0		candidate
+171	T3	Harold Garth Dales	dales|hg	8	0	3	0		candidate
+172	T3	Hassan Oubba	oubba|h	6	5	0	0		candidate
+173	T3	Li Yin Tan	tan|ly	3	7	1	0		candidate
+174	T3	Muhammet Tamer Koşan	kosan|mt	4	6	1	0		candidate
+175	T3	Willian Franca	franca|w	4	5	2	0		candidate
+176	T3	Changping Xiong	xiong|c	3	6	1	0		candidate
+177	T3	Nathan Jacobson	jacobson|n	6	0	4	0		candidate
+178	T3	Pao-Kuei Liau	liau|pk	4	6	0	0		candidate
+179	T3	Ahmed Ramzi Sourour	sourour|ar	3	0	6	0		candidate
+180	T3	Daniel Brice	brice|d	3	5	1	0		candidate
+181	T3	J. Marshall Osborn	osborn|jm	6	0	3	0		candidate
+182	T3	Jinli Xu	xu|j	3	6	0	0		candidate
+183	T3	Marvin Marcus	marcus|m	7	0	2	0		candidate
+184	T3	Volker Runde	runde|v	6	0	3	0		candidate
+185	T3	Alberto Elduque	elduque|a	6	0	2	0		candidate
+186	T3	Liaqat Ali	ali|l	3	5	0	0		candidate
+187	T3	Nadia Boudi	boudi|n	3	3	2	0		candidate
+188	T3	Gordon A. Swain	swain|ga	4	1	2	0		candidate
+189	T3	Hayden Julius	julius|h	2	5	0	0		candidate
+190	T3	David R. Larson	larson|dr	3	0	3	0		candidate
+191	T3	Richard V. Kadison	kadison|rv	4	0	2	0		candidate
+192	T3	A. V. Mikhalev	mikhalev|av	3	0	2	0		candidate
+193	T3	Antonio Giambruno	giambruno|a	2	0	3	0		candidate
+194	T3	Edward C. Posner	posner|ec	2	0	3	0		candidate
+195	T3	Liang Zhao	zhao|l	3	0	2	0		candidate
+196	T3	María Burgos	burgos|m	2	1	2	0		candidate
+197	T3	S. A. Amitsur	amitsur|sa	2	0	3	0		candidate
+198	T3	Arif Kaya	kaya|a	2	0	2	0		candidate
+199	T3	Bertram Yood	yood|b	2	0	2	0		candidate
+200	T3	Daniel R. Farkas	farkas|dr	2	0	2	0		candidate
+201	T3	Donald S. Passman	passman|ds	2	0	2	0		candidate
+202	T3	Dragomir Ž. Ðoković	okovic|dz	2	0	2	0		candidate
+203	T3	Fujio Kubo	kubo|f	2	0	2	0		candidate
+204	T3	Gerard J. Murphy	murphy|gj	2	0	2	0		candidate
+205	T3	J. M. Cusack	cusack|jm	2	0	2	0		candidate
+206	T3	Jiang Luh	luh|j	2	0	2	0		candidate
+207	T3	Laurent W. Marcoux	marcoux|lw	2	0	2	0		candidate
+208	T3	M. Bres ̆ar	ar|mb	2	0	2	0		candidate
+209	T3	Ying-Fen Lin	lin|yf	2	0	2	0		candidate

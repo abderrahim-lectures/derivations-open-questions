@@ -36,6 +36,7 @@ COPY_TSV = [
     ("citation-network.tsv", "citation-network.tsv"),
     ("author-graph-nodes.tsv", "author-graph-nodes.tsv"),
     ("author-graph-edges.tsv", "author-graph-edges.tsv"),
+    ("author-candidates.tsv", "author-candidates.tsv"),
     ("bresar-bibliography.tsv", "bibliography.tsv"),
 ]
 
