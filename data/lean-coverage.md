@@ -32,9 +32,9 @@ These are in the shared layer `lean/Research/`. This turn reused them without a 
 
 From `python3 tools/scripts/axiom-path.py status ledger/projects/derivations-open-questions`:
 
-- 136 nodes: 1 axiom, 11 definitions, 81 conjectures, 43 references.
-- Status: proved 7, cited 54, open 75.
-- Results and conjectures with a Lean check: 0 of 81.
+- 146 nodes: 1 axiom, 11 definitions, 87 conjectures, 47 references.
+- Status: proved 7, cited 58, open 81.
+- Results and conjectures with a Lean check: 0 of 87.
 
 ## Next step
 

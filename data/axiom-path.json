@@ -1606,6 +1606,116 @@
    "refs": [
     "BresarCommutingSurvey2004"
    ]
+  },
+  {
+   "id": "ref_BenkovicEremita2012",
+   "kind": "reference",
+   "key": "BenkovicEremita2012",
+   "title": "Benkovic and Eremita, Multiplicative Lie n-derivations of triangular rings (2012)",
+   "status": "cited",
+   "source": "Benkovic and Eremita, Multiplicative Lie n-derivations of triangular rings (2012)"
+  },
+  {
+   "id": "ref_Benkovic2015",
+   "kind": "reference",
+   "key": "Benkovic2015",
+   "title": "Benkovic, Lie triple derivations of unital algebras with idempotents (2015)",
+   "status": "cited",
+   "source": "Benkovic, Lie triple derivations of unital algebras with idempotents (2015)"
+  },
+  {
+   "id": "ref_KhrypchenkoWei2020",
+   "kind": "reference",
+   "key": "KhrypchenkoWei2020",
+   "title": "Khrypchenko and Wei, Lie-type derivations of finitary incidence algebras (2020)",
+   "status": "cited",
+   "source": "Khrypchenko and Wei, Lie-type derivations of finitary incidence algebras (2020)"
+  },
+  {
+   "id": "ref_FornaroliKhrypchenkoSantulo2022",
+   "kind": "reference",
+   "key": "FornaroliKhrypchenkoSantulo2022",
+   "title": "Fornaroli, Khrypchenko and Santulo, Commutativity preservers of incidence algebras (2022)",
+   "status": "cited",
+   "source": "Fornaroli, Khrypchenko and Santulo, Commutativity preservers of incidence algebras (2022)"
+  },
+  {
+   "id": "r_23",
+   "kind": "conjecture",
+   "name": "Benkovic-Eremita conjecture on multiplicative Lie n-derivations",
+   "statement": "Benkovič--Eremita conjecture: Corollary 6.3 of the 2012 paper holds also in the case B_m^k(R)=M_m(R), and Corollary 6.4 holds also when N is a trivial nest.",
+   "status": "open",
+   "depends_on": [
+    "def_lie_derivation"
+   ],
+   "refs": [
+    "BenkovicEremita2012"
+   ]
+  },
+  {
+   "id": "r_24",
+   "kind": "conjecture",
+   "name": "Nonstandard Lie triple derivations on unital algebras with idempotents",
+   "statement": "Does there exist a unital 2-torsion free algebra A with a nontrivial idempotent e satisfying (2), which satisfies assumptions (A)--(D) of Theorem 5.1 and has a Lie triple derivation of the nonstandard form from Theorem 5.1?",
+   "status": "open",
+   "depends_on": [
+    "def_lie_derivation"
+   ],
+   "refs": [
+    "Benkovic2015"
+   ]
+  },
+  {
+   "id": "r_25",
+   "kind": "conjecture",
+   "name": "Nonstandard Lie derivations on unital algebras with idempotents",
+   "statement": "Does there exist a unital 2-torsion free algebra A satisfying assumptions (i), (ii) of Theorem 5.3 that admits a Lie derivation of nonstandard form?",
+   "status": "open",
+   "depends_on": [
+    "def_lie_derivation"
+   ],
+   "refs": [
+    "Benkovic2015"
+   ]
+  },
+  {
+   "id": "r_26",
+   "kind": "conjecture",
+   "name": "Nonstandard Lie triple derivations of M_2(A)",
+   "statement": "Does there exist a unital 2-torsion free algebra A with a nonstandard-form Lie triple derivation of M_2(A)?",
+   "status": "open",
+   "depends_on": [
+    "def_lie_derivation"
+   ],
+   "refs": [
+    "Benkovic2015"
+   ]
+  },
+  {
+   "id": "r_27",
+   "kind": "conjecture",
+   "name": "Multiplicative Lie-type derivations of finitary incidence algebras",
+   "statement": "Khrypchenko--Wei Problem 2.15: does Theorem 2.13 (standard form of Lie-type derivations of finitary incidence algebras) hold without the additivity assumption, for multiplicative Lie-type derivations?",
+   "status": "open",
+   "depends_on": [
+    "def_lie_derivation"
+   ],
+   "refs": [
+    "KhrypchenkoWei2020"
+   ]
+  },
+  {
+   "id": "r_28",
+   "kind": "conjecture",
+   "name": "Strong commutativity preservers of incidence algebras",
+   "statement": "Fornaroli--Khrypchenko--Santulo conjecture: if X is a finite connected poset and \\varphi:I(X,K)\\to I(X,K) is a bijective strong commutativity preserver, then there are a bijective strong commutativity preserver of shift type S_\\alpha and an inner automorphism \\psi such that \\psi\\circ S_\\alpha\\circ\\varphi preserves D(X,K).",
+   "status": "open",
+   "depends_on": [
+    "def_commuting_map"
+   ],
+   "refs": [
+    "FornaroliKhrypchenkoSantulo2022"
+   ]
   }
  ]
 }

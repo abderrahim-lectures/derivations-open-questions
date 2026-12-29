@@ -40,7 +40,7 @@ def main() -> int:
     draw.text((150, 424), "Abderrahim Adrabi", font=font("DejaVuSansMono.ttf", 24), fill=BODY)
 
     draw.text((150, 478),
-              "68 questions · 22 of other authors · 14 settled · 62 references",
+              "68 questions · 28 of other authors · 14 settled · 66 references",
               font=font("DejaVuSansMono.ttf", 21), fill=MUTED)
     draw.text((150, 514),
               "abderrahim-lectures.github.io/derivations-open-questions/",
