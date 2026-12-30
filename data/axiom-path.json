@@ -1,6 +1,10 @@
 {
  "project": "derivations-open-questions",
  "title": "Open Questions and Conjectures on Derivations",
+ "repo_url": "https://github.com/abderrahim-lectures/derivations-open-questions",
+ "lean_path_map": {
+  "lean/": "lean-omm/lean/"
+ },
  "nodes": [
   {
    "id": "ax_mathlib",
@@ -1683,13 +1687,16 @@
    "kind": "conjecture",
    "name": "Nonstandard Lie triple derivations of M_2(A)",
    "statement": "Does there exist a unital 2-torsion free algebra A with a nonstandard-form Lie triple derivation of M_2(A)?",
-   "status": "proved",
+   "status": "checked",
    "depends_on": [
     "def_lie_derivation"
    ],
    "refs": [
     "Benkovic2015"
-   ]
+   ],
+   "lean": "lean/BresarDerivations/PaperBD94.lean:BresarDerivations.PaperBD94.cor_answer",
+   "lean_note": "Lean 4.37.0 build of lean-omm/lean/BresarDerivations/PaperBD94.lean; #print axioms cor_answer: [propext, Classical.choice, Quot.sound]; no sorry",
+   "lean_url": "https://github.com/abderrahim-lectures/derivations-open-questions/blob/main/lean-omm/lean/BresarDerivations/PaperBD94.lean"
   },
   {
    "id": "bd_95",
