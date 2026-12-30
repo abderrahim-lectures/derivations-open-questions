@@ -1657,7 +1657,7 @@
    "kind": "conjecture",
    "name": "Nonstandard Lie triple derivations on unital algebras with idempotents",
    "statement": "Does there exist a unital 2-torsion free algebra A with a nontrivial idempotent e satisfying (2), which satisfies assumptions (A)--(D) of Theorem 5.1 and has a Lie triple derivation of the nonstandard form from Theorem 5.1?",
-   "status": "open",
+   "status": "proved",
    "depends_on": [
     "def_lie_derivation"
    ],
@@ -1670,7 +1670,7 @@
    "kind": "conjecture",
    "name": "Nonstandard Lie derivations on unital algebras with idempotents",
    "statement": "Does there exist a unital 2-torsion free algebra A satisfying assumptions (i), (ii) of Theorem 5.3 that admits a Lie derivation of nonstandard form?",
-   "status": "open",
+   "status": "proved",
    "depends_on": [
     "def_lie_derivation"
    ],
