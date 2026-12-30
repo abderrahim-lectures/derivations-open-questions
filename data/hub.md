@@ -9,7 +9,7 @@ Count: 28 items, BD-69 to BD-96. 15 come from the open-problem list of the handb
 | Author | Question or conjecture | Hub item | State |
 |---|---|---|---|
 | Herstein | Lie derivation of a simple ring is a derivation plus a central map | BD-71 | refuted in characteristic 2 by $M_2(\mathbb F_2)$; char not 2 solved (three papers) |
-| Benkovič | $f$-derivations of triangular algebras, coefficient sum zero | BD-72 | open |
+| Benkovič | $f$-derivations of triangular algebras, coefficient sum zero | BD-72 | partly settled: counterexample on $T_2(R)$ for degree 3; exact $\delta+\gamma$ criterion; degree-3 scans; general case open |
 | Benkovič, Eremita | multiplicative Lie $n$-derivations of triangular rings: the 2012 conjecture | BD-91 | settled (yes): $M_m(R)$, $m\ge3$ by Wang--Wang 2013, Corollary 2 (full text); trivial nest $B(H)$ by Ashraf et al. 2023 (abstract) |
 | Benkovič | Lie triple derivations of unital algebras with idempotents | BD-92, BD-93, BD-94 | all settled (yes); see the rows below |
 | Khrypchenko, Wei | Lie-type derivations of finitary incidence algebras | BD-95 | settled: necessary and sufficient condition (Yang--Wei 2021, arXiv:2105.10685) |
@@ -55,7 +55,7 @@ Count: 28 items, BD-69 to BD-96. 15 come from the open-problem list of the handb
 
 | ID | Author | Question or conjecture | State |
 |---|---|---|---|
-| BD-72 | Benkovič 2014 | Classify the $f$-derivations of a triangular algebra when the coefficients of $f$ sum to $0$. | open |
+| BD-72 | Benkovič 2014 | Classify the $f$-derivations of a triangular algebra when the coefficients of $f$ sum to $0$. | partly settled: counterexample on $T_2(R)$ for degree 3; exact $\delta+\gamma$ criterion; degree-3 scans; general case open |
 | BD-73 | Vukman 1990 | If the trace $f$ of a symmetric biderivation has $[f(x),x]_n$ in the centre, is $D=0$? | open for $n\ge3$ |
 | BD-76 | Lee 1997 | Does $[f(x),x]_n=0$ force $f(x)=\lambda x+\mu(x)$ in a semiprime ring? | partly settled |
 
@@ -92,7 +92,7 @@ Count: 28 items, BD-69 to BD-96. 15 come from the open-problem list of the handb
 
 - 21 named entries (authors or sources) in the table above.
 - 28 items (BD-69 to BD-96) in six groups: G1 8, G2 3, G3 3, G4 6, G5 4, G6 4.
-- Open: 16. Partly settled: 5 (BD-76, BD-88, BD-89, BD-90, BD-96). Settled: 6 (BD-87, BD-91, BD-92, BD-93, BD-94, BD-95). Refuted: 1 (BD-71).
+- Open: 15. Partly settled: 6 (BD-72, BD-76, BD-88, BD-89, BD-90, BD-96). Settled: 6 (BD-87, BD-91, BD-92, BD-93, BD-94, BD-95). Refuted: 1 (BD-71).
 
 ## Candidate authors
 
