@@ -1,0 +1,8 @@
+p=2: dim A=10, associative=true, |S|=|V|=64 (=p^6), dim span(S)=6, dim[A,A]=4, |C|=16, dim([A,A] cap spanS)=3, unreachable commutators=8, c=[x,y] in C=True, c in span(S)=False
+p=3: dim A=10, associative=true, |S|=|V|=729 (=p^6), dim span(S)=6, dim[A,A]=4, |C|=81, dim([A,A] cap spanS)=3, unreachable commutators=54, c=[x,y] in C=True, c in span(S)=False
+STRUCTURAL PROOF (all fields): writing z = lambda*1 + l + q + r + s by degree,
+z^2=0 forces lambda=0 (degree 0), l=0 (degree 2: l^2 is nonzero for l!=0),
+and coeff_xy(q)=0 (degree 4: q^2 = coeff_xy(q)^2 * xyxy).
+Hence S = span(xx,yx,yy,xyx,yxy,xyxy) =: V over every field.
+phi = coefficient of xy vanishes on V and phi([x,y])=1, so [x,y] is not in span(S),
+hence not a finite sum of square-zero elements: N(A)=infinity.

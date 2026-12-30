@@ -1,0 +1,128 @@
+unlabelled 5-posets: 63 gen time 3.59
+{"p": 2, "k": 0, "rel": [], "d": 5, "dimJ": 0, "nS": 1, "layers": [1, 0], "maxdist_J": 0, "reached": 1, "Jsize": 1, "has3": false, "time": 3.59}
+{"p": 2, "k": 1, "rel": [[3, 4]], "d": 6, "dimJ": 1, "nS": 2, "layers": [1, 1, 0], "maxdist_J": 1, "reached": 2, "Jsize": 2, "has3": false, "time": 3.63}
+{"p": 2, "k": 2, "rel": [[4, 2], [4, 3]], "d": 7, "dimJ": 2, "nS": 4, "layers": [1, 3, 0], "maxdist_J": 1, "reached": 4, "Jsize": 4, "has3": false, "time": 3.63}
+{"p": 2, "k": 3, "rel": [[4, 1], [4, 2], [4, 3]], "d": 8, "dimJ": 3, "nS": 8, "layers": [1, 7, 0], "maxdist_J": 1, "reached": 8, "Jsize": 8, "has3": false, "time": 3.63}
+{"p": 2, "k": 4, "rel": [[4, 0], [4, 1], [4, 2], [4, 3]], "d": 9, "dimJ": 4, "nS": 16, "layers": [1, 15, 0], "maxdist_J": 1, "reached": 16, "Jsize": 16, "has3": false, "time": 3.63}
+{"p": 2, "k": 5, "rel": [[2, 3], [4, 0], [4, 1], [4, 2], [4, 3]], "d": 10, "dimJ": 5, "nS": 24, "layers": [1, 23, 8, 0], "maxdist_J": 2, "reached": 32, "Jsize": 32, "has3": true, "time": 3.63}
+{"p": 2, "k": 6, "rel": [[3, 1], [3, 2], [4, 0], [4, 1], [4, 2], [4, 3]], "d": 11, "dimJ": 6, "nS": 40, "layers": [1, 39, 24, 0], "maxdist_J": 2, "reached": 64, "Jsize": 64, "has3": true, "time": 3.64}
+{"p": 2, "k": 7, "rel": [[3, 0], [3, 1], [3, 2], [3, 4], [4, 0], [4, 1], [4, 2]], "d": 12, "dimJ": 7, "nS": 72, "layers": [1, 71, 56, 0], "maxdist_J": 2, "reached": 128, "Jsize": 128, "has3": true, "time": 3.64}
+{"p": 2, "k": 8, "rel": [[1, 2], [3, 0], [3, 1], [3, 2], [3, 4], [4, 0], [4, 1], [4, 2]], "d": 13, "dimJ": 8, "nS": 96, "layers": [1, 95, 160, 0], "maxdist_J": 2, "reached": 256, "Jsize": 256, "has3": true, "time": 3.66}
+{"p": 2, "k": 9, "rel": [[2, 0], [2, 1], [2, 3], [2, 4], [3, 0], [3, 1], [3, 4], [4, 0], [4, 1]], "d": 14, "dimJ": 9, "nS": 144, "layers": [1, 143, 368, 0], "maxdist_J": 2, "reached": 512, "Jsize": 512, "has3": true, "time": 3.71}
+{"p": 2, "k": 10, "rel": [[0, 1], [0, 2], [0, 3], [0, 4], [1, 2], [1, 3], [1, 4], [2, 3], [2, 4], [3, 4]], "d": 15, "dimJ": 10, "nS": 192, "layers": [1, 191, 832, 0], "maxdist_J": 2, "reached": 1024, "Jsize": 1024, "has3": true, "time": 3.94}
+{"p": 2, "k": 11, "rel": [[0, 2], [1, 2], [3, 0], [3, 1], [3, 2], [3, 4], [4, 0], [4, 1], [4, 2]], "d": 14, "dimJ": 9, "nS": 144, "layers": [1, 143, 368, 0], "maxdist_J": 2, "reached": 512, "Jsize": 512, "has3": true, "time": 4.0}
+{"p": 2, "k": 12, "rel": [[1, 2], [1, 3], [2, 3], [4, 0], [4, 1], [4, 2], [4, 3]], "d": 12, "dimJ": 7, "nS": 56, "layers": [1, 55, 72, 0], "maxdist_J": 2, "reached": 128, "Jsize": 128, "has3": true, "time": 4.01}
+{"p": 2, "k": 13, "rel": [[0, 2], [0, 3], [1, 2], [1, 3], [2, 3], [4, 0], [4, 1], [4, 2], [4, 3]], "d": 14, "dimJ": 9, "nS": 144, "layers": [1, 143, 368, 0], "maxdist_J": 2, "reached": 512, "Jsize": 512, "has3": true, "time": 4.05}
+{"p": 2, "k": 14, "rel": [[0, 3], [1, 2], [1, 3], [2, 3], [4, 0], [4, 1], [4, 2], [4, 3]], "d": 13, "dimJ": 8, "nS": 96, "layers": [1, 95, 160, 0], "maxdist_J": 2, "reached": 256, "Jsize": 256, "has3": true, "time": 4.06}
+{"p": 2, "k": 15, "rel": [[0, 3], [1, 2], [1, 3], [4, 0], [4, 1], [4, 2], [4, 3]], "d": 12, "dimJ": 7, "nS": 64, "layers": [1, 63, 64, 0], "maxdist_J": 2, "reached": 128, "Jsize": 128, "has3": true, "time": 4.07}
+{"p": 2, "k": 16, "rel": [[0, 2], [0, 3], [1, 2], [1, 3], [4, 0], [4, 1], [4, 2], [4, 3]], "d": 13, "dimJ": 8, "nS": 112, "layers": [1, 111, 144, 0], "maxdist_J": 2, "reached": 256, "Jsize": 256, "has3": true, "time": 4.07}
+{"p": 2, "k": 17, "rel": [[1, 3], [2, 3], [4, 0], [4, 1], [4, 2], [4, 3]], "d": 11, "dimJ": 6, "nS": 40, "layers": [1, 39, 24, 0], "maxdist_J": 2, "reached": 64, "Jsize": 64, "has3": true, "time": 4.08}
+{"p": 2, "k": 18, "rel": [[0, 3], [1, 3], [2, 3], [4, 0], [4, 1], [4, 2], [4, 3]], "d": 12, "dimJ": 7, "nS": 72, "layers": [1, 71, 56, 0], "maxdist_J": 2, "reached": 128, "Jsize": 128, "has3": true, "time": 4.09}
+{"p": 2, "k": 19, "rel": [[0, 3], [1, 2], [4, 0], [4, 1], [4, 2], [4, 3]], "d": 11, "dimJ": 6, "nS": 36, "layers": [1, 35, 28, 0], "maxdist_J": 2, "reached": 64, "Jsize": 64, "has3": true, "time": 4.1}
+{"p": 2, "k": 20, "rel": [[2, 3], [4, 1], [4, 2], [4, 3]], "d": 9, "dimJ": 4, "nS": 12, "layers": [1, 11, 4, 0], "maxdist_J": 2, "reached": 16, "Jsize": 16, "has3": true, "time": 4.1}
+{"p": 2, "k": 21, "rel": [[3, 1], [3, 2], [3, 4], [4, 1], [4, 2]], "d": 10, "dimJ": 5, "nS": 20, "layers": [1, 19, 12, 0], "maxdist_J": 2, "reached": 32, "Jsize": 32, "has3": true, "time": 4.11}
+{"p": 2, "k": 22, "rel": [[1, 2], [1, 3], [1, 4], [2, 3], [2, 4], [3, 4]], "d": 11, "dimJ": 6, "nS": 28, "layers": [1, 27, 36, 0], "maxdist_J": 2, "reached": 64, "Jsize": 64, "has3": true, "time": 4.11}
+{"p": 2, "k": 23, "rel": [[0, 2], [0, 3], [0, 4], [1, 2], [1, 3], [1, 4], [2, 3], [2, 4], [3, 4]], "d": 14, "dimJ": 9, "nS": 144, "layers": [1, 143, 368, 0], "maxdist_J": 2, "reached": 512, "Jsize": 512, "has3": true, "time": 4.15}
+{"p": 2, "k": 24, "rel": [[0, 3], [0, 4], [1, 2], [1, 3], [1, 4], [2, 3], [2, 4], [3, 4]], "d": 13, "dimJ": 8, "nS": 96, "layers": [1, 95, 160, 0], "maxdist_J": 2, "reached": 256, "Jsize": 256, "has3": true, "time": 4.16}
+{"p": 2, "k": 25, "rel": [[0, 4], [1, 2], [1, 3], [1, 4], [2, 3], [2, 4], [3, 4]], "d": 12, "dimJ": 7, "nS": 56, "layers": [1, 55, 72, 0], "maxdist_J": 2, "reached": 128, "Jsize": 128, "has3": true, "time": 4.17}
+{"p": 2, "k": 26, "rel": [[0, 2], [0, 3], [0, 4], [1, 2], [1, 3], [1, 4], [4, 2], [4, 3]], "d": 13, "dimJ": 8, "nS": 112, "layers": [1, 111, 144, 0], "maxdist_J": 2, "reached": 256, "Jsize": 256, "has3": true, "time": 4.18}
+{"p": 2, "k": 27, "rel": [[0, 4], [1, 2], [1, 3], [1, 4], [2, 3], [2, 4]], "d": 11, "dimJ": 6, "nS": 40, "layers": [1, 39, 24, 0], "maxdist_J": 2, "reached": 64, "Jsize": 64, "has3": true, "time": 4.19}
+{"p": 2, "k": 28, "rel": [[0, 3], [0, 4], [1, 2], [1, 3], [1, 4], [2, 3], [2, 4]], "d": 12, "dimJ": 7, "nS": 80, "layers": [1, 79, 48, 0], "maxdist_J": 2, "reached": 128, "Jsize": 128, "has3": true, "time": 4.2}
+{"p": 2, "k": 29, "rel": [[1, 3], [2, 3], [4, 1], [4, 2], [4, 3]], "d": 10, "dimJ": 5, "nS": 20, "layers": [1, 19, 12, 0], "maxdist_J": 2, "reached": 32, "Jsize": 32, "has3": true, "time": 4.2}
+{"p": 2, "k": 30, "rel": [[0, 3], [0, 4], [1, 2], [1, 3], [1, 4], [2, 4], [3, 4]], "d": 12, "dimJ": 7, "nS": 64, "layers": [1, 63, 64, 0], "maxdist_J": 2, "reached": 128, "Jsize": 128, "has3": true, "time": 4.21}
+{"p": 2, "k": 31, "rel": [[0, 2], [0, 3], [0, 4], [1, 2], [1, 3], [1, 4], [2, 4], [3, 4]], "d": 13, "dimJ": 8, "nS": 112, "layers": [1, 111, 144, 0], "maxdist_J": 2, "reached": 256, "Jsize": 256, "has3": true, "time": 4.22}
+{"p": 2, "k": 32, "rel": [[0, 4], [1, 4], [2, 4], [3, 1], [3, 2], [3, 4]], "d": 11, "dimJ": 6, "nS": 40, "layers": [1, 39, 24, 0], "maxdist_J": 2, "reached": 64, "Jsize": 64, "has3": true, "time": 4.23}
+{"p": 2, "k": 33, "rel": [[1, 2], [1, 3], [2, 3], [4, 0], [4, 2], [4, 3]], "d": 11, "dimJ": 6, "nS": 40, "layers": [1, 39, 24, 0], "maxdist_J": 2, "reached": 64, "Jsize": 64, "has3": true, "time": 4.23}
+{"p": 2, "k": 34, "rel": [[1, 2], [3, 0], [3, 1], [3, 2], [4, 0], [4, 1], [4, 2]], "d": 12, "dimJ": 7, "nS": 80, "layers": [1, 79, 48, 0], "maxdist_J": 2, "reached": 128, "Jsize": 128, "has3": true, "time": 4.23}
+{"p": 2, "k": 35, "rel": [[0, 4], [2, 4], [3, 1], [3, 2], [3, 4]], "d": 10, "dimJ": 5, "nS": 24, "layers": [1, 23, 8, 0], "maxdist_J": 2, "reached": 32, "Jsize": 32, "has3": true, "time": 4.23}
+{"p": 2, "k": 36, "rel": [[0, 3], [0, 4], [1, 2], [1, 3], [1, 4], [2, 4]], "d": 11, "dimJ": 6, "nS": 48, "layers": [1, 47, 16, 0], "maxdist_J": 2, "reached": 64, "Jsize": 64, "has3": true, "time": 4.24}
+{"p": 2, "k": 37, "rel": [[0, 4], [1, 2], [1, 3], [1, 4], [2, 3]], "d": 10, "dimJ": 5, "nS": 24, "layers": [1, 23, 8, 0], "maxdist_J": 2, "reached": 32, "Jsize": 32, "has3": true, "time": 4.24}
+{"p": 2, "k": 38, "rel": [[0, 4], [3, 1], [3, 2], [3, 4]], "d": 9, "dimJ": 4, "nS": 16, "layers": [1, 15, 0], "maxdist_J": 1, "reached": 16, "Jsize": 16, "has3": false, "time": 4.25}
+{"p": 2, "k": 39, "rel": [[3, 1], [3, 2], [4, 0], [4, 1], [4, 2]], "d": 10, "dimJ": 5, "nS": 32, "layers": [1, 31, 0], "maxdist_J": 1, "reached": 32, "Jsize": 32, "has3": false, "time": 4.25}
+{"p": 2, "k": 40, "rel": [[3, 0], [3, 1], [3, 2], [4, 0], [4, 1], [4, 2]], "d": 11, "dimJ": 6, "nS": 64, "layers": [1, 63, 0], "maxdist_J": 1, "reached": 64, "Jsize": 64, "has3": false, "time": 4.25}
+{"p": 2, "k": 41, "rel": [[2, 3], [2, 4], [3, 4]], "d": 8, "dimJ": 3, "nS": 6, "layers": [1, 5, 2, 0], "maxdist_J": 2, "reached": 8, "Jsize": 8, "has3": true, "time": 4.26}
+{"p": 2, "k": 42, "rel": [[1, 3], [1, 4], [2, 3], [2, 4], [3, 4]], "d": 10, "dimJ": 5, "nS": 20, "layers": [1, 19, 12, 0], "maxdist_J": 2, "reached": 32, "Jsize": 32, "has3": true, "time": 4.26}
+{"p": 2, "k": 43, "rel": [[0, 3], [0, 4], [1, 3], [1, 4], [2, 3], [2, 4], [3, 4]], "d": 12, "dimJ": 7, "nS": 72, "layers": [1, 71, 56, 0], "maxdist_J": 2, "reached": 128, "Jsize": 128, "has3": true, "time": 4.27}
+{"p": 2, "k": 44, "rel": [[0, 4], [1, 3], [1, 4], [2, 3], [2, 4], [3, 4]], "d": 11, "dimJ": 6, "nS": 40, "layers": [1, 39, 24, 0], "maxdist_J": 2, "reached": 64, "Jsize": 64, "has3": true, "time": 4.28}
+{"p": 2, "k": 45, "rel": [[1, 4], [2, 3], [2, 4], [3, 4]], "d": 9, "dimJ": 4, "nS": 12, "layers": [1, 11, 4, 0], "maxdist_J": 2, "reached": 16, "Jsize": 16, "has3": true, "time": 4.28}
+{"p": 2, "k": 46, "rel": [[1, 2], [1, 3], [2, 3], [4, 0], [4, 3]], "d": 10, "dimJ": 5, "nS": 24, "layers": [1, 23, 8, 0], "maxdist_J": 2, "reached": 32, "Jsize": 32, "has3": true, "time": 4.29}
+{"p": 2, "k": 47, "rel": [[0, 3], [0, 4], [1, 2], [1, 4], [2, 4], [3, 4]], "d": 11, "dimJ": 6, "nS": 36, "layers": [1, 35, 28, 0], "maxdist_J": 2, "reached": 64, "Jsize": 64, "has3": true, "time": 4.29}
+{"p": 2, "k": 48, "rel": [[0, 4], [1, 4], [2, 3], [2, 4], [3, 4]], "d": 10, "dimJ": 5, "nS": 24, "layers": [1, 23, 8, 0], "maxdist_J": 2, "reached": 32, "Jsize": 32, "has3": true, "time": 4.29}
+{"p": 2, "k": 49, "rel": [[0, 4], [1, 2], [1, 3], [2, 3]], "d": 9, "dimJ": 4, "nS": 12, "layers": [1, 11, 4, 0], "maxdist_J": 2, "reached": 16, "Jsize": 16, "has3": true, "time": 4.3}
+{"p": 2, "k": 50, "rel": [[1, 4], [2, 3], [2, 4]], "d": 8, "dimJ": 3, "nS": 8, "layers": [1, 7, 0], "maxdist_J": 1, "reached": 8, "Jsize": 8, "has3": false, "time": 4.3}
+{"p": 2, "k": 51, "rel": [[1, 3], [1, 4], [2, 3], [2, 4]], "d": 9, "dimJ": 4, "nS": 16, "layers": [1, 15, 0], "maxdist_J": 1, "reached": 16, "Jsize": 16, "has3": false, "time": 4.31}
+{"p": 2, "k": 52, "rel": [[0, 4], [1, 3], [1, 4], [2, 3], [2, 4]], "d": 10, "dimJ": 5, "nS": 32, "layers": [1, 31, 0], "maxdist_J": 1, "reached": 32, "Jsize": 32, "has3": false, "time": 4.31}
+{"p": 2, "k": 53, "rel": [[0, 3], [0, 4], [1, 3], [1, 4], [2, 3], [2, 4]], "d": 11, "dimJ": 6, "nS": 64, "layers": [1, 63, 0], "maxdist_J": 1, "reached": 64, "Jsize": 64, "has3": false, "time": 4.31}
+{"p": 2, "k": 54, "rel": [[3, 1], [3, 2], [4, 0], [4, 2]], "d": 9, "dimJ": 4, "nS": 16, "layers": [1, 15, 0], "maxdist_J": 1, "reached": 16, "Jsize": 16, "has3": false, "time": 4.32}
+{"p": 2, "k": 55, "rel": [[0, 4], [1, 4], [2, 3], [2, 4]], "d": 9, "dimJ": 4, "nS": 16, "layers": [1, 15, 0], "maxdist_J": 1, "reached": 16, "Jsize": 16, "has3": false, "time": 4.32}
+{"p": 2, "k": 56, "rel": [[0, 4], [1, 3], [2, 3], [2, 4]], "d": 9, "dimJ": 4, "nS": 16, "layers": [1, 15, 0], "maxdist_J": 1, "reached": 16, "Jsize": 16, "has3": false, "time": 4.32}
+{"p": 2, "k": 57, "rel": [[0, 4], [3, 1], [3, 2]], "d": 8, "dimJ": 3, "nS": 8, "layers": [1, 7, 0], "maxdist_J": 1, "reached": 8, "Jsize": 8, "has3": false, "time": 4.32}
+{"p": 2, "k": 58, "rel": [[2, 4], [3, 4]], "d": 7, "dimJ": 2, "nS": 4, "layers": [1, 3, 0], "maxdist_J": 1, "reached": 4, "Jsize": 4, "has3": false, "time": 4.33}
+{"p": 2, "k": 59, "rel": [[1, 4], [2, 4], [3, 4]], "d": 8, "dimJ": 3, "nS": 8, "layers": [1, 7, 0], "maxdist_J": 1, "reached": 8, "Jsize": 8, "has3": false, "time": 4.33}
+{"p": 2, "k": 60, "rel": [[0, 4], [1, 4], [2, 4], [3, 4]], "d": 9, "dimJ": 4, "nS": 16, "layers": [1, 15, 0], "maxdist_J": 1, "reached": 16, "Jsize": 16, "has3": false, "time": 4.33}
+{"p": 2, "k": 61, "rel": [[0, 4], [1, 4], [2, 3]], "d": 8, "dimJ": 3, "nS": 8, "layers": [1, 7, 0], "maxdist_J": 1, "reached": 8, "Jsize": 8, "has3": false, "time": 4.33}
+{"p": 2, "k": 62, "rel": [[1, 4], [2, 3]], "d": 7, "dimJ": 2, "nS": 4, "layers": [1, 3, 0], "maxdist_J": 1, "reached": 4, "Jsize": 4, "has3": false, "time": 4.33}
+{"p": 3, "k": 0, "rel": [], "d": 5, "dimJ": 0, "nS": 1, "layers": [1, 0], "maxdist_J": 0, "reached": 1, "Jsize": 1, "has3": false, "time": 4.34}
+{"p": 3, "k": 1, "rel": [[3, 4]], "d": 6, "dimJ": 1, "nS": 3, "layers": [1, 2, 0], "maxdist_J": 1, "reached": 3, "Jsize": 3, "has3": false, "time": 4.34}
+{"p": 3, "k": 2, "rel": [[4, 2], [4, 3]], "d": 7, "dimJ": 2, "nS": 9, "layers": [1, 8, 0], "maxdist_J": 1, "reached": 9, "Jsize": 9, "has3": false, "time": 4.34}
+{"p": 3, "k": 3, "rel": [[4, 1], [4, 2], [4, 3]], "d": 8, "dimJ": 3, "nS": 27, "layers": [1, 26, 0], "maxdist_J": 1, "reached": 27, "Jsize": 27, "has3": false, "time": 4.34}
+{"p": 3, "k": 4, "rel": [[4, 0], [4, 1], [4, 2], [4, 3]], "d": 9, "dimJ": 4, "nS": 81, "layers": [1, 80, 0], "maxdist_J": 1, "reached": 81, "Jsize": 81, "has3": false, "time": 4.35}
+{"p": 3, "k": 5, "rel": [[2, 3], [4, 0], [4, 1], [4, 2], [4, 3]], "d": 10, "dimJ": 5, "nS": 135, "layers": [1, 134, 108, 0], "maxdist_J": 2, "reached": 243, "Jsize": 243, "has3": true, "time": 4.36}
+{"p": 3, "k": 6, "rel": [[3, 1], [3, 2], [4, 0], [4, 1], [4, 2], [4, 3]], "d": 11, "dimJ": 6, "nS": 297, "layers": [1, 296, 432, 0], "maxdist_J": 2, "reached": 729, "Jsize": 729, "has3": true, "time": 4.41}
+{"p": 3, "k": 7, "rel": [[3, 0], [3, 1], [3, 2], [3, 4], [4, 0], [4, 1], [4, 2]], "d": 12, "dimJ": 7, "nS": 783, "layers": [1, 782, 1404, 0], "maxdist_J": 2, "reached": 2187, "Jsize": 2187, "has3": true, "time": 5.66}
+{"p": 3, "k": 8, "rel": [[1, 2], [3, 0], [3, 1], [3, 2], [3, 4], [4, 0], [4, 1], [4, 2]], "d": 13, "dimJ": 8, "nS": 1053, "layers": [1, 1052, 5508, 0], "maxdist_J": 2, "reached": 6561, "Jsize": 6561, "has3": true, "time": 7.94}
+{"p": 3, "k": 9, "rel": [[2, 0], [2, 1], [2, 3], [2, 4], [3, 0], [3, 1], [3, 4], [4, 0], [4, 1]], "d": 14, "dimJ": 9, "nS": 1863, "layers": [1, 1862, 17820, 0], "maxdist_J": 2, "reached": 19683, "Jsize": 19683, "has3": true, "time": 20.24}
+{"p": 3, "k": 10, "rel": [[0, 1], [0, 2], [0, 3], [0, 4], [1, 2], [1, 3], [1, 4], [2, 3], [2, 4], [3, 4]], "d": 15, "dimJ": 10, "nS": 2673, "layers": [1, 2672, 56376, 0], "maxdist_J": 2, "reached": 59049, "Jsize": 59049, "has3": true, "time": 68.6}
+{"p": 3, "k": 11, "rel": [[0, 2], [1, 2], [3, 0], [3, 1], [3, 2], [3, 4], [4, 0], [4, 1], [4, 2]], "d": 14, "dimJ": 9, "nS": 1863, "layers": [1, 1862, 17820, 0], "maxdist_J": 2, "reached": 19683, "Jsize": 19683, "has3": true, "time": 81.72}
+{"p": 3, "k": 12, "rel": [[1, 2], [1, 3], [2, 3], [4, 0], [4, 1], [4, 2], [4, 3]], "d": 12, "dimJ": 7, "nS": 459, "layers": [1, 458, 1728, 0], "maxdist_J": 2, "reached": 2187, "Jsize": 2187, "has3": true, "time": 82.61}
+{"p": 3, "k": 13, "rel": [[0, 2], [0, 3], [1, 2], [1, 3], [2, 3], [4, 0], [4, 1], [4, 2], [4, 3]], "d": 14, "dimJ": 9, "nS": 1863, "layers": [1, 1862, 17820, 0], "maxdist_J": 2, "reached": 19683, "Jsize": 19683, "has3": true, "time": 94.88}
+{"p": 3, "k": 14, "rel": [[0, 3], [1, 2], [1, 3], [2, 3], [4, 0], [4, 1], [4, 2], [4, 3]], "d": 13, "dimJ": 8, "nS": 1053, "layers": [1, 1052, 5508, 0], "maxdist_J": 2, "reached": 6561, "Jsize": 6561, "has3": true, "time": 97.29}
+{"p": 3, "k": 15, "rel": [[0, 3], [1, 2], [1, 3], [4, 0], [4, 1], [4, 2], [4, 3]], "d": 12, "dimJ": 7, "nS": 567, "layers": [1, 566, 1620, 0], "maxdist_J": 2, "reached": 2187, "Jsize": 2187, "has3": true, "time": 97.88}
+{"p": 3, "k": 16, "rel": [[0, 2], [0, 3], [1, 2], [1, 3], [4, 0], [4, 1], [4, 2], [4, 3]], "d": 13, "dimJ": 8, "nS": 1377, "layers": [1, 1376, 5184, 0], "maxdist_J": 2, "reached": 6561, "Jsize": 6561, "has3": true, "time": 100.99}
+{"p": 3, "k": 17, "rel": [[1, 3], [2, 3], [4, 0], [4, 1], [4, 2], [4, 3]], "d": 11, "dimJ": 6, "nS": 297, "layers": [1, 296, 432, 0], "maxdist_J": 2, "reached": 729, "Jsize": 729, "has3": true, "time": 101.07}
+{"p": 3, "k": 18, "rel": [[0, 3], [1, 3], [2, 3], [4, 0], [4, 1], [4, 2], [4, 3]], "d": 12, "dimJ": 7, "nS": 783, "layers": [1, 782, 1404, 0], "maxdist_J": 2, "reached": 2187, "Jsize": 2187, "has3": true, "time": 101.57}
+{"p": 3, "k": 19, "rel": [[0, 3], [1, 2], [4, 0], [4, 1], [4, 2], [4, 3]], "d": 11, "dimJ": 6, "nS": 225, "layers": [1, 224, 504, 0], "maxdist_J": 2, "reached": 729, "Jsize": 729, "has3": true, "time": 101.6}
+{"p": 3, "k": 20, "rel": [[2, 3], [4, 1], [4, 2], [4, 3]], "d": 9, "dimJ": 4, "nS": 45, "layers": [1, 44, 36, 0], "maxdist_J": 2, "reached": 81, "Jsize": 81, "has3": true, "time": 101.6}
+{"p": 3, "k": 21, "rel": [[3, 1], [3, 2], [3, 4], [4, 1], [4, 2]], "d": 10, "dimJ": 5, "nS": 99, "layers": [1, 98, 144, 0], "maxdist_J": 2, "reached": 243, "Jsize": 243, "has3": true, "time": 101.61}
+{"p": 3, "k": 22, "rel": [[1, 2], [1, 3], [1, 4], [2, 3], [2, 4], [3, 4]], "d": 11, "dimJ": 6, "nS": 153, "layers": [1, 152, 576, 0], "maxdist_J": 2, "reached": 729, "Jsize": 729, "has3": true, "time": 101.63}
+{"p": 3, "k": 23, "rel": [[0, 2], [0, 3], [0, 4], [1, 2], [1, 3], [1, 4], [2, 3], [2, 4], [3, 4]], "d": 14, "dimJ": 9, "nS": 1863, "layers": [1, 1862, 17820, 0], "maxdist_J": 2, "reached": 19683, "Jsize": 19683, "has3": true, "time": 112.88}
+{"p": 3, "k": 24, "rel": [[0, 3], [0, 4], [1, 2], [1, 3], [1, 4], [2, 3], [2, 4], [3, 4]], "d": 13, "dimJ": 8, "nS": 1053, "layers": [1, 1052, 5508, 0], "maxdist_J": 2, "reached": 6561, "Jsize": 6561, "has3": true, "time": 115.61}
+{"p": 3, "k": 25, "rel": [[0, 4], [1, 2], [1, 3], [1, 4], [2, 3], [2, 4], [3, 4]], "d": 12, "dimJ": 7, "nS": 459, "layers": [1, 458, 1728, 0], "maxdist_J": 2, "reached": 2187, "Jsize": 2187, "has3": true, "time": 115.96}
+{"p": 3, "k": 26, "rel": [[0, 2], [0, 3], [0, 4], [1, 2], [1, 3], [1, 4], [4, 2], [4, 3]], "d": 13, "dimJ": 8, "nS": 1377, "layers": [1, 1376, 5184, 0], "maxdist_J": 2, "reached": 6561, "Jsize": 6561, "has3": true, "time": 118.56}
+{"p": 3, "k": 27, "rel": [[0, 4], [1, 2], [1, 3], [1, 4], [2, 3], [2, 4]], "d": 11, "dimJ": 6, "nS": 297, "layers": [1, 296, 432, 0], "maxdist_J": 2, "reached": 729, "Jsize": 729, "has3": true, "time": 118.6}
+{"p": 3, "k": 28, "rel": [[0, 3], [0, 4], [1, 2], [1, 3], [1, 4], [2, 3], [2, 4]], "d": 12, "dimJ": 7, "nS": 891, "layers": [1, 890, 1296, 0], "maxdist_J": 2, "reached": 2187, "Jsize": 2187, "has3": true, "time": 119.05}
+{"p": 3, "k": 29, "rel": [[1, 3], [2, 3], [4, 1], [4, 2], [4, 3]], "d": 10, "dimJ": 5, "nS": 99, "layers": [1, 98, 144, 0], "maxdist_J": 2, "reached": 243, "Jsize": 243, "has3": true, "time": 119.05}
+{"p": 3, "k": 30, "rel": [[0, 3], [0, 4], [1, 2], [1, 3], [1, 4], [2, 4], [3, 4]], "d": 12, "dimJ": 7, "nS": 567, "layers": [1, 566, 1620, 0], "maxdist_J": 2, "reached": 2187, "Jsize": 2187, "has3": true, "time": 119.33}
+{"p": 3, "k": 31, "rel": [[0, 2], [0, 3], [0, 4], [1, 2], [1, 3], [1, 4], [2, 4], [3, 4]], "d": 13, "dimJ": 8, "nS": 1377, "layers": [1, 1376, 5184, 0], "maxdist_J": 2, "reached": 6561, "Jsize": 6561, "has3": true, "time": 122.6}
+{"p": 3, "k": 32, "rel": [[0, 4], [1, 4], [2, 4], [3, 1], [3, 2], [3, 4]], "d": 11, "dimJ": 6, "nS": 297, "layers": [1, 296, 432, 0], "maxdist_J": 2, "reached": 729, "Jsize": 729, "has3": true, "time": 122.63}
+{"p": 3, "k": 33, "rel": [[1, 2], [1, 3], [2, 3], [4, 0], [4, 2], [4, 3]], "d": 11, "dimJ": 6, "nS": 297, "layers": [1, 296, 432, 0], "maxdist_J": 2, "reached": 729, "Jsize": 729, "has3": true, "time": 122.67}
+{"p": 3, "k": 34, "rel": [[1, 2], [3, 0], [3, 1], [3, 2], [4, 0], [4, 1], [4, 2]], "d": 12, "dimJ": 7, "nS": 891, "layers": [1, 890, 1296, 0], "maxdist_J": 2, "reached": 2187, "Jsize": 2187, "has3": true, "time": 123.01}
+{"p": 3, "k": 35, "rel": [[0, 4], [2, 4], [3, 1], [3, 2], [3, 4]], "d": 10, "dimJ": 5, "nS": 135, "layers": [1, 134, 108, 0], "maxdist_J": 2, "reached": 243, "Jsize": 243, "has3": true, "time": 123.02}
+{"p": 3, "k": 36, "rel": [[0, 3], [0, 4], [1, 2], [1, 3], [1, 4], [2, 4]], "d": 11, "dimJ": 6, "nS": 405, "layers": [1, 404, 324, 0], "maxdist_J": 2, "reached": 729, "Jsize": 729, "has3": true, "time": 123.07}
+{"p": 3, "k": 37, "rel": [[0, 4], [1, 2], [1, 3], [1, 4], [2, 3]], "d": 10, "dimJ": 5, "nS": 135, "layers": [1, 134, 108, 0], "maxdist_J": 2, "reached": 243, "Jsize": 243, "has3": true, "time": 123.07}
+{"p": 3, "k": 38, "rel": [[0, 4], [3, 1], [3, 2], [3, 4]], "d": 9, "dimJ": 4, "nS": 81, "layers": [1, 80, 0], "maxdist_J": 1, "reached": 81, "Jsize": 81, "has3": false, "time": 123.08}
+{"p": 3, "k": 39, "rel": [[3, 1], [3, 2], [4, 0], [4, 1], [4, 2]], "d": 10, "dimJ": 5, "nS": 243, "layers": [1, 242, 0], "maxdist_J": 1, "reached": 243, "Jsize": 243, "has3": false, "time": 123.09}
+{"p": 3, "k": 40, "rel": [[3, 0], [3, 1], [3, 2], [4, 0], [4, 1], [4, 2]], "d": 11, "dimJ": 6, "nS": 729, "layers": [1, 728, 0], "maxdist_J": 1, "reached": 729, "Jsize": 729, "has3": false, "time": 123.17}
+{"p": 3, "k": 41, "rel": [[2, 3], [2, 4], [3, 4]], "d": 8, "dimJ": 3, "nS": 15, "layers": [1, 14, 12, 0], "maxdist_J": 2, "reached": 27, "Jsize": 27, "has3": true, "time": 123.17}
+{"p": 3, "k": 42, "rel": [[1, 3], [1, 4], [2, 3], [2, 4], [3, 4]], "d": 10, "dimJ": 5, "nS": 99, "layers": [1, 98, 144, 0], "maxdist_J": 2, "reached": 243, "Jsize": 243, "has3": true, "time": 123.18}
+{"p": 3, "k": 43, "rel": [[0, 3], [0, 4], [1, 3], [1, 4], [2, 3], [2, 4], [3, 4]], "d": 12, "dimJ": 7, "nS": 783, "layers": [1, 782, 1404, 0], "maxdist_J": 2, "reached": 2187, "Jsize": 2187, "has3": true, "time": 123.54}
+{"p": 3, "k": 44, "rel": [[0, 4], [1, 3], [1, 4], [2, 3], [2, 4], [3, 4]], "d": 11, "dimJ": 6, "nS": 297, "layers": [1, 296, 432, 0], "maxdist_J": 2, "reached": 729, "Jsize": 729, "has3": true, "time": 123.58}
+{"p": 3, "k": 45, "rel": [[1, 4], [2, 3], [2, 4], [3, 4]], "d": 9, "dimJ": 4, "nS": 45, "layers": [1, 44, 36, 0], "maxdist_J": 2, "reached": 81, "Jsize": 81, "has3": true, "time": 123.58}
+{"p": 3, "k": 46, "rel": [[1, 2], [1, 3], [2, 3], [4, 0], [4, 3]], "d": 10, "dimJ": 5, "nS": 135, "layers": [1, 134, 108, 0], "maxdist_J": 2, "reached": 243, "Jsize": 243, "has3": true, "time": 123.59}
+{"p": 3, "k": 47, "rel": [[0, 3], [0, 4], [1, 2], [1, 4], [2, 4], [3, 4]], "d": 11, "dimJ": 6, "nS": 225, "layers": [1, 224, 504, 0], "maxdist_J": 2, "reached": 729, "Jsize": 729, "has3": true, "time": 123.62}
+{"p": 3, "k": 48, "rel": [[0, 4], [1, 4], [2, 3], [2, 4], [3, 4]], "d": 10, "dimJ": 5, "nS": 135, "layers": [1, 134, 108, 0], "maxdist_J": 2, "reached": 243, "Jsize": 243, "has3": true, "time": 123.63}
+{"p": 3, "k": 49, "rel": [[0, 4], [1, 2], [1, 3], [2, 3]], "d": 9, "dimJ": 4, "nS": 45, "layers": [1, 44, 36, 0], "maxdist_J": 2, "reached": 81, "Jsize": 81, "has3": true, "time": 123.63}
+{"p": 3, "k": 50, "rel": [[1, 4], [2, 3], [2, 4]], "d": 8, "dimJ": 3, "nS": 27, "layers": [1, 26, 0], "maxdist_J": 1, "reached": 27, "Jsize": 27, "has3": false, "time": 123.63}
+{"p": 3, "k": 51, "rel": [[1, 3], [1, 4], [2, 3], [2, 4]], "d": 9, "dimJ": 4, "nS": 81, "layers": [1, 80, 0], "maxdist_J": 1, "reached": 81, "Jsize": 81, "has3": false, "time": 123.63}
+{"p": 3, "k": 52, "rel": [[0, 4], [1, 3], [1, 4], [2, 3], [2, 4]], "d": 10, "dimJ": 5, "nS": 243, "layers": [1, 242, 0], "maxdist_J": 1, "reached": 243, "Jsize": 243, "has3": false, "time": 123.64}
+{"p": 3, "k": 53, "rel": [[0, 3], [0, 4], [1, 3], [1, 4], [2, 3], [2, 4]], "d": 11, "dimJ": 6, "nS": 729, "layers": [1, 728, 0], "maxdist_J": 1, "reached": 729, "Jsize": 729, "has3": false, "time": 123.77}
+{"p": 3, "k": 54, "rel": [[3, 1], [3, 2], [4, 0], [4, 2]], "d": 9, "dimJ": 4, "nS": 81, "layers": [1, 80, 0], "maxdist_J": 1, "reached": 81, "Jsize": 81, "has3": false, "time": 123.77}
+{"p": 3, "k": 55, "rel": [[0, 4], [1, 4], [2, 3], [2, 4]], "d": 9, "dimJ": 4, "nS": 81, "layers": [1, 80, 0], "maxdist_J": 1, "reached": 81, "Jsize": 81, "has3": false, "time": 123.78}
+{"p": 3, "k": 56, "rel": [[0, 4], [1, 3], [2, 3], [2, 4]], "d": 9, "dimJ": 4, "nS": 81, "layers": [1, 80, 0], "maxdist_J": 1, "reached": 81, "Jsize": 81, "has3": false, "time": 123.78}
+{"p": 3, "k": 57, "rel": [[0, 4], [3, 1], [3, 2]], "d": 8, "dimJ": 3, "nS": 27, "layers": [1, 26, 0], "maxdist_J": 1, "reached": 27, "Jsize": 27, "has3": false, "time": 123.78}
+{"p": 3, "k": 58, "rel": [[2, 4], [3, 4]], "d": 7, "dimJ": 2, "nS": 9, "layers": [1, 8, 0], "maxdist_J": 1, "reached": 9, "Jsize": 9, "has3": false, "time": 123.78}
+{"p": 3, "k": 59, "rel": [[1, 4], [2, 4], [3, 4]], "d": 8, "dimJ": 3, "nS": 27, "layers": [1, 26, 0], "maxdist_J": 1, "reached": 27, "Jsize": 27, "has3": false, "time": 123.79}
+{"p": 3, "k": 60, "rel": [[0, 4], [1, 4], [2, 4], [3, 4]], "d": 9, "dimJ": 4, "nS": 81, "layers": [1, 80, 0], "maxdist_J": 1, "reached": 81, "Jsize": 81, "has3": false, "time": 123.79}
+{"p": 3, "k": 61, "rel": [[0, 4], [1, 4], [2, 3]], "d": 8, "dimJ": 3, "nS": 27, "layers": [1, 26, 0], "maxdist_J": 1, "reached": 27, "Jsize": 27, "has3": false, "time": 123.79}
+{"p": 3, "k": 62, "rel": [[1, 4], [2, 3]], "d": 7, "dimJ": 2, "nS": 9, "layers": [1, 8, 0], "maxdist_J": 1, "reached": 9, "Jsize": 9, "has3": false, "time": 123.79}
+TOTAL time 123.81 maxdist distribution {0: 2, 1: 40, 2: 84}

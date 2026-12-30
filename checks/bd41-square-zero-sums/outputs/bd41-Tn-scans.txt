@@ -1,0 +1,25 @@
+Exact F2 checks (Walsh-Hadamard XOR convolution, exact int64):
+$ /tmp/omm-bd41/.scratch/check_tri_f2 2 2
+T2(F2): |S+S|=2 / 2 missing=0
+$ /tmp/omm-bd41/.scratch/check_tri_f2 3 2
+T3(F2): |S+S|=8 / 8 missing=0
+$ /tmp/omm-bd41/.scratch/check_tri_f2 4 2
+T4(F2): |S+S|=64 / 64 missing=0
+$ /tmp/omm-bd41/.scratch/check_tri_f2 5 2
+T5(F2): |S+S|=1024 / 1024 missing=0
+$ /tmp/omm-bd41/.scratch/check_tri_f2 6 2
+T6(F2): |S+S|=32768 / 32768 missing=0
+$ /tmp/omm-bd41/.scratch/check_tri_f2 7 2
+T7(F2): |S+S|=2097152 / 2097152 missing=0
+
+Exact F3 checks (ternary DFT modulo P=1000000009, exact):
+$ /tmp/omm-bd41/.scratch/check_tri_f3 2
+T2(F3): |S+S|=3 / 3 missing=0 first_missing=-1
+$ /tmp/omm-bd41/.scratch/check_tri_f3 3
+T3(F3): |S+S|=27 / 27 missing=0 first_missing=-1
+$ /tmp/omm-bd41/.scratch/check_tri_f3 4
+T4(F3): |S+S|=729 / 729 missing=0 first_missing=-1
+$ /tmp/omm-bd41/.scratch/check_tri_f3 5
+T5(F3): |S+S|=59049 / 59049 missing=0 first_missing=-1
+$ /tmp/omm-bd41/.scratch/check_tri_f3 6
+T6(F3): |S+S|=14348907 / 14348907 missing=0 first_missing=-1
