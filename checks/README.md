@@ -36,3 +36,11 @@ that lists its dependencies and one reproduction command.
   only) and `sha256sum`. Reproduction from the directory: `bash run_checks.sh`
   (core, about 3.5 minutes), `bash run_height_two.sh` (part 2, about 20
   minutes) or `bash run_full.sh` (all scans, about 35--60 minutes).
+- `bd72-f-derivations-triangular/` — exact checkers and finite data for the
+  partial answer to BD-72 (Benkovic 2014, Problem 1.2): universal standard
+  form fails on $T_2(R)$ for the degree-3 polynomial $x_3[x_1,x_2]$; the
+  exact criterion for $\delta+\gamma$ and the degree-4 collapse are proved;
+  degree-3 scans cover $T_2(\mathbb F_p)$ for $p=2,3,5,7$ and nine small
+  triangular algebras over $\mathbb F_2,\mathbb F_3$. Dependencies: Python 3,
+  SymPy, Lean 4.37.0 (`lean`, `leanc`) and `sha256sum`. Reproduction from the
+  directory: `bash run_checks.sh` (about 20 minutes).

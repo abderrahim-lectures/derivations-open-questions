@@ -1,0 +1,16 @@
+p=2
+  isF3Derivation = true
+  D3_additive_on_all = true
+  D3_matches_table = true
+  Der_dimension_exponent = true
+  Gamma_admissible_dimension_exponent = true
+  D3_not_standard = true
+  degree4_comm_identities_zero_on_basis = true
+p=3
+  isF3Derivation = true
+  D3_additive_on_all = true
+  D3_matches_table = true
+  Der_dimension_exponent = true
+  Gamma_admissible_dimension_exponent = true
+  D3_not_standard = true
+  degree4_comm_identities_zero_on_basis = true

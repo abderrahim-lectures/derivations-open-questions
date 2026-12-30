@@ -1,0 +1,31 @@
+T_2(K), degree 3, four-variable f with sum(c_i)=0
+parameter vector (c1,...,c6) in order 123,132,213,231,312,321 with c6=-(c1+...+c5)
+number of scalar f-derivation equations: 48
+symbolic rank over Q(c1,...,c5): 7
+generic nullspace dimension: 2
+generic nullspace basis (variables are coordinates of D(E11),D(E12),D(E22)):
+   [0, 0, 0, 0, 1, 0, 0, 0, 0]
+   [0, -1, 0, 0, 0, 0, 0, 1, 0]
+
+D(M)_E and D(M)_F vanish over any field because each c_i times each equals 0.
+s=x1+x7 is killed by the linear forms: [-c1 - c2, -c1 - c3, -c2 - c5, -c3 - c4, c1 + c2 + c3 + c4, c1 + c2 + c3 + c5]
+It is free exactly when all six vanish; solving them gives the alternating coefficients [t,-t,-t,t,t,-t].
+
+Reduced system C*(a,c,h,j)^T=0, with a=D(E)_E,c=D(E)_F,h=D(F)_E,j=D(F)_F:
+  C[ 0] = [-2*(c1 + c3), -c2 - c4, 0, 0]
+  C[ 1] = [-2*(c2 + c5), c2 + c3 + c4 + c5, 0, 0]
+  C[ 2] = [-c1, -c3 - c4, -c2 - c5, -c1]
+  C[ 3] = [-c2, c1 + c2 + c3 + c4, -c1 - c3, -c2]
+  C[ 4] = [2*(c1 + c2 + c3 + c5), -c3 - c5, 0, 0]
+  C[ 5] = [-c3, -c1 - c2, c1 + c2 + c3 + c5, -c3]
+  C[ 6] = [-c5, -c1 - c2, c1 + c2 + c3 + c5, -c5]
+  C[ 7] = [0, 0, -c3 - c5, -2*(c1 + c2)]
+  C[ 8] = [-c4, c1 + c2 + c3 + c4, -c1 - c3, -c4]
+  C[ 9] = [c1 + c2 + c3 + c4 + c5, -c3 - c4, -c2 - c5, c1 + c2 + c3 + c4 + c5]
+  C[10] = [0, 0, c2 + c3 + c4 + c5, -2*(c3 + c4)]
+  C[11] = [0, 0, -c2 - c4, 2*(c1 + c2 + c3 + c4)]
+rank C over Q(c1,...,c5): 4 (generic kernel is 0)
+
+Der(T2) is the 2-space {e=D(M)_M free; a=c=h=j=0; s=0}.
+Standard space Der + {gamma central, gamma(M)=0} is c=a, h=j, s=0, e free (dim 4).
+Thus V_f⊆Std iff every kernel vector of C has c=a and h=j, and s=0.

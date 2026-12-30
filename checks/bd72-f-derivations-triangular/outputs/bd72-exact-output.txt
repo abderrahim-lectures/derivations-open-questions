@@ -1,0 +1,205 @@
+
+==============================================================================
+1. Uniform T_2(R) degree-3 counterexample f=x3[x1,x2]
+==============================================================================
+F_2: tuples_checked=512 ok=True dimDer=2 dim_all_central_gamma=3 D_in_Der+allGamma=False
+F_3: tuples_checked=19683 ok=True dimDer=2 dim_all_central_gamma=3 D_in_Der+allGamma=False
+F_5: tuples_checked=27 ok=True dimDer=2 dim_all_central_gamma=3 D_in_Der+allGamma=False
+F_7: tuples_checked=27 ok=True dimDer=2 dim_all_central_gamma=3 D_in_Der+allGamma=False
+
+==============================================================================
+2. T_2(K): degree-2 Lie polynomial [x1,x2]
+==============================================================================
+F_2: dimV=4 dimStd=4 dimDer=2 dimGamma_f=2 dimSum=4 V⊆Std=True Std⊆V=True
+F_3: dimV=4 dimStd=4 dimDer=2 dimGamma_f=2 dimSum=4 V⊆Std=True Std⊆V=True
+F_5: dimV=4 dimStd=4 dimDer=2 dimGamma_f=2 dimSum=4 V⊆Std=True Std⊆V=True
+F_7: dimV=4 dimStd=4 dimDer=2 dimGamma_f=2 dimSum=4 V⊆Std=True Std⊆V=True
+
+==============================================================================
+3. T_2(F_p): exhaustive projective nonzero degree-3 f with alpha=0
+==============================================================================
+F_2: projective nonzero forms=31, dimDer=2, dimGamma_f=2, dimStd=4
+  count=  24 dimV=3 dimStd=4 dimSum=5 V⊆Std=False Std⊆V=False equal=False
+  count=   3 dimV=4 dimStd=4 dimSum=5 V⊆Std=False Std⊆V=False equal=False
+  count=   3 dimV=5 dimStd=4 dimSum=5 V⊆Std=False Std⊆V=True equal=False
+  count=   1 dimV=6 dimStd=4 dimSum=7 V⊆Std=False Std⊆V=False equal=False
+F_3: projective nonzero forms=121, dimDer=2, dimGamma_f=2, dimStd=4
+  count=  72 dimV=2 dimStd=4 dimSum=4 V⊆Std=True Std⊆V=False equal=False
+  count=   8 dimV=3 dimStd=4 dimSum=4 V⊆Std=True Std⊆V=False equal=False
+  count=  36 dimV=3 dimStd=4 dimSum=5 V⊆Std=False Std⊆V=False equal=False
+  count=   4 dimV=4 dimStd=4 dimSum=4 V⊆Std=True Std⊆V=True equal=True
+  count=   1 dimV=6 dimStd=4 dimSum=7 V⊆Std=False Std⊆V=False equal=False
+F_5: projective nonzero forms=781, dimDer=2, dimGamma_f=2, dimStd=4
+  count= 600 dimV=2 dimStd=4 dimSum=4 V⊆Std=True Std⊆V=False equal=False
+  count=  24 dimV=3 dimStd=4 dimSum=4 V⊆Std=True Std⊆V=False equal=False
+  count= 150 dimV=3 dimStd=4 dimSum=5 V⊆Std=False Std⊆V=False equal=False
+  count=   6 dimV=4 dimStd=4 dimSum=4 V⊆Std=True Std⊆V=True equal=True
+  count=   1 dimV=6 dimStd=4 dimSum=7 V⊆Std=False Std⊆V=False equal=False
+F_7: projective nonzero forms=2801, dimDer=2, dimGamma_f=2, dimStd=4
+  count=2352 dimV=2 dimStd=4 dimSum=4 V⊆Std=True Std⊆V=False equal=False
+  count=  48 dimV=3 dimStd=4 dimSum=4 V⊆Std=True Std⊆V=False equal=False
+  count= 392 dimV=3 dimStd=4 dimSum=5 V⊆Std=False Std⊆V=False equal=False
+  count=   8 dimV=4 dimStd=4 dimSum=4 V⊆Std=True Std⊆V=True equal=True
+  count=   1 dimV=6 dimStd=4 dimSum=7 V⊆Std=False Std⊆V=False equal=False
+
+==============================================================================
+3b. T_2(K): the five standard coefficient-space basis polynomials
+==============================================================================
+e1=123-321: F2[V=4,Std=4,V⊆Std=False,equal=False] F3[V=3,Std=4,V⊆Std=False,equal=False] F5[V=3,Std=4,V⊆Std=False,equal=False]
+e2=132-321: F2[V=3,Std=4,V⊆Std=False,equal=False] F3[V=2,Std=4,V⊆Std=True,equal=False] F5[V=2,Std=4,V⊆Std=True,equal=False]
+e3=213-321: F2[V=3,Std=4,V⊆Std=False,equal=False] F3[V=2,Std=4,V⊆Std=True,equal=False] F5[V=2,Std=4,V⊆Std=True,equal=False]
+e4=231-321: F2[V=3,Std=4,V⊆Std=False,equal=False] F3[V=3,Std=4,V⊆Std=False,equal=False] F5[V=3,Std=4,V⊆Std=False,equal=False]
+e5=312-321: F2[V=3,Std=4,V⊆Std=False,equal=False] F3[V=3,Std=4,V⊆Std=False,equal=False] F5[V=3,Std=4,V⊆Std=False,equal=False]
+
+==============================================================================
+4. Condition gamma(f(A,...))=0 vs delta+gamma being an f-derivation on T2
+==============================================================================
+F_2 explicit sufficiency failure f=[x,y]z, gamma(E11)=I: gamma_fvalues_zero=True, at (E11,E12,E11) LHS=(0, 0, 0) RHS=(0, 1, 0), fails=True
+F_3 explicit sufficiency failure f=[x,y]z, gamma(E11)=I: gamma_fvalues_zero=True, at (E11,E12,E11) LHS=(0, 0, 0) RHS=(0, 1, 0), fails=True
+F_2: 31 forms; forms with nonzero admissible gamma but gamma not f-derivation=28; forms with f-derivation delta+gamma having gamma(f(A...))!=0=0
+F_3: 121 forms; forms with nonzero admissible gamma but gamma not f-derivation=117; forms with f-derivation delta+gamma having gamma(f(A...))!=0=0
+
+==============================================================================
+5. Exhaustive projective degree-3 scans on T3, block-upper, incidence algebras
+==============================================================================
+degree2 T_3(F_2): dimV=8 dimStd=8 V⊆Std=True Std⊆V=True
+degree2 BlockUpper(2,F_2): dimV=8 dimStd=8 V⊆Std=True Std⊆V=True
+degree2 BlockUpper(3,F_2): dimV=14 dimStd=14 V⊆Std=True Std⊆V=True
+degree2 V3(F_2): dimV=7 dimStd=7 V⊆Std=True Std⊆V=True
+degree2 Star3Min(F_2): dimV=10 dimStd=10 V⊆Std=True Std⊆V=True
+degree2 Fork4(F_2): dimV=11 dimStd=11 V⊆Std=True Std⊆V=True
+degree2 TwoAbove1(F_2): dimV=12 dimStd=12 V⊆Std=True Std⊆V=True
+degree2 Diamond4(F_2): dimV=12 dimStd=12 V⊆Std=True Std⊆V=True
+degree2 Chain(4,F_2): dimV=13 dimStd=13 V⊆Std=True Std⊆V=True
+degree2 T_3(F_3): dimV=8 dimStd=8 V⊆Std=True Std⊆V=True
+degree2 BlockUpper(2,F_3): dimV=8 dimStd=8 V⊆Std=True Std⊆V=True
+degree2 BlockUpper(3,F_3): dimV=14 dimStd=14 V⊆Std=True Std⊆V=True
+degree2 V3(F_3): dimV=7 dimStd=7 V⊆Std=True Std⊆V=True
+degree2 Star3Min(F_3): dimV=10 dimStd=10 V⊆Std=True Std⊆V=True
+degree2 Fork4(F_3): dimV=11 dimStd=11 V⊆Std=True Std⊆V=True
+degree2 TwoAbove1(F_3): dimV=12 dimStd=12 V⊆Std=True Std⊆V=True
+degree2 Diamond4(F_3): dimV=12 dimStd=12 V⊆Std=True Std⊆V=True
+degree2 Chain(4,F_3): dimV=13 dimStd=13 V⊆Std=True Std⊆V=True
+
+T_3(F_2) dim=6 Der=5 gamma_f=3 forms=31
+  count=  27 dimV=6 dimStd=8 dimSum=9 V⊆Std=False Std⊆V=False equal=False
+  count=   1 dimV=7 dimStd=8 dimSum=10 V⊆Std=False Std⊆V=False equal=False
+  count=   3 dimV=9 dimStd=8 dimSum=9 V⊆Std=False Std⊆V=True equal=False
+BlockUpper(2,F_2) dim=4 Der=6 gamma_f=2 forms=31
+  count=  24 dimV=7 dimStd=8 dimSum=9 V⊆Std=False Std⊆V=False equal=False
+  count=   3 dimV=8 dimStd=8 dimSum=9 V⊆Std=False Std⊆V=False equal=False
+  count=   3 dimV=9 dimStd=8 dimSum=9 V⊆Std=False Std⊆V=True equal=False
+  count=   1 dimV=11 dimStd=8 dimSum=12 V⊆Std=False Std⊆V=False equal=False
+BlockUpper(3,F_2) dim=5 Der=12 gamma_f=2 forms=31
+  count=  24 dimV=13 dimStd=14 dimSum=15 V⊆Std=False Std⊆V=False equal=False
+  count=   3 dimV=14 dimStd=14 dimSum=15 V⊆Std=False Std⊆V=False equal=False
+  count=   3 dimV=15 dimStd=14 dimSum=15 V⊆Std=False Std⊆V=True equal=False
+  count=   1 dimV=18 dimStd=14 dimSum=19 V⊆Std=False Std⊆V=False equal=False
+V3(F_2) dim=5 Der=4 gamma_f=3 forms=31
+  count=  27 dimV=5 dimStd=7 dimSum=8 V⊆Std=False Std⊆V=False equal=False
+  count=   3 dimV=9 dimStd=7 dimSum=9 V⊆Std=False Std⊆V=True equal=False
+  count=   1 dimV=9 dimStd=7 dimSum=12 V⊆Std=False Std⊆V=False equal=False
+Star3Min(F_2) dim=7 Der=6 gamma_f=4 forms=31
+  count=  27 dimV=7 dimStd=10 dimSum=11 V⊆Std=False Std⊆V=False equal=False
+  count=   3 dimV=13 dimStd=10 dimSum=13 V⊆Std=False Std⊆V=True equal=False
+  count=   1 dimV=13 dimStd=10 dimSum=17 V⊆Std=False Std⊆V=False equal=False
+Fork4(F_2) dim=8 Der=7 gamma_f=4 forms=31
+  count=  27 dimV=8 dimStd=11 dimSum=12 V⊆Std=False Std⊆V=False equal=False
+  count=   1 dimV=11 dimStd=11 dimSum=15 V⊆Std=False Std⊆V=False equal=False
+  count=   3 dimV=13 dimStd=11 dimSum=13 V⊆Std=False Std⊆V=True equal=False
+TwoAbove1(F_2) dim=9 Der=8 gamma_f=4 forms=31
+  count=  27 dimV=9 dimStd=12 dimSum=13 V⊆Std=False Std⊆V=False equal=False
+  count=   1 dimV=11 dimStd=12 dimSum=15 V⊆Std=False Std⊆V=False equal=False
+  count=   3 dimV=13 dimStd=12 dimSum=13 V⊆Std=False Std⊆V=True equal=False
+Diamond4(F_2) dim=9 Der=8 gamma_f=4 forms=31
+  count=  27 dimV=9 dimStd=12 dimSum=13 V⊆Std=False Std⊆V=False equal=False
+  count=   1 dimV=10 dimStd=12 dimSum=14 V⊆Std=False Std⊆V=False equal=False
+  count=   3 dimV=13 dimStd=12 dimSum=13 V⊆Std=False Std⊆V=True equal=False
+Chain(4,F_2) dim=10 Der=9 gamma_f=4 forms=31
+  count=  27 dimV=10 dimStd=13 dimSum=14 V⊆Std=False Std⊆V=False equal=False
+  count=   1 dimV=11 dimStd=13 dimSum=15 V⊆Std=False Std⊆V=False equal=False
+  count=   3 dimV=14 dimStd=13 dimSum=14 V⊆Std=False Std⊆V=True equal=False
+T_3(F_3) dim=6 Der=5 gamma_f=3 forms=121
+  count= 116 dimV=5 dimStd=8 dimSum=8 V⊆Std=True Std⊆V=False equal=False
+  count=   1 dimV=6 dimStd=8 dimSum=9 V⊆Std=False Std⊆V=False equal=False
+  count=   4 dimV=8 dimStd=8 dimSum=8 V⊆Std=True Std⊆V=True equal=True
+BlockUpper(2,F_3) dim=4 Der=6 gamma_f=2 forms=121
+  count=  72 dimV=6 dimStd=8 dimSum=8 V⊆Std=True Std⊆V=False equal=False
+  count=   8 dimV=7 dimStd=8 dimSum=8 V⊆Std=True Std⊆V=False equal=False
+  count=  36 dimV=7 dimStd=8 dimSum=9 V⊆Std=False Std⊆V=False equal=False
+  count=   4 dimV=8 dimStd=8 dimSum=8 V⊆Std=True Std⊆V=True equal=True
+  count=   1 dimV=11 dimStd=8 dimSum=12 V⊆Std=False Std⊆V=False equal=False
+BlockUpper(3,F_3) dim=5 Der=12 gamma_f=2 forms=121
+  count=  72 dimV=12 dimStd=14 dimSum=14 V⊆Std=True Std⊆V=False equal=False
+  count=   8 dimV=13 dimStd=14 dimSum=14 V⊆Std=True Std⊆V=False equal=False
+  count=  36 dimV=13 dimStd=14 dimSum=15 V⊆Std=False Std⊆V=False equal=False
+  count=   4 dimV=14 dimStd=14 dimSum=14 V⊆Std=True Std⊆V=True equal=True
+  count=   1 dimV=18 dimStd=14 dimSum=19 V⊆Std=False Std⊆V=False equal=False
+V3(F_3) dim=5 Der=4 gamma_f=3 forms=121
+  count= 104 dimV=4 dimStd=7 dimSum=7 V⊆Std=True Std⊆V=False equal=False
+  count=  12 dimV=5 dimStd=7 dimSum=8 V⊆Std=False Std⊆V=False equal=False
+  count=   4 dimV=7 dimStd=7 dimSum=7 V⊆Std=True Std⊆V=True equal=True
+  count=   1 dimV=9 dimStd=7 dimSum=12 V⊆Std=False Std⊆V=False equal=False
+Star3Min(F_3) dim=7 Der=6 gamma_f=4 forms=121
+  count= 104 dimV=6 dimStd=10 dimSum=10 V⊆Std=True Std⊆V=False equal=False
+  count=  12 dimV=7 dimStd=10 dimSum=11 V⊆Std=False Std⊆V=False equal=False
+  count=   4 dimV=10 dimStd=10 dimSum=10 V⊆Std=True Std⊆V=True equal=True
+  count=   1 dimV=13 dimStd=10 dimSum=17 V⊆Std=False Std⊆V=False equal=False
+Fork4(F_3) dim=8 Der=7 gamma_f=4 forms=121
+  count= 116 dimV=7 dimStd=11 dimSum=11 V⊆Std=True Std⊆V=False equal=False
+  count=   1 dimV=10 dimStd=11 dimSum=14 V⊆Std=False Std⊆V=False equal=False
+  count=   4 dimV=11 dimStd=11 dimSum=11 V⊆Std=True Std⊆V=True equal=True
+TwoAbove1(F_3) dim=9 Der=8 gamma_f=4 forms=121
+  count= 116 dimV=8 dimStd=12 dimSum=12 V⊆Std=True Std⊆V=False equal=False
+  count=   1 dimV=10 dimStd=12 dimSum=14 V⊆Std=False Std⊆V=False equal=False
+  count=   4 dimV=12 dimStd=12 dimSum=12 V⊆Std=True Std⊆V=True equal=True
+Diamond4(F_3) dim=9 Der=8 gamma_f=4 forms=121
+  count= 116 dimV=8 dimStd=12 dimSum=12 V⊆Std=True Std⊆V=False equal=False
+  count=   1 dimV=9 dimStd=12 dimSum=13 V⊆Std=False Std⊆V=False equal=False
+  count=   4 dimV=12 dimStd=12 dimSum=12 V⊆Std=True Std⊆V=True equal=True
+Chain(4,F_3) dim=10 Der=9 gamma_f=4 forms=121
+  count= 116 dimV=9 dimStd=13 dimSum=13 V⊆Std=True Std⊆V=False equal=False
+  count=   1 dimV=10 dimStd=13 dimSum=14 V⊆Std=False Std⊆V=False equal=False
+  count=   4 dimV=13 dimStd=13 dimSum=13 V⊆Std=True Std⊆V=True equal=True
+
+==============================================================================
+6. Selected degree-4 alpha=0 polynomials
+==============================================================================
+T_2(F_2) dim=3 Der=2
+  d4:[x1,x2][x3,x4]: nonzero_basis_values=0/81 dimV=9 dimStd=5 dimDer+allGamma=5 V⊆Std=False
+  d4:[[x1,x2],[x3,x4]]: nonzero_basis_values=0/81 dimV=9 dimStd=5 dimDer+allGamma=5 V⊆Std=False
+  d4:[[[x1,x2],x3],x4]: nonzero_basis_values=16/81 dimV=4 dimStd=4 dimDer+allGamma=5 V⊆Std=True
+  d4:alternating_s4: nonzero_basis_values=0/81 dimV=9 dimStd=5 dimDer+allGamma=5 V⊆Std=False
+T_2(F_3) dim=3 Der=2
+  d4:[x1,x2][x3,x4]: nonzero_basis_values=0/81 dimV=9 dimStd=5 dimDer+allGamma=5 V⊆Std=False
+  d4:[[x1,x2],[x3,x4]]: nonzero_basis_values=0/81 dimV=9 dimStd=5 dimDer+allGamma=5 V⊆Std=False
+  d4:[[[x1,x2],x3],x4]: nonzero_basis_values=16/81 dimV=5 dimStd=4 dimDer+allGamma=5 V⊆Std=False
+  d4:alternating_s4: nonzero_basis_values=0/81 dimV=9 dimStd=5 dimDer+allGamma=5 V⊆Std=False
+BlockUpper(2,F_2) dim=4 Der=6
+  d4:[x1,x2][x3,x4]: nonzero_basis_values=0/256 dimV=16 dimStd=10 dimDer+allGamma=10 V⊆Std=False
+  d4:[[x1,x2],[x3,x4]]: nonzero_basis_values=0/256 dimV=16 dimStd=10 dimDer+allGamma=10 V⊆Std=False
+  d4:[[[x1,x2],x3],x4]: nonzero_basis_values=32/256 dimV=8 dimStd=8 dimDer+allGamma=10 V⊆Std=True
+  d4:alternating_s4: nonzero_basis_values=0/256 dimV=16 dimStd=10 dimDer+allGamma=10 V⊆Std=False
+BlockUpper(2,F_3) dim=4 Der=6
+  d4:[x1,x2][x3,x4]: nonzero_basis_values=0/256 dimV=16 dimStd=10 dimDer+allGamma=10 V⊆Std=False
+  d4:[[x1,x2],[x3,x4]]: nonzero_basis_values=0/256 dimV=16 dimStd=10 dimDer+allGamma=10 V⊆Std=False
+  d4:[[[x1,x2],x3],x4]: nonzero_basis_values=32/256 dimV=9 dimStd=8 dimDer+allGamma=10 V⊆Std=False
+  d4:alternating_s4: nonzero_basis_values=0/256 dimV=16 dimStd=10 dimDer+allGamma=10 V⊆Std=False
+Star3Min(F_2) dim=7 Der=6
+  d4:[x1,x2][x3,x4]: nonzero_basis_values=0/2401 dimV=49 dimStd=13 dimDer+allGamma=13 V⊆Std=False
+Star3Min(F_3) dim=7 Der=6
+  d4:[x1,x2][x3,x4]: nonzero_basis_values=0/2401 dimV=49 dimStd=13 dimDer+allGamma=13 V⊆Std=False
+T_3(F_2) dim=6 Der=5
+  d4:[x1,x2][x3,x4]: nonzero_basis_values=16/1296 dimV=18 dimStd=10 dimDer+allGamma=11 V⊆Std=False
+T_3(F_3) dim=6 Der=5
+  d4:[x1,x2][x3,x4]: nonzero_basis_values=16/1296 dimV=18 dimStd=10 dimDer+allGamma=11 V⊆Std=False
+Diamond4(F_2) dim=9 Der=8
+  d4:[x1,x2][x3,x4]: nonzero_basis_values=32/6561 dimV=24 dimStd=16 dimDer+allGamma=17 V⊆Std=False
+Diamond4(F_3) dim=9 Der=8
+  d4:[x1,x2][x3,x4]: nonzero_basis_values=32/6561 dimV=24 dimStd=16 dimDer+allGamma=17 V⊆Std=False
+Chain(4,F_2) dim=10 Der=9
+  d4:[x1,x2][x3,x4]: nonzero_basis_values=80/10000 dimV=22 dimStd=16 dimDer+allGamma=19 V⊆Std=False
+Chain(4,F_3) dim=10 Der=9
+  d4:[x1,x2][x3,x4]: nonzero_basis_values=80/10000 dimV=23 dimStd=16 dimDer+allGamma=19 V⊆Std=False
+
+ALL BD-72 EXACT CHECKS COMPLETED
