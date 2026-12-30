@@ -1,3 +1,6 @@
 # Python build artifacts
 __pycache__/
 *.pyc
+
+# Build scratch
+.scratch/
