@@ -1,0 +1,1331 @@
+{
+  "n": 4,
+  "p": 2,
+  "dim": 10,
+  "poset_count": 24,
+  "candidate_count": 1536,
+  "blocked_count": 0,
+  "bad_radical_candidate_count": 0,
+  "rows": [
+    {
+      "relations": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "dim": 10,
+      "abelian": 451,
+      "candidates": 64,
+      "blocked": [],
+      "bad_radical_candidates": [],
+      "shift_equation_dim": 10,
+      "shift_variables": 40,
+      "shifts": 512,
+      "units": 64,
+      "inner_conjugates_D": 64,
+      "normalizable": 64
+    },
+    {
+      "relations": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "dim": 10,
+      "abelian": 451,
+      "candidates": 64,
+      "blocked": [],
+      "bad_radical_candidates": [],
+      "shift_equation_dim": 10,
+      "shift_variables": 40,
+      "shifts": 512,
+      "units": 64,
+      "inner_conjugates_D": 64,
+      "normalizable": 64
+    },
+    {
+      "relations": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "dim": 10,
+      "abelian": 451,
+      "candidates": 64,
+      "blocked": [],
+      "bad_radical_candidates": [],
+      "shift_equation_dim": 10,
+      "shift_variables": 40,
+      "shifts": 512,
+      "units": 64,
+      "inner_conjugates_D": 64,
+      "normalizable": 64
+    },
+    {
+      "relations": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "dim": 10,
+      "abelian": 451,
+      "candidates": 64,
+      "blocked": [],
+      "bad_radical_candidates": [],
+      "shift_equation_dim": 10,
+      "shift_variables": 40,
+      "shifts": 512,
+      "units": 64,
+      "inner_conjugates_D": 64,
+      "normalizable": 64
+    },
+    {
+      "relations": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "dim": 10,
+      "abelian": 451,
+      "candidates": 64,
+      "blocked": [],
+      "bad_radical_candidates": [],
+      "shift_equation_dim": 10,
+      "shift_variables": 40,
+      "shifts": 512,
+      "units": 64,
+      "inner_conjugates_D": 64,
+      "normalizable": 64
+    },
+    {
+      "relations": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "dim": 10,
+      "abelian": 451,
+      "candidates": 64,
+      "blocked": [],
+      "bad_radical_candidates": [],
+      "shift_equation_dim": 10,
+      "shift_variables": 40,
+      "shifts": 512,
+      "units": 64,
+      "inner_conjugates_D": 64,
+      "normalizable": 64
+    },
+    {
+      "relations": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "dim": 10,
+      "abelian": 451,
+      "candidates": 64,
+      "blocked": [],
+      "bad_radical_candidates": [],
+      "shift_equation_dim": 10,
+      "shift_variables": 40,
+      "shifts": 512,
+      "units": 64,
+      "inner_conjugates_D": 64,
+      "normalizable": 64
+    },
+    {
+      "relations": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "dim": 10,
+      "abelian": 451,
+      "candidates": 64,
+      "blocked": [],
+      "bad_radical_candidates": [],
+      "shift_equation_dim": 10,
+      "shift_variables": 40,
+      "shifts": 512,
+      "units": 64,
+      "inner_conjugates_D": 64,
+      "normalizable": 64
+    },
+    {
+      "relations": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "dim": 10,
+      "abelian": 451,
+      "candidates": 64,
+      "blocked": [],
+      "bad_radical_candidates": [],
+      "shift_equation_dim": 10,
+      "shift_variables": 40,
+      "shifts": 512,
+      "units": 64,
+      "inner_conjugates_D": 64,
+      "normalizable": 64
+    },
+    {
+      "relations": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "dim": 10,
+      "abelian": 451,
+      "candidates": 64,
+      "blocked": [],
+      "bad_radical_candidates": [],
+      "shift_equation_dim": 10,
+      "shift_variables": 40,
+      "shifts": 512,
+      "units": 64,
+      "inner_conjugates_D": 64,
+      "normalizable": 64
+    },
+    {
+      "relations": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "dim": 10,
+      "abelian": 451,
+      "candidates": 64,
+      "blocked": [],
+      "bad_radical_candidates": [],
+      "shift_equation_dim": 10,
+      "shift_variables": 40,
+      "shifts": 512,
+      "units": 64,
+      "inner_conjugates_D": 64,
+      "normalizable": 64
+    },
+    {
+      "relations": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "dim": 10,
+      "abelian": 451,
+      "candidates": 64,
+      "blocked": [],
+      "bad_radical_candidates": [],
+      "shift_equation_dim": 10,
+      "shift_variables": 40,
+      "shifts": 512,
+      "units": 64,
+      "inner_conjugates_D": 64,
+      "normalizable": 64
+    },
+    {
+      "relations": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "dim": 10,
+      "abelian": 451,
+      "candidates": 64,
+      "blocked": [],
+      "bad_radical_candidates": [],
+      "shift_equation_dim": 10,
+      "shift_variables": 40,
+      "shifts": 512,
+      "units": 64,
+      "inner_conjugates_D": 64,
+      "normalizable": 64
+    },
+    {
+      "relations": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "dim": 10,
+      "abelian": 451,
+      "candidates": 64,
+      "blocked": [],
+      "bad_radical_candidates": [],
+      "shift_equation_dim": 10,
+      "shift_variables": 40,
+      "shifts": 512,
+      "units": 64,
+      "inner_conjugates_D": 64,
+      "normalizable": 64
+    },
+    {
+      "relations": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "dim": 10,
+      "abelian": 451,
+      "candidates": 64,
+      "blocked": [],
+      "bad_radical_candidates": [],
+      "shift_equation_dim": 10,
+      "shift_variables": 40,
+      "shifts": 512,
+      "units": 64,
+      "inner_conjugates_D": 64,
+      "normalizable": 64
+    },
+    {
+      "relations": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "dim": 10,
+      "abelian": 451,
+      "candidates": 64,
+      "blocked": [],
+      "bad_radical_candidates": [],
+      "shift_equation_dim": 10,
+      "shift_variables": 40,
+      "shifts": 512,
+      "units": 64,
+      "inner_conjugates_D": 64,
+      "normalizable": 64
+    },
+    {
+      "relations": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "dim": 10,
+      "abelian": 451,
+      "candidates": 64,
+      "blocked": [],
+      "bad_radical_candidates": [],
+      "shift_equation_dim": 10,
+      "shift_variables": 40,
+      "shifts": 512,
+      "units": 64,
+      "inner_conjugates_D": 64,
+      "normalizable": 64
+    },
+    {
+      "relations": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "dim": 10,
+      "abelian": 451,
+      "candidates": 64,
+      "blocked": [],
+      "bad_radical_candidates": [],
+      "shift_equation_dim": 10,
+      "shift_variables": 40,
+      "shifts": 512,
+      "units": 64,
+      "inner_conjugates_D": 64,
+      "normalizable": 64
+    },
+    {
+      "relations": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "dim": 10,
+      "abelian": 451,
+      "candidates": 64,
+      "blocked": [],
+      "bad_radical_candidates": [],
+      "shift_equation_dim": 10,
+      "shift_variables": 40,
+      "shifts": 512,
+      "units": 64,
+      "inner_conjugates_D": 64,
+      "normalizable": 64
+    },
+    {
+      "relations": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "dim": 10,
+      "abelian": 451,
+      "candidates": 64,
+      "blocked": [],
+      "bad_radical_candidates": [],
+      "shift_equation_dim": 10,
+      "shift_variables": 40,
+      "shifts": 512,
+      "units": 64,
+      "inner_conjugates_D": 64,
+      "normalizable": 64
+    },
+    {
+      "relations": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "dim": 10,
+      "abelian": 451,
+      "candidates": 64,
+      "blocked": [],
+      "bad_radical_candidates": [],
+      "shift_equation_dim": 10,
+      "shift_variables": 40,
+      "shifts": 512,
+      "units": 64,
+      "inner_conjugates_D": 64,
+      "normalizable": 64
+    },
+    {
+      "relations": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "dim": 10,
+      "abelian": 451,
+      "candidates": 64,
+      "blocked": [],
+      "bad_radical_candidates": [],
+      "shift_equation_dim": 10,
+      "shift_variables": 40,
+      "shifts": 512,
+      "units": 64,
+      "inner_conjugates_D": 64,
+      "normalizable": 64
+    },
+    {
+      "relations": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "dim": 10,
+      "abelian": 451,
+      "candidates": 64,
+      "blocked": [],
+      "bad_radical_candidates": [],
+      "shift_equation_dim": 10,
+      "shift_variables": 40,
+      "shifts": 512,
+      "units": 64,
+      "inner_conjugates_D": 64,
+      "normalizable": 64
+    },
+    {
+      "relations": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "dim": 10,
+      "abelian": 451,
+      "candidates": 64,
+      "blocked": [],
+      "bad_radical_candidates": [],
+      "shift_equation_dim": 10,
+      "shift_variables": 40,
+      "shifts": 512,
+      "units": 64,
+      "inner_conjugates_D": 64,
+      "normalizable": 64
+    }
+  ]
+}

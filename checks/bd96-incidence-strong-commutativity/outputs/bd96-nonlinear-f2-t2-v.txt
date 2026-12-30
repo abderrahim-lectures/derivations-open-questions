@@ -1,0 +1,4 @@
+T2(F2): elements=8, graph automorphisms=96, nonlinear=72, all satisfy D-normalization; shifts=8, inners=2
+V(F2): elements=32, allowed shifts=64, inners=4, all 9 possible D-images normalize to D
+V(F2): commute-graph automorphism count = 72 * 2^16 = 4718592 (from quotient Aut order 72)
+ALL CHECKS PASSED

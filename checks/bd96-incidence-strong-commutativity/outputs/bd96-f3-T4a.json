@@ -1,0 +1,47 @@
+{
+  "relations": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      3,
+      3
+    ]
+  ],
+  "dim": 8,
+  "abelian": 232,
+  "candidates": 108,
+  "blocked": [],
+  "bad_radical_candidates": [],
+  "shift_equation_dim": 10,
+  "shift_variables": 32,
+  "shifts": 26244,
+  "units": 1296,
+  "inner_conjugates_D": 81,
+  "normalizable": 108
+}

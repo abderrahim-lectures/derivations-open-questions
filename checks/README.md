@@ -24,3 +24,11 @@ that lists its dependencies and one reproduction command.
   against 23 and 25 against 24); over $R=\mathbb F_3[x,y]/(x,y)^2$ all of
   (A)--(D) hold. Dependencies: Python 3 (standard library only) and
   `sha256sum`. Reproduction from the directory: `bash run_checks.sh`.
+- `bd96-incidence-strong-commutativity/` — proof and exact finite checks for
+  the partial answer to BD-96 (Fornaroli--Khrypchenko--Santulo 2022, p. 19):
+  the conjecture holds for every finite connected height-one poset and every
+  finite chain over every field; finite censuses over $\mathbb F_2$ and
+  $\mathbb F_3$ through four points found no counterexample. Dependencies:
+  Python 3 (standard library only) and `sha256sum`. Reproduction from the
+  directory: `bash run_checks.sh` (core, about 3.5 minutes) or
+  `bash run_full.sh` (all scans, about 20--40 minutes).

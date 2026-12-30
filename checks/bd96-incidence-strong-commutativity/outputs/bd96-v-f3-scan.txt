@@ -1,0 +1,20 @@
+p 3 GL2 48
+progress 10000 fix 10000 unfix 0 time X
+progress 20000 fix 20000 unfix 0 time X
+progress 30000 fix 30000 unfix 0 time X
+progress 40000 fix 40000 unfix 0 time X
+progress 50000 fix 50000 unfix 0 time X
+progress 60000 fix 60000 unfix 0 time X
+progress 70000 fix 70000 unfix 0 time X
+progress 80000 fix 80000 unfix 0 time X
+progress 90000 fix 90000 unfix 0 time X
+progress 100000 fix 100000 unfix 0 time X
+progress 110000 fix 110000 unfix 0 time X
+progress 120000 fix 120000 unfix 0 time X
+progress 130000 fix 130000 unfix 0 time X
+progress 140000 fix 140000 unfix 0 time X
+progress 150000 fix 150000 unfix 0 time X
+progress 160000 fix 160000 unfix 0 time X
+progress 170000 fix 170000 unfix 0 time X
+progress 180000 fix 180000 unfix 0 time X
+total 186624 fix 186624 unfix 0 time X

@@ -1,0 +1,436 @@
+{
+  "field": "F_2",
+  "dimension": 3,
+  "algebra_elements": 8,
+  "invertible_linear_maps": 168,
+  "bijective_strong_commutativity_preservers": 24,
+  "bijective_strong_shifts": 8,
+  "units": 2,
+  "inner_automorphisms": 2,
+  "normalized_maps": 24,
+  "counterexamples": 0,
+  "shift_inner_pairs_tested_until_first_witness": 56,
+  "failure_maps": [],
+  "sample_witnesses": [
+    {
+      "phi": "e1 -> (0,0,1); e12 -> (0,1,0); e2 -> (1,0,0)",
+      "alpha_rows_D_then_columns_e1_e12_e2": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "unit_coordinates_e1_e12_e2": [
+        1,
+        0,
+        1
+      ],
+      "normalized_map": "e1 -> (0,0,1); e12 -> (0,1,0); e2 -> (1,0,0)"
+    },
+    {
+      "phi": "e1 -> (0,0,1); e12 -> (0,1,1); e2 -> (1,0,0)",
+      "alpha_rows_D_then_columns_e1_e12_e2": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "unit_coordinates_e1_e12_e2": [
+        1,
+        0,
+        1
+      ],
+      "normalized_map": "e1 -> (0,0,1); e12 -> (0,1,1); e2 -> (1,0,0)"
+    },
+    {
+      "phi": "e1 -> (0,0,1); e12 -> (1,1,0); e2 -> (1,0,0)",
+      "alpha_rows_D_then_columns_e1_e12_e2": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "unit_coordinates_e1_e12_e2": [
+        1,
+        0,
+        1
+      ],
+      "normalized_map": "e1 -> (0,0,1); e12 -> (1,1,0); e2 -> (1,0,0)"
+    },
+    {
+      "phi": "e1 -> (0,0,1); e12 -> (1,1,1); e2 -> (1,0,0)",
+      "alpha_rows_D_then_columns_e1_e12_e2": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "unit_coordinates_e1_e12_e2": [
+        1,
+        0,
+        1
+      ],
+      "normalized_map": "e1 -> (0,0,1); e12 -> (1,1,1); e2 -> (1,0,0)"
+    },
+    {
+      "phi": "e1 -> (0,1,0); e12 -> (0,0,1); e2 -> (1,1,1)",
+      "alpha_rows_D_then_columns_e1_e12_e2": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "unit_coordinates_e1_e12_e2": [
+        1,
+        1,
+        1
+      ],
+      "normalized_map": "e1 -> (0,0,1); e12 -> (0,1,1); e2 -> (1,0,0)"
+    },
+    {
+      "phi": "e1 -> (0,1,0); e12 -> (0,1,1); e2 -> (1,1,1)",
+      "alpha_rows_D_then_columns_e1_e12_e2": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "unit_coordinates_e1_e12_e2": [
+        1,
+        1,
+        1
+      ],
+      "normalized_map": "e1 -> (0,0,1); e12 -> (0,1,0); e2 -> (1,0,0)"
+    },
+    {
+      "phi": "e1 -> (0,1,0); e12 -> (1,0,0); e2 -> (1,1,1)",
+      "alpha_rows_D_then_columns_e1_e12_e2": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "unit_coordinates_e1_e12_e2": [
+        1,
+        1,
+        1
+      ],
+      "normalized_map": "e1 -> (0,0,1); e12 -> (1,1,0); e2 -> (1,0,0)"
+    },
+    {
+      "phi": "e1 -> (0,1,0); e12 -> (1,1,0); e2 -> (1,1,1)",
+      "alpha_rows_D_then_columns_e1_e12_e2": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "unit_coordinates_e1_e12_e2": [
+        1,
+        1,
+        1
+      ],
+      "normalized_map": "e1 -> (0,0,1); e12 -> (1,1,1); e2 -> (1,0,0)"
+    },
+    {
+      "phi": "e1 -> (0,1,1); e12 -> (0,0,1); e2 -> (1,1,0)",
+      "alpha_rows_D_then_columns_e1_e12_e2": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "unit_coordinates_e1_e12_e2": [
+        1,
+        1,
+        1
+      ],
+      "normalized_map": "e1 -> (0,0,1); e12 -> (0,1,1); e2 -> (1,0,0)"
+    },
+    {
+      "phi": "e1 -> (0,1,1); e12 -> (0,1,0); e2 -> (1,1,0)",
+      "alpha_rows_D_then_columns_e1_e12_e2": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "unit_coordinates_e1_e12_e2": [
+        1,
+        1,
+        1
+      ],
+      "normalized_map": "e1 -> (0,0,1); e12 -> (0,1,0); e2 -> (1,0,0)"
+    },
+    {
+      "phi": "e1 -> (0,1,1); e12 -> (1,0,0); e2 -> (1,1,0)",
+      "alpha_rows_D_then_columns_e1_e12_e2": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "unit_coordinates_e1_e12_e2": [
+        1,
+        1,
+        1
+      ],
+      "normalized_map": "e1 -> (0,0,1); e12 -> (1,1,0); e2 -> (1,0,0)"
+    },
+    {
+      "phi": "e1 -> (0,1,1); e12 -> (1,1,1); e2 -> (1,1,0)",
+      "alpha_rows_D_then_columns_e1_e12_e2": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "unit_coordinates_e1_e12_e2": [
+        1,
+        1,
+        1
+      ],
+      "normalized_map": "e1 -> (0,0,1); e12 -> (1,1,1); e2 -> (1,0,0)"
+    },
+    {
+      "phi": "e1 -> (1,1,0); e12 -> (0,0,1); e2 -> (0,1,1)",
+      "alpha_rows_D_then_columns_e1_e12_e2": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "unit_coordinates_e1_e12_e2": [
+        1,
+        1,
+        1
+      ],
+      "normalized_map": "e1 -> (1,0,0); e12 -> (0,1,1); e2 -> (0,0,1)"
+    },
+    {
+      "phi": "e1 -> (1,1,0); e12 -> (0,1,0); e2 -> (0,1,1)",
+      "alpha_rows_D_then_columns_e1_e12_e2": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "unit_coordinates_e1_e12_e2": [
+        1,
+        1,
+        1
+      ],
+      "normalized_map": "e1 -> (1,0,0); e12 -> (0,1,0); e2 -> (0,0,1)"
+    },
+    {
+      "phi": "e1 -> (1,1,0); e12 -> (1,0,0); e2 -> (0,1,1)",
+      "alpha_rows_D_then_columns_e1_e12_e2": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "unit_coordinates_e1_e12_e2": [
+        1,
+        1,
+        1
+      ],
+      "normalized_map": "e1 -> (1,0,0); e12 -> (1,1,0); e2 -> (0,0,1)"
+    },
+    {
+      "phi": "e1 -> (1,1,0); e12 -> (1,1,1); e2 -> (0,1,1)",
+      "alpha_rows_D_then_columns_e1_e12_e2": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "unit_coordinates_e1_e12_e2": [
+        1,
+        1,
+        1
+      ],
+      "normalized_map": "e1 -> (1,0,0); e12 -> (1,1,1); e2 -> (0,0,1)"
+    },
+    {
+      "phi": "e1 -> (1,1,1); e12 -> (0,0,1); e2 -> (0,1,0)",
+      "alpha_rows_D_then_columns_e1_e12_e2": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "unit_coordinates_e1_e12_e2": [
+        1,
+        1,
+        1
+      ],
+      "normalized_map": "e1 -> (1,0,0); e12 -> (0,1,1); e2 -> (0,0,1)"
+    },
+    {
+      "phi": "e1 -> (1,1,1); e12 -> (0,1,1); e2 -> (0,1,0)",
+      "alpha_rows_D_then_columns_e1_e12_e2": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "unit_coordinates_e1_e12_e2": [
+        1,
+        1,
+        1
+      ],
+      "normalized_map": "e1 -> (1,0,0); e12 -> (0,1,0); e2 -> (0,0,1)"
+    },
+    {
+      "phi": "e1 -> (1,1,1); e12 -> (1,0,0); e2 -> (0,1,0)",
+      "alpha_rows_D_then_columns_e1_e12_e2": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "unit_coordinates_e1_e12_e2": [
+        1,
+        1,
+        1
+      ],
+      "normalized_map": "e1 -> (1,0,0); e12 -> (1,1,0); e2 -> (0,0,1)"
+    },
+    {
+      "phi": "e1 -> (1,1,1); e12 -> (1,1,0); e2 -> (0,1,0)",
+      "alpha_rows_D_then_columns_e1_e12_e2": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "unit_coordinates_e1_e12_e2": [
+        1,
+        1,
+        1
+      ],
+      "normalized_map": "e1 -> (1,0,0); e12 -> (1,1,1); e2 -> (0,0,1)"
+    }
+  ]
+}
