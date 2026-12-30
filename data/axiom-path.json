@@ -519,7 +519,7 @@
    "kind": "conjecture",
    "name": "Herstein Problem 3",
    "statement": "Is every Lie derivation of a simple ring a derivation plus a map into the centre?",
-   "status": "open",
+   "status": "refuted",
    "depends_on": [
     "def_lie_derivation"
    ],

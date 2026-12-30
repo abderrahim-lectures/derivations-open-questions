@@ -245,6 +245,7 @@ def build(cache: dict) -> str:
 
     # Results: the register in simple terms
     settled_reg = [i for i in bd + r if i["cls"] == "settled"]
+    refuted_reg = [i for i in bd + r if i["cls"] == "refuted"]
     partly_reg = [i for i in bd + r if i["cls"] == "partly"]
     open_reg = [i for i in bd + r if i["cls"] == "open"]
     sd_items = [
@@ -262,10 +263,13 @@ def build(cache: dict) -> str:
     res_body = (
         f'<div class="prose"><p>{render_mixed(res_intro, cache)}</p></div>'
         + jump([("proved", "Settled in the literature", len(sd) + len(settled_reg)),
+                ("refuted", "Refuted", len(refuted_reg)),
                 ("partly", "Partly settled", len(partly_reg)),
                 ("open", "Still open", len(open_reg))])
         + board("proved", "Settled in the literature", sd_items
                 + [register_item(i, cache, reg["notes"]) for i in settled_reg])
+        + board("refuted", "Refuted",
+                [register_item(i, cache, reg["notes"]) for i in refuted_reg])
         + board("partly", "Partly settled",
                 [register_item(i, cache, reg["notes"]) for i in partly_reg])
         + board("open", "Still open",
@@ -321,6 +325,7 @@ def build(cache: dict) -> str:
         f"states: {bd_cls.get('open', 0) + r_cls.get('open', 0)} open, "
         f"{bd_cls.get('partly', 0) + r_cls.get('partly', 0)} partly settled, "
         f"{bd_cls.get('settled', 0) + r_cls.get('settled', 0)} settled in the register, "
+        f"{bd_cls.get('refuted', 0) + r_cls.get('refuted', 0)} refuted, "
         f"plus {len(sd)} settled items in the literature.",
         f"Axiom path: {ap['total']} nodes; kinds "
         + ", ".join(f"{k} {v}" for k, v in sorted(ap["kinds"].items())) + "; status "

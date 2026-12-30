@@ -46,6 +46,8 @@ def classify_state(state: str) -> str:
     s = state.lower()
     if s.startswith("settled for") or s.startswith("settled when"):
         return "partly"
+    if s.startswith("refuted"):
+        return "refuted"
     if s.startswith("settled"):
         return "settled"
     if "partly settled" in s or "mostly settled" in s:

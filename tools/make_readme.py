@@ -87,6 +87,7 @@ def build() -> str:
         "work settles, with the paper that settles each one.\n")
     out.append(table(["Board", "Items"], [
         ["Settled in the literature", str(len(sd) + bd_cls.get("settled", 0) + r_cls.get("settled", 0))],
+        ["Refuted", str(bd_cls.get("refuted", 0) + r_cls.get("refuted", 0))],
         ["Partly settled", str(bd_cls.get("partly", 0) + r_cls.get("partly", 0))],
         ["Still open", str(bd_cls.get("open", 0) + r_cls.get("open", 0))],
     ]))
@@ -96,6 +97,11 @@ def build() -> str:
     out.append("")
     for i in bd + r:
         if i["cls"] == "settled":
+            out.append(register_line(i))
+    out.append("")
+    out.append("### Refuted\n")
+    for i in bd + r:
+        if i["cls"] == "refuted":
             out.append(register_line(i))
     out.append("")
     out.append("### Partly settled\n")
@@ -147,7 +153,8 @@ def build() -> str:
         f"states: {bd_cls.get('open', 0) + r_cls.get('open', 0)} open, "
         f"{bd_cls.get('partly', 0) + r_cls.get('partly', 0)} partly settled, "
         f"{bd_cls.get('settled', 0) + r_cls.get('settled', 0)} settled in the "
-        f"register, plus {len(sd)} settled items in the literature.",
+        f"register, {bd_cls.get('refuted', 0) + r_cls.get('refuted', 0)} refuted, "
+        f"plus {len(sd)} settled items in the literature.",
         f"Axiom path: {ap['total']} nodes; kinds "
         + ", ".join(f"{k} {v}" for k, v in sorted(ap["kinds"].items())) + "; status "
         + ", ".join(f"{k} {v}" for k, v in sorted(ap["statuses"].items())) + ".",

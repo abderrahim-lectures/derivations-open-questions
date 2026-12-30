@@ -35,7 +35,7 @@ These are in the shared layer `lean/Research/`. This turn reused them without a 
 From `python3 tools/scripts/axiom-path.py status ledger/projects/derivations-open-questions`:
 
 - 146 nodes: 1 axiom, 11 definitions, 87 conjectures, 47 references.
-- Status: proved 10, cited 58, open 78.
+- Status: proved 10, cited 58, open 77, refuted 1.
 - Results and conjectures with a Lean check: 0 of 87.
 
 ## Next step
@@ -48,10 +48,12 @@ These results are settled in the register but have no Lean declaration yet; see 
 
 - **BD-94 (settled, own result; formerly R-26).** The exterior algebra $B$ on two generators over $\mathbb F_3$ and $A=M_2(B)$ carry a nonstandard Lie triple derivation; $\dim L=25$ against $\dim S=24$. The finite certificate is `checks/r26-m2-lie-triple-derivations/`. A Lean formalization would define $B$ and $M_2(B)$ over $\mathbb F_3$, state the formula for $\delta$, prove $\delta(\delta$-identity) on all basis triples and prove $\delta$ is not of the form $d+\gamma$ (the direct argument in the check README).
 - **BD-92 and BD-93 (settled, own result).** The 10-dimensional algebra $A_{10}$ over $\mathbb F_3$ and the map $\delta$ give a Lie derivation outside $\operatorname{Der}+\Gamma_1$ and a Lie triple derivation outside $\operatorname{Der}+\operatorname{SingJordanDer}+\Gamma_2$ (dimensions 24 against 23 and 25 against 24); over $R=\mathbb F_3[x,y]/(x,y)^2$ all of (A)--(D) hold. The finite certificate is `checks/bd92-bd93-nonstandard-lie-derivations/`. A Lean formalization would define $A_{10}$, its table, the hypotheses and the spaces, and check $\delta$ on all basis pairs and triples and its non-membership in the standard subspaces.
-- **BD-96 (partly settled, own proof and finite checks).** The conjecture holds for every finite connected height-one poset and every finite chain over every field; the general case is open. The proof, exact checkers and finite data are in `checks/bd96-incidence-strong-commutativity/`. A Lean formalization would define the incidence algebra $I(X,K)$, strong commutativity preservers, shifts $S_\alpha$ and inner automorphisms, and prove the height-one theorem and the chain consequence from the triangular-matrix classification.
+- **BD-71 (refuted, own finite certificate).** The simple ring $M_2(\mathbb F_2)$ has the Lie derivation $D(E_{21})=E_{12}$ that is not a derivation plus a central map (dimensions $7$ against $4$); the characteristic not $2$ case is the literature result of Beidar--Brešar--Chebotar--Martindale I--III. The finite certificate is `checks/bd04-bd08-bd10-finite-checks/` (Python and native Lean checks: `bd10_D2_additive`, `bd10_D2_lie`, `bd10_D2_not_inner_plus_central`). A Lean formalization would define $M_2(\mathbb F_2)$, the Lie derivation identity, the derivation and central-map spaces, and prove $D$ lies outside their sum by the dimension count or the direct coefficient argument.
+- **BD-96 (partly settled, own proof and finite checks).** The conjecture holds for every finite connected height-one poset, every finite chain and the two height-two four-point posets $T4a$ and $T4b$, over every field; a height-two normalization criterion holds under (H1) and (H2); all connected four-point posets are settled over $\mathbb F_2$ and $\mathbb F_3$. The general height-two case is open. The proof, exact checkers and finite data are in `checks/bd96-incidence-strong-commutativity/`. A Lean formalization would define the incidence algebra $I(X,K)$, strong commutativity preservers, shifts $S_\alpha$ and inner automorphisms, and prove the height-one theorem, the chain consequence from the triangular-matrix classification, the $T4a,T4b$ rank-stratum lemmas and the height-two normalization criterion.
 - **BD-91 and BD-95** are literature results (Wang--Wang 2013; Ashraf et al. 2023; Yang--Wei 2021) and have no own Lean result.
 
 ## Claude sessions
 
 - 2026-12-29 `bb946285-2882-4e1e-8b60-860a82316234` (resume: `claude --resume bb946285-2882-4e1e-8b60-860a82316234`)
 - 2026-12-30 `d6bc2c2d-b01d-4dbd-ae33-93b2a4182a53` (resume: `claude --resume d6bc2c2d-b01d-4dbd-ae33-93b2a4182a53`)
+- 2026-12-30 `a212bb02-21a4-4b45-90f9-a41478066e74` (resume: `claude --resume a212bb02-21a4-4b45-90f9-a41478066e74`)
