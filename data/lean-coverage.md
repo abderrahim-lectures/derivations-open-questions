@@ -48,8 +48,10 @@ These results are settled in the register but have no Lean declaration yet; see 
 
 - **BD-94 (settled, own result; formerly R-26).** The exterior algebra $B$ on two generators over $\mathbb F_3$ and $A=M_2(B)$ carry a nonstandard Lie triple derivation; $\dim L=25$ against $\dim S=24$. The finite certificate is `checks/r26-m2-lie-triple-derivations/`. A Lean formalization would define $B$ and $M_2(B)$ over $\mathbb F_3$, state the formula for $\delta$, prove $\delta(\delta$-identity) on all basis triples and prove $\delta$ is not of the form $d+\gamma$ (the direct argument in the check README).
 - **BD-92 and BD-93 (settled, own result).** The 10-dimensional algebra $A_{10}$ over $\mathbb F_3$ and the map $\delta$ give a Lie derivation outside $\operatorname{Der}+\Gamma_1$ and a Lie triple derivation outside $\operatorname{Der}+\operatorname{SingJordanDer}+\Gamma_2$ (dimensions 24 against 23 and 25 against 24); over $R=\mathbb F_3[x,y]/(x,y)^2$ all of (A)--(D) hold. The finite certificate is `checks/bd92-bd93-nonstandard-lie-derivations/`. A Lean formalization would define $A_{10}$, its table, the hypotheses and the spaces, and check $\delta$ on all basis pairs and triples and its non-membership in the standard subspaces.
+- **BD-96 (partly settled, own proof and finite checks).** The conjecture holds for every finite connected height-one poset and every finite chain over every field; the general case is open. The proof, exact checkers and finite data are in `checks/bd96-incidence-strong-commutativity/`. A Lean formalization would define the incidence algebra $I(X,K)$, strong commutativity preservers, shifts $S_\alpha$ and inner automorphisms, and prove the height-one theorem and the chain consequence from the triangular-matrix classification.
 - **BD-91 and BD-95** are literature results (Wang--Wang 2013; Ashraf et al. 2023; Yang--Wei 2021) and have no own Lean result.
 
 ## Claude sessions
 
 - 2026-12-29 `bb946285-2882-4e1e-8b60-860a82316234` (resume: `claude --resume bb946285-2882-4e1e-8b60-860a82316234`)
+- 2026-12-30 `d6bc2c2d-b01d-4dbd-ae33-93b2a4182a53` (resume: `claude --resume d6bc2c2d-b01d-4dbd-ae33-93b2a4182a53`)

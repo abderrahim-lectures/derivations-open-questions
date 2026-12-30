@@ -14,7 +14,7 @@ TITLE = "Open Questions and Conjectures on Derivations"
 SITE_URL = "https://abderrahim-lectures.github.io/derivations-open-questions/"
 META_DESC = ("Open questions and conjectures on derivations from the research "
              "literature: 96 sourced questions with their state, a related-author "
-             "hub, 68 references, an author graph and Lean coverage.")
+             "hub, 69 references, an author graph and Lean coverage.")
 SUBTITLE = ("A research program that registers the open questions and conjectures on "
             "derivations and related topics from the research literature, each with "
             "a located source, its state and what is needed to close it.")

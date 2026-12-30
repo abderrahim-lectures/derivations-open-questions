@@ -10,10 +10,10 @@ Count: 28 items, BD-69 to BD-96. 15 come from the open-problem list of the handb
 |---|---|---|---|
 | Herstein | Lie derivation of a simple ring is a derivation plus a central map | BD-71 | char not 2 solved (three papers); char 2 and $S_4$ rings open |
 | Benkovič | $f$-derivations of triangular algebras, coefficient sum zero | BD-72 | open |
-| Benkovič, Eremita | multiplicative Lie $n$-derivations of triangular rings: the 2012 conjecture | BD-91 | open |
+| Benkovič, Eremita | multiplicative Lie $n$-derivations of triangular rings: the 2012 conjecture | BD-91 | settled (yes): $M_m(R)$, $m\ge3$ by Wang--Wang 2013, Corollary 2 (full text); trivial nest $B(H)$ by Ashraf et al. 2023 (abstract) |
 | Benkovič | Lie triple derivations of unital algebras with idempotents | BD-92, BD-93, BD-94 | all settled (yes); see the rows below |
 | Khrypchenko, Wei | Lie-type derivations of finitary incidence algebras | BD-95 | settled: necessary and sufficient condition (Yang--Wei 2021, arXiv:2105.10685) |
-| Fornaroli, Khrypchenko, Santulo | strong commutativity preservers of incidence algebras | BD-96 | open |
+| Fornaroli, Khrypchenko, Santulo | strong commutativity preservers of incidence algebras | BD-96 | partly settled: height-one posets and chains over every field; general case open |
 | Vukman | symmetric biderivation with commuting power of its trace | BD-73 | open for $n\ge3$; $n\le2$ proved |
 | Larson | algebras whose space of bounded derivations is reflexive | BD-74 | open in general |
 | Šemrl | 2-local derivation of an infinite-dimensional Lie algebra | BD-75 | open in general |
@@ -77,7 +77,7 @@ Count: 28 items, BD-69 to BD-96. 15 come from the open-problem list of the handb
 | BD-84 | L'vov--Kaplansky | Is the image of a multilinear polynomial on $M_d(F)$ a vector space? | open |
 | BD-85 | (classical) | Minimal degree $m_d$ of a central polynomial of $M_d(F)$, $2d\le m_d\le d^2$. | open |
 | BD-90 | Kaplansky--Aupetit | Every unital invertibility-preserving linear surjection between semisimple Banach algebras is a Jordan homomorphism. | partly settled |
-| BD-96 | Fornaroli--Khrypchenko--Santulo 2022 | Strong commutativity preserver of an incidence algebra: after a shift-type preserver and an inner automorphism it preserves the diagonal. | open |
+| BD-96 | Fornaroli--Khrypchenko--Santulo 2022 | Strong commutativity preserver of an incidence algebra: after a shift-type preserver and an inner automorphism it preserves the diagonal. | partly settled: height-one posets and chains over every field; general case open |
 
 ## Group G6. Derivations on Banach algebras
 
@@ -92,7 +92,7 @@ Count: 28 items, BD-69 to BD-96. 15 come from the open-problem list of the handb
 
 - 21 named entries (authors or sources) in the table above.
 - 28 items (BD-69 to BD-96) in six groups: G1 8, G2 3, G3 3, G4 6, G5 4, G6 4.
-- Open: 17. Partly settled: 5 (BD-71, BD-76, BD-88, BD-89, BD-90). Settled: 6 (BD-87, BD-91, BD-92, BD-93, BD-94, BD-95).
+- Open: 16. Partly settled: 6 (BD-71, BD-76, BD-88, BD-89, BD-90, BD-96). Settled: 6 (BD-87, BD-91, BD-92, BD-93, BD-94, BD-95).
 
 ## Candidate authors
 
@@ -144,3 +144,4 @@ Tier T1 (38 authors) has a located open-problem statement in a derivations paper
 ## Claude sessions
 
 - 2026-12-29 `bb946285-2882-4e1e-8b60-860a82316234` (resume: `claude --resume bb946285-2882-4e1e-8b60-860a82316234`)
+- 2026-12-30 `d6bc2c2d-b01d-4dbd-ae33-93b2a4182a53` (resume: `claude --resume d6bc2c2d-b01d-4dbd-ae33-93b2a4182a53`)

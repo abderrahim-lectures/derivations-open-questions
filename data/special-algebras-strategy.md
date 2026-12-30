@@ -101,6 +101,9 @@ BD-91 and BD-95 were settled by the literature search: Wang--Wang 2013, Corollar
 
 The next candidate is **BD-96** (Fornaroli--Khrypchenko--Santulo 2022, p. 19): a bijective strong commutativity preserver of a finite connected incidence algebra $I(X,K)$ becomes diagonal-preserving after composing with a shift-type strong commutativity preserver $S_\alpha$ and an inner automorphism. The test families are incidence algebras of finite connected posets of 2, 3 and 4 points over $\mathbb F_2$ and $\mathbb F_3$, using the finite-algebra machinery of `checks/bd92-bd93-nonstandard-lie-derivations/`.
 
+BD-96 is partly settled by the first chat: the conjecture holds for every finite connected height-one poset and every finite chain, over every field. The exact obstructions and finite censuses are in `checks/bd96-incidence-strong-commutativity/`; no counterexample was found through four points over $\mathbb F_2$ and $\mathbb F_3$, and $T4a,T4b$ over $\mathbb F_3$ have 0 blocked spectrum candidates. The remaining height-two branching case is the next direction on BD-96: test the four-point dimension-9 types over $\mathbb F_3$ and $T4a,T4b$ over general fields, and try to extend the height-one rank-one argument when $J^2\ne0$.
+
 ## Claude sessions
 
 - 2026-12-29 `bb946285-2882-4e1e-8b60-860a82316234` (resume: `claude --resume bb946285-2882-4e1e-8b60-860a82316234`)
+- 2026-12-30 `d6bc2c2d-b01d-4dbd-ae33-93b2a4182a53` (resume: `claude --resume d6bc2c2d-b01d-4dbd-ae33-93b2a4182a53`)

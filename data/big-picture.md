@@ -53,6 +53,7 @@ The register `conjectures.md` holds 96 questions and conjectures (BD-01 to BD-96
 - **Nonstandard Lie triple derivations of $M_2(A)$.** BD-94 (Benkovič 2015, p. 164) is settled in the affirmative: for the exterior algebra $B$ on two generators over $\mathbb F_3$ and $A=M_2(B)$, a Lie triple derivation exists that is not of the form $d+\gamma$. The exact witness and checkers are in `checks/r26-m2-lie-triple-derivations/`.
 - **Nonstandard Lie and Lie triple derivations under the assumptions of Benkovič 2015.** BD-92 and BD-93 are settled in the affirmative by one 10-dimensional algebra $A_{10}$ over $\mathbb F_3$. It satisfies (2), (D) and (i), (ii), fails all of (1)--(4), and one linear map $\delta$ is both a Lie derivation outside $\operatorname{Der}+\Gamma_1$ and a Lie triple derivation outside $\operatorname{Der}+\operatorname{SingJordanDer}+\Gamma_2$. Over $R=\mathbb F_3[x,y]/(x,y)^2$ the same algebra satisfies all four (A)--(D). The exact certificate is in `checks/bd92-bd93-nonstandard-lie-derivations/`.
 - **Multiplicative Lie-type derivations of triangular rings and incidence algebras.** BD-91 and BD-95 are settled by later literature: Wang--Wang 2013 (Corollary 2) cover $M_m(R)$ with $m\ge3$ and Ashraf et al. 2023 (abstract) cover the trivial nest $B(H)$; Yang--Wei 2021 (arXiv:2105.10685, Theorem 4.3) give the necessary and sufficient condition for all nonlinear Lie $n$-derivations of $FI(X,R)$ to have proper form.
+- **Strong commutativity preservers of incidence algebras.** BD-96 is partly settled. The conjecture holds for every finite connected height-one poset (no three-element chain) and for every finite chain, over every field. The height-one proof classifies the rank-one centralizer locus of $Q=A/Z(A)$; the chain case uses Theorem 4 of Marcoux--Sourour 1999. The general case with a three-element chain and branching stays open. A non-bridge cover $c$ with $t_c(\varphi(D))=0$ and $u_c(\varphi(D))\ne0$ gives an exact obstruction. The proof, checkers and finite data are in `checks/bd96-incidence-strong-commutativity/`.
 
 ## 5. How to read the register
 
@@ -61,3 +62,4 @@ The register `conjectures.md` holds the full statements. The related-author item
 ## Claude sessions
 
 - 2026-12-29 `bb946285-2882-4e1e-8b60-860a82316234` (resume: `claude --resume bb946285-2882-4e1e-8b60-860a82316234`)
+- 2026-12-30 `d6bc2c2d-b01d-4dbd-ae33-93b2a4182a53` (resume: `claude --resume d6bc2c2d-b01d-4dbd-ae33-93b2a4182a53`)
