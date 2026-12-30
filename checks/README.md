@@ -15,3 +15,12 @@ that lists its dependencies and one reproduction command.
   25 against 24 standard forms). Dependencies: Python 3 (NumPy for one
   checker), g++ (C++17) and `sha256sum`. Reproduction from the directory:
   `bash run_checks.sh`.
+- `bd92-bd93-nonstandard-lie-derivations/` — exact certificate for the positive
+  answer to BD-92 and BD-93 (Benkovič 2015, p. 164): the 10-dimensional
+  algebra $A_{10}$ over $\mathbb F_3$ satisfies (2), (D), (i), (ii) and fails
+  all of (1)--(4), and the map $\delta$ is a Lie derivation outside
+  $\operatorname{Der}+\Gamma_1$ and a Lie triple derivation outside
+  $\operatorname{Der}+\operatorname{SingJordanDer}+\Gamma_2$ (dimensions 24
+  against 23 and 25 against 24); over $R=\mathbb F_3[x,y]/(x,y)^2$ all of
+  (A)--(D) hold. Dependencies: Python 3 (standard library only) and
+  `sha256sum`. Reproduction from the directory: `bash run_checks.sh`.

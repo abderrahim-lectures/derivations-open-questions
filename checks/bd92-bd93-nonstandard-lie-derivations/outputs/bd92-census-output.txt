@@ -1,0 +1,31 @@
+=== Example 2.3 over F3 ===
+dim A = 4   Peirce dims [eAe,eAf,fAe,fAf] = [1, 1, 1, 1]
+cond(2) = True  A,B,C,D = True True True True  (1),(2),(3),(4) = False False True True  (i),(ii) = True True
+Z dims [Z(eAe),Z(fAf),Z(A),Z(A)e,Z(A)f] = 1 1 1 1 1  R dims = {'R(eAe)': 1, 'R(fAf)': 1}
+F_p-linear dims: Der 4 Jordan 6 Sing 2 LieDer 6 LT 8 CentComm 2 CentSecond 2 S_Lie 6 S_LT 8  LT_all_std True  Lie_all_std True
+=== A6 = T2 x T2 hypothesis-separation model over F3 ===
+dim A = 6   Peirce dims [eAe,eAf,fAe,fAf] = [2, 1, 1, 2]
+cond(2) = True  A,B,C,D = True True True True  (1),(2),(3),(4) = False False False False  (i),(ii) = True True
+Z dims [Z(eAe),Z(fAf),Z(A),Z(A)e,Z(A)f] = 2 2 2 2 2  R dims = {'R(eAe)': 2, 'R(fAf)': 2}
+F_p-linear dims: Der 4 Jordan 4 Sing 0 LieDer 12 LT 12 CentComm 8 CentSecond 8 S_Lie 12 S_LT 12  LT_all_std True  Lie_all_std True
+=== Example 3.8 over F3 ===
+dim A = 10   Peirce dims [eAe,eAf,fAe,fAf] = [2, 3, 3, 2]
+cond(2) = True  A,B,C,D = False False False False  (1),(2),(3),(4) = False False True True  (i),(ii) = False False
+Z dims [Z(eAe),Z(fAf),Z(A),Z(A)e,Z(A)f] = 2 2 1 1 1  R dims = {'R(eAe)': 1, 'R(fAf)': 1}
+F_p-linear dims: Der 14 Jordan 20 Sing 6 LieDer 20 LT 26 CentComm 4 CentSecond 4 S_Lie 18 S_LT 24  LT_all_std False  Lie_all_std False
+=== A10 over F3 (base ring F3) ===
+dim A = 10   Peirce dims [eAe,eAf,fAe,fAf] = [3, 3, 1, 3]
+cond(2) = True  A,B,C,D = False False False True  (1),(2),(3),(4) = False False False False  (i),(ii) = True True
+Z dims [Z(eAe),Z(fAf),Z(A),Z(A)e,Z(A)f] = 3 3 3 3 3  R dims = {'R(eAe)': 1, 'R(fAf)': 1}
+F_p-linear dims: Der 11 Jordan 12 Sing 1 LieDer 24 LT 25 CentComm 12 CentSecond 12 S_Lie 23 S_LT 24  LT_all_std False  Lie_all_std False
+=== A10 over R=F3[x,y]/(x,y)^2 (same basis; all A-D hold as R-algebra) ===
+dim A = 10   Peirce dims [eAe,eAf,fAe,fAf] = [3, 3, 1, 3]
+cond(2) = True  A,B,C,D = False False False True  (1),(2),(3),(4) = False False False False  (i),(ii) = True True
+Z dims [Z(eAe),Z(fAf),Z(A),Z(A)e,Z(A)f] = 3 3 3 3 3  R dims = {'R(eAe)': 1, 'R(fAf)': 1}
+F_p-linear dims: Der 11 Jordan 12 Sing 1 LieDer 24 LT 25 CentComm 12 CentSecond 12 S_Lie 23 S_LT 24  LT_all_std False  Lie_all_std False
+R-linear dims: {'Der': 7, 'Jordan': 8, 'Sing': 1, 'LieDer': 13, 'LT': 14, 'Cent1': 5, 'Cent2': 5, 'S_Lie': 12, 'S_LT': 13}
+=== GMA12 over F3 (A holds, (1)-(4) fail, all standard) ===
+dim A = 12   Peirce dims [eAe,eAf,fAe,fAf] = [3, 3, 3, 3]
+cond(2) = True  A,B,C,D = True False False False  (1),(2),(3),(4) = False False False False  (i),(ii) = True True
+Z dims [Z(eAe),Z(fAf),Z(A),Z(A)e,Z(A)f] = 3 3 2 2 2  R dims = {'R(eAe)': 3, 'R(fAf)': 3}
+F_p-linear dims: Der 11 Jordan 11 Sing 0 LieDer 21 LT 21 CentComm 10 CentSecond 10 S_Lie 21 S_LT 21  LT_all_std True  Lie_all_std True

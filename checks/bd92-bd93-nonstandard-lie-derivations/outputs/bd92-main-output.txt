@@ -1,0 +1,45 @@
+=== A10 over F_3: basis (E0,E1,E2,M0,M1,M2,N,B0,B1,B2) ===
+associative, unital; unit = E0+B0; idempotent e = E0, f = B0
+Nonzero products of distinct/basis-generating type:
+  E0*E0 = E0
+  E0*E1 = E1
+  E0*E2 = E2
+  E0*M0 = M0
+  E0*M1 = M1
+  E0*M2 = M2
+  E1*E0 = E1
+  E1*M0 = M2
+  E2*E0 = E2
+  E2*M1 = M2
+  M0*N = E2
+  M0*B0 = M0
+  M0*B1 = M2
+  M1*N = 2E1
+  M1*B0 = M1
+  M1*B2 = M2
+  M2*B0 = M2
+  N*E0 = N
+  N*M0 = 2B2
+  N*M1 = B1
+  B0*N = N
+  B0*B0 = B0
+  B0*B1 = B1
+  B0*B2 = B2
+  B1*B0 = B1
+  B2*B0 = B2
+Peirce dims (eAe,eAf,fAe,fAf): [3, 3, 1, 3]
+condition (2): True
+Z dims [Z(eAe),Z(fAf),Z(A),Z(A)e,Z(A)f]: 3 3 3 3 3
+R dims: {'R(eAe)': 1, 'R(fAf)': 1}
+(A),(B),(C),(D): False False False True
+(i),(ii) of Thm 5.3: True True
+(1),(2),(3),(4): False False False False
+F_p-linear dims: {'Der': 11, 'Jordan': 12, 'Sing': 1, 'LieDer': 24, 'LT': 25, 'CentComm': 12, 'CentSecond': 12, 'S_Lie': 23, 'S_LT': 24}
+delta is Lie derivation and Lie triple derivation; satisfies (a),(b); (c) fails at (M0,N): (0, 0, 0, 0, 0, 0, 0, 0, 0, 1) central? False
+delta in Der+Cent(Lie)? False  delta in Der+Sing+Cent(LT)? False
+ab_c dims: {'LT': 25, 'L_a': 25, 'L_b': 25, 'L_c': 24, 'L_ab': 25, 'L_abc': 24}
+R-linear dims (R=F_p[x,y]/(x,y)^2): {'Der': 7, 'Jordan': 8, 'Sing': 1, 'LieDer': 13, 'LT': 14, 'Cent1': 5, 'Cent2': 5, 'S_Lie': 12, 'S_LT': 13}
+delta R-linear? True in R-linear Der+Cent? False in R-linear Der+Sing+Cent? False
+As an R=F_p[x,y]/(x,y)^2 algebra, R(eAe)=eAe and R(fAf)=fAf since R*1 is included;
+hence (A),(B),(C),(D) all hold; (1)-(4) still fail; delta is R-linear nonstandard.
+ALL EXACT CHECKS PASSED FOR A10 OVER F_3 AND F_5

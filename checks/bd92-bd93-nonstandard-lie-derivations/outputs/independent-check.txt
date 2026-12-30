@@ -1,0 +1,61 @@
+=== A_10 over F_3 with M1*N = N*M0 = -1 (mod 3: 2) ===
+associative: True | unital: True
+e^2=e: True | f^2=f: True | ef=fe=0: True | e,f nonzero: True
+Peirce dims (eAe,eAf,fAe,fAf): 3 3 1 3
+condition (2) kernels: 0 0 | holds: True
+centre dims Z(A), Z(eAe), Z(fAf): 3 3 3 | Z(eAe)=Z(A)e: True | Z(fAf)=Z(A)f: True
+F_p-algebra: dim R(eAe), R(fAf): 1 1 | (A),(B),(C),(D): False False False True | (41) eAe,fAf: True True
+F_p-algebra: (i),(ii) of Thm 5.3: True True
+R-algebra R=F_p[x,y]/(x,y)^2: R*e=eAe: True | R*f=fAf: True | (A)-(D) all hold: True | (i),(ii) hold: True
+(1) fails (central ideal in eAe): True | ideal dim: 3 | (2) fails (central ideal in fAf): True | ideal dim: 3
+(3) dims {a+b : am0=m0b} over all m0: [4, 5, 6] | equals Z(A) for some m0: False
+(4) dims {a+b : bn0=n0a} over all n0: [5, 6] | equals Z(A) for some n0: False
+delta: Lie derivation on all pairs: True | Lie triple on all triples: True | (a): True | (b): True | (c) failures: 2
+   (c) fails at m=M0, n=N, value=(0, 0, 0, 0, 0, 0, 0, 0, 0, 1), central=False
+   (c) fails at m=M1, n=N, value=(0, 0, 0, 0, 0, 0, 0, 0, 2, 0), central=False
+F_p-linear dims: Der 11 Jordan 12 Sing 1 LieDer 24 LT 25 Gamma1 12 Gamma2 12 S_Lie 23 S_LT 24
+delta in LieDer: True | in LT: True | in Der+Gamma1: False | in Der+Sing+Gamma2: False
+R-linear dims: Der 7 Jordan 8 Sing 1 LieDer 13 LT 14 Gamma1 5 Gamma2 5 S_Lie 12 S_LT 13
+delta R-linear: True | in R-linear LieDer: False | in R-linear LT: False | in R-linear Der+Gamma1: False | in R-linear Der+Sing+Gamma2: False
+
+=== A_10 over F_5 with M1*N = N*M0 = -1 (mod 5: 4) ===
+associative: True | unital: True
+e^2=e: True | f^2=f: True | ef=fe=0: True | e,f nonzero: True
+Peirce dims (eAe,eAf,fAe,fAf): 3 3 1 3
+condition (2) kernels: 0 0 | holds: True
+centre dims Z(A), Z(eAe), Z(fAf): 3 3 3 | Z(eAe)=Z(A)e: True | Z(fAf)=Z(A)f: True
+F_p-algebra: dim R(eAe), R(fAf): 1 1 | (A),(B),(C),(D): False False False True | (41) eAe,fAf: True True
+F_p-algebra: (i),(ii) of Thm 5.3: True True
+R-algebra R=F_p[x,y]/(x,y)^2: R*e=eAe: True | R*f=fAf: True | (A)-(D) all hold: True | (i),(ii) hold: True
+(1) fails (central ideal in eAe): True | ideal dim: 3 | (2) fails (central ideal in fAf): True | ideal dim: 3
+(3) dims {a+b : am0=m0b} over all m0: [4, 5, 6] | equals Z(A) for some m0: False
+(4) dims {a+b : bn0=n0a} over all n0: [5, 6] | equals Z(A) for some n0: False
+delta: Lie derivation on all pairs: True | Lie triple on all triples: True | (a): True | (b): True | (c) failures: 2
+   (c) fails at m=M0, n=N, value=(0, 0, 0, 0, 0, 0, 0, 0, 0, 1), central=False
+   (c) fails at m=M1, n=N, value=(0, 0, 0, 0, 0, 0, 0, 0, 4, 0), central=False
+F_p-linear dims: Der 11 Jordan 12 Sing 1 LieDer 24 LT 25 Gamma1 12 Gamma2 12 S_Lie 23 S_LT 24
+delta in LieDer: True | in LT: True | in Der+Gamma1: False | in Der+Sing+Gamma2: False
+R-linear dims: Der 7 Jordan 8 Sing 1 LieDer 13 LT 14 Gamma1 5 Gamma2 5 S_Lie 12 S_LT 13
+delta R-linear: True | in R-linear LieDer: False | in R-linear LT: False | in R-linear Der+Gamma1: False | in R-linear Der+Sing+Gamma2: False
+
+=== A_10 over F_7 with M1*N = N*M0 = -1 (mod 7: 6) ===
+associative: True | unital: True
+e^2=e: True | f^2=f: True | ef=fe=0: True | e,f nonzero: True
+Peirce dims (eAe,eAf,fAe,fAf): 3 3 1 3
+condition (2) kernels: 0 0 | holds: True
+centre dims Z(A), Z(eAe), Z(fAf): 3 3 3 | Z(eAe)=Z(A)e: True | Z(fAf)=Z(A)f: True
+F_p-algebra: dim R(eAe), R(fAf): 1 1 | (A),(B),(C),(D): False False False True | (41) eAe,fAf: True True
+F_p-algebra: (i),(ii) of Thm 5.3: True True
+R-algebra R=F_p[x,y]/(x,y)^2: R*e=eAe: True | R*f=fAf: True | (A)-(D) all hold: True | (i),(ii) hold: True
+(1) fails (central ideal in eAe): True | ideal dim: 3 | (2) fails (central ideal in fAf): True | ideal dim: 3
+(3) dims {a+b : am0=m0b} over all m0: [4, 5, 6] | equals Z(A) for some m0: False
+(4) dims {a+b : bn0=n0a} over all n0: [5, 6] | equals Z(A) for some n0: False
+delta: Lie derivation on all pairs: True | Lie triple on all triples: True | (a): True | (b): True | (c) failures: 2
+   (c) fails at m=M0, n=N, value=(0, 0, 0, 0, 0, 0, 0, 0, 0, 1), central=False
+   (c) fails at m=M1, n=N, value=(0, 0, 0, 0, 0, 0, 0, 0, 6, 0), central=False
+F_p-linear dims: Der 11 Jordan 12 Sing 1 LieDer 24 LT 25 Gamma1 12 Gamma2 12 S_Lie 23 S_LT 24
+delta in LieDer: True | in LT: True | in Der+Gamma1: False | in Der+Sing+Gamma2: False
+R-linear dims: Der 7 Jordan 8 Sing 1 LieDer 13 LT 14 Gamma1 5 Gamma2 5 S_Lie 12 S_LT 13
+delta R-linear: True | in R-linear LieDer: False | in R-linear LT: False | in R-linear Der+Gamma1: False | in R-linear Der+Sing+Gamma2: False
+
+ALL INDEPENDENT BD-92/BD-93 CHECKS DONE
