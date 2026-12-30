@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Full reproduction of every BD-96 finite output.
 # Run from this directory: bash run_full.sh
-# This includes the core suite and the long scans (about 20-40 minutes).
+# This includes the core suite, the long scans and the height-two suite
+# (about 35-60 minutes).
 set -euo pipefail
 cd "$(dirname "$0")"
 
@@ -30,13 +31,8 @@ for dim in 7 8 9 10; do
   diff -u "outputs/bd96-f2-dim${dim}.json" ".scratch/bd96-f2-dim${dim}.norm.json"
 done
 
-echo "== T4a and T4b over F_3: spectrum scans =="
-python3 -B research/bd96/t4_f3_scan.py .scratch/bd96-f3 > .scratch/t4.log 2>&1
-for name in T4a T4b; do
-  norm_json ".scratch/bd96-f3-${name}.json" ".scratch/bd96-f3-${name}.norm.json"
-  diff -u "outputs/bd96-f3-${name}.json" ".scratch/bd96-f3-${name}.norm.json"
-done
-
+echo "== T4a and T4b over F_3, D9a-D9c over F_3, height-two checks and low-rank wall =="
 rm -rf .scratch
-sha256sum -c SHA256SUMS --quiet
+bash run_height_two.sh
+
 echo "ALL BD96 CHECKS PASSED"

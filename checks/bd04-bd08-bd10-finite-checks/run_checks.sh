@@ -12,6 +12,10 @@ echo "== BD-10: Lie derivations of M_n(F_p) and subrings of M_2(F_p) =="
 python3 -I research/p2/run_bd10.py > .scratch/bd10.txt
 diff -u outputs/bd10.txt .scratch/bd10.txt
 
+echo "== BD-71: M_2(F_2) counterexample to Herstein's Problem 3 =="
+python3 -I research/bd71/check_bd71.py > .scratch/bd71.txt
+diff -u outputs/bd71.txt .scratch/bd71.txt
+
 echo "== BD-04: commuting traces on M_k(F_p) =="
 python3 -I research/p2/run_bd04.py > .scratch/bd04.txt
 diff -u outputs/bd04.txt .scratch/bd04.txt

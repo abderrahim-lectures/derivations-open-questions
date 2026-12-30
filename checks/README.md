@@ -6,9 +6,11 @@ that lists its dependencies and one reproduction command.
 
 - `bd04-bd08-bd10-finite-checks/` — finite matrix and subring checks for BD-04
   (commuting traces), BD-08 (nilpotent-product derivations) and BD-10 (the
-  $S_4$ hypothesis), with a native Lean 4 certificate. Dependencies: Python 3,
-  g++, Lean 4.37.0 (`lean`, `leanc`) and `sha256sum`. Reproduction from the
-  directory: `bash run_checks.sh`.
+  $S_4$ hypothesis), and the characteristic-two counterexample to BD-71
+  (Herstein's Problem 3: $M_2(\mathbb F_2)$ has a Lie derivation that is not a
+  derivation plus a central map), with a native Lean 4 certificate.
+  Dependencies: Python 3, g++, Lean 4.37.0 (`lean`, `leanc`) and `sha256sum`.
+  Reproduction from the directory: `bash run_checks.sh`.
 - `r26-m2-lie-triple-derivations/` — exact certificate for the positive answer
   to R-26 (Benkovič 2015): the exterior algebra on two generators over
   $\mathbb F_3$ has a nonstandard Lie triple derivation on $M_2(A)$ (dimension
@@ -26,9 +28,11 @@ that lists its dependencies and one reproduction command.
   `sha256sum`. Reproduction from the directory: `bash run_checks.sh`.
 - `bd96-incidence-strong-commutativity/` — proof and exact finite checks for
   the partial answer to BD-96 (Fornaroli--Khrypchenko--Santulo 2022, p. 19):
-  the conjecture holds for every finite connected height-one poset and every
-  finite chain over every field; finite censuses over $\mathbb F_2$ and
-  $\mathbb F_3$ through four points found no counterexample. Dependencies:
-  Python 3 (standard library only) and `sha256sum`. Reproduction from the
-  directory: `bash run_checks.sh` (core, about 3.5 minutes) or
-  `bash run_full.sh` (all scans, about 20--40 minutes).
+  the conjecture holds for every finite connected height-one poset, every
+  finite chain, and the height-two four-point posets $T4a$ and $T4b$ over every
+  field; a height-two normalization criterion holds under (H1) and (H2); all
+  connected four-point posets are settled over $\mathbb F_2$ and
+  $\mathbb F_3$ by exact censuses. Dependencies: Python 3 (standard library
+  only) and `sha256sum`. Reproduction from the directory: `bash run_checks.sh`
+  (core, about 3.5 minutes), `bash run_height_two.sh` (part 2, about 20
+  minutes) or `bash run_full.sh` (all scans, about 35--60 minutes).

@@ -41,16 +41,24 @@ $\psi\circ S_\alpha\circ\varphi$ preserves $D$.
 1. **Height-one posets.** The conjecture holds for every finite connected
    poset with no three-element chain, over every field.
 2. **Chains.** The conjecture holds for every finite chain, over every field.
-3. In particular, all connected posets on at most three points are settled.
-4. **General obstruction.** If $c=(x,y)$ is a non-bridge cover and the
+3. **$T4a$ and $T4b$.** The conjecture holds for the two height-two
+   four-point posets of dimension $8$, over every field. A height-two
+   normalization criterion holds under (H1) no bad non-bridge cover
+   projection and (H2) $t_{xv}(E)\ne0$ for every non-cover pair $(x,v)$.
+4. In particular, all connected posets on at most three points are settled,
+   and all connected four-point posets are settled over $\mathbb F_2$ and
+   $\mathbb F_3$ by exact censuses.
+5. **General obstruction.** If $c=(x,y)$ is a non-bridge cover and the
    subspace $E=\varphi(D)$ satisfies $t_c(E)=0$ and $u_c(E)\ne0$, then no
    shift and inner automorphism normalizes $E$. Here
    $t_c(a)=a_{xx}-a_{yy}$ and $u_c(a)=a_{xy}$.
-5. **Finite checks.** Exact censuses over $\mathbb F_2$ and $\mathbb F_3$
-   through four points found no counterexample. The general conjecture stays
-   open.
+6. **Finite checks.** Exact censuses over $\mathbb F_2$ and $\mathbb F_3$
+   through four points found no counterexample; for $D9a,D9b,D9c$ over
+   $\mathbb F_3$ the 243 spectrum candidates equal the 243 inner conjugates
+   of $D$. The general conjecture stays open; its height-two case is open
+   with (H1) and (H2) unproved over arbitrary fields.
 
-The rest of this file gives the complete proof of statements 1, 2 and 4.
+The rest of this file gives the proofs of statements 1--3 and 5.
 
 ## Basic facts
 
@@ -242,6 +250,200 @@ A counterexample to the conjecture can be certified by a strong bijective
 $\varphi$ with such a subspace $E=\varphi(D)$ and a non-bridge cover $c$. No
 such subspace was found in the finite searches below.
 
+## Proof for $T4a$ and $T4b$ and the height-two criterion
+
+The two height-two four-point posets are
+
+- $T4a$: strict relations $(0,1),(0,2),(0,3),(1,2)$;
+- $T4b$: strict relations $(0,1),(0,2),(1,2),(3,2)$.
+
+They are dual to each other, so the transpose anti-isomorphism reduces
+$T4b$ to $T4a$; the argument below covers both at once. For $T4a$ put
+$x=e_{01}$, $y=e_{12}$, $z=e_{02}$, $w=e_{03}$; for $T4b$ put
+$x=e_{01}$, $y=e_{12}$, $z=e_{02}$, $w=e_{32}$. In both cases $xy=z$ and
+all other products of two radical basis elements vanish. Put $Q=A/Z(A)$
+and write a class $q\in Q$ as diagonal entries $(d_0,d_1,d_2,d_3)$ and
+radical coefficients $(x,y,z,w)$.
+
+For a second class $h$ with diagonal entries $(H_0,H_1,H_2,H_3)$ and
+radical coefficients $(A,B,C,D)$ in the order $(x,y,z,w)$, the commutator
+$[q,h]$ has radical coordinates
+
+$$
+\begin{aligned}
+R_1&=-xH_0+xH_1+(d_0-d_1)A,\\
+R_2&=-yH_1+yH_2+(d_1-d_2)B,\\
+R_4&=-zH_0+zH_2-yA+xB+(d_0-d_2)C,
+\end{aligned}
+$$
+
+and $R_3=-wH_0+wH_3+(d_0-d_3)D$ for $T4a$, respectively
+$R_3=wH_2-wH_3+(d_3-d_2)D$ for $T4b$; the outputs are
+$(0,1),(1,2),\text{leaf},(0,2)$. Let $M(q)$ be the coefficient matrix of
+these four linear functionals of $h$. Then
+$\rho(q)=\operatorname{rank}M(q)=8-\dim C_A(q)$.
+
+**Lemma 1 (rank-one locus).** For either poset,
+$\{q\in Q:\rho(q)\le1\}=P\cup R$, where $R=Ke_{02}+Z$ and $P$ is
+$\operatorname{span}\{e_3+Z,e_{03}+Z\}$ for $T4a$ or
+$\operatorname{span}\{e_3+Z,e_{32}+Z\}$ for $T4b$. Hence the linear
+bijection $L$ of $Q$ induced by $\varphi$ satisfies $L(P)=P$ and
+$L(R)=R$.
+
+*Proof.* Every element of $P$ has only $R_3$ possibly nonzero and every
+element of $R$ has only $R_4$ possibly nonzero. Conversely, if
+$\rho(q)\le1$ and $R_3\ne0$, then $R_3$ has a private column ($H_3$ or
+$D$) that no other row uses, so $R_1=R_2=R_4=0$; this gives $x=y=z=0$ and
+$d_0=d_1=d_2$, so $q\in P$. If $R_3=0$, then $w=0$ and $d_0=d_3$
+($T4a$) or $d_3=d_2$ ($T4b$). Put $a=d_0-d_1$ and $b=d_1-d_2$. The
+$2\times2$ minors $\Delta^{H_0B}_{14}=-x^2$, $\Delta^{H_1A}_{24}=y^2$,
+$\Delta^{AB}_{12}=ab$, $\Delta^{AC}_{14}=a(a+b)$ and
+$\Delta^{BC}_{24}=b(a+b)$ vanish; over a field this gives $x=y=0$ and
+$a=b=0$, so $q\in R$. $\square$
+
+**Diagonal low-rank configuration.** On $T=D/Z(A)$ take the coordinates
+$a=d_0-d_1$, $b=d_1-d_2$, and $c=d_0-d_3$ ($T4a$) or $c=d_3-d_2$
+($T4b$). Then
+
+$$
+\rho=\mathbf 1_{a\ne0}+\mathbf 1_{b\ne0}+\mathbf 1_{a+b\ne0}+\mathbf 1_{c\ne0}.
+$$
+
+Thus $T\cap\{\rho\le2\}$ is the union of the four lines
+$\ell_0=K(0,0,1)$, $\ell_1=K(1,0,0)$, $\ell_2=K(0,1,0)$,
+$\ell_3=K(1,-1,0)$. The line $\ell_0$ is a rank-one line outside the plane
+$H=\{c=0\}$; the lines $\ell_1,\ell_2,\ell_3$ are three distinct rank-two
+lines in $H$. Also $T\cap R=0$ and $T\cap P=\ell_0$. For
+$F=\bar E=L(T)$, $\ell_i'=L(\ell_i)$ and $H'=L(H)$ this gives:
+$F\cap\{\rho\le2\}$ is the four lines $\ell_0',\dots,\ell_3'$; $\ell_0'$
+is a rank-one line in $P$ and outside $H'$; $\ell_1',\ell_2',\ell_3'$ are
+three distinct rank-two lines in $H'$; $F\cap R=0$ and
+$F\cap P=\ell_0'$; and $x=0$ on $\ell_0'$.
+
+**Lemma 2.** In either poset:
+
+- if $\rho(q)\le2$, $d_0=d_1$ and $x\ne0$, then
+  $q\in U_1=\operatorname{span}\{e_{01}+Z,e_{02}+Z\}$;
+- if $\rho(q)\le2$, $d_1=d_2$ and $y\ne0$, then
+  $q\in U_2=\operatorname{span}\{e_{12}+Z,e_{02}+Z\}$.
+
+*Proof.* Scale to $x=1$; all $3\times3$ minors vanish. With $d_0=d_1$
+the minors $\Delta^{H_0H_1A}_{124}=-y^2$ and
+$\Delta^{H_0BC}_{124}=-(d_0-d_2)^2$, together with
+$\Delta^{H_0H_1B}_{134}=w$ and $\Delta^{H_0BD}_{134}=d_0-d_3$ for $T4a$
+(respectively $\Delta^{H_0H_3B}_{134}=w$ and
+$\Delta^{H_0BD}_{134}=d_3-d_2$ for $T4b$), give $y=w=0$ and
+$d_0=d_1=d_2=d_3$; so $q\in U_1$. With $d_1=d_2$ and $y=1$ the minors
+$\Delta^{H_0H_1B}_{124}=x^2$ and $\Delta^{H_1AC}_{124}=(d_0-d_1)^2$,
+together with $\Delta^{H_0H_1A}_{234}=w$ and
+$\Delta^{H_1AD}_{234}=d_3-d_0$ for $T4a$ (respectively
+$\Delta^{H_1H_2A}_{234}=w$ and $\Delta^{H_1AD}_{234}=d_1-d_3$ for
+$T4b$), give $x=w=0$ and all diagonal values equal; so $q\in U_2$. All
+identities hold over $\mathbb Z$, so characteristic $2$ is included.
+$\square$
+
+**Lemma 3.** Neither non-bridge cover has a bad projection on $F$. The
+non-bridge covers are $(0,1)$ and $(1,2)$; the leaf $(0,3)$ for $T4a$ or
+$(3,2)$ for $T4b$ is the unique bridge.
+
+*Proof.* Suppose $d_0-d_1=0$ on $F$ and $x$ is not identically zero on
+$F$. By Lemma 2 every $q\in F$ with $\rho(q)\le2$ and $x(q)\ne0$ lies in
+$U_1$. Since $R\subset U_1$ and every line of $U_1$ other than $R$ has
+$x\ne0$, and since $F\cap R=0$, we have $\dim(F\cap U_1)\le1$. Hence at
+most one of the four lines $\ell_i'$ contains an element with $x\ne0$.
+The line $\ell_0'$ does not, because $x=0$ on $P$. Let
+$F_0=\ker(x|_F)$, a plane. If none of $\ell_1',\ell_2',\ell_3'$ has an
+element with $x\ne0$, all three lie in $F_0$, so $H'=F_0$ and
+$\ell_0'\subset H'$, a contradiction. If exactly one does, the other two
+distinct lines lie in $H'\cap F_0$, which is a line because $H'\ne F_0$,
+a contradiction. The argument for $y$ and $U_2$ is identical. $\square$
+
+**Lemma 4.** $t_{02}(F)=d_0-d_2$ is not identically zero on $F$.
+
+*Proof.* For every $q\in Q$, $[q,e_{02}]=(d_0-d_2)e_{02}$. If $t_{02}$
+vanished on $F$, every element of $F$ would commute with $e_{02}$. Since
+$L$ preserves zero commutators and $L(R)=R=Ke_{02}$, every element of
+$T$ would commute with $e_{02}$, contradicting $t_{02}(e_0+Z)=1$.
+$\square$
+
+**Constructive normalization.** Let $E$ be an abelian $4$-space
+containing $Z$ with no bad non-bridge cover projection and
+$t_{02}(E)\ne0$; for $E=\varphi(D)$ these hold by Lemmas 3 and 4. At a
+cover $c$ the projection of $E$ to the $(t_c,u_c)$-plane has dimension at
+most $1$, because $[a,b]_c=t_c(a)u_c(b)-t_c(b)u_c(a)$ and $E$ is
+abelian.
+
+Let $\ell$ be the leaf cover. Define $\alpha|_D=0$ and
+$\alpha(e_r)=0$ for every radical basis vector except possibly
+$e_\ell$. If the projection of $E$ at $\ell$ is the radical line, set
+$\alpha(e_\ell)=d_{\rm cut}$, where $d_{\rm cut}$ is the diagonal
+idempotent of the cut: $(1,1,1,0)$ for $T4a$ and $(0,0,0,1)$ for
+$T4b$. Otherwise set $\alpha=0$. The cut is constant on the endpoints of
+every strict relation except $\ell$, and $t_\ell(d_{\rm cut})=1$.
+Therefore equations (5)--(9) of Proposition 2.4 hold: (5) is the cut
+property, (6)--(7) hold because $\alpha|_D=0$, (8) reads
+$0\ne-e_\ell$, and (9) is $\alpha(\delta)=0\ne-\delta$. So $S_\alpha$ is
+a bijective strong shift. On the $(t_c,u_c)$-plane at a cover $c$,
+$S_\alpha$ keeps $u_c$ and sends $t_c$ to $t_c+C_cu_c$, with $C_c=1$
+only at the leaf when the cut shift was used, and $C_c=0$ at the
+non-leaf covers by Lemma 3.
+
+Choose $\mu_c$ as follows: $\mu_c=0$ if the projection at $c$ is zero;
+$\mu_c=u_0/t_0$ if it is the line of $(t_0,u_0)$ with $t_0\ne0$; and
+$\mu_\ell=1$ in the radical-leaf case. Put
+$v_0=\delta+\sum_c\mu_ce_c$; it is a unit. Direct convolution gives
+
+$$
+t_c(\operatorname{Ad}_{v_0}a)=t_c(a),\qquad
+u_c(\operatorname{Ad}_{v_0}a)=u_c(a)-\mu_ct_c(a)
+$$
+
+at every cover $c$, because the other entries of $v_0$ do not enter the
+interval $[x,y]$. Then $E_2=\operatorname{Ad}_{v_0}S_\alpha(E)$ has all
+cover radical coordinates zero. Its only remaining radical coordinate is
+$z=u_{02}$, and $t_{02}\ne0$ on $E_2$ because the cut has $d_0=d_2$ and
+conjugation keeps diagonal entries. For $a,b\in E_2$ the length-two
+commutator is $0=[a,b]_{02}=t_{02}(a)z(b)-t_{02}(b)z(a)$. Hence
+$z(a)=\nu t_{02}(a)$ on $E_2$ for some $\nu\in K$. Put
+$v_1=\delta+\nu e_{02}$; then
+$u_{02}(\operatorname{Ad}_{v_1}a)=u_{02}(a)-\nu t_{02}(a)$, and the
+cover coordinates and diagonal entries do not change. So
+$\operatorname{Ad}_{v_1}E_2\subseteq D$, and the dimensions give
+equality. Thus $\psi=\operatorname{Ad}_{v_1v_0}$ satisfies
+$\psi\circ S_\alpha\circ\varphi(D)=D$. This proves the conjecture for
+$T4a$ and $T4b$ over every field, including characteristic $2$.
+
+**Height-two normalization criterion.** Let $X$ be a height-two poset
+(every non-cover interval has one intermediate point), let $E$ be an
+$n$-dimensional abelian subspace containing $Z$. Suppose
+
+- **(H1)** for every non-bridge cover $c$, not both $t_c(E)=0$ and
+  $u_c(E)\ne0$;
+- **(H2)** for every non-cover pair $(x,v)$, the functional $t_{xv}$ is
+  not identically zero on $E$.
+
+Then there are a bijective strong shift $S_\alpha$ and an inner
+automorphism $\psi$ with $\psi S_\alpha(E)=D$.
+
+*Proof sketch.* Use the same construction with all covers and all
+non-cover pairs at once. Abelianness gives a one-dimensional projection
+at each cover; (H1) lets the inner unit remove the non-bridge cover
+coordinates, and the cut shifts remove the radical-line bridge
+coordinates. Because $X$ has height two, the commutator formula at a
+non-cover pair involves only cover coordinates, so after they vanish it
+reads $0=t_{xv}(a)u_{xv}(b)-t_{xv}(b)u_{xv}(a)$; by (H2) this gives
+$u_{xv}=\nu_{xv}t_{xv}$. Since there is no four-element chain, products
+of two non-cover basis elements vanish, and the unit
+$v_1=\delta+\sum_{x<v}\nu_{xv}e_{xv}$ removes all non-cover
+coordinates. $\square$
+
+**Remaining wall.** For a general height-two poset with $J^2\ne0$, (H1)
+and (H2) are unproved over arbitrary fields. For $D9a,D9b,D9c$ the
+diagonal rank-$\le2$ locus has only two rank-two lines and no diagonal
+rank-one point, so the $T4$ minor argument has no analogue; the
+$\mathbb F_3$ plane counts inside the bad-cover hyperplanes are recorded
+in `outputs/bd96-d9-lowrank-wall.txt`.
+
 ## Exact finite checks
 
 All arithmetic is exact over $\mathbb F_2$ or $\mathbb F_3$. There is no
@@ -263,6 +465,21 @@ floating point and no randomization.
 | four points, dim $10$, $\mathbb F_2$ | 24 labeled connected posets | 1,536 candidates | 0 blocked |
 | $T4a$, $\mathbb F_3$ | all spectrum candidates, dim $8$ | 232 abelian; 108 candidates; 26,244 shifts; 1,296 units; 81 inner conjugates | 108/108 normalized; 0 blocked |
 | $T4b$, $\mathbb F_3$ | all spectrum candidates, dim $8$ | 232 abelian; 108 candidates; 26,244 shifts; 1,296 units; 81 inner conjugates | 108/108 normalized; 0 blocked |
+| $T4a$, $\mathbb F_2$ | centred scan, dim $8$ | 69 abelian containing $Z$; 24 candidates | 24/24 normalized; 0 blocked |
+| $T4b$, $\mathbb F_2$ | centred scan, dim $8$ | 69 abelian containing $Z$; 24 candidates | 24/24 normalized; 0 blocked |
+| $D9a$, $\mathbb F_3$ | all spectrum candidates, dim $9$ | 877 abelian containing $Z$; 837 self-centralizing; 243 candidates; 13,122 shifts; 3,888 units; 243 inner conjugates | 243/243 normalized; 0 blocked |
+| $D9b$, $\mathbb F_3$ | all spectrum candidates, dim $9$ | 868 abelian containing $Z$; 868 self-centralizing; 243 candidates; 13,122 shifts; 3,888 units; 243 inner conjugates | 243/243 normalized; 0 blocked |
+| $D9c$, $\mathbb F_3$ | all spectrum candidates, dim $9$ | 877 abelian containing $Z$; 837 self-centralizing; 243 candidates; 13,122 shifts; 3,888 units; 243 inner conjugates | 243/243 normalized; 0 blocked |
+
+For $D9a,D9b,D9c$ over $\mathbb F_3$ the 243 spectrum candidates equal the
+243 inner conjugates of $D$, so each candidate normalizes with the identity
+shift; `outputs/bd96-f3-D9a.json` and the sibling files store the candidate
+spaces, the witnesses and the conjugating units. For $T4a,T4b$ over
+$\mathbb F_3$, 81 of the 108 candidates are inner conjugates of $D$ and the
+other 27 normalize by the constructive height-two normalizer of
+`height_two_checks.py`. The height-two checks also verify the symbolic
+minors of Lemmas 1--2 and the rank identity over all quotient elements of
+$T4a,T4b$ over $\mathbb F_2$ and $\mathbb F_3$.
 
 A connected four-point poset has at least three strict relations, so its
 incidence algebra has dimension at least $7$. There are 146 labeled connected
@@ -322,7 +539,18 @@ bash run_checks.sh
 It verifies the checksums, re-runs the $T_2$, $V$, height-one, $T_3$, crown
 and nonlinear checks, and compares each output with the stored file.
 
-The full command re-runs the heavy scans too (about 20--40 minutes):
+The height-two command re-runs the part-2 checks (about 20 minutes):
+
+```bash
+bash run_height_two.sh
+```
+
+It verifies the checksums, re-runs the $D9a$--$D9c$ $\mathbb F_3$ census,
+the symbolic and finite height-two checks, the D9 low-rank wall and the
+$T4a,T4b$ $\mathbb F_3$ scans, and compares each output with the stored
+file. It prints `ALL BD96 HEIGHT-TWO CHECKS PASSED`.
+
+The full command re-runs every check (about 35--60 minutes):
 
 ```bash
 bash run_full.sh

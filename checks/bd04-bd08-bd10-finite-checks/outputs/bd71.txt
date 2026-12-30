@@ -1,0 +1,10 @@
+BD-71 (Herstein 1961, Problem 3) counterexample in M_2(F_2)
+dim Lie derivations = 7
+dim derivations = 3 (dim inner = 3 )
+dim central maps vanishing on commutators = 1
+dim Der + Cent = 4
+witness D: D(E_21) = E_12, D of the other matrix units = 0
+D in Lie derivation space: True (identity holds on all basis pairs: True )
+D is a derivation: False
+D in Der + Cent: False (rank with D: 5 )
+BD-71 COUNTEREXAMPLE VERIFIED

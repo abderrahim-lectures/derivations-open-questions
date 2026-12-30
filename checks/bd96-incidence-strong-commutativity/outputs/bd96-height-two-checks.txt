@@ -1,0 +1,49 @@
+== A. Symbolic T4a/T4b identities over Z ==
+ rank-one minors T4a
+  minor (1, 4) ('H0', 'B') = -x**2
+  minor (2, 4) ('H1', 'A') = y**2
+  minor (1, 2) ('A', 'B') = (d0 - d1)*(d1 - d2)
+  minor (1, 4) ('A', 'C') = (d0 - d1)*(d0 - d2)
+  minor (2, 4) ('B', 'C') = (d0 - d2)*(d1 - d2)
+ bad cover (0,1) minors T4a
+  minor (1, 2, 4) ('H0', 'H1', 'A') = -y**2
+  minor (1, 3, 4) ('H0', 'H1', 'B') = w
+  minor (1, 3, 4) ('H0', 'B', 'D') = d0 - d3
+  minor (1, 2, 4) ('H0', 'B', 'C') = -(d0 - d2)**2
+ bad cover (1,2) minors T4a
+  minor (1, 2, 4) ('H0', 'H1', 'B') = x**2
+  minor (2, 3, 4) ('H0', 'H1', 'A') = w
+  minor (2, 3, 4) ('H1', 'A', 'D') = -d0 + d3
+  minor (1, 2, 4) ('H1', 'A', 'C') = (d0 - d1)**2
+ rank-one minors T4b
+  minor (1, 4) ('H0', 'B') = -x**2
+  minor (2, 4) ('H1', 'A') = y**2
+  minor (1, 2) ('A', 'B') = (d0 - d1)*(d1 - d2)
+  minor (1, 4) ('A', 'C') = (d0 - d1)*(d0 - d2)
+  minor (2, 4) ('B', 'C') = (d0 - d2)*(d1 - d2)
+ bad cover (0,1) minors T4b
+  minor (1, 2, 4) ('H0', 'H1', 'A') = -y**2
+  minor (1, 3, 4) ('H0', 'H3', 'B') = w
+  minor (1, 3, 4) ('H0', 'B', 'D') = -d2 + d3
+  minor (1, 2, 4) ('H0', 'B', 'C') = -(d0 - d2)**2
+ bad cover (1,2) minors T4b
+  minor (1, 2, 4) ('H0', 'H1', 'B') = x**2
+  minor (2, 3, 4) ('H1', 'H2', 'A') = w
+  minor (2, 3, 4) ('H1', 'A', 'D') = d1 - d3
+  minor (1, 2, 4) ('H1', 'A', 'C') = (d0 - d1)**2
+  cover conjugation: u^+ = u - mu*(dx-dy), diagonal unchanged
+  non-cover conjugation: z^+ = z - nu*t02, covers stay zero
+== B. Finite commutator-row rank cross-check ==
+   T4a F_2 quotient elements 128 PASS
+   T4a F_3 quotient elements 2187 PASS
+   T4b F_2 quotient elements 128 PASS
+   T4b F_3 quotient elements 2187 PASS
+== C. Centred finite scans and height-two normalization ==
+  T4a F_2: centred_abelian=69 self_centralizing=69 candidates=24 normalized=24 blocked=0
+  T4a F_3: centred_abelian=232 self_centralizing=232 candidates=108 normalized=108 blocked=0
+  T4b F_2: centred_abelian=69 self_centralizing=69 candidates=24 normalized=24 blocked=0
+  T4b F_3: centred_abelian=232 self_centralizing=232 candidates=108 normalized=108 blocked=0
+  D9a F_3: centred_abelian=877 self_centralizing=837 candidates=243 normalized=243 blocked=0
+  D9b F_3: centred_abelian=868 self_centralizing=868 candidates=243 normalized=243 blocked=0
+  D9c F_3: centred_abelian=877 self_centralizing=837 candidates=243 normalized=243 blocked=0
+ALL HEIGHT-TWO EXACT CHECKS PASSED
