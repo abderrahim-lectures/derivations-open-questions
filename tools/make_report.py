@@ -24,7 +24,7 @@ import site_data as D  # noqa: E402
 
 KEY = "derivations-open-questions"
 REPORT_TITLE = "Open Questions and Conjectures on Derivations: program report"
-REPORT_SLUG = "derivations-open-questions-programme-report"
+REPORT_SLUG = "derivations-open-questions-program-report"
 AUTHORS = ["Abderrahim Adrabi"]
 SOURCE_URL = D.GITHUB
 REPORT_BIBTEX = """@misc{AdrabiDerivationsOpenQuestionsReport,
