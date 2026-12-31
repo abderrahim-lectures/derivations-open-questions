@@ -22,8 +22,9 @@ python3 -I tools/make_readme.py
 node tools/check-page-layout.mjs docs/index.html
 
 if [ "${1:-}" = "--push" ]; then
+  bash "$REPO/tools/update_report.sh" --publish || echo "update_site: programme report update failed" >&2
   if [ -n "$(git status --porcelain)" ]; then
-    git add README.md docs data tools
+    git add README.md docs data tools report pdf
     if ! git diff --cached --quiet; then
       git -c user.name="Abderrahim Adrabi" \
           -c user.email="184391033+abderrahim-lectures@users.noreply.github.com" \
@@ -31,4 +32,8 @@ if [ "${1:-}" = "--push" ]; then
       git push origin main
     fi
   fi
+fi
+
+if [ "${1:-}" != "--push" ]; then
+  bash "$REPO/tools/update_report.sh" || echo "update_site: programme report update failed" >&2
 fi
