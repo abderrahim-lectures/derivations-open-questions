@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the LaTeX programme report for the derivations-open-questions programme.
+"""Build the LaTeX program report for the derivations-open-questions program.
 
 Reads the same data as the public page (data/ through tools/site_data.py) and
 writes report/derivations-open-questions-report.tex.  Run with --update to
@@ -23,13 +23,13 @@ import report_publish as P  # noqa: E402
 import site_data as D  # noqa: E402
 
 KEY = "derivations-open-questions"
-REPORT_TITLE = "Open Questions and Conjectures on Derivations: programme report"
+REPORT_TITLE = "Open Questions and Conjectures on Derivations: program report"
 REPORT_SLUG = "derivations-open-questions-programme-report"
 AUTHORS = ["Abderrahim Adrabi"]
 SOURCE_URL = D.GITHUB
 REPORT_BIBTEX = """@misc{AdrabiDerivationsOpenQuestionsReport,
   author = {Adrabi, Abderrahim},
-  title = {Open Questions and Conjectures on Derivations: programme report},
+  title = {Open Questions and Conjectures on Derivations: program report},
   year = {2026},
   howpublished = {\\url{https://github.com/abderrahim-lectures/derivations-open-questions}}
 }"""
@@ -58,7 +58,7 @@ def _abstract(reg: dict, ap: dict, sources: list) -> str:
     st = ap["statuses"]
     statuses = ", ".join(f"{k} {st[k]}" for k in sorted(st))
     return (
-        "This report records the state of the programme that registers the open questions and "
+        "This report records the state of the program that registers the open questions and "
         "conjectures on derivations, and its progress. The register has "
         f"{len(bd)} questions and conjectures (BD-01 to BD-{len(bd):02d}) and "
         f"{len(reg['sd'])} questions settled in the literature (SD-01 to SD-{len(reg['sd']):02d}). "
@@ -67,13 +67,13 @@ def _abstract(reg: dict, ap: dict, sources: list) -> str:
         f"the related-author hub, the special-algebra strategy, the progress of the search, the "
         f"Lean coverage, and {len(sources)} references. "
         f"The axiom path has {ap['total']} nodes: {statuses}. "
-        f"The programme website {D.SITE_URL} holds the live version of this content."
+        f"The program website {D.SITE_URL} holds the live version of this content."
     )
 
 
 def _problem(big: dict) -> str:
     intro = (
-        "This programme searches and registers the open questions and conjectures on "
+        "This program searches and registers the open questions and conjectures on "
         "derivations and related topics from the research literature: derivations of rings and "
         "algebras, Lie and Jordan derivations, local and 2-local derivations, biderivations, "
         "higher and generalized derivations, functional identities, $d$-free sets, commuting "
@@ -123,7 +123,7 @@ def _results(reg: dict) -> str:
                 for s in reg["sd"]]
     settled = sd_items + [_register_item(i, notes) for i in by["settled"]]
     intro = (
-        "The programme is a search programme: its current result is the question register. "
+        "The program is a search program: its current result is the question register. "
         "No new theorem is proved yet. Each item gives the question, its located source and "
         "what is needed to close it. The SD list holds the questions that later work settles, "
         "with the paper that settles each one."
@@ -256,7 +256,7 @@ def _axiom_path(ap: dict) -> str:
     return "\n".join([
         r"\section{Axiom path}",
         r"\noindent Every definition, result and conjecture of the register has a node in the "
-        r"axiom path of the programme. The path runs from the Mathlib foundations and eleven "
+        r"axiom path of the program. The path runs from the Mathlib foundations and eleven "
         r"definitions to the conjectures.",
         "",
         f"The axiom path has {ap['total']} nodes: {kinds}. "
@@ -309,7 +309,7 @@ def _references(sources: list) -> str:
 def _cite() -> str:
     return "\n".join([
         r"\section{Cite this work}",
-        r"\noindent Please cite the programme page; each paper carries its own bib entry in its "
+        r"\noindent Please cite the program page; each paper carries its own bib entry in its "
         r"LaTeX source.",
         "",
         r"\begin{lstlisting}",
@@ -317,7 +317,7 @@ def _cite() -> str:
         r"\end{lstlisting}",
         "",
         r"\noindent This report is version \reportversion, compiled \reportdate. "
-        r"It mirrors the programme page at \url{" + D.SITE_URL + r"}.",
+        r"It mirrors the program page at \url{" + D.SITE_URL + r"}.",
     ])
 
 
@@ -337,6 +337,8 @@ def build_document() -> dict:
         _axiom_path(ap), _lean(lean), _references(sources), _cite(),
     ])
     abstract = _abstract(reg, ap, sources)
+    T.assert_us_english(abstract)
+    T.assert_us_english(body)
     return {
         "title": REPORT_TITLE,
         "slug": REPORT_SLUG,
