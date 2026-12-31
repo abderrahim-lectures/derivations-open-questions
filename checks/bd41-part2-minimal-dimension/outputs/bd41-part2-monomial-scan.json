@@ -1,0 +1,86 @@
+{
+ "maxdim": 9,
+ "results": {
+  "2gen_dim2": {
+   "word_sets": 2,
+   "counterexamples": 0,
+   "sec": 0.0
+  },
+  "2gen_dim3": {
+   "word_sets": 3,
+   "counterexamples": 0,
+   "sec": 0.0
+  },
+  "2gen_dim4": {
+   "word_sets": 6,
+   "counterexamples": 0,
+   "sec": 0.0
+  },
+  "2gen_dim5": {
+   "word_sets": 10,
+   "counterexamples": 0,
+   "sec": 0.0
+  },
+  "2gen_dim6": {
+   "word_sets": 20,
+   "counterexamples": 0,
+   "sec": 0.01
+  },
+  "2gen_dim7": {
+   "word_sets": 35,
+   "counterexamples": 0,
+   "sec": 0.04
+  },
+  "2gen_dim8": {
+   "word_sets": 68,
+   "counterexamples": 0,
+   "sec": 0.2
+  },
+  "2gen_dim9": {
+   "word_sets": 126,
+   "counterexamples": 0,
+   "sec": 1.05
+  },
+  "3gen_dim2": {
+   "word_sets": 3,
+   "counterexamples": 0,
+   "sec": 0.0
+  },
+  "3gen_dim3": {
+   "word_sets": 6,
+   "counterexamples": 0,
+   "sec": 0.0
+  },
+  "3gen_dim4": {
+   "word_sets": 16,
+   "counterexamples": 0,
+   "sec": 0.0
+  },
+  "3gen_dim5": {
+   "word_sets": 36,
+   "counterexamples": 0,
+   "sec": 0.01
+  },
+  "3gen_dim6": {
+   "word_sets": 96,
+   "counterexamples": 0,
+   "sec": 0.06
+  },
+  "3gen_dim7": {
+   "word_sets": 237,
+   "counterexamples": 0,
+   "sec": 0.33
+  },
+  "3gen_dim8": {
+   "word_sets": 624,
+   "counterexamples": 0,
+   "sec": 2.05
+  },
+  "3gen_dim9": {
+   "word_sets": 1608,
+   "counterexamples": 0,
+   "sec": 15.08
+  }
+ },
+ "counterexamples": []
+}

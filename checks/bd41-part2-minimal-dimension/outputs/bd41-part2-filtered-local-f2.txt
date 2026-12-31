@@ -1,0 +1,4 @@
+  assoc vars 114 clauses 324
+  condition vars 392 clauses 1467
+  total vars 414 clauses 1547
+filtered local F2 m6 result False time 0.0037992000579833984

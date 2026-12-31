@@ -1,0 +1,1 @@
+F2 strict nonunital dim7: assoc PASS; no left/right/two-sided identity; S_count 16 spanS_dim 4 comm_dim 4 N=infinity; witness phi [0, 0, 0, 1, 0, 0, 0]

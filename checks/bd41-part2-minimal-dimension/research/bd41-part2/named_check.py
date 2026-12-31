@@ -1,0 +1,192 @@
+"""Test named small algebras and group algebras for N(A)=infinity."""
+import itertools, json, numpy as np
+
+def rref(rows,p,d):
+    rows=np.asarray(rows,dtype=np.int64)%p
+    if rows.size==0: return np.zeros((0,d),dtype=np.int64)
+    A=rows.copy(); m=A.shape[0]; piv=0
+    for col in range(d):
+        if piv>=m: break
+        nz=np.nonzero(A[piv:,col])[0]
+        if len(nz)==0: continue
+        r=piv+int(nz[0])
+        if r!=piv: A[[piv,r]]=A[[r,piv]]
+        inv=pow(int(A[piv,col]),-1,p); A[piv]=(A[piv]*inv)%p
+        for r2 in range(m):
+            if r2!=piv and A[r2,col]!=0:
+                A[r2]=(A[r2]-int(A[r2,col])*A[piv])%p
+        piv+=1
+    return A[:piv]
+
+def nullspace_basis(A,p,d):
+    A=np.asarray(A,dtype=np.int64)%p
+    if A.shape[0]==0: return [np.eye(d,dtype=np.int64)[i] for i in range(d)]
+    M=A.copy(); r=M.shape[0]; pivcols=[]; piv=0
+    for col in range(d):
+        if piv>=r: break
+        nz=np.nonzero(M[piv:,col])[0]
+        if len(nz)==0: continue
+        rr=piv+int(nz[0])
+        if rr!=piv: M[[piv,rr]]=M[[rr,piv]]
+        inv=pow(int(M[piv,col]),-1,p); M[piv]=(M[piv]*inv)%p
+        for r2 in range(r):
+            if r2!=piv and M[r2,col]!=0:
+                M[r2]=(M[r2]-int(M[r2,col])*M[piv])%p
+        pivcols.append(col); piv+=1
+    pivset=set(pivcols); basis=[]
+    for free in [c for c in range(d) if c not in pivset]:
+        phi=np.zeros(d,dtype=np.int64); phi[free]=1
+        for row,pc in enumerate(pivcols): phi[pc]=(-int(M[row,free]))%p
+        basis.append(phi)
+    return basis
+
+def check(mult,p,label=''):
+    d=mult.shape[0]; N=p**d
+    X=np.empty((N,d),dtype=np.int64); r=np.arange(N)
+    for i in range(d): X[:,i]=(r//(p**i))%p
+    sq=np.zeros((N,d),dtype=np.int64)
+    for i in range(d):
+        for j in range(d):
+            c=mult[i,j]
+            if not c.any(): continue
+            coeff=(X[:,i]*X[:,j])%p
+            for k in np.nonzero(c)[0]: sq[:,k]=(sq[:,k]+coeff*int(c[k]))%p
+    S=~sq.any(axis=1)
+    rows=X[S]
+    A=np.zeros((0,d),dtype=np.int64)
+    for st in range(0,rows.shape[0],5000):
+        A=rref(np.vstack([A,rows[st:st+5000]]),p,d)
+        if A.shape[0]==d: break
+    comm=[]
+    for i in range(d):
+        for j in range(i+1,d):
+            v=(mult[i,j]-mult[j,i])%p
+            if v.any(): comm.append(v)
+    if not comm:
+        return {'label':label,'p':p,'dim':d,'N_inf':False,'S_count':int(S.sum()),'spanS':int(A.shape[0]),'comm':0}
+    CB=rref(np.array(comm)%p,p,d)
+    inf=False; phi=None
+    if A.shape[0]<d:
+        for nb in nullspace_basis(A,p,d):
+            for c in CB:
+                if int(np.dot(nb,c)%p)!=0:
+                    inf=True; phi=nb; break
+            if inf: break
+    return {'label':label,'p':p,'dim':d,'N_inf':bool(inf),'S_count':int(S.sum()),
+            'spanS':int(A.shape[0]),'comm_dim':int(CB.shape[0]),'phi':None if phi is None else phi.tolist()}
+
+def group_algebra_table(gens, rels, name):
+    # brute force group closure from generators and relations via permutations? simpler predefined multiplication for small groups
+    pass
+
+def mult_from_group(G):
+    # G list of elements, mul dict (a,b)->c
+    n=len(G); idx={g:i for i,g in enumerate(G)}
+    M=np.zeros((n,n,n),dtype=np.int64)
+    for i,a in enumerate(G):
+        for j,b in enumerate(G):
+            M[i,j,idx[G_mul(a,b)]]=1
+    return M
+
+# define small groups as permutations
+def compose(p,q): return tuple(p[q[i]] for i in range(len(p)))
+def gen_group(gens):
+    n=len(gens[0]); idp=tuple(range(n)); G={idp}; frontier=[idp]
+    while frontier:
+        a=frontier.pop()
+        for g in gens:
+            for b in [compose(a,g),compose(g,a)]:
+                if b not in G: G.add(b); frontier.append(b)
+    return sorted(G)
+
+def perm_mult(G,a,b): return compose(a,b)
+
+def group_table(gens):
+    G=gen_group(gens); n=len(G); idx={g:i for i,g in enumerate(G)}
+    M=np.zeros((n,n,n),dtype=np.int64)
+    for i,a in enumerate(G):
+        for j,b in enumerate(G):
+            M[i,j,idx[compose(a,b)]]=1
+    return M
+
+# small groups as permutation generators
+groups={
+ 'C2':[(1,0)],
+ 'C3':[(1,2,0)],
+ 'C4':[(1,2,3,0)],
+ 'V4':[(1,0,2,3),(0,1,3,2)],
+ 'C6':[(1,2,3,4,5,0)],
+ 'S3':[(1,0,2),(0,2,1)],
+ 'C2xC2xC2':[(1,0,2,3),(0,1,3,2),(0,1,2,3)],  # last not order2 permutation? fix
+}
+# correct elementary abelian on 3 bits as permutations of 8 points: translations
+def trans(bits,n):
+    return tuple(i ^ bits for i in range(1<<n))
+groups['C2^3']=[trans(1,3),trans(2,3),trans(4,3)]
+# D8 = symmetries of square: r=(1,2,3,0), s swap 1<->3 fixing 0,2
+groups['D8']=[(1,2,3,0),(0,3,2,1)]
+# Q8 regular representation via left mult? use permutations from quaternion multiplication; implement manually
+# Also C9, C3xC3 on 9 points translations mod3^2
+groups['C9']=[tuple((i+1)%9 for i in range(9))]
+groups['C3^2']=[tuple((i//3)*3 + (i+1)%3 for i in range(9)), tuple((((i//3)+1)%3)*3 + i%3 for i in range(9))]
+# A4 on 12 points: even perms generated by (012) and (01)(23)
+groups['A4']=[(1,2,0,3),(1,0,3,2)]
+
+def main():
+    out=[]
+    for name,gens in groups.items():
+        M=group_table(gens)
+        d=M.shape[0]
+        if d>9: continue
+        for p in (2,3):
+            r=check(M,p,name)
+            out.append(r)
+            print(r)
+    # exterior algebras on 2,3 generators (char 2 and 3)
+    def exterior(n):
+        # basis subsets of {0..n-1} sorted by subset; multiplication wedge with sign
+        from itertools import combinations
+        basis=[]
+        for k in range(n+1):
+            for s in combinations(range(n),k): basis.append(s)
+        idx={s:i for i,s in enumerate(basis)}; d=len(basis)
+        M=np.zeros((d,d,d),dtype=np.int64)
+        for i,a in enumerate(basis):
+            for j,b in enumerate(basis):
+                if set(a)&set(b): continue
+                # sign of concatenation a+b to sorted order
+                seq=list(a)+list(b)
+                # check duplicates
+                if len(set(seq))<len(seq): continue
+                inv=0
+                for x in range(len(seq)):
+                    for y in range(x+1,len(seq)):
+                        if seq[x]>seq[y]: inv+=1
+                sign=(-1)**inv
+                c=idx[tuple(sorted(seq))]
+                M[i,j,c]=sign%p if False else 0
+        return M
+    # build exterior over integers then convert per p
+    def exterior_table(n):
+        from itertools import combinations
+        basis=[]
+        for k in range(n+1):
+            for s in combinations(range(n),k): basis.append(s)
+        idx={s:i for i,s in enumerate(basis)}; d=len(basis)
+        M=np.zeros((d,d,d),dtype=np.int64)
+        for i,a in enumerate(basis):
+            for j,b in enumerate(basis):
+                if set(a)&set(b): continue
+                seq=list(a)+list(b)
+                inv=sum(1 for x in range(len(seq)) for y in range(x+1,len(seq)) if seq[x]>seq[y])
+                sign=-1 if inv%2 else 1
+                M[i,j,idx[tuple(sorted(seq))]]=sign
+        return M
+    for n in (2,3):
+        Mi=exterior_table(n)
+        for p in (2,3):
+            r=check(Mi%p,p,f'Exterior{n}')
+            r['label']=f'Exterior{n}'; out.append(r); print(r)
+    with open('research/bd41-part2/named_check_result.json','w') as f: json.dump(out,f,indent=1)
+
+if __name__=='__main__': main()

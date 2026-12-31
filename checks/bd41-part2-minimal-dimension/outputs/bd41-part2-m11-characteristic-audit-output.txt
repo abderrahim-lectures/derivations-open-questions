@@ -1,0 +1,38 @@
+=== unital A10 ===
+basis: 1, x, y, xx, xy, yx, yy, xyx, yxy, xyxy
+associativity over Z: PASS (all basis triples); unit check: PASS
+exact square-zero elimination over every field:
+  t0^2 = 0  =>  corresponding coordinate(s) = 0
+  t1^2 = 0 and t2^2 = 0  =>  corresponding coordinate(s) = 0
+  t4^2 = 0  =>  corresponding coordinate(s) = 0
+  all remaining coordinates of z^2 vanish identically
+  S = span{xx,yx,yy,xyx,yxy,xyxy}; dim span(S) = 6
+exhaustive F_2 check: {'p': 2, 'dim': 10, 'enumerated': 1024, 'card_S': 64, 'dim_span_S': 6, 'dim_commutator_span': 4, 'phi_c': 1}
+exhaustive F_3 check: {'p': 3, 'dim': 10, 'enumerated': 59049, 'card_S': 729, 'dim_span_S': 6, 'dim_commutator_span': 4, 'phi_c': 1}
+integer matrix [V,c]: rank_Q(V)=6, rank_Q([V,c])=7
+selected 7x7 minor determinant: 1
+Smith normal form diagonal: [1, 1, 1, 1, 1, 1, 1]
+ranks (rank V, rank [V,c]) modulo primes: {2: (6, 7), 3: (6, 7), 5: (6, 7), 7: (6, 7), 11: (6, 7), 13: (6, 7), 17: (6, 7), 19: (6, 7)}
+Smith normal form matrix:
+Matrix([[1, 0, 0, 0, 0, 0, 0], [0, 1, 0, 0, 0, 0, 0], [0, 0, 1, 0, 0, 0, 0], [0, 0, 0, 1, 0, 0, 0], [0, 0, 0, 0, 1, 0, 0], [0, 0, 0, 0, 0, 1, 0], [0, 0, 0, 0, 0, 0, 1], [0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0]])
+CERTIFICATE: phi=coefficient of xy; phi(S)=0 and phi([x,y])=1 over every field
+
+=== nonunital augmentation ideal A9 ===
+basis: x, y, xx, xy, yx, yy, xyx, yxy, xyxy
+associativity over Z: PASS (all basis triples)
+nonunit check: A^5=0 on all 59049 basis 5-tuples, and A != 0; hence no unit
+exact square-zero elimination over every field:
+  t0^2 = 0 and t1^2 = 0  =>  corresponding coordinate(s) = 0
+  t3^2 = 0  =>  corresponding coordinate(s) = 0
+  all remaining coordinates of z^2 vanish identically
+  S = span{xx,yx,yy,xyx,yxy,xyxy}; dim span(S) = 6
+exhaustive F_2 check: {'p': 2, 'dim': 9, 'enumerated': 512, 'card_S': 64, 'dim_span_S': 6, 'dim_commutator_span': 4, 'phi_c': 1}
+exhaustive F_3 check: {'p': 3, 'dim': 9, 'enumerated': 19683, 'card_S': 729, 'dim_span_S': 6, 'dim_commutator_span': 4, 'phi_c': 1}
+integer matrix [V,c]: rank_Q(V)=6, rank_Q([V,c])=7
+selected 7x7 minor determinant: 1
+Smith normal form diagonal: [1, 1, 1, 1, 1, 1, 1]
+ranks (rank V, rank [V,c]) modulo primes: {2: (6, 7), 3: (6, 7), 5: (6, 7), 7: (6, 7), 11: (6, 7), 13: (6, 7), 17: (6, 7), 19: (6, 7)}
+Smith normal form matrix:
+Matrix([[1, 0, 0, 0, 0, 0, 0], [0, 1, 0, 0, 0, 0, 0], [0, 0, 1, 0, 0, 0, 0], [0, 0, 0, 1, 0, 0, 0], [0, 0, 0, 0, 1, 0, 0], [0, 0, 0, 0, 0, 1, 0], [0, 0, 0, 0, 0, 0, 1], [0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0]])
+CERTIFICATE: phi=coefficient of xy; phi(S)=0 and phi([x,y])=1 over every field
+

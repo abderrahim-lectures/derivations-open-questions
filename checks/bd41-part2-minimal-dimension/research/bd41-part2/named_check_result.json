@@ -1,0 +1,242 @@
+[
+ {
+  "label": "C2",
+  "p": 2,
+  "dim": 2,
+  "N_inf": false,
+  "S_count": 2,
+  "spanS": 1,
+  "comm": 0
+ },
+ {
+  "label": "C2",
+  "p": 3,
+  "dim": 2,
+  "N_inf": false,
+  "S_count": 1,
+  "spanS": 0,
+  "comm": 0
+ },
+ {
+  "label": "C3",
+  "p": 2,
+  "dim": 3,
+  "N_inf": false,
+  "S_count": 1,
+  "spanS": 0,
+  "comm": 0
+ },
+ {
+  "label": "C3",
+  "p": 3,
+  "dim": 3,
+  "N_inf": false,
+  "S_count": 3,
+  "spanS": 1,
+  "comm": 0
+ },
+ {
+  "label": "C4",
+  "p": 2,
+  "dim": 4,
+  "N_inf": false,
+  "S_count": 4,
+  "spanS": 2,
+  "comm": 0
+ },
+ {
+  "label": "C4",
+  "p": 3,
+  "dim": 4,
+  "N_inf": false,
+  "S_count": 1,
+  "spanS": 0,
+  "comm": 0
+ },
+ {
+  "label": "V4",
+  "p": 2,
+  "dim": 4,
+  "N_inf": false,
+  "S_count": 8,
+  "spanS": 3,
+  "comm": 0
+ },
+ {
+  "label": "V4",
+  "p": 3,
+  "dim": 4,
+  "N_inf": false,
+  "S_count": 1,
+  "spanS": 0,
+  "comm": 0
+ },
+ {
+  "label": "C6",
+  "p": 2,
+  "dim": 6,
+  "N_inf": false,
+  "S_count": 8,
+  "spanS": 3,
+  "comm": 0
+ },
+ {
+  "label": "C6",
+  "p": 3,
+  "dim": 6,
+  "N_inf": false,
+  "S_count": 9,
+  "spanS": 2,
+  "comm": 0
+ },
+ {
+  "label": "S3",
+  "p": 2,
+  "dim": 6,
+  "N_inf": false,
+  "S_count": 8,
+  "spanS": 4,
+  "comm_dim": 3,
+  "phi": null
+ },
+ {
+  "label": "S3",
+  "p": 3,
+  "dim": 6,
+  "N_inf": false,
+  "S_count": 45,
+  "spanS": 4,
+  "comm_dim": 3,
+  "phi": null
+ },
+ {
+  "label": "C2xC2xC2",
+  "p": 2,
+  "dim": 4,
+  "N_inf": false,
+  "S_count": 8,
+  "spanS": 3,
+  "comm": 0
+ },
+ {
+  "label": "C2xC2xC2",
+  "p": 3,
+  "dim": 4,
+  "N_inf": false,
+  "S_count": 1,
+  "spanS": 0,
+  "comm": 0
+ },
+ {
+  "label": "C2^3",
+  "p": 2,
+  "dim": 8,
+  "N_inf": false,
+  "S_count": 128,
+  "spanS": 7,
+  "comm": 0
+ },
+ {
+  "label": "C2^3",
+  "p": 3,
+  "dim": 8,
+  "N_inf": false,
+  "S_count": 1,
+  "spanS": 0,
+  "comm": 0
+ },
+ {
+  "label": "D8",
+  "p": 2,
+  "dim": 8,
+  "N_inf": false,
+  "S_count": 48,
+  "spanS": 6,
+  "comm_dim": 3,
+  "phi": null
+ },
+ {
+  "label": "D8",
+  "p": 3,
+  "dim": 8,
+  "N_inf": false,
+  "S_count": 9,
+  "spanS": 3,
+  "comm_dim": 3,
+  "phi": null
+ },
+ {
+  "label": "C9",
+  "p": 2,
+  "dim": 9,
+  "N_inf": false,
+  "S_count": 1,
+  "spanS": 0,
+  "comm": 0
+ },
+ {
+  "label": "C9",
+  "p": 3,
+  "dim": 9,
+  "N_inf": false,
+  "S_count": 81,
+  "spanS": 4,
+  "comm": 0
+ },
+ {
+  "label": "C3^2",
+  "p": 2,
+  "dim": 9,
+  "N_inf": false,
+  "S_count": 1,
+  "spanS": 0,
+  "comm": 0
+ },
+ {
+  "label": "C3^2",
+  "p": 3,
+  "dim": 9,
+  "N_inf": false,
+  "S_count": 243,
+  "spanS": 6,
+  "comm": 0
+ },
+ {
+  "label": "Exterior2",
+  "p": 2,
+  "dim": 4,
+  "N_inf": false,
+  "S_count": 8,
+  "spanS": 3,
+  "comm": 0
+ },
+ {
+  "label": "Exterior2",
+  "p": 3,
+  "dim": 4,
+  "N_inf": false,
+  "S_count": 27,
+  "spanS": 3,
+  "comm_dim": 1,
+  "phi": null
+ },
+ {
+  "label": "Exterior3",
+  "p": 2,
+  "dim": 8,
+  "N_inf": false,
+  "S_count": 128,
+  "spanS": 7,
+  "comm": 0
+ },
+ {
+  "label": "Exterior3",
+  "p": 3,
+  "dim": 8,
+  "N_inf": false,
+  "S_count": 783,
+  "spanS": 7,
+  "comm_dim": 3,
+  "phi": null
+ }
+]

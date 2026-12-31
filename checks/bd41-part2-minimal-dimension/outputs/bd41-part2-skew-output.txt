@@ -1,0 +1,2 @@
+q 2 dim 6 assoc True S_count 4 spanS_dim 2 comm_dim 3 phi [0, 0, 1, 1, 0, 0] phi([e1,e3]) 1 has_inf True
+q 3 dim 6 assoc True S_count 9 spanS_dim 2 comm_dim 3 phi [0, 0, 1, 1, 0, 0] phi([e1,e3]) 1 has_inf True

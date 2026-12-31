@@ -1,0 +1,20 @@
+2gen dim 2 sets 2 hits 0 sec 0.0
+2gen dim 3 sets 3 hits 0 sec 0.0
+2gen dim 4 sets 6 hits 0 sec 0.0
+2gen dim 5 sets 10 hits 0 sec 0.0
+2gen dim 6 sets 20 hits 0 sec 0.01
+2gen dim 7 sets 35 hits 0 sec 0.04
+2gen dim 8 sets 68 hits 0 sec 0.2
+2gen dim 9 sets 126 hits 0 sec 1.05
+2gen done 1.321183204650879
+3gen dim 2 sets 3 hits 0 sec 0.0
+3gen dim 3 sets 6 hits 0 sec 0.0
+3gen dim 4 sets 16 hits 0 sec 0.0
+3gen dim 5 sets 36 hits 0 sec 0.01
+3gen dim 6 sets 96 hits 0 sec 0.06
+3gen dim 7 sets 237 hits 0 sec 0.33
+3gen dim 8 sets 624 hits 0 sec 2.05
+3gen dim 9 sets 1608 hits 0 sec 15.08
+3gen done 19.20764994621277
+TOTAL counterexamples: 0
+elapsed 19.2

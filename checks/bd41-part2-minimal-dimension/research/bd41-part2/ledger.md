@@ -1,0 +1,10 @@
+1. OPEN [goal]: BD-41 part2 minimal dimension: exact answers over F2,F3 and arbitrary-field bounds/walls, unital and nonunital separate — problem.md
+2. PROVED #1: Skew-polynomial algebra A=K[t;sigma]/(t^3) over F2 (K=F4) and F3 (K=F9) is a 6-dimensional unital associative algebra with S=Kt^2 and phi=coeff_t(image) vanishing on S but nonzero on [a0,b1t]; also works over every field with a quadratic Galois extension; exact tables and enumerations verified — proof.md
+3. RETRACT #2: restructuring ledger entries (not a mathematical retraction)
+4. PROVED: Skew-polynomial algebra A=K[t;sigma]/(t^3) over F2 (K=F4) and F3 (K=F9) is a 6-dimensional unital associative algebra with S=Kt^2 and phi=coeff_t(image) vanishing on S but nonzero on [a0,b1t]; works over every field with a quadratic Galois extension; exact tables and enumerations verified — proof.md
+5. PROVED: Every unital algebra dim<=5 over F2 or F3 (and over any field with no 4-dim noncommutative division algebra) has C(A) subset span S(A): structural Peirce/GMA and local dimension proof — proof.md
+6. PROVED: Every unital algebra dim<=6 over F2/F3 with a character has C(A) subset span S(A) (Peirce dim-6 cases structurally; split-local layer (2,1,1,1) excluded by exact filtered CNF UNSAT); nonunital dim<=5 impossible, unrestricted min=6 — proof.md
+7. PROVED: Exhaustive monomial scan: 0 counterexamples among all 271 two-generator and 2627 three-generator subword-closed unital word sets of size<=9 over F2 and F3; monomial unital min=10 — proof.md
+8. PROVED #1: BD-41 part2 deliverable met: exact F2/F3 unital and unrestricted-algebra minima 6; strict nonunital bounds 6<=d<=7 F2, 6<=d<=9 F3; arbitrary-field quaternion/skew/monomial bounds and walls; literature search recorded — proof.md
+9. CHECK #8 [compute]: PASS: reproduce.sh recomputed monomial scan, skew certificates, strict7 certificate, filtered local F2/F3 UNSAT; all assertions passed — checks/compute.md
+10. CHECK #8 [self]: PASS: read proof.md and report; structural case analysis and walls checked — checks/read.md

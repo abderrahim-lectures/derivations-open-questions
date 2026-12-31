@@ -1,0 +1,5 @@
+  assoc eq 320 vars now 3794
+  condition done vars 4119 clauses 14977
+  total vars 4125 clauses 15002
+  m=5 result=UNSAT time=68.2s
+EXIT:0
