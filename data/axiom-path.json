@@ -1661,26 +1661,32 @@
    "kind": "conjecture",
    "name": "Nonstandard Lie triple derivations on unital algebras with idempotents",
    "statement": "Does there exist a unital 2-torsion free algebra A with a nontrivial idempotent e satisfying (2), which satisfies assumptions (A)--(D) of Theorem 5.1 and has a Lie triple derivation of the nonstandard form from Theorem 5.1?",
-   "status": "proved",
+   "status": "checked",
    "depends_on": [
     "def_lie_derivation"
    ],
    "refs": [
     "Benkovic2015"
-   ]
+   ],
+   "lean": "lean/BresarDerivations/PaperBD92BD93.lean:BresarDerivations.PaperBD92BD93.cor_answer",
+   "lean_note": "Lean 4.37.0 build of lean-omm/lean/BresarDerivations/PaperBD92BD93.lean; #print axioms cor_answer: [propext, Classical.choice, Quot.sound]; no sorry; the mirror copy replaced five bare closing simp tactics by explicit steps",
+   "lean_url": "https://github.com/abderrahim-lectures/derivations-open-questions/blob/main/lean-omm/lean/BresarDerivations/PaperBD92BD93.lean"
   },
   {
    "id": "bd_93",
    "kind": "conjecture",
    "name": "Nonstandard Lie derivations on unital algebras with idempotents",
    "statement": "Does there exist a unital 2-torsion free algebra A satisfying assumptions (i), (ii) of Theorem 5.3 that admits a Lie derivation of nonstandard form?",
-   "status": "proved",
+   "status": "checked",
    "depends_on": [
     "def_lie_derivation"
    ],
    "refs": [
     "Benkovic2015"
-   ]
+   ],
+   "lean": "lean/BresarDerivations/PaperBD92BD93.lean:BresarDerivations.PaperBD92BD93.cor_answer",
+   "lean_note": "Lean 4.37.0 build of lean-omm/lean/BresarDerivations/PaperBD92BD93.lean; #print axioms cor_answer: [propext, Classical.choice, Quot.sound]; no sorry; the mirror copy replaced five bare closing simp tactics by explicit steps",
+   "lean_url": "https://github.com/abderrahim-lectures/derivations-open-questions/blob/main/lean-omm/lean/BresarDerivations/PaperBD92BD93.lean"
   },
   {
    "id": "bd_94",

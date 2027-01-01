@@ -5,12 +5,12 @@
  "authors": [
   "Abderrahim Adrabi"
  ],
- "abstract_plain": "This report records the state of the program that registers the open questions and conjectures on derivations, and its progress. The register has 96 questions and conjectures (BD-01 to BD-96) and 14 questions settled in the literature (SD-01 to SD-14). This version lists 69 open items, 15 partly settled items, 11 settled items and 1 refuted item in the register, the related-author hub, the special-algebra strategy, the progress of the search, the Lean coverage, and 69 references. The axiom path has 146 nodes: checked 1, cited 58, open 77, proved 9, refuted 1. The program website https://abderrahim-lectures.github.io/derivations-open-questions/ holds the live version of this content.",
- "version": 4,
- "content_sha256": "bc1852026df1d618a7d62eb176e8164e2e4ad60dc84965ff3c8d9c496c824105",
- "date": "2026-12-31",
+ "abstract_plain": "This report records the state of the program that registers the open questions and conjectures on derivations, and its progress. The register has 96 questions and conjectures (BD-01 to BD-96) and 14 questions settled in the literature (SD-01 to SD-14). This version lists 69 open items, 15 partly settled items, 11 settled items and 1 refuted item in the register, the related-author hub, the special-algebra strategy, the progress of the search, the Lean coverage, and 69 references. The axiom path has 146 nodes: checked 3, cited 58, open 77, proved 7, refuted 1. The program website https://abderrahim-lectures.github.io/derivations-open-questions/ holds the live version of this content.",
+ "version": 5,
+ "content_sha256": "3559881ac17603611c840fe9307b6d8995e08ffcea635ce9e3defddfd259d669",
+ "date": "2027-01-01",
  "tex": "report/derivations-open-questions-report.tex",
- "pdf": "pdf/derivations-open-questions-report-v4.pdf",
+ "pdf": "pdf/derivations-open-questions-report-v5.pdf",
  "history": [
   {
    "version": 1,
@@ -31,8 +31,13 @@
    "version": 4,
    "date": "2026-12-31",
    "sha256": "bc1852026df1d618a7d62eb176e8164e2e4ad60dc84965ff3c8d9c496c824105"
+  },
+  {
+   "version": 5,
+   "date": "2027-01-01",
+   "sha256": "3559881ac17603611c840fe9307b6d8995e08ffcea635ce9e3defddfd259d669"
   }
  ],
  "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.derivations-open-questions-programme-report",
- "published_version": 4
+ "published_version": 5
 }
