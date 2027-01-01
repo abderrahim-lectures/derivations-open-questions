@@ -1,0 +1,4 @@
+contraction matrix: 120 rows, 120 columns
+exact rank over Q: 76
+common contraction-kernel dimension: 44
+KERNEL RANK CHECK PASSED

@@ -1,0 +1,20 @@
+M_2(F_2) degree 2: |A|=16, trace-zero=8
+  coeffs (0, 0): |image|=1 closed=True {0}
+  coeffs (0, 1): |image|=16 closed=True all M_d
+  coeffs (1, 0): |image|=16 closed=True all M_d
+  coeffs (1, 1): |image|=8 closed=True sl_d (trace-zero)
+M_2(F_3) degree 2: |A|=81, trace-zero=27
+  coeffs (0, 0): |image|=1 closed=True {0}
+  coeffs (0, 1): |image|=81 closed=True all M_d
+  coeffs (0, 2): |image|=81 closed=True all M_d
+  coeffs (1, 0): |image|=81 closed=True all M_d
+  coeffs (1, 1): |image|=81 closed=True all M_d
+  coeffs (1, 2): |image|=27 closed=True sl_d (trace-zero)
+  coeffs (2, 0): |image|=81 closed=True all M_d
+  coeffs (2, 1): |image|=27 closed=True sl_d (trace-zero)
+  coeffs (2, 2): |image|=81 closed=True all M_d
+M_3(F_2) degree 2: |A|=512, trace-zero=256
+  coeffs (0, 0): |image|=1 closed=True {0}
+  coeffs (0, 1): |image|=512 closed=True all M_d
+  coeffs (1, 0): |image|=512 closed=True all M_d
+  coeffs (1, 1): |image|=256 closed=True sl_d (trace-zero)

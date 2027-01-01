@@ -1,0 +1,11 @@
+A2(F3): zJpd-witness phi(e,f)=1 vanishes on all 21 Jordan-zero pairs; mu_J(t)=0, phi(t)=1 (t=e⊗f-f⊗e).
+  A2 zpd ranks: zpd decider dimU=2=dimker=2; zJpd dimU=1<dimker=2.
+B4(F2): zpd-witness phi(a,b)=1 vanishes on all 128 zero-product pairs; mu(t)=0, phi(t)=1 (t=a⊗b+b⊗a).
+  exact decider: zpd dimU=13 < dimker=14; zJpd dimU=dimker=16.
+B4(F3): zpd-witness phi(a,b)=1 vanishes on all 1701 zero-product pairs; mu(t)=0, phi(t)=1 (t=a⊗b+b⊗a).
+  exact decider: zpd dimU=13 < dimker=14; zJpd dimU=dimker=15.
+B4(F5): zpd-witness phi(a,b)=1 vanishes on all 40625 zero-product pairs; mu(t)=0, phi(t)=1 (t=a⊗b+b⊗a).
+  exact decider: zpd dimU=13 < dimker=14; zJpd dimU=dimker=15.
+C4(F3): SYMMETRIC phi(e0,e0)=1 vanishes on all 1377 zero-Jordan pairs; mu_J(T)=0, phi(T)=1; C is zpd (U=ker=14) but not symmetrically zJpd.
+F4/F2: zpd-witness phi(1,1)=1 vanishes on all 7 zero-product pairs; zJpd holds since mu_J=0.
+  contradiction: tau(1)=1,tau(a)=0, but 0=phi(a,a)=tau(a^2)=tau(1+a)=1.

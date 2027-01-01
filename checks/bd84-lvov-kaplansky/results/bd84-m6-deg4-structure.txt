@@ -1,0 +1,33 @@
+m6 BD-84: degree-4 multilinear polynomials on M_2
+Word basis: w_sigma = x_{sigma(1)} x_{sigma(2)} x_{sigma(3)} x_{sigma(4)},
+sigma in S_4 in lexicographic order (printed 1-based).
+Unit-tuple evaluations: all 4^4 = 256 tuples of matrix units E_ij.
+
+PI_{2,4} over Q: rank(evaluation) = 23, dim = 1.
+  basis: s_4 = 1*1234 + -1*1243 + -1*1324 + 1*1342 + 1*1423 + -1*1432 + -1*2134 + 1*2143 + 1*2314 + -1*2341 + -1*2413 + 1*2431 + 1*3124 + -1*3142 + -1*3214 + 1*3241 + 1*3412 + -1*3421 + -1*4123 + 1*4132 + 1*4213 + -1*4231 + -1*4312 + 1*4321
+
+Central_{2,4} over Q (char != 2): rank(scalar conditions) = 21, dim = 3.
+  C_{12|34} = [x1,x2][x3,x4] + [x3,x4][x1,x2]
+            = 1*1234 + -1*1243 + -1*2134 + 1*2143 + 1*3412 + -1*3421 + -1*4312 + 1*4321
+  C_{13|24} = [x1,x3][x2,x4] + [x2,x4][x1,x3]
+            = 1*1324 + -1*1342 + 1*2413 + -1*2431 + -1*3124 + 1*3142 + -1*4213 + 1*4231
+  C_{14|23} = [x1,x4][x2,x3] + [x2,x3][x1,x4]
+            = 1*1423 + -1*1432 + 1*2314 + -1*2341 + -1*3214 + 1*3241 + -1*4123 + 1*4132
+  exact integer relation: s_4 = C_{12|34} - C_{13|24} + C_{14|23}
+  hence dim(Central/PI) = 2 over every field of char != 2 (also verified p=3,5,7,11).
+
+Characteristic checks (the same integer evaluation matrices reduced mod p):
+  p=2: PI rank 23 dim 1; Central rank 20 dim 4
+    char 2 central basis (4 vectors; 1-based words):
+      B1 = 1*1234 + 1*1243 + 1*1324 + 1*1342 + 1*2134 + 1*2143 + 1*2314 + 1*2341 + 1*3124 + 1*3142 + 1*3214 + 1*3241
+      B2 = 1*1234 + 1*1243 + 1*1324 + 1*1342 + 1*1423 + 1*1432 + 1*2134 + 1*2143 + 1*3124 + 1*3142 + 1*4123 + 1*4132
+      B3 = 1*1324 + 1*1342 + 1*2413 + 1*2431 + 1*3124 + 1*3142 + 1*4213 + 1*4231
+      B4 = 1*1234 + 1*1243 + 1*2134 + 1*2143 + 1*3412 + 1*3421 + 1*4312 + 1*4321
+    all four mod-2 kernel basis vectors are independent (rank 4).
+  p=3: PI rank 23 dim 1; Central rank 21 dim 3
+  p=5: PI rank 23 dim 1; Central rank 21 dim 3
+  p=7: PI rank 23 dim 1; Central rank 21 dim 3
+  p=11: PI rank 23 dim 1; Central rank 21 dim 3
+
+All explicit bases verified on every one of the 256 matrix-unit tuples over Z.
+M6 DEG4 STRUCTURE PASS

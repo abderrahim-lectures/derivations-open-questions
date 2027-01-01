@@ -1,0 +1,23 @@
+=== M_2(F_2), degree 3 ===
+M_2(F_2) degree 3: 63 nonzero coefficient forms tested exhaustively
+  pairs per form: 256
+  image size distribution: 8:15 16:48
+  non-additive images: 0
+M5_M2F2_DEG3_PASS
+
+=== M_2(F_3), degree 3 ===
+M_2(F_3) degree 3: 364 nonzero coefficient classes mod scalar (728 nonzero forms total)
+  pairs per form: 6561
+  image size distribution (mod scalar classes): 27:40 81:324
+  image size distribution (all 728 nonzero forms): 27:80 81:648
+  forms with a surjective fibre pair: 267
+  non-additive images: 0
+M5_M2F3_DEG3_PASS
+
+=== M_3(F_2), degree 3 ===
+M_3(F_2) degree 3: 63 nonzero coefficient forms
+  pairs per form: 262144
+  image size distribution: 256:15 512:48
+  forms with a rank-9 fibre pair: 34 (rest fill M_3 by union of lower-rank subspaces)
+  non-additive images: 0
+M5_M3F2_DEG3_PASS

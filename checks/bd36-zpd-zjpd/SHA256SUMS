@@ -1,0 +1,14 @@
+72cb7592c00f7af69027dce5292c8e800dca4e82a23c0b58e73e49f5c68d2cb6  ./outputs/bd36-char2-R5-output.txt
+a9ded9566178c45ac692655e0a217a789038e6d491922c73809e9f654f710f65  ./outputs/bd36-exact-output.txt
+0adcf2b36713d6ef3fdb67bcd561d48a1cf22defc3071acce1738870489c492a  ./outputs/bd36-exact-table.json
+30b2e56a01737c656c62ecf36c9c2fe9bbf8d096a6177156e3e7ad8e741b0b06  ./outputs/bd36-witness-output.txt
+73d40689a328b7edf01fe9a157680db688bb0fac1f3c531191c1ea59541d1306  ./README.md
+260e307393dd7c1462442c852e4d6778689fb700e6ccf89429d386b7b73c52eb  ./research/bd36/algebras.py
+a82411c5383547dfa7f322c25d7138e4a609f336e3af50c71f240e39c3593f79  ./research/bd36/build_tables.py
+fefd11fcae5214d9396f759344c3dbcb8f43857beda4eade209487535eef6157  ./research/bd36/decide_fp.c
+464cfa914dd09ec561bde47083cd78068e19bc0651fdcb8acfc2ccda2fd6ae3c  ./research/bd36/reproduce.sh
+60a6166e5d670fd1978bbf4f3c756f0036ba12dfd4e4edaef87ce916372954ad  ./research/bd36/subspaces.py
+c74a8a02e26d3f4d71dc2509e9077a773cae8d56fbb65ebe741b759646b63c8c  ./research/bd36/verify_char2_R5.py
+7c5fdd2f4502288b7b5696a5633bb858b0591416b5520d2c1e50e2ba4834afe8  ./research/bd36/verify_witnesses.py
+47a97365e9b307e9051cada3847a1f26d6d8a9d86b089d65e93d5f30206756e9  ./research/bd36/zpd_core.py
+b73b0bec251a1448dbbdc5baad28212bb6e37b2e0d07542fa0d11e961732d595  ./run_checks.sh

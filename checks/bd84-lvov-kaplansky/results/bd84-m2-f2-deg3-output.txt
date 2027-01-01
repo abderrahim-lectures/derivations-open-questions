@@ -1,0 +1,10 @@
+M_2(F_2), degree 2:
+  poly mask 00 image_size 1 closed True bad None
+  poly mask 01 image_size 16 closed True bad None
+  poly mask 10 image_size 16 closed True bad None
+  poly mask 11 image_size 8 closed True bad None
+M_2(F_2), degree 3: 64 polys, 4096 tuples
+  closure failures: 0
+  image size,closed counts: [((1, True), 1), ((8, True), 15), ((16, True), 48)]
+  size distribution: [(1, 1), (8, 15), (16, 48)]
+wrote results/bd84-m2-f2-deg3.json
