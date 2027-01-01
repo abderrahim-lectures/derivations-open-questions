@@ -1,0 +1,2 @@
+C++ independent M_3(F_3) certificate check: orbits=51 pairs=1781 failures=0
+BD84_CPP_M5_CERT_OK

@@ -1,0 +1,13 @@
+f(1,1,1,1) = g(1,1,1,1) = 0: OK
+all 64 commutator values are exactly the 64 traceless matrices;
+UV+VU=tr(UV)I on all 64^2 traceless pairs, hence UV=0 <=> VU=0 on all commutator pairs: OK
+=> Z_A(f) = Z_A(g).
+all 252 certificate tuples are valid encodings with f=0 (and g=0): OK
+rank of the 252 zero pure tensors over F_4 = 252
+dim V_f = dim image(F_f) = 4
+dim ker(F_f) = 4^4 - dim V_f = 252
+S = span of zero pure tensors has dim 252 = dim ker(F_f) and S subset ker(F_f);
+hence S = ker(F_f), i.e. every 4-linear functional vanishing on Z(f) is tau o f: A is f-zpd: OK
+witness w=(E11,E12,E22,E21): f(w)=E11, g(w)=E22
+no lambda in F_4 satisfies g(w)=lambda*f(w); since any polynomial identity h vanishes at w,
+g=lambda f+h is impossible. BD-29 COUNTEREXAMPLE VERIFIED.

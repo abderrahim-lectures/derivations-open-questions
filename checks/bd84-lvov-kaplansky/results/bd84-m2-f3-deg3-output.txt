@@ -1,0 +1,5 @@
+M_2(F_3) degree 3: nonzero polynomials 728
+closure failures: 0
+image size distribution:
+  size 27 : 80 polys
+  size 81 : 648 polys

@@ -1,0 +1,25 @@
+M_2(F_2) degree 4: nonzero coefficient masks 2^24-1 = 16777215
+orbits under S_4 x reversal (order 48): 355047
+closure failures among orbit reps: 0
+image size distribution over orbits:
+  size 1 : 1 orbits
+  size 2 : 3 orbits
+  size 8 : 5871 orbits
+  size 16 : 349172 orbits
+orbit size distribution:
+  orbit size 1 : 1 reps
+  orbit size 2 : 1 reps
+  orbit size 3 : 6 reps
+  orbit size 4 : 2 reps
+  orbit size 6 : 39 reps
+  orbit size 8 : 17 reps
+  orbit size 12 : 438 reps
+  orbit size 16 : 54 reps
+  orbit size 24 : 10199 reps
+  orbit size 48 : 344290 reps
+polynomial-weighted image size distribution (check sum 16777215):
+  size 1 : 1 polys
+  size 2 : 14 polys
+  size 8 : 262128 polys
+  size 16 : 16515072 polys
+  total nonzero polys: 16777215

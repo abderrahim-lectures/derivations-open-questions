@@ -1,0 +1,6 @@
+m6 BD-84: exact checks for the degree-4 M_2 all-field proof
+Lemma 6.1 exhaustive F_2 check m=2: maps=256, failures=0
+Lemma 6.1 exhaustive F_2 check m=3: maps=65536, failures=0
+Symbolic char != 2 identities checked; det[I,H,D,HD] = 4*a
+F_4 characteristic-2 quadratic-extension grading checked exactly.
+M6 DEG4 PROOF CHECKS PASS

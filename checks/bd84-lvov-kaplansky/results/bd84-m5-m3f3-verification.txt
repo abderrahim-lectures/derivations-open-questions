@@ -1,0 +1,6 @@
+orbit partition OK: 364 forms mod scalar -> 51 orbits, sizes sum 364
+all 51 orbit certificates verified: union = M_3(F_3) (19683) or sl_3(F_3) (6561)
+trace-zero forms accounted: 40 (expected 40)
+trace identity independence witness OK: tr(ABC)=(1,0), tr(ACB)=(0,1)
+TOTAL listed-orbit pairs processed: 1781
+BD84_M5_M3F3_PASS: all 728 nonzero forms (364 mod scalar, 51 orbits) on M_3(F_3) degree 3 have image M_3 (324 forms) or sl_3 (40 forms); all closed under addition.

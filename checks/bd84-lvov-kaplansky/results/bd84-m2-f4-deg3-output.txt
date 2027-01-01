@@ -1,0 +1,5 @@
+rep 1 W=0 size=256 closed=1 class=3
+rep 2 W=0 size=256 closed=1 class=3
+M_2(F_4) degree 3 orbit scan: reps=145 closure_failures=0
+image size distribution over reps: [size 64 closed 1: 12] [size 256 closed 1: 133] 
+class counts: zero=0 scalar=0 sl2=12 full=133 other=0

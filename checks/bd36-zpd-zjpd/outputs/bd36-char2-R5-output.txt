@@ -1,0 +1,7 @@
+R_5 dimension: 55
+R_5 associativity basis triples checked: 166375
+R_5 base witness sum phi: 1 (relation holds; phi(x1,x2)=1 on first term, 0 on others)
+Matrix rank lemma: rank(s)=10 > 2*m^2=8 for m=2; i.e. n=5>m^2=4
+M_2(R_5) witness: sum_{r=1}^5 [X_r,Y_r]=0 and sum Phi(X_r,Y_r)=1
+M_2(R_5): all 112 idempotent and generation identities passed explicit matrix arithmetic
+VERDICT: M_2(R_5) is zpd (idempotent-generated) and not zJpd (explicit Phi).

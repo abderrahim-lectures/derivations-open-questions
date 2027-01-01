@@ -1,0 +1,86 @@
+=== 1. all-field |S|<=6 and |S|=7 (m5 size67 package) ===
+templates: 38 -> symmetric deltas: 42
+residual supports: 6240 covered by 28 reps; orbit sizes: {120: 4, 240: 24}
+all 28 forced equation matrices have unit Smith invariant factors (same rank in every characteristic)
+all 28 exceptional coefficient lines: dim 1 on C and dim 1 on D, all entries nonzero
+all 28 sparse witnesses verified over Z[rho]: U=usign*rho*E, V=vsign*E
+non-target support words identically zero: 112
+rho*=-s*vsign/(t*usign) gives f=0 and g=(lambda_D-lambda_C)*s*vsign*E
+ALL 6240 RESIDUAL SIZE-6 SUPPORTS CERTIFIED OVER EVERY FIELD
+c=1 Cs=1
+  c=1 done, local residual=0 total_checked=237093780 elapsed=1.76169s
+c=2 Cs=42
+  c=2 done, local residual=4 total_checked=395703814 elapsed=1.99923s
+c=3 Cs=1783
+  c=3 done, local residual=72 total_checked=547812364 elapsed=2.1796s
+scan survivors: 76 -> 14 S5 x reversal orbits; counts: {0: 4, 1: 6, 2: 6, 3: 6, 4: 6, 5: 6, 6: 6, 7: 6, 8: 6, 9: 3, 10: 6, 11: 6, 12: 6, 13: 3}
+orbit  0: 5+2, forced C-line [0, 1, -1, 1, -1] has a zero coordinate -> impossible on exact support
+all 14 forced equation matrices have unit Smith invariant factors (same rank in every characteristic)
+orbit 0: contradiction from forced zero coordinate
+orbits 1..13: C forced to a nonzero 1D line; D forced to the 2D plane a+b+c=0
+all 13 sparse witnesses verified over Z[rho]: U=usign*rho*E, target D=vsign*E
+non-target support words identically zero: 65
+for any nonzero target D coefficient a and t, rho=-a*vsign/(t*usign) gives f=0, g=(lambda_D-lambda_C)*a*vsign*E
+ALL RESIDUAL SIZE-7 ORBITS CERTIFIED OVER EVERY FIELD (14 orbits, 76 translated survivors)
+=== 2. all-field |S|=8 (m2 size8 package; full 6,207,536,148-case scan) ===
+checked 6207536148 residual 8536
+raw scan8 residual supports: 8536 canonical reps: 588 orbit coverage: 8536 equal: True
+all cut matrices: 8820 nonzero nullspaces: 8742 forced-zero-coordinate cuts: 7756 full-support-eligible cuts: 986
+reps checked: 588 cut cases: 986 templates: 1156 basis checks: 2876
+ALL SIZE-8 CUT-TEMPLATE CERTIFICATES PASSED
+=== 3. all-field size-9 kernel/pair-conflict class (m11 size9_kernel package) ===
+base 01234 kernel words 8 isolated extensions 28 det +/-1 bridges 28
+base 01234 kernel words 8 isolated extensions 20 det +/-1 bridges 20
+wrote /workspace/nucleus/work/projects/p-056943786827427e8709baf8c3143d70/repo/research/bd14/part3/size9_kernel/size9_certificates.json
+verified base kernels, 48 determinant +/-1 bridges, and 48 unit alignment minors over Z
+minimum K supports: 6 fixed-id, 90 total, 2 relabelling/reversal orbits; DFS nodes 21845
+size-9 class: 2280 supports; isolated-extension distribution {28: 60, 20: 30}
+partner-closed size-9 census: 672 fixed-id, 152 disconnected (all in the class); DFS nodes 87357 ; no additional disconnected support in any characteristic
+symmetry coverage: 2280 of 2280 supports; certified base templates used: 48 of 48
+ALL SIZE-9 K/PAIR-CONFLICT CERTIFICATES PASSED: 2280 supports, EVERY FIELD
+=== 4. all-field 2,785,950-support class sizes 9..16 (m6 size9_16 package) ===
+part-1 pair graph rebuilt: 38 templates -> symmetric delta set 42
+base 0 : C connected; h_C in K; unit 7x7 minor det= -1 ; templates 28 ; good cliques 12415 sizes {1: 28, 2: 109, 3: 725, 4: 2068, 5: 3786, 6: 3593, 7: 1760, 8: 346}
+base 1 : C connected; h_C in K; unit 7x7 minor det= 1 ; templates 20 ; good cliques 4525 sizes {1: 20, 2: 54, 3: 300, 4: 810, 5: 1424, 6: 1296, 7: 540, 8: 81}
+size 9 distinct supports 2280 sha256 0152c2ac2fce11f841b4e473e783888bc29725ff0b53f1236a126f75aba1610d
+size 10 distinct supports 8940 sha256 e6cbbb6f9d23c00812413cdd5b1ad0ce9386ac4e5845945d525511a3ef4b2747
+size 11 distinct supports 88800 sha256 897d13e0fe469e13ea74b8fcde2970e9c74db3c482d8d60cac3ac683366f5ede
+size 12 distinct supports 382380 sha256 5380ea58654aa487e54847de343da1efa08a4c4719cec697db83784e83b43cfc
+size 13 distinct supports 880200 sha256 1c62b57ee47d75f547b713bf1a9c5fc6e9f8cf9c351f124fa4779f3dab787cd2
+size 14 distinct supports 896040 sha256 50227bd43fe1598d22a7473b0289189fc1ef51617048496531202fa77cae984d
+size 15 distinct supports 441840 sha256 d5e467032f6947073f2462eb3b6567374c8fbbe2e6f3c923e58dd9bfca1e92fb
+size 16 distinct supports 85470 sha256 a8e7b2fc458568382c5ca70b4878d566e85501794c9e712dd37f6c7e9e9f2d81
+base statistics: [(0, 12415, {1: 28, 2: 109, 3: 725, 4: 2068, 5: 3786, 6: 3593, 7: 1760, 8: 346}), (1, 4525, {1: 20, 2: 54, 3: 300, 4: 810, 5: 1424, 6: 1296, 7: 540, 8: 81})]
+total distinct supports covered: 2785950
+ALL EXACT CLASS9-16 CHECKS PASSED (EVERY FIELD) in 16.93s
+=== 5. all-field |S|>=79 support class and sharp pair-graph threshold 78 (m12 ge79 package) ===
+=== BD-14 PART 3: EXACT PAIR-GRAPH CONNECTEDNESS CERTIFICATE ===
+vertices 120 regular_degree 42 symmetric_deltas 42
+adjacency: symmetric, 42-regular; all checks exact
+charpoly factorization (exact integer computation):
+x**10*(x - 42)*(x - 4)*(x + 2)**17*(x + 6)**10*(x**2 - 21*x + 55)**4*(x**2 - 5*x - 29)**4*(x**2 - x - 3)**4*(x**2 + 3*x - 3)**4*(x**2 + 6*x - 8)**5*(x**3 - 6*x**2 - 24*x + 32)**5*(x**4 + 8*x**3 - 2*x**2 - 72*x + 40)**6
+root bound |lambda| < 18: x - 4 multiplicity 1 real_roots 1 verified True
+root bound |lambda| < 18: x multiplicity 10 real_roots 1 verified True
+root bound |lambda| < 18: x + 6 multiplicity 10 real_roots 1 verified True
+root bound |lambda| < 18: x + 2 multiplicity 17 real_roots 1 verified True
+root bound |lambda| < 18: x**2 - 21*x + 55 multiplicity 4 real_roots 2 verified True
+root bound |lambda| < 18: x**2 - 5*x - 29 multiplicity 4 real_roots 2 verified True
+root bound |lambda| < 18: x**2 - x - 3 multiplicity 4 real_roots 2 verified True
+root bound |lambda| < 18: x**2 + 3*x - 3 multiplicity 4 real_roots 2 verified True
+root bound |lambda| < 18: x**2 + 6*x - 8 multiplicity 5 real_roots 2 verified True
+root bound |lambda| < 18: x**3 - 6*x**2 - 24*x + 32 multiplicity 5 real_roots 3 verified True
+root bound |lambda| < 18: x**4 + 8*x**3 - 2*x**2 - 72*x + 40 multiplicity 6 real_roots 4 verified True
+spectral norm on 1-perp: lambda < 18 (exact root isolation)
+mixing/counting finite bound: max smallest-component size 18 max size not excluded by this step 88
+size-18 boundary solutions [(18, 61)]
+connected size 1: count 120 minimum external neighborhood 42
+connected size 2: count 2520 minimum external neighborhood 54 example ['01234', '01243']
+connected size 3: count 71320 minimum external neighborhood 61 example ['01234', '01243', '10234']
+for every 1 <= c <= 18, external-neighborhood lower bound exceeds 41
+outside a support of size s >= 79 there are at most 41 vertices
+sharpness: every vertex plus its 77 nonneighbors is disconnected of size 78
+MAXIMUM DISCONNECTED SUPPORT SIZE = 78
+THEOREM: every support with |S| >= 79 has connected pair graph
+ALL-FIELD CONSEQUENCE: Z(f) subseteq Z(g) implies g=lambda*f for |S| >= 79
+ALL EXACT CHECKS PASSED
+=== ALL BD-14 PART-3 CONSOLIDATED CHECKS PASSED ===

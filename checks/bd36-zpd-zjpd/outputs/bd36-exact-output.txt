@@ -1,0 +1,136 @@
+A2(F_2) [e^2=e,ef=f]               F_2 n= 2 | zpd=Y rank= 2 ker=  2 U=  2 gap= 0 | zJpd=Y rank= 1 ker=  3 U=  3 gap= 0
+B4(F_2) [ab=v,ba=-v,b^2=w]         F_2 n= 4 | zpd=N rank= 2 ker= 14 U= 13 gap= 1 | zJpd=Y rank= 0 ker= 16 U= 16 gap= 0  <-- DIFF
+C4(F_2)                            F_2 n= 4 | zpd=Y rank= 2 ker= 14 U= 14 gap= 0 | zJpd=Y rank= 1 ker= 15 U= 15 gap= 0
+dual_numbers(F_2)                  F_2 n= 2 | zpd=N rank= 2 ker=  2 U=  1 gap= 1 | zJpd=Y rank= 0 ker=  4 U=  4 gap= 0  <-- DIFF
+A2(F_3) [e^2=e,ef=f]               F_3 n= 2 | zpd=Y rank= 2 ker=  2 U=  2 gap= 0 | zJpd=N rank= 2 ker=  2 U=  1 gap= 1  <-- DIFF
+B4(F_3) [ab=v,ba=-v,b^2=w]         F_3 n= 4 | zpd=N rank= 2 ker= 14 U= 13 gap= 1 | zJpd=Y rank= 1 ker= 15 U= 15 gap= 0  <-- DIFF
+C4(F_3)                            F_3 n= 4 | zpd=Y rank= 2 ker= 14 U= 14 gap= 0 | zJpd=N rank= 2 ker= 14 U= 12 gap= 2  <-- DIFF
+dual_numbers(F_3)                  F_3 n= 2 | zpd=N rank= 2 ker=  2 U=  1 gap= 1 | zJpd=N rank= 2 ker=  2 U=  1 gap= 1
+A2(F_5) [e^2=e,ef=f]               F_5 n= 2 | zpd=Y rank= 2 ker=  2 U=  2 gap= 0 | zJpd=N rank= 2 ker=  2 U=  1 gap= 1  <-- DIFF
+B4(F_5) [ab=v,ba=-v,b^2=w]         F_5 n= 4 | zpd=N rank= 2 ker= 14 U= 13 gap= 1 | zJpd=Y rank= 1 ker= 15 U= 15 gap= 0  <-- DIFF
+C4(F_5)                            F_5 n= 4 | zpd=Y rank= 2 ker= 14 U= 14 gap= 0 | zJpd=N rank= 2 ker= 14 U= 12 gap= 2  <-- DIFF
+dual_numbers(F_5)                  F_5 n= 2 | zpd=N rank= 2 ker=  2 U=  1 gap= 1 | zJpd=N rank= 2 ker=  2 U=  1 gap= 1
+A2(F_7) [e^2=e,ef=f]               F_7 n= 2 | zpd=Y rank= 2 ker=  2 U=  2 gap= 0 | zJpd=N rank= 2 ker=  2 U=  1 gap= 1  <-- DIFF
+B4(F_7) [ab=v,ba=-v,b^2=w]         F_7 n= 4 | zpd=N rank= 2 ker= 14 U= 13 gap= 1 | zJpd=Y rank= 1 ker= 15 U= 15 gap= 0  <-- DIFF
+C4(F_7)                            F_7 n= 4 | zpd=Y rank= 2 ker= 14 U= 14 gap= 0 | zJpd=Y rank= 2 ker= 14 U= 14 gap= 0
+dual_numbers(F_7)                  F_7 n= 2 | zpd=N rank= 2 ker=  2 U=  1 gap= 1 | zJpd=N rank= 2 ker=  2 U=  1 gap= 1
+F4                                 F_2 n= 2 | zpd=N rank= 2 ker=  2 U=  0 gap= 2 | zJpd=Y rank= 0 ker=  4 U=  4 gap= 0  <-- DIFF
+F9                                 F_3 n= 2 | zpd=N rank= 2 ker=  2 U=  0 gap= 2 | zJpd=N rank= 2 ker=  2 U=  0 gap= 2
+
+=== Structured families over F_2 and F_3 ===
+M_2(F_2)                           F_2 n= 4 | zpd=Y rank= 4 ker= 12 U= 12 gap= 0 | zJpd=Y rank= 3 ker= 13 U= 13 gap= 0
+M_3(F_2)                           F_2 n= 9 | zpd=Y rank= 9 ker= 72 U= 72 gap= 0 | zJpd=Y rank= 8 ker= 73 U= 73 gap= 0
+T_2(F_2)                           F_2 n= 3 | zpd=Y rank= 3 ker=  6 U=  6 gap= 0 | zJpd=Y rank= 1 ker=  8 U=  8 gap= 0
+T_3(F_2)                           F_2 n= 6 | zpd=Y rank= 6 ker= 30 U= 30 gap= 0 | zJpd=Y rank= 3 ker= 33 U= 33 gap= 0
+T_4(F_2)                           F_2 n=10 | zpd=Y rank=10 ker= 90 U= 90 gap= 0 | zJpd=Y rank= 6 ker= 94 U= 94 gap= 0
+N_3(F_2)                           F_2 n= 3 | zpd=Y rank= 1 ker=  8 U=  8 gap= 0 | zJpd=Y rank= 1 ker=  8 U=  8 gap= 0
+N_4(F_2)                           F_2 n= 6 | zpd=Y rank= 3 ker= 33 U= 33 gap= 0 | zJpd=Y rank= 3 ker= 33 U= 33 gap= 0
+N_5(F_2)                           F_2 n=10 | zpd=Y rank= 6 ker= 94 U= 94 gap= 0 | zJpd=Y rank= 6 ker= 94 U= 94 gap= 0
+A2(F_2)                            F_2 n= 3 | zpd=Y rank= 3 ker=  6 U=  6 gap= 0 | zJpd=Y rank= 1 ker=  8 U=  8 gap= 0
+A3(F_2)                            F_2 n= 6 | zpd=Y rank= 6 ker= 30 U= 30 gap= 0 | zJpd=Y rank= 3 ker= 33 U= 33 gap= 0
+A4(F_2)                            F_2 n=10 | zpd=Y rank=10 ker= 90 U= 90 gap= 0 | zJpd=Y rank= 6 ker= 94 U= 94 gap= 0
+Kronecker(F_2)                     F_2 n= 4 | zpd=Y rank= 4 ker= 12 U= 12 gap= 0 | zJpd=Y rank= 2 ker= 14 U= 14 gap= 0
+3-Kronecker(F_2)                   F_2 n= 5 | zpd=Y rank= 5 ker= 20 U= 20 gap= 0 | zJpd=Y rank= 3 ker= 22 U= 22 gap= 0
+D4star(F_2)                        F_2 n= 7 | zpd=Y rank= 7 ker= 42 U= 42 gap= 0 | zJpd=Y rank= 3 ker= 46 U= 46 gap= 0
+diamond-quiver(F_2)                F_2 n=10 | zpd=Y rank=10 ker= 90 U= 90 gap= 0 | zJpd=Y rank= 6 ker= 94 U= 94 gap= 0
+F[t]/t^3(F_2)                      F_2 n= 3 | zpd=N rank= 3 ker=  6 U=  3 gap= 3 | zJpd=Y rank= 0 ker=  9 U=  9 gap= 0  <-- DIFF
+F[t]/t^4(F_2)                      F_2 n= 4 | zpd=N rank= 4 ker= 12 U=  6 gap= 6 | zJpd=Y rank= 0 ker= 16 U= 16 gap= 0  <-- DIFF
+rad^2=0 dim3(F_2)                  F_2 n= 3 | zpd=N rank= 3 ker=  6 U=  4 gap= 2 | zJpd=Y rank= 0 ker=  9 U=  9 gap= 0  <-- DIFF
+rad^2=0 dim4(F_2)                  F_2 n= 4 | zpd=N rank= 4 ker= 12 U=  9 gap= 3 | zJpd=Y rank= 0 ker= 16 U= 16 gap= 0  <-- DIFF
+monomial 1,x,y,xy (x^2=y^2=yx=0)(F_2) F_2 n= 4 | zpd=N rank= 4 ker= 12 U=  8 gap= 4 | zJpd=Y rank= 1 ker= 15 U= 15 gap= 0  <-- DIFF
+F<x,y>/rad^3 dim5(F_2)             F_2 n= 5 | zpd=N rank= 5 ker= 20 U= 14 gap= 6 | zJpd=Y rank= 1 ker= 24 U= 24 gap= 0  <-- DIFF
+Ext2(F_2)                          F_2 n= 4 | zpd=N rank= 4 ker= 12 U=  8 gap= 4 | zJpd=Y rank= 0 ker= 16 U= 16 gap= 0  <-- DIFF
+Ext3(F_2)                          F_2 n= 8 | zpd=N rank= 8 ker= 56 U= 45 gap=11 | zJpd=Y rank= 0 ker= 64 U= 64 gap= 0  <-- DIFF
+QExt(F_2)                          F_2 n= 4 | zpd=N rank= 4 ker= 12 U=  8 gap= 4 | zJpd=Y rank= 1 ker= 15 U= 15 gap= 0  <-- DIFF
+F1+N3(F_2)                         F_2 n= 4 | zpd=N rank= 4 ker= 12 U=  8 gap= 4 | zJpd=Y rank= 1 ker= 15 U= 15 gap= 0  <-- DIFF
+F1+N4(F_2)                         F_2 n= 7 | zpd=N rank= 7 ker= 42 U= 33 gap= 9 | zJpd=Y rank= 3 ker= 46 U= 46 gap= 0  <-- DIFF
+F_2[C_3]                           F_2 n= 3 | zpd=N rank= 3 ker=  6 U=  4 gap= 2 | zJpd=Y rank= 0 ker=  9 U=  9 gap= 0  <-- DIFF
+T(T2,T2)(F_2)                      F_2 n= 6 | zpd=N rank= 6 ker= 30 U= 28 gap= 2 | zJpd=Y rank= 2 ker= 34 U= 34 gap= 0  <-- DIFF
+T(M2,M2)(F_2)                      F_2 n= 8 | zpd=Y rank= 8 ker= 56 U= 56 gap= 0 | zJpd=Y rank= 6 ker= 58 U= 58 gap= 0
+T(N3,N3)(F_2)                      F_2 n= 6 | zpd=N rank= 2 ker= 34 U= 33 gap= 1 | zJpd=Y rank= 2 ker= 34 U= 34 gap= 0  <-- DIFF
+M_2(F_3)                           F_3 n= 4 | zpd=Y rank= 4 ker= 12 U= 12 gap= 0 | zJpd=Y rank= 4 ker= 12 U= 12 gap= 0
+M_3(F_3)                           F_3 n= 9 | zpd=Y rank= 9 ker= 72 U= 72 gap= 0 | zJpd=Y rank= 9 ker= 72 U= 72 gap= 0
+T_2(F_3)                           F_3 n= 3 | zpd=Y rank= 3 ker=  6 U=  6 gap= 0 | zJpd=Y rank= 3 ker=  6 U=  6 gap= 0
+T_3(F_3)                           F_3 n= 6 | zpd=Y rank= 6 ker= 30 U= 30 gap= 0 | zJpd=Y rank= 6 ker= 30 U= 30 gap= 0
+T_4(F_3)                           F_3 n=10 | zpd=Y rank=10 ker= 90 U= 90 gap= 0 | zJpd=Y rank=10 ker= 90 U= 90 gap= 0
+N_3(F_3)                           F_3 n= 3 | zpd=Y rank= 1 ker=  8 U=  8 gap= 0 | zJpd=Y rank= 1 ker=  8 U=  8 gap= 0
+N_4(F_3)                           F_3 n= 6 | zpd=Y rank= 3 ker= 33 U= 33 gap= 0 | zJpd=Y rank= 3 ker= 33 U= 33 gap= 0
+N_5(F_3)                           F_3 n=10 | zpd=Y rank= 6 ker= 94 U= 94 gap= 0 | zJpd=Y rank= 6 ker= 94 U= 94 gap= 0
+A2(F_3)                            F_3 n= 3 | zpd=Y rank= 3 ker=  6 U=  6 gap= 0 | zJpd=Y rank= 3 ker=  6 U=  6 gap= 0
+A3(F_3)                            F_3 n= 6 | zpd=Y rank= 6 ker= 30 U= 30 gap= 0 | zJpd=Y rank= 6 ker= 30 U= 30 gap= 0
+A4(F_3)                            F_3 n=10 | zpd=Y rank=10 ker= 90 U= 90 gap= 0 | zJpd=Y rank=10 ker= 90 U= 90 gap= 0
+Kronecker(F_3)                     F_3 n= 4 | zpd=Y rank= 4 ker= 12 U= 12 gap= 0 | zJpd=Y rank= 4 ker= 12 U= 12 gap= 0
+3-Kronecker(F_3)                   F_3 n= 5 | zpd=Y rank= 5 ker= 20 U= 20 gap= 0 | zJpd=Y rank= 5 ker= 20 U= 20 gap= 0
+D4star(F_3)                        F_3 n= 7 | zpd=Y rank= 7 ker= 42 U= 42 gap= 0 | zJpd=Y rank= 7 ker= 42 U= 42 gap= 0
+diamond-quiver(F_3)                F_3 n=10 | zpd=Y rank=10 ker= 90 U= 90 gap= 0 | zJpd=Y rank=10 ker= 90 U= 90 gap= 0
+F[t]/t^3(F_3)                      F_3 n= 3 | zpd=N rank= 3 ker=  6 U=  3 gap= 3 | zJpd=N rank= 3 ker=  6 U=  3 gap= 3
+F[t]/t^4(F_3)                      F_3 n= 4 | zpd=N rank= 4 ker= 12 U=  6 gap= 6 | zJpd=N rank= 4 ker= 12 U=  6 gap= 6
+rad^2=0 dim3(F_3)                  F_3 n= 3 | zpd=N rank= 3 ker=  6 U=  4 gap= 2 | zJpd=N rank= 3 ker=  6 U=  4 gap= 2
+rad^2=0 dim4(F_3)                  F_3 n= 4 | zpd=N rank= 4 ker= 12 U=  9 gap= 3 | zJpd=N rank= 4 ker= 12 U=  9 gap= 3
+monomial 1,x,y,xy (x^2=y^2=yx=0)(F_3) F_3 n= 4 | zpd=N rank= 4 ker= 12 U=  8 gap= 4 | zJpd=N rank= 4 ker= 12 U=  8 gap= 4
+F<x,y>/rad^3 dim5(F_3)             F_3 n= 5 | zpd=N rank= 5 ker= 20 U= 14 gap= 6 | zJpd=N rank= 5 ker= 20 U= 15 gap= 5
+Ext2(F_3)                          F_3 n= 4 | zpd=N rank= 4 ker= 12 U=  8 gap= 4 | zJpd=N rank= 4 ker= 12 U=  9 gap= 3
+Ext3(F_3)                          F_3 n= 8 | zpd=N rank= 8 ker= 56 U= 45 gap=11 | zJpd=N rank= 8 ker= 56 U= 48 gap= 8
+QExt(F_3)                          F_3 n= 4 | zpd=N rank= 4 ker= 12 U=  8 gap= 4 | zJpd=N rank= 4 ker= 12 U=  8 gap= 4
+F1+N3(F_3)                         F_3 n= 4 | zpd=N rank= 4 ker= 12 U=  8 gap= 4 | zJpd=N rank= 4 ker= 12 U=  8 gap= 4
+F1+N4(F_3)                         F_3 n= 7 | zpd=N rank= 7 ker= 42 U= 33 gap= 9 | zJpd=N rank= 7 ker= 42 U= 33 gap= 9
+F_3[C_3]                           F_3 n= 3 | zpd=N rank= 3 ker=  6 U=  3 gap= 3 | zJpd=N rank= 3 ker=  6 U=  3 gap= 3
+T(T2,T2)(F_3)                      F_3 n= 6 | zpd=N rank= 6 ker= 30 U= 28 gap= 2 | zJpd=N rank= 6 ker= 30 U= 28 gap= 2
+T(M2,M2)(F_3)                      F_3 n= 8 | zpd=Y rank= 8 ker= 56 U= 56 gap= 0 | zJpd=Y rank= 8 ker= 56 U= 56 gap= 0
+T(N3,N3)(F_3)                      F_3 n= 6 | zpd=N rank= 2 ker= 34 U= 33 gap= 1 | zJpd=Y rank= 2 ker= 34 U= 34 gap= 0  <-- DIFF
+
+=== Incidence algebras of all unlabelled posets on 3 and 4 points ===
+n=3: 5 unlabelled posets
+I(poset n=3 #1, F_2)               F_2 n= 3 | zpd=Y rank= 3 ker=  6 U=  6 gap= 0 | zJpd=Y rank= 0 ker=  9 U=  9 gap= 0
+I(poset n=3 #1, F_3)               F_3 n= 3 | zpd=Y rank= 3 ker=  6 U=  6 gap= 0 | zJpd=Y rank= 3 ker=  6 U=  6 gap= 0
+I(poset n=3 #2, F_2)               F_2 n= 4 | zpd=Y rank= 4 ker= 12 U= 12 gap= 0 | zJpd=Y rank= 1 ker= 15 U= 15 gap= 0
+I(poset n=3 #2, F_3)               F_3 n= 4 | zpd=Y rank= 4 ker= 12 U= 12 gap= 0 | zJpd=Y rank= 4 ker= 12 U= 12 gap= 0
+I(poset n=3 #3, F_2)               F_2 n= 5 | zpd=Y rank= 5 ker= 20 U= 20 gap= 0 | zJpd=Y rank= 2 ker= 23 U= 23 gap= 0
+I(poset n=3 #3, F_3)               F_3 n= 5 | zpd=Y rank= 5 ker= 20 U= 20 gap= 0 | zJpd=Y rank= 5 ker= 20 U= 20 gap= 0
+I(poset n=3 #4, F_2)               F_2 n= 5 | zpd=Y rank= 5 ker= 20 U= 20 gap= 0 | zJpd=Y rank= 2 ker= 23 U= 23 gap= 0
+I(poset n=3 #4, F_3)               F_3 n= 5 | zpd=Y rank= 5 ker= 20 U= 20 gap= 0 | zJpd=Y rank= 5 ker= 20 U= 20 gap= 0
+I(poset n=3 #5, F_2)               F_2 n= 6 | zpd=Y rank= 6 ker= 30 U= 30 gap= 0 | zJpd=Y rank= 3 ker= 33 U= 33 gap= 0
+I(poset n=3 #5, F_3)               F_3 n= 6 | zpd=Y rank= 6 ker= 30 U= 30 gap= 0 | zJpd=Y rank= 6 ker= 30 U= 30 gap= 0
+n=4: 16 unlabelled posets
+I(poset n=4 #1, F_2)               F_2 n= 4 | zpd=Y rank= 4 ker= 12 U= 12 gap= 0 | zJpd=Y rank= 0 ker= 16 U= 16 gap= 0
+I(poset n=4 #1, F_3)               F_3 n= 4 | zpd=Y rank= 4 ker= 12 U= 12 gap= 0 | zJpd=Y rank= 4 ker= 12 U= 12 gap= 0
+I(poset n=4 #2, F_2)               F_2 n= 5 | zpd=Y rank= 5 ker= 20 U= 20 gap= 0 | zJpd=Y rank= 1 ker= 24 U= 24 gap= 0
+I(poset n=4 #2, F_3)               F_3 n= 5 | zpd=Y rank= 5 ker= 20 U= 20 gap= 0 | zJpd=Y rank= 5 ker= 20 U= 20 gap= 0
+I(poset n=4 #3, F_2)               F_2 n= 6 | zpd=Y rank= 6 ker= 30 U= 30 gap= 0 | zJpd=Y rank= 2 ker= 34 U= 34 gap= 0
+I(poset n=4 #3, F_3)               F_3 n= 6 | zpd=Y rank= 6 ker= 30 U= 30 gap= 0 | zJpd=Y rank= 6 ker= 30 U= 30 gap= 0
+I(poset n=4 #4, F_2)               F_2 n= 6 | zpd=Y rank= 6 ker= 30 U= 30 gap= 0 | zJpd=Y rank= 2 ker= 34 U= 34 gap= 0
+I(poset n=4 #4, F_3)               F_3 n= 6 | zpd=Y rank= 6 ker= 30 U= 30 gap= 0 | zJpd=Y rank= 6 ker= 30 U= 30 gap= 0
+I(poset n=4 #5, F_2)               F_2 n= 6 | zpd=Y rank= 6 ker= 30 U= 30 gap= 0 | zJpd=Y rank= 2 ker= 34 U= 34 gap= 0
+I(poset n=4 #5, F_3)               F_3 n= 6 | zpd=Y rank= 6 ker= 30 U= 30 gap= 0 | zJpd=Y rank= 6 ker= 30 U= 30 gap= 0
+I(poset n=4 #6, F_2)               F_2 n= 7 | zpd=Y rank= 7 ker= 42 U= 42 gap= 0 | zJpd=Y rank= 3 ker= 46 U= 46 gap= 0
+I(poset n=4 #6, F_3)               F_3 n= 7 | zpd=Y rank= 7 ker= 42 U= 42 gap= 0 | zJpd=Y rank= 7 ker= 42 U= 42 gap= 0
+I(poset n=4 #7, F_2)               F_2 n= 7 | zpd=Y rank= 7 ker= 42 U= 42 gap= 0 | zJpd=Y rank= 3 ker= 46 U= 46 gap= 0
+I(poset n=4 #7, F_3)               F_3 n= 7 | zpd=Y rank= 7 ker= 42 U= 42 gap= 0 | zJpd=Y rank= 7 ker= 42 U= 42 gap= 0
+I(poset n=4 #8, F_2)               F_2 n= 7 | zpd=Y rank= 7 ker= 42 U= 42 gap= 0 | zJpd=Y rank= 3 ker= 46 U= 46 gap= 0
+I(poset n=4 #8, F_3)               F_3 n= 7 | zpd=Y rank= 7 ker= 42 U= 42 gap= 0 | zJpd=Y rank= 7 ker= 42 U= 42 gap= 0
+I(poset n=4 #9, F_2)               F_2 n= 7 | zpd=Y rank= 7 ker= 42 U= 42 gap= 0 | zJpd=Y rank= 3 ker= 46 U= 46 gap= 0
+I(poset n=4 #9, F_3)               F_3 n= 7 | zpd=Y rank= 7 ker= 42 U= 42 gap= 0 | zJpd=Y rank= 7 ker= 42 U= 42 gap= 0
+I(poset n=4 #10, F_2)              F_2 n= 8 | zpd=Y rank= 8 ker= 56 U= 56 gap= 0 | zJpd=Y rank= 4 ker= 60 U= 60 gap= 0
+I(poset n=4 #10, F_3)              F_3 n= 8 | zpd=Y rank= 8 ker= 56 U= 56 gap= 0 | zJpd=Y rank= 8 ker= 56 U= 56 gap= 0
+I(poset n=4 #11, F_2)              F_2 n= 8 | zpd=Y rank= 8 ker= 56 U= 56 gap= 0 | zJpd=Y rank= 4 ker= 60 U= 60 gap= 0
+I(poset n=4 #11, F_3)              F_3 n= 8 | zpd=Y rank= 8 ker= 56 U= 56 gap= 0 | zJpd=Y rank= 8 ker= 56 U= 56 gap= 0
+I(poset n=4 #12, F_2)              F_2 n= 8 | zpd=Y rank= 8 ker= 56 U= 56 gap= 0 | zJpd=Y rank= 4 ker= 60 U= 60 gap= 0
+I(poset n=4 #12, F_3)              F_3 n= 8 | zpd=Y rank= 8 ker= 56 U= 56 gap= 0 | zJpd=Y rank= 8 ker= 56 U= 56 gap= 0
+I(poset n=4 #13, F_2)              F_2 n= 9 | zpd=Y rank= 9 ker= 72 U= 72 gap= 0 | zJpd=Y rank= 5 ker= 76 U= 76 gap= 0
+I(poset n=4 #13, F_3)              F_3 n= 9 | zpd=Y rank= 9 ker= 72 U= 72 gap= 0 | zJpd=Y rank= 9 ker= 72 U= 72 gap= 0
+I(poset n=4 #14, F_2)              F_2 n= 9 | zpd=Y rank= 9 ker= 72 U= 72 gap= 0 | zJpd=Y rank= 5 ker= 76 U= 76 gap= 0
+I(poset n=4 #14, F_3)              F_3 n= 9 | zpd=Y rank= 9 ker= 72 U= 72 gap= 0 | zJpd=Y rank= 9 ker= 72 U= 72 gap= 0
+I(poset n=4 #15, F_2)              F_2 n= 9 | zpd=Y rank= 9 ker= 72 U= 72 gap= 0 | zJpd=Y rank= 5 ker= 76 U= 76 gap= 0
+I(poset n=4 #15, F_3)              F_3 n= 9 | zpd=Y rank= 9 ker= 72 U= 72 gap= 0 | zJpd=Y rank= 9 ker= 72 U= 72 gap= 0
+I(poset n=4 #16, F_2)              F_2 n=10 | zpd=Y rank=10 ker= 90 U= 90 gap= 0 | zJpd=Y rank= 6 ker= 94 U= 94 gap= 0
+I(poset n=4 #16, F_3)              F_3 n=10 | zpd=Y rank=10 ker= 90 U= 90 gap= 0 | zJpd=Y rank=10 ker= 90 U= 90 gap= 0
+All 42 incidence algebra cases are zpd and zJpd; max dim 10
+
+=== Exhaustive dimension-2 census ===
+F_2: 28 labeled associative tables; (zpd,zJpd) counts on tables = {'(False, True)': 9, '(True, True)': 19}
+F_3: 121 labeled associative tables; (zpd,zJpd) counts on tables = {'(False, False)': 48, '(True, False)': 16, '(True, True)': 57}
+
+=== Exhaustive dimension-3 unital census ===
+F_2: 76 labeled associative unital tables; counts = {'(False, True)': 60, '(True, True)': 16}
+F_3: 801 labeled associative unital tables; counts = {'(False, False)': 657, '(True, True)': 144}
+

@@ -1,0 +1,22 @@
+M_2(F_2), degree 4 exhaustive exact scan
+coefficient space: F_2^{24}, word basis indexed by 24 permutations lexicographically
+PI relation: s_4=sum of all 24 words verified zero on all 65536 tuples; quotient dim 23
+symmetry group G=S_4 x C_2 order 48; quotient orbits=178216 (including zero orbit)
+total coefficient masks accounted (G-orbits x s_4 cosets) = 16777216
+non-closed orbits=0
+distribution over all 2^24=16777216 coefficient masks (weighted by orbit coverage):
+  masks full_M_2(F_2) : 16515072
+  masks scalar_line_F2I : 14
+  masks sl_2(F_2) : 262128
+  masks {0} : 2
+distribution over orbit representatives:
+  reps full_M_2(F_2) : 175140
+  reps scalar_line_F2I : 2
+  reps sl_2(F_2) : 3073
+  reps {0} : 1
+distribution over individual 2^24 G-symmetry orbits by type (sum should be 2^24 / avg); coordinate orbit count:
+  individual-vectors full_M_2(F_2) : 8282576
+  individual-vectors scalar_line_F2I : 11
+  individual-vectors sl_2(F_2) : 136566
+  individual-vectors {0} : 1
+PASS

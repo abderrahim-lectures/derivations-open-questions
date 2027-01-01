@@ -1,0 +1,27 @@
+BD-84 / member m5: exact M_3(F_3), degree 3 classification
+=====================================================
+Field: F_3.  Algebra: M_3(F_3), |M_3(F_3)| = 3^9 = 19683.
+Multilinear degree-3 word basis: x1x2x3, x1x3x2, x2x1x3, x2x3x1, x3x1x2, x3x2x1.
+Coefficient vectors: 3^6 = 729 total; 728 nonzero; modulo F_3^*: 364 classes.
+Symmetry group S_3 (variable permutations) x reversal x F_3^*: 51 orbits.
+Trace-zero condition: c0+c3+c4 = 0 and c1+c5+c2 = 0 (mod 3), since
+  tr(f(a,b,c)) = (c0+c3+c4) tr(abc) + (c1+c5+c2) tr(acb).
+  This defines 40 of the 364 classes (9 of the 51 orbits).
+RESULT:
+  * 324 nonzero coefficient classes (42 orbits) have image = M_3(F_3), size 19683.
+  * 40 nonzero coefficient classes (9 orbits) have image = sl_3(F_3), size 6561.
+  * the zero polynomial has image {0}.
+  * every image is a vector space; no additive-closure failure exists.
+Exact exhaustive reduction:
+  |M_3(F_3)^2| = 19683^2 = 387420489 pairs reduced to 72009
+  simultaneous GL_3(F_3)-conjugation orbits (|GL_3(F_3)| = 11232;
+  Burnside count 72009, matching the generated representative list).
+  |M_3(F_3)^3| = 19683^3 = 7625597484987 tuples covered by the reduction.
+  True image = GL_3-saturation of the representative-pair subspace union
+  (used during discovery); the final certificate needs only the listed pairs.
+Certificate: results/bd84-m5-m3f3-certificate.json
+  51 orbit representatives; 1781 explicit pairs (a,b) in total.
+Independent verifier: research/bd84/m5_verify_m3f3.py
+  For each orbit representative, direct F_3 computation enumerates the
+  union of the images of the listed pairs and checks it equals all of
+  M_3(F_3) (19683) or sl_3(F_3) (6561); plus orbit partition check.

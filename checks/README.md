@@ -75,3 +75,19 @@ that lists its dependencies and one reproduction command.
   certificates), with the size-6 wall recorded. Dependencies: Python 3
   (standard library), `g++` (C++17) and `sha256sum`. Reproduction from the
   directory: `bash run_checks.sh`.
+- `bd14-part3-m3-degree5/` — all-field rigidity through size 8 and at least
+  79, the explicit 2,785,950-support class of sizes 9--16, and exact kernel
+  dimension 44. Dependencies: Python 3 with SymPy, `g++` with C++17 and
+  OpenMP, and `sha256sum`. Reproduction from the directory: `bash run_checks.sh`.
+- `bd29-prop-41/` — the counterexample on $M_2(\mathbb F_4)$ to Proposition
+  4.1 without its nonzero hypothesis, with 252 independent zero pure tensors.
+  Dependencies: Python 3 (standard library only) and `sha256sum`.
+  Reproduction from the directory: `bash run_checks.sh`.
+- `bd36-zpd-zjpd/` — exact zpd/zJpd separations and labeled small-algebra
+  tables, including $B_4$, $\mathbb F_4$ and $M_2(R_5)$. Dependencies: Bash,
+  Python 3 (standard library only), `gcc`, `diff` and `sha256sum`.
+  Reproduction from the directory: `bash run_checks.sh`.
+- `bd84-lvov-kaplansky/` — the degree-two classification, degree-three trace
+  criteria and exact finite-field distributions for the L'vov--Kaplansky
+  problem. Dependencies: Python 3 (standard library only), `gcc`, `g++`,
+  `diff` and `sha256sum`. Reproduction from the directory: `bash run_checks.sh`.

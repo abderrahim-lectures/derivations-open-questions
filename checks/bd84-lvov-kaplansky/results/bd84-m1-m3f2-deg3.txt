@@ -1,0 +1,15 @@
+M_3(F_2), degree 3: 63 nonzero polynomials, 12 nonzero orbit representatives under S_3 x C_2.
+rep 1/12 coeffmask=1 bits=100000 pairs_examined=43093 image_size=512 closed=true type=full M_3(F_2)
+rep 2/12 coeffmask=3 bits=110000 pairs_examined=52236 image_size=512 closed=true type=full M_3(F_2)
+rep 3/12 coeffmask=6 bits=011000 pairs_examined=262144 image_size=256 closed=true type=sl_3(F_2) (hyperplane size 256)
+rep 4/12 coeffmask=7 bits=111000 pairs_examined=5191 image_size=512 closed=true type=full M_3(F_2)
+rep 5/12 coeffmask=10 bits=010100 pairs_examined=7252 image_size=512 closed=true type=full M_3(F_2)
+rep 6/12 coeffmask=11 bits=110100 pairs_examined=7236 image_size=512 closed=true type=full M_3(F_2)
+rep 7/12 coeffmask=15 bits=111100 pairs_examined=262144 image_size=256 closed=true type=sl_3(F_2) (hyperplane size 256)
+rep 8/12 coeffmask=25 bits=100110 pairs_examined=5141 image_size=512 closed=true type=full M_3(F_2)
+rep 9/12 coeffmask=27 bits=110110 pairs_examined=4615 image_size=512 closed=true type=full M_3(F_2)
+rep 10/12 coeffmask=30 bits=011110 pairs_examined=262144 image_size=256 closed=true type=sl_3(F_2) (hyperplane size 256)
+rep 11/12 coeffmask=31 bits=111110 pairs_examined=596 image_size=512 closed=true type=full M_3(F_2)
+rep 12/12 coeffmask=63 bits=111111 pairs_examined=2114 image_size=512 closed=true type=full M_3(F_2)
+SUMMARY: tested 12 nonzero orbit representatives (covering all 63 nonzero polynomials via S_3 x C_2 x F_2^*).
+PASS
