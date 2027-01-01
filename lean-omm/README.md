@@ -3,9 +3,11 @@
 Lean 4 sources for the two formalized papers of the programme: BD-94, *A
 Nonstandard Lie Triple Derivation of the Matrix Algebra $M_2(B)$ over the
 Exterior Algebra in Characteristic Three*, and BD-92/BD-93, *Nonstandard Lie
-and Lie Triple Derivations of a Ten-Dimensional Algebra over $\mathbb F_3$*.
-The files mirror the Open Math OS project (`lean/`,
-`research/bd94/reproduce.sh` and `research/bd92/reproduce_lean.sh`).
+and Lie Triple Derivations of a Ten-Dimensional Algebra over $\mathbb F_3$*,
+and for the BD-71 result (Herstein's Problem 3 fails in characteristic 2 on
+$M_2(\mathbb F_2)$). The files mirror the Open Math OS project (`lean/`,
+`research/bd94/reproduce.sh`, `research/bd92/reproduce_lean.sh` and
+`research/bd71/reproduce.sh`).
 
 ## Layout
 
@@ -13,6 +15,8 @@ The files mirror the Open Math OS project (`lean/`,
   namespace `BresarDerivations.PaperBD94`.
 - `lean/BresarDerivations/PaperBD92BD93.lean` — the BD-92 and BD-93
   formalization, namespace `BresarDerivations.PaperBD92BD93`.
+- `lean/BresarDerivations/BD71.lean` — the BD-71 formalization,
+  namespace `BresarDerivations.BD71`.
 - `lean/BresarDerivations/Basic.lean` — the programme foundation
   definitions (`BresarDerivations`: derivations, Jordan and Lie derivations,
   biderivations, functional identities, zpd/zJpd and their tying lemmas).
@@ -20,6 +24,7 @@ The files mirror the Open Math OS project (`lean/`,
   layer, flattened from the shared `lean/Research/Derivations/` layer.
 - `research/bd94/reproduce.sh` — the BD-94 build script.
 - `research/bd92/reproduce_lean.sh` — the BD-92/BD-93 build script.
+- `research/bd71/reproduce.sh` — the BD-71 build script.
 
 ## Declarations
 
@@ -109,3 +114,39 @@ tactics in the delivered module by explicit steps (`simp only`, `exact`,
 `rw`) to satisfy the repository's `lean/scripts/check-explicit-proofs.sh`;
 the statements and proof terms are unchanged. The mirror module SHA-256 is
 `1af8de659300bca27215a584ca7a1f82c3da4e8a1f521ae9bf11d7148944a103`.
+
+
+## BD-71
+
+The BD-71 result is formalized in `lean/BresarDerivations/BD71.lean`
+(namespace `BresarDerivations.BD71`): over `F₂ = ZMod 2`, the simple ring
+`A = M₂(F₂) = Matrix (Fin 2) (Fin 2) F₂`, the linear map `D` with
+`D(E21) = E12` and `D(E11) = D(E12) = D(E22) = 0`, and the count of Lie
+derivations against derivations plus central maps.
+
+| result | Lean declaration |
+|---|---|
+| `thm:lie` | `BresarDerivations.BD71.thm_lie` |
+| `thm:nonstandard` | `BresarDerivations.BD71.thm_nonstandard` |
+| `thm:derivations-inner` | `BresarDerivations.BD71.thm_derivations_inner` |
+| `thm:derivations-dim` | `BresarDerivations.BD71.thm_derivations_dim` |
+| `thm:central-maps-dim` | `BresarDerivations.BD71.thm_central_maps_dim` |
+| `thm:lie-dim` | `BresarDerivations.BD71.thm_lie_dim` |
+| `thm:standard-dim` | `BresarDerivations.BD71.thm_standard_dim` |
+| `cor:answer` | `BresarDerivations.BD71.cor_answer` |
+
+```bash
+cd lean-omm
+bash research/bd71/reproduce.sh
+```
+
+The script compiles `Basic.lean`, `LieDerivations.lean` and `DerInnder.lean`
+into `.scratch/bd71-build` and then builds `BD71.lean`. Verified locally
+2027-01-01 with Lean 4.37.0 and Mathlib 4.37.0: exit code 0; the eleven
+`#print axioms` lines of the main declarations report only
+`[propext, Classical.choice, Quot.sound]`. There is no `sorry`, `admit`,
+`native_decide` or new `axiom`. The mirror copy replaces eighteen bare closing
+`simp` tactics by `simp only [...]` steps so that
+`lean/scripts/check-explicit-proofs.sh` reports 0 violations; the statements
+and proof terms are unchanged. The mirror module SHA-256 is
+`1dda5ca6e943ad6ab4728bc0c68c8a8b85441f506ce2ca79378739bb8734d7de`.
