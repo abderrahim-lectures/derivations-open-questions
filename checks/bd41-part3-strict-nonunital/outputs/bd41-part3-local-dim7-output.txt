@@ -1,0 +1,1 @@
+local F_3 dim-7 model: deg=[1, 1, 2, 3, 4, 5, 6] phi=[0, 2, 0, 2, 0, 0, 0] assoc_bad=0 |S|=27 phi_nonzero_on_S=0 comm_witness=[(0, 1, 2)] identities=0

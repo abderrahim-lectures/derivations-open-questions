@@ -44,3 +44,21 @@ that lists its dependencies and one reproduction command.
   triangular algebras over $\mathbb F_2,\mathbb F_3$. Dependencies: Python 3,
   SymPy, Lean 4.37.0 (`lean`, `leanc`) and `sha256sum`. Reproduction from the
   directory: `bash run_checks.sh` (about 20 minutes).
+- `bd41-square-zero-sums/` — exact values of $N(A)$ on 64 small algebras over
+  $\mathbb F_2$ and $\mathbb F_3$, the 10-dimensional monomial algebra with
+  $N(A)=\infty$ over every field, the rank-bit bounds and the $T_n$ and poset
+  scans for BD-41 (Brešar 2021, p. 160). Dependencies: Python 3 (NumPy), g++
+  and `sha256sum`. Reproduction from the directory: `bash run_checks.sh`.
+- `bd41-part2-minimal-dimension/` — exact minimum dimension 6 over
+  $\mathbb F_2$ and $\mathbb F_3$ (unital and arbitrary algebras), the
+  skew-polynomial certificates, the monomial scan and the dimension-6
+  character lemma for BD-41 part 2. Dependencies: Python 3 with NumPy and
+  `python-sat` (`kissat404`), SymPy for the optional characteristic audit,
+  and `sha256sum`. Reproduction from the directory: `bash run_checks.sh`
+  (`FULL_SAT=1` adds the optional dimension-5 SAT checks).
+- `bd41-part3-strict-nonunital/` — strictly nonunital minimum 7 over
+  $\mathbb F_2$ and $\mathbb F_3$, the dimension-7 character lemma, exact
+  filtered and Peirce CNF certificates, and the strict minimum 5 over
+  quaternion-division fields for BD-41 part 3. Dependencies: Python 3 with
+  `python-sat` (`kissat404`, `cadical195`) and `sha256sum`. Reproduction from
+  the directory: `bash run_checks.sh`.

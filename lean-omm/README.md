@@ -1,20 +1,25 @@
 # Lean formalization
 
-Lean 4 sources for the formalized paper of the programme (BD-94, *A
+Lean 4 sources for the two formalized papers of the programme: BD-94, *A
 Nonstandard Lie Triple Derivation of the Matrix Algebra $M_2(B)$ over the
-Exterior Algebra in Characteristic Three*). The files mirror the Open Math
-OS project (`lean/` and `research/bd94/reproduce.sh`).
+Exterior Algebra in Characteristic Three*, and BD-92/BD-93, *Nonstandard Lie
+and Lie Triple Derivations of a Ten-Dimensional Algebra over $\mathbb F_3$*.
+The files mirror the Open Math OS project (`lean/`,
+`research/bd94/reproduce.sh` and `research/bd92/reproduce_lean.sh`).
 
 ## Layout
 
-- `lean/BresarDerivations/PaperBD94.lean` — the formalization, namespace
-  `BresarDerivations.PaperBD94`.
+- `lean/BresarDerivations/PaperBD94.lean` — the BD-94 formalization,
+  namespace `BresarDerivations.PaperBD94`.
+- `lean/BresarDerivations/PaperBD92BD93.lean` — the BD-92 and BD-93
+  formalization, namespace `BresarDerivations.PaperBD92BD93`.
 - `lean/BresarDerivations/Basic.lean` — the programme foundation
   definitions (`BresarDerivations`: derivations, Jordan and Lie derivations,
   biderivations, functional identities, zpd/zJpd and their tying lemmas).
 - `lean/LieDerivations.lean`, `lean/DerInnder.lean` — supporting derivations
   layer, flattened from the shared `lean/Research/Derivations/` layer.
-- `research/bd94/reproduce.sh` — the build script.
+- `research/bd94/reproduce.sh` — the BD-94 build script.
+- `research/bd92/reproduce_lean.sh` — the BD-92/BD-93 build script.
 
 ## Declarations
 
@@ -61,3 +66,46 @@ lines report
 
 There is no `sorry`, `admit`, `native_decide` or new `axiom` in
 `PaperBD94.lean`.
+
+## BD-92 and BD-93
+
+The second formalized paper is BD-92/BD-93. `A10` is the coordinate model of
+the 10-dimensional $\mathbb F_3$-algebra with basis
+`E0,E1,E2,M0,M1,M2,N,B0,B1,B2`, and `delta` is the map of formula (4.1) of
+the paper. The module also builds the ring $R\cong\mathbb F_3[x,y]/(x,y)^2$
+and the algebra structures over $\mathbb F_3$ and $R$.
+
+| paper result | Lean declaration |
+|---|---|
+| `lem:a10-basic` | `BresarDerivations.PaperBD92BD93.lem_a10_basic` |
+| `thm:lie` | `BresarDerivations.PaperBD92BD93.thm_lie` |
+| `thm:ltd` | `BresarDerivations.PaperBD92BD93.thm_ltd` |
+| `thm:nonstandard` | `BresarDerivations.PaperBD92BD93.thm_nonstandard` |
+| `prop:hypotheses` | `BresarDerivations.PaperBD92BD93.prop_hypotheses` |
+| `cor:answer` | `BresarDerivations.PaperBD92BD93.cor_answer` |
+
+```bash
+cd lean-omm
+bash research/bd92/reproduce_lean.sh
+```
+
+The script compiles `Basic.lean`, `LieDerivations.lean` and `DerInnder.lean`
+into `.scratch/bd92-build` and then builds `PaperBD92BD93.lean`. Verified
+2027-01-01 with Lean 4.37.0 and Mathlib 4.37.0: exit code 0; the six
+`#print axioms` lines report
+
+```text
+'BresarDerivations.PaperBD92BD93.lem_a10_basic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BresarDerivations.PaperBD92BD93.thm_lie' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BresarDerivations.PaperBD92BD93.thm_ltd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BresarDerivations.PaperBD92BD93.thm_nonstandard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BresarDerivations.PaperBD92BD93.prop_hypotheses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BresarDerivations.PaperBD92BD93.cor_answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+There is no `sorry`, `admit`, `native_decide` or new `axiom` in
+`PaperBD92BD93.lean`. The mirror copy replaces five bare closing `simp`
+tactics in the delivered module by explicit steps (`simp only`, `exact`,
+`rw`) to satisfy the repository's `lean/scripts/check-explicit-proofs.sh`;
+the statements and proof terms are unchanged. The mirror module SHA-256 is
+`1af8de659300bca27215a584ca7a1f82c3da4e8a1f521ae9bf11d7148944a103`.

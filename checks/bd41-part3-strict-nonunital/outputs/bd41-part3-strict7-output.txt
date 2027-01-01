@@ -1,0 +1,2 @@
+p=2 dim=7 assoc=True |S|=8 dimspanS=3 dimC=3 phi=[0, 0, 1, 0, 0, 0, 0] phi_zero_on_S=True identities=0 left=0 right=0 witness=w,t phi([x,y])=1
+p=3 dim=7 assoc=True |S|=27 dimspanS=3 dimC=3 phi=[0, 0, 1, 0, 0, 0, 0] phi_zero_on_S=True identities=0 left=0 right=0 witness=w,wt phi([x,y])=1

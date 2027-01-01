@@ -1,0 +1,1 @@
+B=H x Z over Q: dim=5 basis=[1,i,j,k,eps] assoc_125_triples=True u*eps=0 so no two-sided identity; S(B)=Q eps via square formula; phi=k-coefficient vanishes on S(B) and phi([i,j])=phi(2k)=2 != 0

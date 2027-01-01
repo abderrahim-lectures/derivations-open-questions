@@ -1,0 +1,295 @@
+{
+ "profiles_checked": [
+  [
+   2,
+   1,
+   1,
+   1,
+   1
+  ],
+  [
+   2,
+   1,
+   1,
+   2
+  ],
+  [
+   2,
+   1,
+   2,
+   1
+  ],
+  [
+   2,
+   2,
+   1,
+   1
+  ]
+ ],
+ "exhaustive_list_note": "compositions of 6 with first part 2 and length >= 4 (J^4 != 0)",
+ "excluded_compositions": [
+  [
+   2,
+   1,
+   3
+  ],
+  [
+   2,
+   2,
+   2
+  ],
+  [
+   2,
+   3,
+   1
+  ],
+  [
+   2,
+   4
+  ]
+ ],
+ "runs": [
+  {
+   "p": 2,
+   "profile": [
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "deg": [
+    1,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "vars": 1146,
+   "clauses": 4367,
+   "build_seconds": 0.0116,
+   "solver_results": {
+    "kissat404": {
+     "sat": false,
+     "seconds": 0.0112
+    },
+    "cadical195": {
+     "sat": false,
+     "seconds": 0.0014
+    }
+   }
+  },
+  {
+   "p": 2,
+   "profile": [
+    2,
+    1,
+    1,
+    2
+   ],
+   "deg": [
+    1,
+    1,
+    2,
+    3,
+    4,
+    4
+   ],
+   "vars": 922,
+   "clauses": 3538,
+   "build_seconds": 0.0109,
+   "solver_results": {
+    "kissat404": {
+     "sat": false,
+     "seconds": 0.0054
+    },
+    "cadical195": {
+     "sat": false,
+     "seconds": 0.001
+    }
+   }
+  },
+  {
+   "p": 2,
+   "profile": [
+    2,
+    1,
+    2,
+    1
+   ],
+   "deg": [
+    1,
+    1,
+    2,
+    3,
+    3,
+    4
+   ],
+   "vars": 907,
+   "clauses": 3462,
+   "build_seconds": 0.0108,
+   "solver_results": {
+    "kissat404": {
+     "sat": false,
+     "seconds": 0.0055
+    },
+    "cadical195": {
+     "sat": false,
+     "seconds": 0.001
+    }
+   }
+  },
+  {
+   "p": 2,
+   "profile": [
+    2,
+    2,
+    1,
+    1
+   ],
+   "deg": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    4
+   ],
+   "vars": 1008,
+   "clauses": 3841,
+   "build_seconds": 0.0083,
+   "solver_results": {
+    "kissat404": {
+     "sat": false,
+     "seconds": 0.0317
+    },
+    "cadical195": {
+     "sat": false,
+     "seconds": 0.004
+    }
+   }
+  },
+  {
+   "p": 3,
+   "profile": [
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "deg": [
+    1,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "vars": 16234,
+   "clauses": 154184,
+   "build_seconds": 0.1906,
+   "solver_results": {
+    "kissat404": {
+     "sat": false,
+     "seconds": 0.5238
+    },
+    "cadical195": {
+     "sat": false,
+     "seconds": 0.3203
+    }
+   }
+  },
+  {
+   "p": 3,
+   "profile": [
+    2,
+    1,
+    1,
+    2
+   ],
+   "deg": [
+    1,
+    1,
+    2,
+    3,
+    4,
+    4
+   ],
+   "vars": 13998,
+   "clauses": 133014,
+   "build_seconds": 0.2394,
+   "solver_results": {
+    "kissat404": {
+     "sat": false,
+     "seconds": 0.4283
+    },
+    "cadical195": {
+     "sat": false,
+     "seconds": 0.0775
+    }
+   }
+  },
+  {
+   "p": 3,
+   "profile": [
+    2,
+    1,
+    2,
+    1
+   ],
+   "deg": [
+    1,
+    1,
+    2,
+    3,
+    3,
+    4
+   ],
+   "vars": 13552,
+   "clauses": 128771,
+   "build_seconds": 0.0855,
+   "solver_results": {
+    "kissat404": {
+     "sat": false,
+     "seconds": 0.3063
+    },
+    "cadical195": {
+     "sat": false,
+     "seconds": 0.0716
+    }
+   }
+  },
+  {
+   "p": 3,
+   "profile": [
+    2,
+    2,
+    1,
+    1
+   ],
+   "deg": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    4
+   ],
+   "vars": 14766,
+   "clauses": 140258,
+   "build_seconds": 0.1287,
+   "solver_results": {
+    "kissat404": {
+     "sat": false,
+     "seconds": 0.664
+    },
+    "cadical195": {
+     "sat": false,
+     "seconds": 0.7617
+    }
+   }
+  }
+ ]
+}

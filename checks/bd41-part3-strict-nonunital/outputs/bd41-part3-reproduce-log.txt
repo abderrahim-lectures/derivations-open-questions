@@ -1,0 +1,57 @@
+p=2 dim=7 assoc=True |S|=8 dimspanS=3 dimC=3 phi=[0, 0, 1, 0, 0, 0, 0] phi_zero_on_S=True identities=0 left=0 right=0 witness=w,t phi([x,y])=1
+p=3 dim=7 assoc=True |S|=27 dimspanS=3 dimC=3 phi=[0, 0, 1, 0, 0, 0, 0] phi_zero_on_S=True identities=0 left=0 right=0 witness=w,wt phi([x,y])=1
+local F_3 dim-7 model: deg=[1, 1, 2, 3, 4, 5, 6] phi=[0, 2, 0, 2, 0, 0, 0] assoc_bad=0 |S|=27 phi_nonzero_on_S=0 comm_witness=[(0, 1, 2)] identities=0
+B=H x Z over Q: dim=5 basis=[1,i,j,k,eps] assoc_125_triples=True u*eps=0 so no two-sided identity; S(B)=Q eps via square formula; phi=k-coefficient vanishes on S(B) and phi([i,j])=phi(2k)=2 != 0
+Exhaustive local profiles (dim J=6, J/J^2=2, J^4!=0): [(2, 1, 1, 1, 1), (2, 1, 1, 2), (2, 1, 2, 1), (2, 2, 1, 1)]
+Excluded profiles (J^4=0 imply J^2 square-zero): [[2, 1, 3], [2, 2, 2], [2, 3, 1], [2, 4]]
+p=2 profile=[2, 1, 1, 1, 1] vars=1146 clauses=4367 kissat404=UNSAT(0.0112s) cadical195=UNSAT(0.0014s)
+p=2 profile=[2, 1, 1, 2] vars=922 clauses=3538 kissat404=UNSAT(0.0054s) cadical195=UNSAT(0.001s)
+p=2 profile=[2, 1, 2, 1] vars=907 clauses=3462 kissat404=UNSAT(0.0055s) cadical195=UNSAT(0.001s)
+p=2 profile=[2, 2, 1, 1] vars=1008 clauses=3841 kissat404=UNSAT(0.0317s) cadical195=UNSAT(0.004s)
+p=3 profile=[2, 1, 1, 1, 1] vars=16234 clauses=154184 kissat404=UNSAT(0.5238s) cadical195=UNSAT(0.3203s)
+p=3 profile=[2, 1, 1, 2] vars=13998 clauses=133014 kissat404=UNSAT(0.4283s) cadical195=UNSAT(0.0775s)
+p=3 profile=[2, 1, 2, 1] vars=13552 clauses=128771 kissat404=UNSAT(0.3063s) cadical195=UNSAT(0.0716s)
+p=3 profile=[2, 2, 1, 1] vars=14766 clauses=140258 kissat404=UNSAT(0.664s) cadical195=UNSAT(0.7617s)
+ALL FILTERED CHECKS UNSAT
+Positive Peirce quadruples (b,c,m,n), b+c+m+n=7: 20 ordered cases
+F_3 structural exclusions (opposite pair): [(1, 4, 1, 1), (4, 1, 1, 1)]
+p=2 quad=[1, 1, 1, 4] vars=177 clauses=716 kissat404=UNSAT(0.0001s) cadical195=UNSAT(0.0002s)
+p=2 quad=[1, 1, 2, 3] vars=201 clauses=812 kissat404=UNSAT(0.0001s) cadical195=UNSAT(0.0002s)
+p=2 quad=[1, 1, 3, 2] vars=201 clauses=812 kissat404=UNSAT(0.0001s) cadical195=UNSAT(0.0002s)
+p=2 quad=[1, 1, 4, 1] vars=177 clauses=716 kissat404=UNSAT(0.0001s) cadical195=UNSAT(0.0002s)
+p=2 quad=[1, 2, 1, 3] vars=377 clauses=1444 kissat404=UNSAT(0.0003s) cadical195=UNSAT(0.0005s)
+p=2 quad=[1, 2, 2, 2] vars=365 clauses=1412 kissat404=UNSAT(0.0003s) cadical195=UNSAT(0.0005s)
+p=2 quad=[1, 2, 3, 1] vars=377 clauses=1444 kissat404=UNSAT(0.0003s) cadical195=UNSAT(0.0005s)
+p=2 quad=[1, 3, 1, 2] vars=614 clauses=2336 kissat404=UNSAT(0.0161s) cadical195=UNSAT(0.0022s)
+p=2 quad=[1, 3, 2, 1] vars=614 clauses=2336 kissat404=UNSAT(0.0314s) cadical195=UNSAT(0.0036s)
+p=2 quad=[1, 4, 1, 1] vars=1384 clauses=5221 kissat404=UNSAT(0.2244s) cadical195=UNSAT(0.1057s)
+p=2 quad=[2, 1, 1, 3] vars=426 clauses=1646 kissat404=UNSAT(0.0048s) cadical195=UNSAT(0.0006s)
+p=2 quad=[2, 1, 2, 2] vars=412 clauses=1605 kissat404=UNSAT(0.0109s) cadical195=UNSAT(0.0008s)
+p=2 quad=[2, 1, 3, 1] vars=426 clauses=1646 kissat404=UNSAT(0.0103s) cadical195=UNSAT(0.0023s)
+p=2 quad=[2, 2, 1, 2] vars=420 clauses=1616 kissat404=UNSAT(0.0169s) cadical195=UNSAT(0.0011s)
+p=2 quad=[2, 2, 2, 1] vars=420 clauses=1616 kissat404=UNSAT(0.0139s) cadical195=UNSAT(0.001s)
+p=2 quad=[2, 3, 1, 1] vars=465 clauses=1800 kissat404=UNSAT(0.0085s) cadical195=UNSAT(0.0014s)
+p=2 quad=[3, 1, 1, 2] vars=809 clauses=3099 kissat404=UNSAT(0.0185s) cadical195=UNSAT(0.0045s)
+p=2 quad=[3, 1, 2, 1] vars=809 clauses=3099 kissat404=UNSAT(0.0184s) cadical195=UNSAT(0.005s)
+p=2 quad=[3, 2, 1, 1] vars=597 clauses=2309 kissat404=UNSAT(0.011s) cadical195=UNSAT(0.0023s)
+p=2 quad=[4, 1, 1, 1] vars=1951 clauses=7374 kissat404=UNSAT(0.4341s) cadical195=UNSAT(0.9388s)
+p=3 quad=[1, 1, 1, 4] vars=3376 clauses=30279 kissat404=UNSAT(0.004s) cadical195=UNSAT(0.0071s)
+p=3 quad=[1, 1, 2, 3] vars=3996 clauses=35589 kissat404=UNSAT(0.0046s) cadical195=UNSAT(0.0081s)
+p=3 quad=[1, 1, 3, 2] vars=3996 clauses=35589 kissat404=UNSAT(0.0046s) cadical195=UNSAT(0.0085s)
+p=3 quad=[1, 1, 4, 1] vars=3376 clauses=30279 kissat404=UNSAT(0.0038s) cadical195=UNSAT(0.007s)
+p=3 quad=[1, 2, 1, 3] vars=6070 clauses=52050 kissat404=UNSAT(0.0952s) cadical195=UNSAT(0.0608s)
+p=3 quad=[1, 2, 2, 2] vars=6342 clauses=53488 kissat404=UNSAT(0.0982s) cadical195=UNSAT(0.0339s)
+p=3 quad=[1, 2, 3, 1] vars=6070 clauses=52050 kissat404=UNSAT(0.1962s) cadical195=UNSAT(0.0717s)
+p=3 quad=[1, 3, 1, 2] vars=8506 clauses=74810 kissat404=UNSAT(1.0008s) cadical195=UNSAT(0.68s)
+p=3 quad=[1, 3, 2, 1] vars=8506 clauses=74810 kissat404=UNSAT(0.9281s) cadical195=UNSAT(0.644s)
+p=3 quad=[2, 1, 1, 3] vars=7526 clauses=62152 kissat404=UNSAT(0.1196s) cadical195=UNSAT(0.05s)
+p=3 quad=[2, 1, 2, 2] vars=7480 clauses=61579 kissat404=UNSAT(0.137s) cadical195=UNSAT(0.0896s)
+p=3 quad=[2, 1, 3, 1] vars=7526 clauses=62152 kissat404=UNSAT(0.1226s) cadical195=UNSAT(0.0822s)
+p=3 quad=[2, 2, 1, 2] vars=7510 clauses=62302 kissat404=UNSAT(0.316s) cadical195=UNSAT(0.3633s)
+p=3 quad=[2, 2, 2, 1] vars=7510 clauses=62302 kissat404=UNSAT(0.3119s) cadical195=UNSAT(0.3436s)
+p=3 quad=[2, 3, 1, 1] vars=8068 clauses=68785 kissat404=UNSAT(0.386s) cadical195=UNSAT(0.5371s)
+p=3 quad=[3, 1, 1, 2] vars=12084 clauses=102033 kissat404=UNSAT(1.3876s) cadical195=UNSAT(1.3551s)
+p=3 quad=[3, 1, 2, 1] vars=12084 clauses=102033 kissat404=UNSAT(1.3755s) cadical195=UNSAT(1.237s)
+p=3 quad=[3, 2, 1, 1] vars=10074 clauses=84468 kissat404=UNSAT(0.6817s) cadical195=UNSAT(0.5513s)
+ALL PEIRCE CHECKS UNSAT (plus F_3 structural pair)
+ALL BD41 PART3 CHECKS PASSED
