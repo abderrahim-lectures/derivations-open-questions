@@ -62,3 +62,10 @@ that lists its dependencies and one reproduction command.
   quaternion-division fields for BD-41 part 3. Dependencies: Python 3 with
   `python-sat` (`kissat404`, `cadical195`) and `sha256sum`. Reproduction from
   the directory: `bash run_checks.sh`.
+- `bd14-multilinear-nullstellensatz/` — exact proofs and certificates for
+  BD-14 (Bajuk--Brešar--Fagundes--Ioppolo 2024, p. 618): $N_F(2)=4$ over every
+  field, $N_F(d)\ge4$ for all $d\ge2$, $N_F(3)\ge5$ over every field,
+  $5\le N_F(3)\le9$ for $|F|>3$ via an explicit degree-8 central polynomial,
+  and degree-5 $M_3$ results for supports of size at most 4. Dependencies:
+  Python 3 with SymPy and NumPy, `g++` (C++17) and `sha256sum`. Reproduction
+  from the directory: `bash run_checks.sh`.

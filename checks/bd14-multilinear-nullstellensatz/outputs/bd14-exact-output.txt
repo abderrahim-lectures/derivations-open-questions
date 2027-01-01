@@ -1,0 +1,117 @@
+=== BD-14 exact all-field and finite certificates ===
+--- 1. M2 degree 1-3, M2 degree-4 counterexample, PI_{2,4}, M3 degree-4, M3 degree-5 support ---
+== A. M2, degree 3: all support, cycle and distance-two templates ==
+support isolation: all 6 relabelled tuples OK
+cycle edges: both templates and all 6 edges OK
+distance-two templates: all 12 oriented triples OK
+opposite-pair witnesses: generic and one-sided cases OK
+
+== B. M2, degrees 2 and 4; PI_{2,4}=F s4 over every field ==
+degree-two separating evaluation OK
+generic traceless identity UV+VU=tr(UV)I OK
+degree-four witness: f4=-E00, g4=-E11, s4=0 OK
+PI_{2,4}: 222 nonzero rows, rank 23, unit minor det=-1; s4 kernel OK
+
+== C. Exact F2 finite certificates (supporting, not all-field proofs) ==
+F2 degree 3: all 63 nonzero coefficient vectors, all 4096 triples, constraint rank 5 OK
+F2 degree 4: all 65536 quadruples satisfy Z(f4)=Z(g4); common zero count=39040 OK
+
+== D. M3, degree 4: isolation, 17 pair templates and graph census ==
+M3 isolating tuple: all 24 words at all 24 relabelled tuples OK
+all 17 integer pair templates OK; every separating V has entry gcd 1 (all characteristics)
+support graph: inverse-closed A, symmetric 17-regular, six nonneighbours M OK
+full 2^24 census: 1324 disconnected, max size 7, 48 maximal; orbit sizes [12, 12, 24] OK
+exceptional-support contractions and residual three-word connectivity OK
+D2 standardized deletions: ['012', '012', '021', '102', '120', '201', '210']
+D0 standardized deletions: ['012', '021', '120', '021', '102', '210', '201']
+M3 non-lifting witness OK; actual s4=E11-E33 (v3 eq.6.1 misprints E11-E22), nonzero in every field
+
+== E. M3, degree 5: verified support wall, not the full Nullstellensatz ==
+M3 degree 5: all 120 words at all 120 relabelled isolating tuples OK
+Consequence checked: support inclusion and PI_{3,5}=0; two-word supports remain the first unhandled support size
+
+ALL BD14 INDEPENDENT CHECKS VERIFIED
+--- 2. M3 degree-3 all-field symbolic proof checker ---
+--- support sigma=(1, 2, 3)
+   (1, 2, 3) Matrix([[0, 1, 0], [0, 0, 0], [0, 0, 0]])
+  OK
+--- support sigma=(1, 3, 2)
+   (1, 3, 2) Matrix([[0, 1, 0], [0, 0, 0], [0, 0, 0]])
+  OK
+--- support sigma=(2, 1, 3)
+   (2, 1, 3) Matrix([[0, 1, 0], [0, 0, 0], [0, 0, 0]])
+  OK
+--- support sigma=(2, 3, 1)
+   (2, 3, 1) Matrix([[0, 1, 0], [0, 0, 0], [0, 0, 0]])
+  OK
+--- support sigma=(3, 1, 2)
+   (3, 1, 2) Matrix([[0, 1, 0], [0, 0, 0], [0, 0, 0]])
+  OK
+--- support sigma=(3, 2, 1)
+   (3, 2, 1) Matrix([[0, 1, 0], [0, 0, 0], [0, 0, 0]])
+  OK
+--- tau12
+   (1, 2, 3) Matrix([[0, 0, -b], [0, 0, 0], [0, 0, 0]])
+   (2, 1, 3) Matrix([[0, 0, a], [0, 0, 0], [0, 0, 0]])
+  OK
+--- tau23
+   (1, 2, 3) Matrix([[0, 0, -b], [0, 0, 0], [0, 0, 0]])
+   (1, 3, 2) Matrix([[0, 0, a], [0, 0, 0], [0, 0, 0]])
+  OK
+--- tau13
+   (1, 2, 3) Matrix([[0, 0, -b], [0, 0, 0], [0, 0, 0]])
+   (3, 2, 1) Matrix([[0, 0, a], [0, 0, 0], [0, 0, 0]])
+  OK
+--- rho132(word 312), also (23)
+   (1, 2, 3) Matrix([[0, 1, 0], [0, 0, 0], [0, 0, 0]])
+   (1, 3, 2) Matrix([[0, -c, 0], [0, 0, 0], [0, 0, 0]])
+   (3, 1, 2) Matrix([[0, -c, 0], [0, 0, 0], [0, 0, 0]])
+  OK
+--- rho123(word 231), also (12)
+   (1, 2, 3) Matrix([[0, 1, 0], [0, 0, 0], [0, 0, 0]])
+   (2, 1, 3) Matrix([[0, -c, 0], [0, 0, 0], [0, 0, 0]])
+   (2, 3, 1) Matrix([[0, -c, 0], [0, 0, 0], [0, 0, 0]])
+  OK
+ALL SYMBOLIC MATRIX PROBES PASSED
+--- 3. M3(F_2) degree-3 exhaustive finite certificate ---
+F2 M3 m=3 exhaustive certificate: all 63 nonzero f in P_3(F_2) checked.
+For each f, accumulated zero-tuple constraints span f^perp (dimension 5).
+Max (A,B) pairs examined before rank 5: 530
+Therefore every g vanishing on Z(f) is lambda*f; f=0 is automatic.
+PASS
+--- 4. M3 degree-5 strong pair templates (38 templates, 42 symmetric deltas) ---
+M3 degree 5 pair templates: 38 rows checked exactly over Z
+every template: support subset {w0,w1}; outputs in one primitive matrix line; 2x2 det = +-1
+base deltas: 38 distinct; inverse closure: 42; symmetric Cayley degree: 42
+adjacent transpositions 10234,02134,01324,01243 present; generated component size: 120
+ALL M3 DEGREE-5 PAIR-TEMPLATE CHECKS PASSED
+--- 5. M3 degree-5 support sizes 3 and 4: graph-connected or injective contraction ---
+M3 degree-5 small-support combinatorial check
+symmetric delta set size: 42
+size-3 supports checked: 280840, uncovered: 0
+size-4 supports checked: 8214570, uncovered: 0
+uncovered size-5 example:01234 01243 01324 03412 10234
+uncovered size-5 example:01234 01243 01324 03412 10243
+uncovered size-5 example:01234 01243 01324 03412 10324
+uncovered size-5 example:01234 01243 01324 10234 13402
+uncovered size-5 example:01234 01243 01324 10234 13420
+size-5 supports checked: 190578024, uncovered by these two criteria: 241800
+every support of size 3 or 4 is graph-connected or has an injective D_j
+ALL SMALL-SUPPORT CHECKS PASSED (size 5 is the documented wall)
+--- 6. M3 degree-8 central polynomial (every field) and degree-9 counterexample for |F|>3 ---
+BD-14 M_3 degree-8 central polynomial verification
+w_terms.tsv sha256 eebb14a39ed5bebf5391fb002c67d3db25d6e5a1ed83c02de47d82756aace105
+c_terms.tsv sha256 46a45abd2a5357eb386b1458af1ed47920b4976a3b20ac50fb0422dbc66d06ac
+PASS term files: |supp(w)|=360, |supp(c)|=1440, coefficients in {+1,-1}
+PASS w symmetries: alternating in y1,y2,y3 over Z (hence zero on repeated y in every char); cyclic in x0,x1,x2
+PASS f construction: multilinear degree 8, |supp(f)|=1440, linear in weak variable x0
+PASS c = f* (Razmyslov transform around x0) equals c_terms.tsv term-by-term
+PASS w basis check: 43008 deterministic tuples (8^3 sl_3 basis x 9-choose-3 M_3 basis; alternation gives the rest), all evaluations zero over Z
+PASS extra characteristic-3 I_3 audit: 61236 tuples give values divisible by 3 (zero in F_3)
+PASS nonzero witness: c(E13,E11,E21,E31,E11,E11,E12,E33)=I, c(E13,E11,E21,E31,E11,E11,E12,E22)=-I
+PASS separation witness: h1=E22, h2=-E33 are linearly independent over every field
+PASS degree-9 pair: f9_Q_a1_b2.tsv and g9_Q_a1_b2.tsv equal h1+h2 and h1+2h2 term-by-term
+PASS degree-9 witness: f(A)=E22-E33 and g(A)=E22-2E33; hence g-lambda f=(1-lambda)E22-(2-lambda)E33 is nonzero for every lambda (even in every characteristic)
+PASS regression: c scalar on 20 deterministic integer tuples (secondary check only)
+ALL BD-14 M3 CENTRAL POLYNOMIAL CHECKS PASSED
+=== ALL BD-14 REPRODUCTION CHECKS PASSED ===
