@@ -65,7 +65,13 @@ that lists its dependencies and one reproduction command.
 - `bd14-multilinear-nullstellensatz/` — exact proofs and certificates for
   BD-14 (Bajuk--Brešar--Fagundes--Ioppolo 2024, p. 618): $N_F(2)=4$ over every
   field, $N_F(d)\ge4$ for all $d\ge2$, $N_F(3)\ge5$ over every field,
-  $5\le N_F(3)\le9$ for $|F|>3$ via an explicit degree-8 central polynomial,
-  and degree-5 $M_3$ results for supports of size at most 4. Dependencies:
-  Python 3 with SymPy and NumPy, `g++` (C++17) and `sha256sum`. Reproduction
-  from the directory: `bash run_checks.sh`.
+  $5\le N_F(3)\le9$ for $\lvert F\rvert>3$ via an explicit degree-8 central
+  polynomial, and degree-5 $M_3$ results for supports of size at most 4.
+  Dependencies: Python 3 with SymPy and NumPy, `g++` (C++17) and `sha256sum`.
+  Reproduction from the directory: `bash run_checks.sh`.
+- `bd14-part2-m3-degree5/` — exact census and proof for BD-14 part 2: degree-5
+  $M_3(F)$ holds over every field for supports of size at most 5 (all
+  190,578,024 five-supports checked, 241,800 component-wise contraction
+  certificates), with the size-6 wall recorded. Dependencies: Python 3
+  (standard library), `g++` (C++17) and `sha256sum`. Reproduction from the
+  directory: `bash run_checks.sh`.

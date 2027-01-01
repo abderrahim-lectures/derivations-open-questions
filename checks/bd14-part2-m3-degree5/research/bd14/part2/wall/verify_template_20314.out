@@ -1,0 +1,5 @@
+new integer template: Q isolates 10234, P isolates 21304
+common primitive value: -E12; coefficient matrix identity; det = 1
+relative delta: 20314; inverse delta: 13024
+part-1 symmetric deltas: 42; enlarged symmetric deltas: 44
+NEW TEMPLATE 20314 INTEGER CHECK PASSED

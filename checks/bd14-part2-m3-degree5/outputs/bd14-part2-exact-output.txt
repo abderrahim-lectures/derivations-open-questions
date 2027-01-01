@@ -1,0 +1,13 @@
+=== BD-14 part 2: degree-5 supports of size at most five (all fields) ===
+total 5-supports: 190578024
+old uncovered (disconnected and no injective D_j): 241800
+covered by component-wise contraction criterion: 241800
+remaining after component-wise criterion: 0
+component certificates written: 241800
+strong integer templates verified: 38
+symmetric delta set size: 42
+old-uncovered certificates independently verified: 241800
+unique certified supports: 241800
+first certificate: ([(0, 1, 2, 3, 4), (0, 1, 2, 4, 3), (0, 1, 3, 2, 4), (0, 3, 4, 1, 2), (1, 0, 2, 3, 4)], 0, [0, 0, 0, 1, 0], ['01243+01324', '03412'])
+ALL COMPONENT-CONTRACTION CERTIFICATES PASSED
+=== ALL BD-14 PART-2 SIZE<=5 CHECKS PASSED ===

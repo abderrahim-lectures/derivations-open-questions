@@ -1,0 +1,52 @@
+=== 0. Part-1 strong pair templates (copied exact checker) ===
+M3 degree 5 pair templates: 38 rows checked exactly over Z
+every template: support subset {w0,w1}; outputs in one primitive matrix line; 2x2 det = +-1
+base deltas: 38 distinct; inverse closure: 42; symmetric Cayley degree: 42
+adjacent transpositions 10234,02134,01324,01243 present; generated component size: 120
+ALL M3 DEGREE-5 PAIR-TEMPLATE CHECKS PASSED
+
+=== 1. Exact all-five-support scan (C++17, O3) ===
+total 190578024 uncovered 241800 forced_disconnected 1440
+
+=== 2. Kernel support bound and 1440 exceptional supports ===
+== 1. Part-1 templates ==
+38 templates give 42 symmetric deltas; A-Cayley graph degree: [42]
+
+== 2. Kernel K = cap_j ker D_j: minimum support = 8 ==
+no nonempty partner-closed support of size <=7
+DFS node counts (fixed start 01234), k=2..7: [5, 21, 85, 341, 1365, 5461]
+independent all-120-starts check for k=7: 655320 nodes, result none
+size-8 partner-closed support found: ['01234', '01324', '01423', '01432', '10234', '10324', '10423', '10432'] (nodes 376 )
+K vector on size-8 support (primitive): [-1, 1, 1, -1, 1, -1, -1, 1]
+size-8 support A-components sizes: [8]
+
+== 3. The 1440 forced-disconnected uncovered 5-supports ==
+left S_5 orbits: 12 sizes: [120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120]
+rep  0: ['01234', '01243', '01324', '10234', '41032']  C-size=4 iso=41032  forced_edges=6  rank=4  unit_minor det=1 at rows(0, 1, 2, 3) cols(0, 1, 2, 3)
+rep  1: ['01234', '01243', '01324', '10243', '14032']  C-size=4 iso=14032  forced_edges=5  rank=4  unit_minor det=1 at rows(0, 1, 2, 4) cols(0, 1, 2, 3)
+rep  2: ['01234', '01243', '01324', '10243', '41032']  C-size=4 iso=41032  forced_edges=6  rank=4  unit_minor det=1 at rows(0, 1, 2, 4) cols(0, 1, 2, 3)
+rep  3: ['01234', '01243', '01342', '10243', '14032']  C-size=4 iso=14032  forced_edges=4  rank=4  unit_minor det=1 at rows(0, 1, 2, 4) cols(0, 1, 2, 3)
+rep  4: ['01234', '01243', '01342', '10342', '14023']  C-size=4 iso=14023  forced_edges=4  rank=4  unit_minor det=1 at rows(0, 1, 3, 4) cols(0, 1, 2, 3)
+rep  5: ['01234', '01243', '02134', '10234', '21430']  C-size=4 iso=21430  forced_edges=6  rank=4  unit_minor det=1 at rows(0, 1, 2, 3) cols(0, 1, 2, 3)
+rep  6: ['01234', '01243', '02134', '10243', '21430']  C-size=4 iso=21430  forced_edges=6  rank=4  unit_minor det=1 at rows(0, 1, 2, 4) cols(0, 1, 2, 3)
+rep  7: ['01234', '01243', '10234', '10324', '40132']  C-size=4 iso=40132  forced_edges=6  rank=4  unit_minor det=1 at rows(0, 1, 3, 4) cols(0, 1, 2, 3)
+rep  8: ['01234', '01243', '10234', '12034', '20413']  C-size=4 iso=20413  forced_edges=5  rank=4  unit_minor det=1 at rows(0, 1, 3, 4) cols(0, 1, 2, 3)
+rep  9: ['01234', '01243', '10234', '12034', '20431']  C-size=4 iso=20431  forced_edges=6  rank=4  unit_minor det=1 at rows(0, 1, 3, 4) cols(0, 1, 2, 3)
+rep 10: ['01234', '01243', '10234', '21034', '20413']  C-size=4 iso=20413  forced_edges=4  rank=4  unit_minor det=1 at rows(0, 1, 3, 4) cols(0, 1, 2, 3)
+rep 11: ['01234', '01243', '12034', '21034', '20413']  C-size=4 iso=20413  forced_edges=4  rank=4  unit_minor det=1 at rows(0, 1, 3, 4) cols(0, 1, 2, 3)
+
+== 4. Larger-support wall ==
+S0={01234,01243,01324,03412,10234}: uncovered: True
+one-vertex extensions of S0 uncovered by part-1 criteria: 89/115
+example size-6 uncovered support: ['01234', '01243', '01324', '02134', '03412', '10234']
+its forced-edge graph connected: True
+NOTE: supports of size >=6 are untouched by the all-five-support theorem;
+for |S|>=8 the K-ambiguity can be nonzero (size-8 K vector above).
+
+ALL PART2 M5 VERIFICATION CHECKS PASSED
+
+=== 3. Independent C++ kernel-support search (k=7 none, k=8 found) ===
+K=7 found=0 nodes=5461
+K=8 found=1 nodes=98 sol=01234,10234,10324,01324,01432,10432,10423,01423,
+
+=== ALL BD-14 PART2 M5 CHECKS PASSED ===
