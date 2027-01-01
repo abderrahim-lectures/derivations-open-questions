@@ -7,7 +7,7 @@
  ],
  "abstract_plain": "This report records the state of the program that registers the open questions and conjectures on derivations, and its progress. The register has 96 questions and conjectures (BD-01 to BD-96) and 14 questions settled in the literature (SD-01 to SD-14). This version lists 69 open items, 15 partly settled items, 11 settled items and 1 refuted item in the register, the related-author hub, the special-algebra strategy, the progress of the search, the Lean coverage, and 69 references. The axiom path has 146 nodes: checked 3, cited 58, open 77, proved 7, refuted 1. The program website https://abderrahim-lectures.github.io/derivations-open-questions/ holds the live version of this content.",
  "version": 6,
- "content_sha256": "6890773f6bdc3d5fb989298ef2f589db07e280545ab03e494b350652d4efd06d",
+ "content_sha256": "d34279301bb6f0120de436f30f603542c1602f4c8d8f132065f7d597acfa452c",
  "date": "2027-01-01",
  "tex": "report/derivations-open-questions-report.tex",
  "pdf": "pdf/derivations-open-questions-report-v6.pdf",
@@ -40,9 +40,9 @@
   {
    "version": 6,
    "date": "2027-01-01",
-   "sha256": "6890773f6bdc3d5fb989298ef2f589db07e280545ab03e494b350652d4efd06d"
+   "sha256": "d34279301bb6f0120de436f30f603542c1602f4c8d8f132065f7d597acfa452c"
   }
  ],
  "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.derivations-open-questions-programme-report",
- "published_version": 5
+ "published_version": 6
 }
