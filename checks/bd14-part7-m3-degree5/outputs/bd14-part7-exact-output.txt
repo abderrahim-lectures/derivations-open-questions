@@ -1,0 +1,31 @@
+=== BD-14 PART 7: EXACT CHECKER FOR |S| >= 56 ===
+G46 rebuilt from 38 old + 4 new determinant-+-1 templates: symmetric 46-regular
+chi_G46 exact; all nontrivial roots satisfy r^2 < 405
+boundary minima e1..e10 and S*=0 singleton-boundary census verified
+Q (73-vertex common non-neighbour graph) vertex connectivity >= 23 verified
+120 cores rebuilt: rounds 13+2, size 58, partner-closed, left S5 translates
+contraction rank on base core = 46 (nullity 12); 15 dual anchors verified, none in any core
+three core-wide line bridges verified on full supports for all 120 vertices
+3-deletion residual bridge verified on T*_v for all 120 vertices
+partner-closed deletions k=1,2,3: 30,421,3653; all bridge-covered except the single W deletion
+unique connected quad orbit (30 supports, boundary 64) bridge verified
+two size-56 c=2 residual edge-orbit bridges verified
+connected triples ext<=64: 3 of ext 63 and 3 of ext 64; all size-56/57 c=3 branches closed
+edge cores/capped connectivity verified for ext<=64; 120 residual edge bridges transported and checked
+size-59 c=2: 540 eligible edges, 8 orbits, 13,010,619 rep supports, 780,637,200 total, 0 failures
+sharpened survivor branches: s=56 [1,2,3,4]; s=57 [1,2,3]; s=58 [1,2]; s=59 [1,2]
+wall sizes 17..55 computed: 39 rows; s=55 survivors [1, 2, 3, 4]
+BD-14 PART 7: all supports |S| >= 56 are rigid over every field
+  s=56: c=1,2,3,4 closed by bridges/closure; s=57,58,59 likewise;
+  s>=60: part 6 theorem; s<=9 and C_9,16/E_10,16: parts 1-4.
+=== ALL BD-14 PART-7 EXACT CHECKS PASSED ===
+README.md: OK
+verify_part7.py: OK
+boundary_levels.cpp: OK
+boundary5.cpp: OK
+low_boundary.cpp: OK
+connectivity23.cpp: OK
+edge_cores.cpp: OK
+c2_size59.cpp: OK
+data/bridges.json: OK
+reproduce.sh: OK
