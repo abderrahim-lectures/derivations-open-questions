@@ -1,0 +1,105 @@
+=== BD-14 PART 10: EXACT CHECKS FOR DISCONNECTED SUPPORTS OF SIZES 38..40 ===
+G46 rebuilt: symmetric 46-regular on 120 words
+chi_G46 exact; every nontrivial root r satisfies r^2 < 405
+left-S5 adjacency/fibre transport verified; 1200 deletion-sibling checks passed
+boundary minima e1..e10 recomputed; e11=e12=84, e13=87 inherited from part 9; e14>=88 (EMPTY level14 cutoff87), tail 102-c
+refined survivor tables: s=40,39 -> c in 1..8; s=38 -> c in 1..10 (c19 eliminated by e14>=88)
+120 partner-closed cores C_v rebuilt; 27 bridge words close C_0 to empty (15+9+5+2)
+27 common-line bridge records verified exactly on the full 59-word core-0 support
+c=1 exact Boolean SAT UNSAT for proper partner-closed components at s=38,39,40 (control 17 SAT)
+c=1 rooted counts: {38: 104767833860137572589920, 39: 99253737341182963506240, 40: 89073866844651377505600}
+endpoint simple-cross records verified: c=2 counts 12,12,8,8,7,10; parent quad c=4 12
+  special cut certificate C=(0, 2): U=62, deficit=26, pairs=1006, low-flow=570
+  special cut certificate C=(0, 6): U=62, deficit=26, pairs=1006, low-flow=570
+  special cut certificate C=(0, 1): U=60, deficit=24, pairs=943, low-flow=451
+  special cut certificate C=(0, 24): U=60, deficit=24, pairs=943, low-flow=451
+  special cut certificate C=(0, 7): U=58, deficit=22, pairs=887, low-flow=342
+  special cut certificate C=(0, 26): U=58, deficit=22, pairs=887, low-flow=342
+  special cut certificate C=(0, 25): U=58, deficit=22, pairs=854, low-flow=382
+  special cut certificate C=(0, 8): U=57, deficit=21, pairs=811, low-flow=35
+  special cut certificate C=(0, 3): U=54, deficit=18, pairs=740, low-flow=71
+  special cut certificate C=(0, 30): U=54, deficit=18, pairs=740, low-flow=71
+  special cut certificate C=(0, 5): U=52, deficit=16, pairs=670, low-flow=72
+  special cut certificate C=(0, 54): U=52, deficit=16, pairs=670, low-flow=72
+  special cut certificate C=(0, 10): U=52, deficit=16, pairs=669, low-flow=35
+  special cut certificate C=(0, 36): U=52, deficit=16, pairs=669, low-flow=35
+  special cut certificate C=(0, 9): U=50, deficit=14, pairs=607, low-flow=35
+  special cut certificate C=(0, 32): U=50, deficit=14, pairs=607, low-flow=35
+  special cut certificate C=(0, 11): U=48, deficit=12, pairs=557, low-flow=36
+  special cut certificate C=(0, 56): U=48, deficit=12, pairs=557, low-flow=36
+c=2 special min-cut certificates certified at size-38 maxima (cover sizes 38,39,40)
+component censuses c=3..10 through boundary <=82: 2296 orbits; exact Dinic caps 83-ext pass (659521 pairs)
+  c=2 s=40: rooted=13763245700993446320 residuals=1638 connected_bridged=1638 disconnected=0
+  c=2 s=39: rooted=21280430032914425760 residuals=2718 connected_bridged=2718 disconnected=0
+  c=2 s=38: rooted=30841099610976876120 residuals=3201 connected_bridged=3201 disconnected=0
+c=2 branches s=38,39,40 certified by affinity bridge/cut certificates
+  s=40 c=3: distinct=7979385116946720 residuals=1242 bridged=1242
+  s=40 c=4: distinct=314076902339190 residuals=3558 bridged=3558
+  s=40 c=5: distinct=178217788680 residuals=0 bridged=0
+  s=40 c=6: distinct=492165840 residuals=0 bridged=0
+  s=40 c=7: distinct=154320 residuals=0 bridged=0
+  s=40 c=8: distinct=360 residuals=0 bridged=0
+  s=39 c=3: distinct=16896805660724920 residuals=1664 bridged=1664
+  s=39 c=4: distinct=669083678100120 residuals=11512 bridged=11512
+  s=39 c=5: distinct=632546011440 residuals=5 bridged=5
+  s=39 c=6: distinct=2464534680 residuals=0 bridged=0
+  s=39 c=7: distinct=1817640 residuals=0 bridged=0
+  s=39 c=8: distinct=11520 residuals=0 bridged=0
+  s=38 c=3: distinct=33053738644330320 residuals=1960 bridged=1960
+  s=38 c=4: distinct=1312366016607180 residuals=33714 bridged=33714
+  s=38 c=5: distinct=1988223092880 residuals=0 bridged=0
+  s=38 c=6: distinct=10561096980 residuals=0 bridged=0
+  s=38 c=7: distinct=15832800 residuals=0 bridged=0
+  s=38 c=8: distinct=184080 residuals=0 bridged=0
+  s=38 c=9: distinct=1200 residuals=0 bridged=0
+  s=38 c=10: distinct=120 residuals=0 bridged=0
+wide affine/common-line candidate templates independently rechecked: 102
+FINAL s=40:
+  c=1 rooted_pairs=89073866844651377505600 residuals=0 bridged=0
+  c=2 rooted_pairs=13763245700993446320 residuals=1638 bridged=1638
+  c=3 distinct_supports=7979385116946720 residuals=1242 bridged=1242
+  c=4 distinct_supports=314076902339190 residuals=3558 bridged=3558
+  c=5 distinct_supports=178217788680 residuals=0 bridged=0
+  c=6 distinct_supports=492165840 residuals=0 bridged=0
+  c=7 distinct_supports=154320 residuals=0 bridged=0
+  c=8 distinct_supports=360 residuals=0 bridged=0
+FINAL s=39:
+  c=1 rooted_pairs=99253737341182963506240 residuals=0 bridged=0
+  c=2 rooted_pairs=21280430032914425760 residuals=2718 bridged=2718
+  c=3 distinct_supports=16896805660724920 residuals=1664 bridged=1664
+  c=4 distinct_supports=669083678100120 residuals=11512 bridged=11512
+  c=5 distinct_supports=632546011440 residuals=5 bridged=5
+  c=6 distinct_supports=2464534680 residuals=0 bridged=0
+  c=7 distinct_supports=1817640 residuals=0 bridged=0
+  c=8 distinct_supports=11520 residuals=0 bridged=0
+FINAL s=38:
+  c=1 rooted_pairs=104767833860137572589920 residuals=0 bridged=0
+  c=2 rooted_pairs=30841099610976876120 residuals=3201 bridged=3201
+  c=3 distinct_supports=33053738644330320 residuals=1960 bridged=1960
+  c=4 distinct_supports=1312366016607180 residuals=33714 bridged=33714
+  c=5 distinct_supports=1988223092880 residuals=0 bridged=0
+  c=6 distinct_supports=10561096980 residuals=0 bridged=0
+  c=7 distinct_supports=15832800 residuals=0 bridged=0
+  c=8 distinct_supports=184080 residuals=0 bridged=0
+  c=9 distinct_supports=1200 residuals=0 bridged=0
+  c=10 distinct_supports=120 residuals=0 bridged=0
+All c=2 rooted candidate totals: {40: 13763245700993446320, 39: 21280430032914425760, 38: 30841099610976876120}
+All s=38,39,40 survivor branches proved over every field.
+Remaining wall: sizes 10..16 outside C_{9,16} union E_{10,16}; sizes 17..37 (first uncovered size 37; refined survivors there are c in 1..10 after e14>=88).
+=== ALL BD-14 PART-10 EXACT CHECKS PASSED (SIZES 38..40) ===
+README.md: OK
+boundary5.cpp: OK
+boundary_extend.cpp: OK
+boundary_levels_print.cpp: OK
+c34_connectivity.cpp: OK
+c8_census82.cpp: OK
+data/bridges.json: OK
+data/new_templates.json: OK
+data/templates_m3_d5.tsv: OK
+edge_orbits.cpp: OK
+enum_residuals_base.cpp: OK
+global_wide.cpp: OK
+low56_census82.cpp: OK
+low_boundary.cpp: OK
+reproduce.sh: OK
+verify_part10.py: OK
