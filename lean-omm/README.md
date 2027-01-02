@@ -150,3 +150,43 @@ into `.scratch/bd71-build` and then builds `BD71.lean`. Verified locally
 `lean/scripts/check-explicit-proofs.sh` reports 0 violations; the statements
 and proof terms are unchanged. The mirror module SHA-256 is
 `1dda5ca6e943ad6ab4728bc0c68c8a8b85441f506ce2ca79378739bb8734d7de`.
+
+## BD-29
+
+The BD-29 formalization is in `lean/BresarDerivations/BD29.lean` (namespace
+`BresarDerivations.BD29`) and formalizes the counterexample of
+`paper/maths/bresar-derivations/bd29-prop-41/bd29-prop-41.tex`: on
+$M_2(\mathbb F_4)$, the reversed commutator-product pair $f=[x_1,x_2][x_3,x_4]$,
+$g=[x_3,x_4][x_1,x_2]$ has equal zero sets, $M_2(\mathbb F_4)$ is $f$-zpd,
+and no $\lambda$ and polynomial identity $h$ satisfy $g=\lambda f+h$.
+
+| result | Lean declaration |
+|---|---|
+| `def:fzpd` | `BresarDerivations.BD29.IsFZPD` |
+| `def:pi` | `BresarDerivations.BD29.polynomialIdentities` |
+| `prop:source` | `BresarDerivations.BD29.prop_source` |
+| `lem:traceless-products` | `BresarDerivations.BD29.lem_traceless_products` |
+| `lem:zero-sets` | `BresarDerivations.BD29.lem_zero_sets` |
+| `lem:tensor-criterion` | `BresarDerivations.BD29.lem_tensor_criterion` |
+| `thm:fzpd-certificate` | `BresarDerivations.BD29.thm_fzpd_certificate` |
+| `thm:prop41-counterexample` | `BresarDerivations.BD29.thm_prop41_counterexample` |
+
+```bash
+cd lean-omm
+bash research/bd29/reproduce.sh
+```
+
+The script compiles `Basic.lean`, `LieDerivations.lean` and `DerInnder.lean`
+into `.scratch/bd29-build` and then builds `BD29.lean` with `-j 1 -M 8000`
+(the certificate blocks are large). Verified locally 2027-01-02 with Lean
+4.37.0 and Mathlib 4.37.0: exit code 0 in about 10 minutes; the six
+`#print axioms` lines report only `[propext, Classical.choice, Quot.sound]`.
+There is no `sorry`, `admit`, `native_decide` or new `axiom`. The mirror copy
+replaces nine bare closing tactics by explicit steps to pass
+`lean/scripts/check-explicit-proofs.sh` (0 violations), and splits
+`triBlocks_true` into 16 per-block lemmas (`triBlock_zero` ...
+`triBlock_fifteen`) so the kernel checks each block separately. The 252-tuple
+certificate matches `research/bd29/zero_tuples_F4_M2.txt` entry by entry
+(`verify_certificate_match.py`, run locally 2027-01-02: all 252 zero checks
+and all 252x252 triangular pairings pass). Mirror module SHA-256:
+`84b0d1dc91d3878238ce1ea2151e3b4d1add7b432c51cd6330e779cf818e3005`.
