@@ -1,0 +1,175 @@
+{
+  "tested": 1472,
+  "lie": 400,
+  "nonzpd_F2": 52,
+  "hits": [
+    {
+      "base_code": 74512,
+      "cocycle_bits": 32,
+      "names": [],
+      "F2": {
+        "dim_M": 7,
+        "dim_spanK": 5,
+        "points_used": 31
+      },
+      "F4": {
+        "dim_M": 7,
+        "dim_spanK": 7,
+        "points_used": 341
+      },
+      "witness": [
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        1
+      ]
+    },
+    {
+      "base_code": 74512,
+      "cocycle_bits": 44,
+      "names": [],
+      "F2": {
+        "dim_M": 7,
+        "dim_spanK": 5,
+        "points_used": 31
+      },
+      "F4": {
+        "dim_M": 7,
+        "dim_spanK": 7,
+        "points_used": 341
+      },
+      "witness": [
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        1
+      ]
+    },
+    {
+      "base_code": 74512,
+      "cocycle_bits": 54,
+      "names": [],
+      "F2": {
+        "dim_M": 7,
+        "dim_spanK": 5,
+        "points_used": 31
+      },
+      "F4": {
+        "dim_M": 7,
+        "dim_spanK": 7,
+        "points_used": 341
+      },
+      "witness": [
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        1
+      ]
+    },
+    {
+      "base_code": 74512,
+      "cocycle_bits": 58,
+      "names": [],
+      "F2": {
+        "dim_M": 7,
+        "dim_spanK": 5,
+        "points_used": 31
+      },
+      "F4": {
+        "dim_M": 7,
+        "dim_spanK": 7,
+        "points_used": 341
+      },
+      "witness": [
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        1
+      ]
+    }
+  ]
+}

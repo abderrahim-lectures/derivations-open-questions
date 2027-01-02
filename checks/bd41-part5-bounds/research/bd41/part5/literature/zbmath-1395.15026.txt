@@ -1,0 +1,19 @@
+Zbl 1395.15026  https://zbmath.org/6916844  (zbMATH id 6916844)
+title:      zbMATH Open Web Interface contents unavailable due to conflicting licenses.
+original:   zbMATH Open Web Interface contents unavailable due to conflicting licenses.
+authors:    zbMATH Open Web Interface contents unavailable due to conflicting licenses. [hou.xin]; zbMATH Open Web Interface contents unavailable due to conflicting licenses. [li.shangzhi]; zbMATH Open Web Interface contents unavailable due to conflicting licenses. [zheng.qingqing]
+source:     zbMATH Open Web Interface contents unavailable due to conflicting licenses.
+year:       2018 | journal article | zbMATH Open Web Interface contents unavailable due to conflicting licenses. | database Zbl
+MSC 2020:   15B33 (primary) Matrices over special rings (quaternions, finite fields, etc.)
+            15A23 Factorization of matrices
+            15A24 Matrix equations and identities
+            20H20 Other matrix groups over fields
+            20H25 Other matrix groups over rings
+keywords:   zbMATH Open Web Interface contents unavailable due to conflicting licenses.; zbMATH Open Web Interface contents unavailable due to conflicting licenses.; zbMATH Open Web Interface contents unavailable due to conflicting licenses.; zbMATH Open Web Interface contents unavailable due to conflicting licenses.; zbMATH Open Web Interface contents unavailable due to conflicting licenses.
+links:      doi 10.1080/03081087.2017.1376615 https://doi.org/10.1080/03081087.2017.1376615
+references: 19, 16 of them matched to zbMATH documents
+
+[summary, English]
+Not available through the API (zbMATH: "contents unavailable due to conflicting licenses"). Read it on the zbMATH page or at the publisher (DOI link).
+
+zbMATH Open data, CC BY-SA 4.0 unless the record names another licence; a review is by the reviewer named above.

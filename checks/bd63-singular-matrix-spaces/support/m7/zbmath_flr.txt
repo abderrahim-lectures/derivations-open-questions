@@ -1,0 +1,15 @@
+Zbl 0592.15008  https://zbmath.org/3950735  (zbMATH id 3950735)
+title:      zbMATH Open Web Interface contents unavailable due to conflicting licenses.
+original:   zbMATH Open Web Interface contents unavailable due to conflicting licenses.
+authors:    zbMATH Open Web Interface contents unavailable due to conflicting licenses. [fillmore.peter-a]; zbMATH Open Web Interface contents unavailable due to conflicting licenses. [laurie.cecelia]; zbMATH Open Web Interface contents unavailable due to conflicting licenses. [radjavi.heydar]
+source:     zbMATH Open Web Interface contents unavailable due to conflicting licenses.
+year:       1985 | journal article | zbMATH Open Web Interface contents unavailable due to conflicting licenses. | database Zbl
+MSC 2020:   15A30 (primary) Algebraic systems of matrices
+keywords:   zbMATH Open Web Interface contents unavailable due to conflicting licenses.; zbMATH Open Web Interface contents unavailable due to conflicting licenses.; zbMATH Open Web Interface contents unavailable due to conflicting licenses.; zbMATH Open Web Interface contents unavailable due to conflicting licenses.
+links:      doi 10.1080/03081088508817691 https://doi.org/10.1080/03081088508817691
+references: 3, 2 of them matched to zbMATH documents
+
+[review by Jaroslav Zemánek (signed J.Zemánek), English]
+Let S be a linear space of singular \(n\times n\) matrices. It is proved that if the dimension of S exceeds \(n^ 2-2n+2\), then either S or its transpose has a non-trivial common null vector. This extends a classical result of J. Dieudonné and solves a problem posed by \textit{S. Pierce} [ibid. 15, 187-188 (1984)]. An independent solution was also obtained by \textit{L. B. Beasley} [ibid. 18, 249-254 (1985; reviewed above)]. In the paper under review an interesting open question is discovered: does there exist a maximal singular subspace of dimension less than n ? It is shown that any maximal singular subspace must contain a matrix of rank n-1.
+
+zbMATH Open data, CC BY-SA 4.0 unless the record names another licence; a review is by the reviewer named above.

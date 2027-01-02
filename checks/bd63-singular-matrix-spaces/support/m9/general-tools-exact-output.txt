@@ -1,0 +1,51 @@
+BD-63 general-tools exact certificates
+Arithmetic: SymPy integer polynomials and prime-field integer elimination only
+[tangent filter: necessary, not sufficient]
+A = [[0, 1, 0], [0, 0, 1], [0, 0, 0]]
+adj(A) = [[0, 0, 1], [0, 0, 0], [0, 0, 0]]
+tr(adj(x*A)*I) = 0
+det(x*A+t*I) = t**3
+
+[geometric maximality does not descend to F_2-pointwise maximality]
+M = [[c, d, 0, 0], [0, 0, c, d], [a, 0, b, 0], [0, a, 0, b]]
+det M = 0; rank-3 witness M(0,1,0,1) verified
+adj(M) mod 2 = [[a*b*d, b**2*d, b*c*d, b*d**2], [a*b*c, b**2*c, b*c**2, b*c*d], [a**2*d, a*b*d, a*c*d, a*d**2], [a**2*c, a*b*c, a*c**2, a*c*d]]
+adjugate coefficient forms = 12; rank = 12; RND_bar dimension = 4
+independent exhaustive nullspace check: 16 of 65536 matrices, exactly V
+all four V basis vectors lie in RND_bar, hence RND_bar = V_bar
+B outside V: yes; det(M+tB) mod 2 = t*b*c*(b+c)
+all 32 F_2^5 line evaluations = 0, so V+F_2*B is singular and strictly larger
+
+[Draisma diagonal family: pointwise singular, not geometrically singular]
+q=2, n=3, det(s*A+t*B) = s*t*(s + t)
+  nonzero polynomial: yes; all 4 F_2^2 evaluations: 0
+q=3, n=4, det(s*A+t*B) = s*t*(s + t)*(s + 2*t)
+  nonzero polynomial: yes; all 9 F_3^2 evaluations: 0
+q=5, n=6, det(s*A+t*B) = s*t*(s + t)*(s + 2*t)*(s + 3*t)*(s + 4*t)
+  nonzero polynomial: yes; all 25 F_5^2 evaluations: 0
+
+[exceptional J_3(F_2): maximal but not geometrically singular]
+basis octal = ['420', '040', '021', '004', '002']
+generic matrix = [[x, 0, 0], [y, x + z, 0], [u, v, z]]
+published J_3 identification: a=x, b=x+z, c=y, d=u, e=v (verified modulo 2)
+det = x**2*z + x*z**2 = x*z*(x + z) (nonzero polynomial)
+dimension = 5; rank counts {0:1, 1:5, 2:26, 3:0}
+outside matrices checked = 480; each has an invertible extension witness
+all 32 singular determinants and all 480 witness determinants verified by two implementations
+witness records = 480; nontrivial witnesses = 312
+witness file = bd63-f2-maximal-witnesses.txt
+witness sha256 = 459496ef6db1d7a482efe63c226a13501e0dcfcd568c90da9f25e6b0a3648d24
+
+[extraction lemma: rank(A),rank(A+E_nn)<n implies rank(K)<n-1]
+n=2, q=2: 6 matrices tested, no exception
+n=2, q=3: 15 matrices tested, no exception
+n=3, q=2: 248 matrices tested, no exception
+n=3, q=3: 4563 matrices tested, no exception
+n=4, q=2: 34624 matrices tested, no exception
+
+[maximum-dimensional common-kernel/common-image spaces]
+n=2: dim=2, generic rank=1; computed common-kernel dimensions K:1, H:0; left-right inequivalent
+n=3: dim=6, generic rank=2; computed common-kernel dimensions K:1, H:0; left-right inequivalent
+n=4: dim=12, generic rank=3; computed common-kernel dimensions K:1, H:0; left-right inequivalent
+
+ALL CERTIFICATES PASSED

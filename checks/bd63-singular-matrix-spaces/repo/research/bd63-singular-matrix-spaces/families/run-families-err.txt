@@ -1,0 +1,17 @@
+Draisma Exact Verifier
+degree k=6, N=dim Sym^k(K^3)=28, ambient dimension N^2=784
+certificate points read=776
+rank errors (point not corank 1)=0
+violations of A subset tangent (should be 0)=0
+rank of all tangent hyperplanes mod 1000003 = 776 (maximum = N^2-8 = 776)
+rank of rho(diag(1,2,-3)) mod 1000003 = 27 (expected N-1 = 27)
+dimension of span of 8 basis matrices mod 1000003 = 8 (expected 8)
+Draisma Exact Verifier
+degree k=3, N=dim Sym^k(K^3)=10, ambient dimension N^2=100
+certificate points read=92
+rank errors (point not corank 1)=0
+violations of A subset tangent (should be 0)=0
+rank of all tangent hyperplanes mod 1000003 = 92 (maximum = N^2-8 = 92)
+rank of rho(diag(1,2,-3)) mod 1000003 = 9 (expected N-1 = 9)
+dimension of span of 8 basis matrices mod 1000003 = 8 (expected 8)
+WALL_FAM=20.49

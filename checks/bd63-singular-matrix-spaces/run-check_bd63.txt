@@ -1,0 +1,39 @@
+=== BD-63 exact checks (n<=4 certificates) ===
+
+-- n=2 exhaustive maximal singular subspace census --
+F_2: subspaces=67, singular_subspaces=16, maximal=6 (dim 2; 3 common-kernel + 3 common-image)
+F_3: subspaces=212, singular_subspaces=25, maximal=8 (dim 2; 4 common-kernel + 4 common-image)
+F_5: subspaces=1120, singular_subspaces=49, maximal=12 (dim 2; 6 common-kernel + 6 common-image)
+
+-- n=3: four algebraic-closure classes and exact certificates --
+C01: dim=6, det=0, generic rank=2, common (ker,leftker)=(1, 0), tangent certificate points=3 rank=3=9-dim
+C12: dim=5, det=0, generic rank=2, common (ker,leftker)=(0, 0), tangent certificate points=4 rank=4=9-dim
+C23: dim=6, det=0, generic rank=2, common (ker,leftker)=(0, 1), tangent certificate points=3 rank=3=9-dim
+Alt3: dim=3, det=0, generic rank=2, common (ker,leftker)=(0, 0), tangent certificate points=6 rank=6=9-dim
+n=3 pairwise inequivalence: certified by (dimension, common-right/left-kernel)
+
+-- n=4: ten classes and exact certificates --
+C0: dim=12, det=0, generic rank=3, common (ker,leftker)=(1, 0), tangent points=4, rank=4=16-dim
+C1: dim=10, det=0, generic rank=3, common (ker,leftker)=(0, 0), tangent points=6, rank=6=16-dim
+C2: dim=10, det=0, generic rank=3, common (ker,leftker)=(0, 0), tangent points=6, rank=6=16-dim
+C3: dim=12, det=0, generic rank=3, common (ker,leftker)=(0, 1), tangent points=4, rank=4=16-dim
+P12: dim=4, det=0, generic rank=3, common (ker,leftker)=(0, 0), tangent points=12, rank=12=16-dim
+P13: dim=4, det=0, generic rank=3, common (ker,leftker)=(0, 0), tangent points=12, rank=12=16-dim
+P12T: dim=4, det=0, generic rank=3, common (ker,leftker)=(0, 0), tangent points=12, rank=12=16-dim
+P13T: dim=4, det=0, generic rank=3, common (ker,leftker)=(0, 0), tangent points=12, rank=12=16-dim
+A: dim=7, det=0, generic rank=3, common (ker,leftker)=(0, 0), tangent points=9, rank=9=16-dim
+B: dim=7, det=0, generic rank=3, common (ker,leftker)=(0, 0), tangent points=9, rank=9=16-dim
+
+-- n=4 pairwise inequivalence certificates --
+C0 vs C3: common-kernel invariants (1,0) vs (0,1); C1 vs C2: compression d=2 vs d=3
+P12: eval det=(x0*x3-x1*x2)^2 (polar rank 4); P13: eval det=(x0^2+x1*x2)^2 (polar rank 3); P12T,P13T: eval det=0; hence the four primitive classes are pairwise inequivalent (the last pair follows by transposition)
+A vs B: generic evaluation rank 4 vs identically <=3; dimensions separate A/B from C/P classes
+all ten n=4 classes are pairwise left-right inequivalent
+
+-- arithmetic checks for general statements --
+n=3: n(n-1)=6, n^2-2n+2=5, max compression dims=[6, 5, 6]
+n=4: n(n-1)=12, n^2-2n+2=10, max compression dims=[12, 10, 10, 12]
+n=5: n(n-1)=20, n^2-2n+2=17, max compression dims=[20, 17, 16, 17, 20]
+Boralevi dimension count N=5: 5*C(5,2)-1=49 > 48=2(5^2-1)
+
+ALL N<=4 CHECKS PASSED

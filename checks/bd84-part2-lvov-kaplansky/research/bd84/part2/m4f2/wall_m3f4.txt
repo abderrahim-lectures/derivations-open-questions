@@ -1,0 +1,7 @@
+F_4: elements 0,1,w,w+1, w^2=w+1; exact integer arithmetic
+nonzero forms=4095; normalized scalar classes=1365; full symmetry orbits=145
+elementary S!=0: orbits=102 forms=3072 (full by f(x,I,I)=Sx)
+W nonzero: orbits=12 forms=255 (sl_3 by Mesyan, |F_4|=4>=3)
+EXCEPTIONAL WALL: orbits=31 forms=768 (S=0, E=O!=0), not settled here
+naive pairs per representative=(4^9)^2=2^36=68719476736
+M3F4_WALL_COUNTS_PASS

@@ -1,0 +1,5 @@
+PASS selected rank certificate mask=05 rank=16 a=0021 b=2184
+PASS selected rank certificate mask=27 rank=16 a=0021 b=2184
+PASS selected rank certificate mask=15 rank=15 a=0421 b=c218
+COUNTS: zero=1 sl4=15 M4=48; total=64
+CLASSIFICATION_M4F2_PASS

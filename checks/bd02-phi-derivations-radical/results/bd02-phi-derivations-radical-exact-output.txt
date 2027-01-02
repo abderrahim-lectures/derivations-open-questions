@@ -1,0 +1,26 @@
+[rational] exact checks over Q in M_2(Q)
+  normal form: E(x)=Delta(x)b^{-1} is a derivation; Delta(x)=E(x)b satisfies the phi_b rule on all 16 basis pairs
+  BV Remark 3.2(a): Delta(a)=I, Delta^2(a)=0, a not in Rad(M_2(Q))=0, I not quasinilpotent
+  class E(b)=0: E(b)=0, Delta(a)=N nonzero nilpotent, Delta^2(a)=0; E^2(ab)=0 and E(ab)=Delta(a)
+  range criterion strictness: Delta(a)=E12 in E(A), Delta^2(a)=0, but a*Delta(b)=-E12 != 0
+  Delta(1)=0 verified for both rational phi-derivations
+[finite-field] M_2(F_3): p=3, dim=4
+  dim Der = 3
+  invertible elements = 48
+  dim phi_b-derivations = [3] (same for all 48 invertible b)
+[finite-field] T_2(F_3): p=3, dim=3
+  dim Der = 2
+  invertible elements = 12
+  dim phi_b-derivations = [2] (same for all 12 invertible b)
+  radical basis indices = [1]; checked Delta(rad) subset rad for all b and all phi_b-derivations
+[finite-field] T_3(F_2): p=2, dim=6
+  dim Der = 5
+  invertible elements = 8
+  dim phi_b-derivations = [5] (same for all 8 invertible b)
+  radical basis indices = [1, 2, 4]; checked Delta(rad) subset rad for all b and all phi_b-derivations
+[finite-field] F_3[x]/(x^2): p=3, dim=2
+  dim Der = 1
+  invertible elements = 6
+  dim phi_b-derivations = [1] (same for all 6 invertible b)
+  radical basis indices = [1]; checked Delta(rad) subset rad for all b and all phi_b-derivations
+=== ALL BD-02 EXACT CHECKS PASSED ===

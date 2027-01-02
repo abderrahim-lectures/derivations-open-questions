@@ -1,0 +1,18 @@
+data/f2_m3_central_deg7.txt: OK
+data/f2_m3_deg6_support_n1.txt: OK
+data/f2_m3_deg6_support_n2.txt: OK
+data/f2_m3_deg6_support_n3.txt: OK
+data/f2_m3_deg6_support_n4.txt: OK
+data/f2_m3_deg6_support_n5.txt: OK
+data/f2_m3_deg6_support_n6.txt: OK
+Independent exact certificate for M_3(F_2)
+degree<=6 full support n=1: words=6, recorded tuples=3, rank=6 (full)
+degree<=6 full support n=2: words=114, recorded tuples=22, rank=114 (full)
+degree<=6 full support n=3: words=732, recorded tuples=95, rank=732 (full)
+degree<=6 full support n=4: words=1824, recorded tuples=231, rank=1824 (full)
+degree<=6 full support n=5: words=1920, recorded tuples=241, rank=1920 (full)
+degree<=6 full support n=6: words=720, recorded tuples=92, rank=719; all-ones vector is in the kernel
+s_6 identity: all 531441 matrix-unit tuples vanish
+degree-7 example: all 262144 matrix pairs are scalar; nonzero at 53760 pairs; first witness A=10, B=70, value=273 (I_3=273)
+mixed-degree check: degree-6 part alone is nonscalar at A=10, B=5; degree-7 part is necessary
+ALL CHECKS PASSED: m_3(F_2)=7 (support reduction in report.md)

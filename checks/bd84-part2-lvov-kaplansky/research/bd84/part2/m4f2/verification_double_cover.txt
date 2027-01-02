@@ -1,0 +1,3 @@
+PASS: 244 listed A matrices; direct f(A,A,B)=[A,[A,B]] for all 16 basis B
+PASS: exact union has 32768 elements and equals sl_4(F_2)
+DOUBLE_COMMUTATOR_COVER_PASS

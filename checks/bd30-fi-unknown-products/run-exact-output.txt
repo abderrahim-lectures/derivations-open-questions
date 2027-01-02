@@ -1,0 +1,197 @@
+=== BD-30 reproduction: product-separated functional identities ===
+
+--- coordinator exact verification (m=2 dims, F2 m=3 census, torus ranks) ---
+=== BD-30 coordinator exact verification ===
+
+[1] m=2 identity a x F(y) + G(x) y b = 0 over M_n(F_p), additive F,G
+  M_2(F_2), all 256 constant pairs:
+    (a neq 0, b neq 0)=(True,True): pairs=225, nullities=[4]
+    (a neq 0, b neq 0)=(True,False): pairs=15, nullities=[16]
+    (a neq 0, b neq 0)=(False,True): pairs=15, nullities=[16]
+    (a neq 0, b neq 0)=(False,False): pairs=1, nullities=[32]
+  selected larger cases:
+    M2F3 I,I: nullity=4, n^2=4
+    M2F3 E11,E22: nullity=4, n^2=4
+    M2F3 E12,E12: nullity=4, n^2=4
+    M3F2 E11,E33: nullity=9, n^2=9
+  multi-summand m=2 dimensions (expected r*s*n^2):
+    M2F2 1+1 I,I: dim=4, r*s*n^2=4
+    M2F2 2+1 I,E11|I: dim=8, r*s*n^2=8
+    M2F2 2+2 I,E11|I,E11: dim=16, r*s*n^2=16
+    M2F2 2+2 I,E12|I,E12: dim=16, r*s*n^2=16
+    M2F3 1+1 I,I: dim=4, r*s*n^2=4
+    M2F3 2+1 I,E11|I: dim=8, r*s*n^2=8
+    M2F3 2+2 I,E11|I,E11: dim=16, r*s*n^2=16
+    M2F3 2+2 I,E12|I,E12: dim=16, r*s*n^2=16
+
+[2] F_2 exhaustive census, m=3 single summand arbitrary functions
+  solutions = 2160 out of 16384
+  endpoint breakdown (e1,f3): {(0, 0): 1792, (0, 1): 160, (1, 0): 160, (1, 1): 48}
+  direct trivial-or-single-telescope = 2146; refined = 14 {'F1': 8, 'E2': 2, 'E3': 4}
+
+[3] torus syzygy ranks: rank(sum W_i) = d^m-(d-1)^m, pairwise span = kernel
+  m=2, d=2: M=4, rank=3 (formula 3), kernel=1, pairwise=1
+  m=2, d=3: M=6, rank=5 (formula 5), kernel=1, pairwise=1
+  m=3, d=2: M=12, rank=7 (formula 7), kernel=5, pairwise=5
+  m=3, d=3: M=27, rank=19 (formula 19), kernel=8, pairwise=8
+  m=4, d=2: M=32, rank=15 (formula 15), kernel=17, pairwise=17
+  m=4, d=3: M=108, rank=65 (formula 65), kernel=43, pairwise=43
+  m=5, d=2: M=80, rank=31 (formula 31), kernel=49, pairwise=49
+  m=6, d=2: M=192, rank=63 (formula 63), kernel=129, pairwise=129
+
+ALL BD-30 COORDINATOR CHECKS PASSED
+
+--- m=3 commutative field classification (F2/F3 exhaustive torus + families) ---
+F_2: 16 normalized assignments per endpoint pair
+  a=1, b=1: solutions=8, A=8, B=8, intersection=8; exact match
+F_3: 531441 normalized assignments per endpoint pair
+  a=1, b=1: solutions=405, A=243, B=243, intersection=81; exact match
+  a=1, b=2: solutions=405, A=243, B=243, intersection=81; exact match
+  a=2, b=1: solutions=405, A=243, B=243, intersection=81; exact match
+  a=2, b=2: solutions=405, A=243, B=243, intersection=81; exact match
+F_2, a=1, b=1: full family members checked: A=48, B=48, union=48
+  exhaustive arbitrary-map solutions=48; exact match
+F_3, a=1, b=1: full family members checked: A=2673, B=2673, union=4131
+F_3, a=1, b=2: full family members checked: A=2673, B=2673, union=4131
+F_3, a=2, b=1: full family members checked: A=2673, B=2673, union=4131
+F_3, a=2, b=2: full family members checked: A=2673, B=2673, union=4131
+ALL EXACT CHECKS PASSED
+
+--- m=3 commutative domain checker (F2/F3 normal forms) ---
+{'prime': 2, 'E_G_pairs': 16, 'consistent_E_G_pairs': 12, 'solution_count': 48, 'affine_dimensions_by_E_G_pair': {2: 12}, 'solutions_explicitly_checked': 48}
+{'prime': 3, 'E_G_pairs': 729, 'consistent_E_G_pairs': 153, 'solution_count': 4131, 'affine_dimensions_by_E_G_pair': {3: 153}, 'solutions_explicitly_checked': 4131}
+
+--- normalized m=3 three-term identity on prime rings (F2 exhaustive + F2xF2 counterexample) ---
+F_2: 4096 function tuples and 8 assignments per tuple checked
+F_2: solutions = 48 ; degenerate = 32 ; nondegenerate = 16
+F_2: formula set has 48 elements and equals the exhaustive solution set
+F_2 x F_2: all 64 assignments satisfy the identity
+F_2 x F_2: D(0)=(1,0), but G(0)=(0,1) != 0*q; both prime-ring alternatives fail
+CERTIFICATES PASSED
+
+--- m=3 two-term identities on M_2(F_2) (nonadditive examples) ---
+M_2(F_2) exhaustive checks passed
+adjacent triples checked: 4096
+non-adjacent triples checked: 4096
+nonadditivity witnesses: E11+E22=ONE; G(ONE)=E12; P(ONE)=E12
+
+--- m=2 scalar arbitrary-function theorem (F2/F3 exhaustive) ---
+[
+  {
+    "p": 2,
+    "status": "OK",
+    "arbitrary_function_pairs_per_constant_pair": 16,
+    "solution_counts_by_constants": {
+      "(0, 0)": 16,
+      "(0, 1)": 4,
+      "(1, 0)": 4,
+      "(1, 1)": 2
+    }
+  },
+  {
+    "p": 3,
+    "status": "OK",
+    "arbitrary_function_pairs_per_constant_pair": 729,
+    "solution_counts_by_constants": {
+      "(0, 0)": 729,
+      "(0, 1)": 27,
+      "(0, 2)": 27,
+      "(1, 0)": 27,
+      "(1, 1)": 3,
+      "(1, 2)": 3,
+      "(2, 0)": 27,
+      "(2, 1)": 3,
+      "(2, 2)": 3
+    }
+  }
+]
+
+--- m=2 non-prime exact linear systems (F2/F3) ---
+== M2(F2), a=E11,b=E22, p=2, a=(1, 0, 0, 0), b=(0, 0, 0, 1) ==
+  arbitrary: vars=128 nonzero_eqs=624 rank=124 nullity=4
+  additive: vars=32 nonzero_eqs=28 rank=28 nullity=4
+  standard-family dimension (q in A): 4
+== M2(F2), a=0,b=E22, p=2, a=(0, 0, 0, 0), b=(0, 0, 0, 1) ==
+  arbitrary: vars=128 nonzero_eqs=384 rank=64 nullity=64
+  additive: vars=32 nonzero_eqs=16 rank=16 nullity=16
+  standard-family dimension (q in A): 4
+== M2(F2), a=E11,b=0, p=2, a=(1, 0, 0, 0), b=(0, 0, 0, 0) ==
+  arbitrary: vars=128 nonzero_eqs=384 rank=64 nullity=64
+  additive: vars=32 nonzero_eqs=16 rank=16 nullity=16
+  standard-family dimension (q in A): 4
+== M2(F2), a=b=0, p=2, a=(0, 0, 0, 0), b=(0, 0, 0, 0) ==
+  arbitrary: vars=128 nonzero_eqs=0 rank=0 nullity=128
+  additive: vars=32 nonzero_eqs=0 rank=0 nullity=32
+  standard-family dimension (q in A): 0
+== M2(F3), a=E11,b=E22, p=3, a=(1, 0, 0, 0), b=(0, 0, 0, 1) ==
+  additive: vars=32 nonzero_eqs=28 rank=28 nullity=4
+  standard-family dimension (q in A): 4
+== M2(F3), a=b=E12, p=3, a=(0, 1, 0, 0), b=(0, 1, 0, 0) ==
+  additive: vars=32 nonzero_eqs=28 rank=28 nullity=4
+  standard-family dimension (q in A): 4
+== M3(F2), a=E11,b=E33, p=2, a=(1, 0, 0, 0, 0, 0, 0, 0, 0), b=(0, 0, 0, 0, 0, 0, 0, 0, 1) ==
+  additive: vars=162 nonzero_eqs=153 rank=153 nullity=9
+  standard-family dimension (q in A): 9
+== F2 x F2, a=(1,0),b=(0,1), p=2, a=(1, 0), b=(0, 1) ==
+  arbitrary: vars=16 nonzero_eqs=16 rank=8 nullity=8
+  additive: vars=8 nonzero_eqs=4 rank=4 nullity=4
+  standard-family dimension (q in A): 2
+== T2(F2), a=b=E12, p=2, a=(0, 0, 1), b=(0, 0, 1) ==
+  arbitrary: vars=48 nonzero_eqs=48 rank=15 nullity=33
+  additive: vars=18 nonzero_eqs=5 rank=5 nullity=13
+  standard-family dimension (q in A): 2
+== T2(F3), a=b=E12, p=3, a=(0, 0, 1), b=(0, 0, 1) ==
+  arbitrary: vars=162 nonzero_eqs=648 rank=53 nullity=109
+  additive: vars=18 nonzero_eqs=5 rank=5 nullity=13
+  standard-family dimension (q in A): 2
+== F2[e]/(e^2), a=b=epsilon, p=2, a=(0, 1), b=(0, 1) ==
+  arbitrary: vars=16 nonzero_eqs=12 rank=7 nullity=9
+  additive: vars=8 nonzero_eqs=3 rank=3 nullity=5
+  standard-family dimension (q in A): 1
+
+--- m=2 non-prime explicit counterexample certificates ---
+F_2 x F_2: pairs=16, failures=0, nonstandard_witness(y=(1,0))=True
+T2(F_2): pairs=64, failures=0, nonstandard_witness(F(E11)=E11)=True
+F_2[eps]/eps^2: pairs=16, failures=0, nonstandard_witness(y=eps)=True
+F_3 x F_3: pairs=81, failures=0, nonstandard_witness(y=(1,0))=True
+T2(F_3): pairs=729, failures=0, nonstandard_witness(F(E11)=E11)=True
+F_3[eps]/eps^2: pairs=81, failures=0, nonstandard_witness(y=eps)=True
+
+--- overlapping-variable construction f(x)xg(x)=0 (M_2..M_3 checks) ---
+symbolic 2x2 product: Matrix([[0, 0], [0, 0]])
+symbolic f = Matrix([[x11, 0], [0, 0]]) ; g = Matrix([[x12, 0], [-x11, 0]])
+M_2(F_2): 16 matrices checked; f(e)=e, g(e)=-a nonzero
+M_2(F_3): 81 matrices checked; f(e)=e, g(e)=-a nonzero
+M_2(F_5): 625 matrices checked; f(e)=e, g(e)=-a nonzero
+M_2(F_7): 2401 matrices checked; f(e)=e, g(e)=-a nonzero
+M_3(F_2): 512 matrices checked; f(e)=e, g(e)=-a nonzero
+M_3(F_3): 19683 matrices checked; f(e)=e, g(e)=-a nonzero
+
+--- central-valued F2 census (zero-valued m=3 identity) ---
+a,b 0 0 solutions 1792
+a,b 0 1 solutions 160
+a,b 1 0 solutions 160
+a,b 1 1 solutions 48
+total solutions 2160 mismatches 0
+
+--- division-ring m=4 families: exact rational quaternion sanity ---
+family A1: OK on 5^4 exact rational quaternion tuples
+family B0: OK on 5^4 exact rational quaternion tuples
+family B1: OK on 5^4 exact rational quaternion tuples
+explicit quaternion example: OK
+
+--- m=6 torus elementary-pair formula check over F_5 ---
+All exact F_5 checks passed (torus and full-field cancellation).
+
+--- overlapping-variable f(x)xg(x)=0 on M_2(F_2): full certificate ---
+verified 2773 certificate lines and every basis pair
+nullity histogram: [62763, 0, 2556, 0, 99, 0, 108, 0, 9, 0, 0, 0, 0, 0, 0, 0, 1]
+total additive pairs: 149323
+pairs with both maps nonzero: 18252
+sha256: fe4b06d16ca6fadfd350ee16112ea02c1d40e93efacdeb31d0d85d2457f7eb2f
+
+--- direct evaluation of all 149323 certified pairs ---
+directly verified all 149323 certified pairs on all 16 matrices x
+directly verified 18252 pairs with both maps nonzero
+
+=== ALL BD-30 REPRODUCTION CHECKS PASSED ===

@@ -1,0 +1,4 @@
+# coefficient word_in_zero_based_variables_x1..x8
+# r = [x8 x4 x6 x5, x7 x3 x2 x1] = x8 x4 x6 x5 x7 x3 x2 x1 - x7 x3 x2 x1 x8 x4 x6 x5
+1 7 3 5 4 6 2 1 0
+-1 6 2 1 0 7 3 5 4

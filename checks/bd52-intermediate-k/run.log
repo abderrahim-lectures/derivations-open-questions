@@ -1,0 +1,220 @@
+BD-52 EXACT CERTIFICATES
+Arithmetic: SymPy exact integers/rationals, exact modular ranks, and deterministic F_3 enumeration only.
+No floating point; no randomness; no probabilistic assertions.
+
+==============================================================================
+1. Exact symbolic checks in the free commutative ring Q[t]
+==============================================================================
+n=2: Phi=[t^1]product, P=[t^1]f^2.
+  mixed finite difference - 2*Phi = 0
+  binary coefficient errors for r=0..2: [0, 0, 0]
+n=3: Phi=[t^2]product, P=[t^2]f^3.
+  mixed finite difference - 6*Phi = 0
+  binary coefficient errors for r=0..3: [0, 0, 0, 0]
+  n=3 explicit Phi(a_i+b_i*t) = a0*b1*b2 + a1*b0*b2 + a2*b0*b1
+  n=3 explicit P(a+b*t) = 3*a0*b0**2
+n=4: Phi=[t^3]product, P=[t^3]f^4.
+  mixed finite difference - 24*Phi = 0
+  binary coefficient errors for r=0..4: [0, 0, 0, 0, 0]
+n=5: Phi=[t^4]product, P=[t^4]f^5.
+  mixed finite difference - 120*Phi = 0
+  binary coefficient errors for r=0..5: [0, 0, 0, 0, 0, 0]
+n=6: Phi=[t^5]product, P=[t^5]f^6.
+  mixed finite difference - 720*Phi = 0
+  binary coefficient errors for r=0..6: [0, 0, 0, 0, 0, 0, 0]
+PASS: all free-ring symbolic identity checks, n=2,...,6.
+
+==============================================================================
+2. Deterministic exhaustive checks on the finite zpd algebra F_3^2
+==============================================================================
+Multiplication is coordinatewise; e=(1,0), f=(0,1); all arithmetic is mod 3.
+For every cross-orthogonal tuple and every k, phi_m must vanish whenever
+m is outside {k,n-k}; basis witnesses must give value 1 when m is inside it.
+n=2, k=1: killed c_m for m=[1]; free mixed m=[]; admissible tuples=25; exact vanishing assertions=50; failure witnesses=PASS
+n=2: exhaustive PASS over all 81 tuples in (F_3^2)^2.
+n=3, k=1: killed c_m for m=[1, 2]; free mixed m=[]; admissible tuples=121; exact vanishing assertions=242; failure witnesses=PASS
+n=3, k=2: killed c_m for m=[1, 2]; free mixed m=[]; admissible tuples=121; exact vanishing assertions=242; failure witnesses=PASS
+n=3: exhaustive PASS over all 729 tuples in (F_3^2)^3.
+n=4, k=1: killed c_m for m=[1, 3]; free mixed m=[2]; admissible tuples=841; exact vanishing assertions=2523; failure witnesses=PASS
+n=4, k=2: killed c_m for m=[2]; free mixed m=[1, 3]; admissible tuples=289; exact vanishing assertions=1156; failure witnesses=PASS
+n=4, k=3: killed c_m for m=[1, 3]; free mixed m=[2]; admissible tuples=841; exact vanishing assertions=2523; failure witnesses=PASS
+n=4: exhaustive PASS over all 6561 tuples in (F_3^2)^4.
+n=5, k=1: killed c_m for m=[1, 4]; free mixed m=[2, 3]; admissible tuples=6889; exact vanishing assertions=27556; failure witnesses=PASS
+n=5, k=2: killed c_m for m=[2, 3]; free mixed m=[1, 4]; admissible tuples=1225; exact vanishing assertions=4900; failure witnesses=PASS
+n=5, k=3: killed c_m for m=[2, 3]; free mixed m=[1, 4]; admissible tuples=1225; exact vanishing assertions=4900; failure witnesses=PASS
+n=5, k=4: killed c_m for m=[1, 4]; free mixed m=[2, 3]; admissible tuples=6889; exact vanishing assertions=27556; failure witnesses=PASS
+n=5: exhaustive PASS over all 59049 tuples in (F_3^2)^5.
+n=6, k=1: killed c_m for m=[1, 5]; free mixed m=[2, 3, 4]; admissible tuples=60025; exact vanishing assertions=300125; failure witnesses=PASS
+n=6, k=2: killed c_m for m=[2, 4]; free mixed m=[1, 3, 5]; admissible tuples=7921; exact vanishing assertions=39605; failure witnesses=PASS
+n=6, k=3: killed c_m for m=[3]; free mixed m=[1, 2, 4, 5]; admissible tuples=2809; exact vanishing assertions=16854; failure witnesses=PASS
+n=6, k=4: killed c_m for m=[2, 4]; free mixed m=[1, 3, 5]; admissible tuples=7921; exact vanishing assertions=39605; failure witnesses=PASS
+n=6, k=5: killed c_m for m=[1, 5]; free mixed m=[2, 3, 4]; admissible tuples=60025; exact vanishing assertions=300125; failure witnesses=PASS
+n=6: exhaustive PASS over all 531441 tuples in (F_3^2)^6.
+PASS: finite-algebra certificates for every n=2,...,6 and every k.
+
+==============================================================================
+3. Exact zpd check for F_3^2
+==============================================================================
+Bilinear forms tested: 81; zero-product-vanishing forms: 9.
+Every valid form has off-diagonal coefficients zero and equals tau(xy), where
+tau(a,b)=B(e,e)*a+B(f,f)*b.  Exhaustive representation check: PASS.
+
+==============================================================================
+4. Exact C^2 coefficient tables, incomparability, and standard-form walls
+==============================================================================
+c_m=phi(e^[m],f^[n-m]); C_k iff c_k=c_(n-k)=0.
+P(a,b)=sum_m binomial(n,m)c_m a^m b^(n-m).
+n=2, k=1: killed=[1]; free mixed=[]; all mixed coefficients killed; diagonal is standard on C^2.
+n=3, k=1: killed=[1, 2]; free mixed=[]; all mixed coefficients killed; diagonal is standard on C^2.
+n=3, k=2: killed=[1, 2]; free mixed=[]; all mixed coefficients killed; diagonal is standard on C^2.
+n=4, k=1: killed=[1, 3]; free mixed=[2]; nonstandard witness phi_2, P(e+f)=6.
+n=4, k=2: killed=[2]; free mixed=[1, 3]; nonstandard witness phi_1, P(e+f)=4.
+n=4, k=3: killed=[1, 3]; free mixed=[2]; nonstandard witness phi_2, P(e+f)=6.
+n=4: C_1 =/=> C_2 by phi_2; C_2 =/=> C_1 by phi_1; exact basis evaluations=PASS
+n=5, k=1: killed=[1, 4]; free mixed=[2, 3]; nonstandard witness phi_2, P(e+f)=10.
+n=5, k=2: killed=[2, 3]; free mixed=[1, 4]; nonstandard witness phi_1, P(e+f)=5.
+n=5, k=3: killed=[2, 3]; free mixed=[1, 4]; nonstandard witness phi_1, P(e+f)=5.
+n=5, k=4: killed=[1, 4]; free mixed=[2, 3]; nonstandard witness phi_2, P(e+f)=10.
+n=5: C_1 =/=> C_2 by phi_2; C_2 =/=> C_1 by phi_1; exact basis evaluations=PASS
+n=6, k=1: killed=[1, 5]; free mixed=[2, 3, 4]; nonstandard witness phi_2, P(e+f)=15.
+n=6, k=2: killed=[2, 4]; free mixed=[1, 3, 5]; nonstandard witness phi_1, P(e+f)=6.
+n=6, k=3: killed=[3]; free mixed=[1, 2, 4, 5]; nonstandard witness phi_1, P(e+f)=6.
+n=6, k=4: killed=[2, 4]; free mixed=[1, 3, 5]; nonstandard witness phi_1, P(e+f)=6.
+n=6, k=5: killed=[1, 5]; free mixed=[2, 3, 4]; nonstandard witness phi_2, P(e+f)=15.
+n=6: C_1 =/=> C_2 by phi_2; C_2 =/=> C_1 by phi_1; exact basis evaluations=PASS
+n=6: C_1 =/=> C_3 by phi_3; C_3 =/=> C_1 by phi_1; exact basis evaluations=PASS
+n=6: C_2 =/=> C_3 by phi_3; C_3 =/=> C_2 by phi_2; exact basis evaluations=PASS
+PASS: for every n=4,5,6 and every k, a mixed coefficient survives C_k.
+
+==============================================================================
+5. The book's four-linear pairing example on C^2
+==============================================================================
+omega((a,b),(c,d))=ad+bc; the book's three-pairing form minus phi_2 = 0.
+Book form basis coefficients (c_0,...,c_4) = [0, 0, 1, 0, 0].
+  C_1: PASS (requires c_m=0 for m=[1, 3]).
+  C_2: FAIL (requires c_m=0 for m=[2]).
+  C_3: PASS (requires c_m=0 for m=[1, 3]).
+  C_2 counterexample tuple (e,e|f,f): all four cross products=0, phi=1.
+  Diagonal P(x,y) = 6*x**2*y**2.
+  P(1,0)=0, P(0,1)=0, P(1,1)=6; but (1,0)^4=(1,0),
+  (0,1)^4=(0,1), (1,1)^4=(1,1).  A linear tau(x^4) would give
+  tau(1,0)=tau(0,1)=0 and hence P(1,1)=0, contradicting 6!=0 in Q/C.
+  Converse wall: phi_1 has c=(0,1,0,0,0), satisfies C_2, and fails C_1
+  at (e|f,f,f), where all cross products vanish but phi_1=1.
+  Intermediate-zpd obstruction: for B(x,y)=phi_1(x,x,y,y),
+  B(e,f)=0, B(f,f)=0, B(1,f)=2; hence
+  B(1,f) != B(e,f)+B(f,f), so B is not bilinear and zpd does not apply directly.
+  Book-form mixed finite difference - 24*phi = 0.
+PASS: book example symmetry, coefficients, C_k statuses, and nonstandard diagonal.
+
+==============================================================================
+6. Exact C_k dimensions on the split zpd algebras F^r
+==============================================================================
+Theorem 4.2 classifies C_k on F^r: a coefficient c_(a_1,...,a_n) may be
+nonzero exactly when {a_1,...,a_k} intersects {a_{k+1},...,a_n}.
+For symmetric forms, coefficient arrays are constant on S_n orbits; a
+multiset with coordinate multiplicities m_1,...,m_r is allowed iff no
+subset of the multiplicities sums to k.
+F^2, n=2: dim C_k for k=1..1 = [2]; symmetric dims = [2] out of 3; standard dim = 2.
+F^2, n=3: dim C_k for k=1..2 = [6, 6]; symmetric dims = [2, 2] out of 4; standard dim = 2.
+F^2, n=4: dim C_k for k=1..3 = [14, 14, 14]; symmetric dims = [3, 4, 3] out of 5; standard dim = 2.
+F^2, n=5: dim C_k for k=1..4 = [30, 30, 30, 30]; symmetric dims = [4, 4, 4, 4] out of 6; standard dim = 2.
+F^2, n=6: dim C_k for k=1..5 = [62, 62, 62, 62, 62]; symmetric dims = [5, 5, 6, 5, 5] out of 7; standard dim = 2.
+F^3, n=2: dim C_k for k=1..1 = [3]; symmetric dims = [3] out of 6; standard dim = 3.
+F^3, n=3: dim C_k for k=1..2 = [15, 15]; symmetric dims = [3, 3] out of 10; standard dim = 3.
+F^3, n=4: dim C_k for k=1..3 = [57, 63, 57]; symmetric dims = [6, 9, 6] out of 15; standard dim = 3.
+F^3, n=5: dim C_k for k=1..4 = [195, 213, 213, 195]; symmetric dims = [9, 9, 9, 9] out of 21; standard dim = 3.
+F^3, n=6: dim C_k for k=1..5 = [633, 675, 687, 675, 633]; symmetric dims = [13, 12, 19, 12, 13] out of 28; standard dim = 3.
+F^4, n=2: dim C_k for k=1..1 = [4]; symmetric dims = [4] out of 10; standard dim = 4.
+F^4, n=3: dim C_k for k=1..2 = [28, 28]; symmetric dims = [4, 4] out of 20; standard dim = 4.
+F^4, n=4: dim C_k for k=1..3 = [148, 172, 148]; symmetric dims = [10, 16, 10] out of 35; standard dim = 4.
+F^4, n=5: dim C_k for k=1..4 = [700, 820, 820, 700]; symmetric dims = [16, 16, 16, 16] out of 56; standard dim = 4.
+F^4, n=6: dim C_k for k=1..5 = [3124, 3580, 3676, 3580, 3124]; symmetric dims = [26, 22, 44, 22, 26] out of 84; standard dim = 4.
+PASS: split-model dimensions computed by exact deterministic enumeration.
+
+==============================================================================
+7. Explicit intermediate formulas for n=4 and their exact checks
+==============================================================================
+Formula A_4 (24 terms; valid for C_1, C_2, C_3 on split models):
+  Alt_{slots 2,3,4} E_1(phi) = 0,
+where E_1 merges any subset of slots 2,3,4 into slot 1 and sets the
+merged slots to 1.  After consolidating repeated 1s, exactly 24 terms remain:
+  - phi(x1*x2,x3,x4,1)
+  + phi(x1*x2,x3,1,x4)
+  + phi(x1*x2,x4,x3,1)
+  - phi(x1*x2,1,x3,x4)
+  - phi(x1*x2,x4,1,x3)
+  + phi(x1*x2,1,x4,x3)
+  + phi(x1*x3,x2,x4,1)
+  - phi(x1*x3,x2,1,x4)
+  - phi(x1*x4,x2,x3,1)
+  + phi(x1,x2,x3,x4)
+  + phi(x1*x4,x2,1,x3)
+  - phi(x1,x2,x4,x3)
+  - phi(x1*x3,x4,x2,1)
+  + phi(x1*x3,1,x2,x4)
+  + phi(x1*x4,x3,x2,1)
+  - phi(x1,x3,x2,x4)
+  - phi(x1*x4,1,x2,x3)
+  + phi(x1,x4,x2,x3)
+  + phi(x1*x3,x4,1,x2)
+  - phi(x1*x3,1,x4,x2)
+  - phi(x1*x4,x3,1,x2)
+  + phi(x1,x3,x4,x2)
+  + phi(x1*x4,1,x3,x2)
+  - phi(x1,x4,x3,x2)
+  A_4 checked for C_1 on F^r, r=2,3,4,5: PASS
+  A_4 checked for C_2 on F^r, r=2,3,4,5: PASS
+  A_4 checked for C_3 on F^r, r=2,3,4,5: PASS
+
+Formula B (16 terms; specific to the intermediate cut n=4, k=2):
+  + phi(x2*x4,x1*x3,1,1)
+  - phi(x2,x1*x3,1,x4)
+  - phi(x2*x4,x1,1,x3)
+  + phi(x2,x1,1,x3*x4)
+  - phi(x4,x1*x3,x2,1)
+  + phi(1,x1*x3,x2,x4)
+  + phi(x4,x1,x2,x3)
+  - phi(1,x1,x2,x3*x4)
+  - phi(x2*x4,x3,x1,1)
+  + phi(x2,x3,x1,x4)
+  + phi(x2*x4,1,x1,x3)
+  - phi(x2,1,x1,x3*x4)
+  + phi(x4,x3,x1*x2,1)
+  - phi(1,x3,x1*x2,x4)
+  - phi(x4,1,x1*x2,x3)
+  + phi(1,1,x1*x2,x3*x4)
+  Formula B checked for C_2 on F^r, r=2,3,4,5: PASS
+  Formula B fails on C_1 on F^4 (witness found): PASS
+  Formula B fails on C_3 on F^4 (witness found): PASS
+PASS: explicit 24-term and 16-term split-model identities certified.
+
+==============================================================================
+8. No single-carrier or two-carrier inclusion-exclusion formula at n=4,k=2
+==============================================================================
+We test the natural (9.7)-type families in which each variable either stays
+in its own slot or is merged into one fixed carrier slot.  Exact modular
+rank over F_1000003 is an exact lower-bound certificate for rank over Q.
+single-carrier family (carrier slot 1): size=8
+  rank(all)=8, rank(without original term)=7
+  original identity is NOT a linear combination of the other 7 terms: PASS
+two-carrier side family: size=4
+  rank(all)=4, rank(without original term)=3
+  both simple inclusion-exclusion ansaetze fail: PASS
+
+==============================================================================
+9. Finite check of the general conditional transfer identity R_{ij}
+==============================================================================
+For every n=4,k=2 tuple with all cross products zero except possibly one
+pair (i,j), the identity phi(...,u*a_i,...;...,a_j,...) =
+phi(...,a_i,...;...,u*a_j,...) is checked on F_3^2 against all C_2 forms.
+exact pair checks over F_3^2: 15876; all PASS.
+
+==============================================================================
+FINAL STATUS
+==============================================================================
+ALL EXACT CHECKS PASSED
+Scope: symbolic identity instances n=2..6; exhaustive F_3^2 C_k checks n=2..6;
+exhaustive F_3^2 bilinear zpd check; exact Q/C book-example and wall certificates;
+F^r dimension tables r=2,3,4; n=4 split-model identities; restricted merge ranks;
+conditional transfer identity checks.

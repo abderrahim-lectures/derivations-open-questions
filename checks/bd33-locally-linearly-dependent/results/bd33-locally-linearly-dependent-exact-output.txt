@@ -1,0 +1,1567 @@
+=== BD-33 exact check output ===
+--- check_summaries.txt ---
+matrix models checked: 11 all LLD/dim4: True
+n=2 finite tests: [(2, 2, 2, 64, 0), (2, 3, 2, 232, 0), (2, 2, 3, 316, 0), (2, 3, 3, 1828, 0), (3, 2, 2, 513, 0), (3, 3, 2, 3537, 0), (3, 2, 3, 5409, 0), (5, 2, 2, 6625, 0)]
+F2 triple models checked: 13 all dim3/LLD/reduced/minimal: True
+F2 case1 counts: [(1, 0, 0), (2, 0, 0), (3, 3136, 3), (4, 7168, 7), (5, 2184, 4), (6, 119, 2), (7, 1, 1)]
+F5 case1 classes: [('E1', [[1, 4], [2, 24], [3, 596]]), ('E2', [[1, 4], [2, 8], [3, 612]])]
+finite-field invariants distinct within each row count and pfaffian square classes OK: True
+char2 GF(2),GF(4) model dims and D2/R_delta distinction OK
+nonminimal family cases checked (p=2,3,5; n=3,4,5; d=1,2,3): 27
+ALL BD33 CHECKS PASSED
+--- check_matrix_models.json ---
+[
+  {
+    "name": "alt_kind_m6",
+    "rows": 6,
+    "cols": 4,
+    "params": 4,
+    "dimension": 4,
+    "all_singular": true,
+    "LLD": true,
+    "Mx_x_zero": true,
+    "mode": "over_Q"
+  },
+  {
+    "name": "alt_kind_m5_rank2",
+    "rows": 5,
+    "cols": 4,
+    "params": 4,
+    "dimension": 4,
+    "all_singular": true,
+    "LLD": true,
+    "Mx_x_zero": true,
+    "mode": "over_Q"
+  },
+  {
+    "name": "alt_kind_m5_rank4",
+    "rows": 5,
+    "cols": 4,
+    "params": 4,
+    "dimension": 4,
+    "all_singular": true,
+    "LLD": true,
+    "Mx_x_zero": true,
+    "mode": "over_Q"
+  },
+  {
+    "name": "alt_kind_m4_D0",
+    "rows": 4,
+    "cols": 4,
+    "params": 4,
+    "dimension": 4,
+    "all_singular": true,
+    "LLD": true,
+    "Mx_x_zero": true,
+    "mode": "over_Q"
+  },
+  {
+    "name": "alt_kind_m4_D1",
+    "rows": 4,
+    "cols": 4,
+    "params": 4,
+    "dimension": 4,
+    "all_singular": true,
+    "LLD": true,
+    "Mx_x_zero": true,
+    "mode": "over_Q"
+  },
+  {
+    "name": "alt_kind_m4_R_delta_char_not2",
+    "rows": 4,
+    "cols": 4,
+    "params": 4,
+    "dimension": 4,
+    "all_singular": true,
+    "LLD": true,
+    "Mx_x_zero": true,
+    "mode": "over_Q"
+  },
+  {
+    "name": "alt_kind_m4_R_delta_char2",
+    "rows": 4,
+    "cols": 4,
+    "params": 4,
+    "dimension": 4,
+    "all_singular": true,
+    "LLD": true,
+    "Mx_x_zero": true,
+    "mode": "mod2"
+  },
+  {
+    "name": "case3_D1",
+    "rows": 4,
+    "cols": 4,
+    "params": 4,
+    "dimension": 4,
+    "fail_minor_rows": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "det": "a**4 + 2*a**2*b*d + b**2*d**2",
+    "all_singular": false,
+    "LLD": true,
+    "Mx_x_zero": false,
+    "mode": "over_Q"
+  },
+  {
+    "name": "case3_R_delta_char_not2",
+    "rows": 4,
+    "cols": 4,
+    "params": 4,
+    "dimension": 4,
+    "fail_minor_rows": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "det": "a**4 + 2*a**2*b*d + 2*a**2*c**2*delta + b**2*d**2 + 2*b*c**2*d*delta + c**4*delta**2",
+    "all_singular": false,
+    "LLD": true,
+    "Mx_x_zero": false,
+    "mode": "over_Q"
+  },
+  {
+    "name": "case3_D2_t_char2",
+    "rows": 4,
+    "cols": 4,
+    "params": 4,
+    "dimension": 4,
+    "fail_minor_rows": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "det": "a**4 - 2*a**2*b*d - 2*a**2*c**2*t + b**2*d**2 - 2*b*c**2*d*t + c**4*t**2",
+    "all_singular": false,
+    "LLD": true,
+    "Mx_x_zero": false,
+    "mode": "mod2"
+  },
+  {
+    "name": "case3_R_delta_char2",
+    "rows": 4,
+    "cols": 4,
+    "params": 4,
+    "dimension": 4,
+    "fail_minor_rows": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "det": "a**2*b**2 - 2*a**2*b*d + a**2*d**2 - 2*a*b**2*d*delta - 2*a*b*c**2 - 2*a*b*c*d + 2*a*b*d**2*delta - 2*a*c**2*d - 2*a*c*d**2 + b**2*d**2*delta**2 - 2*b*c**2*d*delta - 2*b*c*d**2*delta + c**4 + 2*c**3*d + c**2*d**2",
+    "all_singular": false,
+    "LLD": true,
+    "Mx_x_zero": false,
+    "mode": "mod2"
+  }
+]
+ALL_4x4_MODELS_OK
+--- check_n2_finite.json ---
+{'p': 2, 'm': 2, 'n': 2, 'total_pairs': 256, 'LLD_pairs': 64, 'counterexamples': 0}
+{'p': 2, 'm': 3, 'n': 2, 'total_pairs': 4096, 'LLD_pairs': 232, 'counterexamples': 0}
+{'p': 2, 'm': 2, 'n': 3, 'total_pairs': 4096, 'LLD_pairs': 316, 'counterexamples': 0}
+{'p': 2, 'm': 3, 'n': 3, 'total_pairs': 262144, 'LLD_pairs': 1828, 'counterexamples': 0}
+{'p': 3, 'm': 2, 'n': 2, 'total_pairs': 6561, 'LLD_pairs': 513, 'counterexamples': 0}
+{'p': 3, 'm': 3, 'n': 2, 'total_pairs': 531441, 'LLD_pairs': 3537, 'counterexamples': 0}
+{'p': 3, 'm': 2, 'n': 3, 'total_pairs': 531441, 'LLD_pairs': 5409, 'counterexamples': 0}
+{'p': 5, 'm': 2, 'n': 2, 'total_pairs': 390625, 'LLD_pairs': 6625, 'counterexamples': 0}
+[
+  {
+    "p": 2,
+    "m": 2,
+    "n": 2,
+    "total_pairs": 256,
+    "LLD_pairs": 64,
+    "counterexamples": 0
+  },
+  {
+    "p": 2,
+    "m": 3,
+    "n": 2,
+    "total_pairs": 4096,
+    "LLD_pairs": 232,
+    "counterexamples": 0
+  },
+  {
+    "p": 2,
+    "m": 2,
+    "n": 3,
+    "total_pairs": 4096,
+    "LLD_pairs": 316,
+    "counterexamples": 0
+  },
+  {
+    "p": 2,
+    "m": 3,
+    "n": 3,
+    "total_pairs": 262144,
+    "LLD_pairs": 1828,
+    "counterexamples": 0
+  },
+  {
+    "p": 3,
+    "m": 2,
+    "n": 2,
+    "total_pairs": 6561,
+    "LLD_pairs": 513,
+    "counterexamples": 0
+  },
+  {
+    "p": 3,
+    "m": 3,
+    "n": 2,
+    "total_pairs": 531441,
+    "LLD_pairs": 3537,
+    "counterexamples": 0
+  },
+  {
+    "p": 3,
+    "m": 2,
+    "n": 3,
+    "total_pairs": 531441,
+    "LLD_pairs": 5409,
+    "counterexamples": 0
+  },
+  {
+    "p": 5,
+    "m": 2,
+    "n": 2,
+    "total_pairs": 390625,
+    "LLD_pairs": 6625,
+    "counterexamples": 0
+  }
+]
+N2_FINITE_OK
+--- check_f2_triples.json ---
+[
+  {
+    "name": "b_u2_v3",
+    "m": 3,
+    "n": 2,
+    "dim": 3,
+    "LLD": true,
+    "reduced": true,
+    "minimal": true,
+    "rank_dist": [
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ]
+  },
+  {
+    "name": "c1",
+    "m": 3,
+    "n": 3,
+    "dim": 3,
+    "LLD": true,
+    "reduced": true,
+    "minimal": true,
+    "rank_dist": [
+      [
+        2,
+        7
+      ]
+    ]
+  },
+  {
+    "name": "c2",
+    "m": 3,
+    "n": 3,
+    "dim": 3,
+    "LLD": true,
+    "reduced": true,
+    "minimal": true,
+    "rank_dist": [
+      [
+        2,
+        7
+      ]
+    ]
+  },
+  {
+    "name": "c3",
+    "m": 3,
+    "n": 3,
+    "dim": 3,
+    "LLD": true,
+    "reduced": true,
+    "minimal": true,
+    "rank_dist": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        2
+      ]
+    ]
+  },
+  {
+    "name": "c4",
+    "m": 3,
+    "n": 3,
+    "dim": 3,
+    "LLD": true,
+    "reduced": true,
+    "minimal": true,
+    "rank_dist": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        6
+      ]
+    ]
+  },
+  {
+    "name": "c5",
+    "m": 3,
+    "n": 3,
+    "dim": 3,
+    "LLD": true,
+    "reduced": true,
+    "minimal": true,
+    "rank_dist": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        2
+      ]
+    ]
+  },
+  {
+    "name": "c6",
+    "m": 3,
+    "n": 3,
+    "dim": 3,
+    "LLD": true,
+    "reduced": true,
+    "minimal": true,
+    "rank_dist": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        2
+      ]
+    ]
+  },
+  {
+    "name": "d1",
+    "m": 3,
+    "n": 4,
+    "dim": 3,
+    "LLD": true,
+    "reduced": true,
+    "minimal": true,
+    "rank_dist": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        3
+      ]
+    ]
+  },
+  {
+    "name": "d2",
+    "m": 3,
+    "n": 4,
+    "dim": 3,
+    "LLD": true,
+    "reduced": true,
+    "minimal": true,
+    "rank_dist": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        2
+      ]
+    ]
+  },
+  {
+    "name": "d3",
+    "m": 3,
+    "n": 4,
+    "dim": 3,
+    "LLD": true,
+    "reduced": true,
+    "minimal": true,
+    "rank_dist": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        4
+      ]
+    ]
+  },
+  {
+    "name": "d4",
+    "m": 3,
+    "n": 4,
+    "dim": 3,
+    "LLD": true,
+    "reduced": true,
+    "minimal": true,
+    "rank_dist": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        4
+      ]
+    ]
+  },
+  {
+    "name": "d5",
+    "m": 3,
+    "n": 4,
+    "dim": 3,
+    "LLD": true,
+    "reduced": true,
+    "minimal": true,
+    "rank_dist": [
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        3
+      ]
+    ]
+  },
+  {
+    "name": "e1",
+    "m": 3,
+    "n": 5,
+    "dim": 3,
+    "LLD": true,
+    "reduced": true,
+    "minimal": true,
+    "rank_dist": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        4
+      ]
+    ]
+  }
+]
+DUP (3, 3) [('c1', ((2, 7),)), ('c2', ((2, 7),)), ('c3', ((1, 2), (2, 3), (3, 2))), ('c4', ((1, 1), (2, 6))), ('c5', ((1, 2), (2, 3), (3, 2))), ('c6', ((1, 1), (2, 4), (3, 2)))]
+ALL_F2_TRIPLES_OK
+RANKDIST_COLLISION
+--- check_invariants.json ---
+{
+  "5": {
+    "case3_D1": {
+      "rank_dist": [
+        [
+          2,
+          124
+        ],
+        [
+          4,
+          500
+        ]
+      ],
+      "rows": 4,
+      "cols": 4,
+      "pf_plane_det_squareclass": 0
+    },
+    "case3_R_delta_char_not2_sq": {
+      "rank_dist": [
+        [
+          2,
+          144
+        ],
+        [
+          4,
+          480
+        ]
+      ],
+      "rows": 4,
+      "cols": 4,
+      "pf_plane_det_squareclass": 1
+    },
+    "case3_R_delta_char_not2_nonsq": {
+      "rank_dist": [
+        [
+          2,
+          104
+        ],
+        [
+          4,
+          520
+        ]
+      ],
+      "rows": 4,
+      "cols": 4,
+      "pf_plane_det_squareclass": -1
+    },
+    "alt_kind_m6": {
+      "rank_dist": [
+        [
+          3,
+          624
+        ]
+      ],
+      "rows": 6,
+      "cols": 4
+    },
+    "alt_kind_m5_rank2": {
+      "rank_dist": [
+        [
+          2,
+          24
+        ],
+        [
+          3,
+          600
+        ]
+      ],
+      "rows": 5,
+      "cols": 4
+    },
+    "alt_kind_m5_rank4": {
+      "rank_dist": [
+        [
+          3,
+          624
+        ]
+      ],
+      "rows": 5,
+      "cols": 4
+    },
+    "alt_kind_m4_D0": {
+      "rank_dist": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          120
+        ],
+        [
+          3,
+          500
+        ]
+      ],
+      "rows": 4,
+      "cols": 4
+    },
+    "alt_kind_m4_D1": {
+      "rank_dist": [
+        [
+          2,
+          24
+        ],
+        [
+          3,
+          600
+        ]
+      ],
+      "rows": 4,
+      "cols": 4
+    },
+    "alt_kind_m4_R_delta_char_not2_sq": {
+      "rank_dist": [
+        [
+          2,
+          48
+        ],
+        [
+          3,
+          576
+        ]
+      ],
+      "rows": 4,
+      "cols": 4
+    },
+    "alt_kind_m4_R_delta_char_not2_nonsq": {
+      "rank_dist": [
+        [
+          3,
+          624
+        ]
+      ],
+      "rows": 4,
+      "cols": 4
+    }
+  },
+  "7": {
+    "case3_D1": {
+      "rank_dist": [
+        [
+          2,
+          342
+        ],
+        [
+          4,
+          2058
+        ]
+      ],
+      "rows": 4,
+      "cols": 4,
+      "pf_plane_det_squareclass": 0
+    },
+    "case3_R_delta_char_not2_sq": {
+      "rank_dist": [
+        [
+          2,
+          300
+        ],
+        [
+          4,
+          2100
+        ]
+      ],
+      "rows": 4,
+      "cols": 4,
+      "pf_plane_det_squareclass": 1
+    },
+    "case3_R_delta_char_not2_nonsq": {
+      "rank_dist": [
+        [
+          2,
+          384
+        ],
+        [
+          4,
+          2016
+        ]
+      ],
+      "rows": 4,
+      "cols": 4,
+      "pf_plane_det_squareclass": -1
+    },
+    "alt_kind_m6": {
+      "rank_dist": [
+        [
+          3,
+          2400
+        ]
+      ],
+      "rows": 6,
+      "cols": 4
+    },
+    "alt_kind_m5_rank2": {
+      "rank_dist": [
+        [
+          2,
+          48
+        ],
+        [
+          3,
+          2352
+        ]
+      ],
+      "rows": 5,
+      "cols": 4
+    },
+    "alt_kind_m5_rank4": {
+      "rank_dist": [
+        [
+          3,
+          2400
+        ]
+      ],
+      "rows": 5,
+      "cols": 4
+    },
+    "alt_kind_m4_D0": {
+      "rank_dist": [
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          336
+        ],
+        [
+          3,
+          2058
+        ]
+      ],
+      "rows": 4,
+      "cols": 4
+    },
+    "alt_kind_m4_D1": {
+      "rank_dist": [
+        [
+          2,
+          48
+        ],
+        [
+          3,
+          2352
+        ]
+      ],
+      "rows": 4,
+      "cols": 4
+    },
+    "alt_kind_m4_R_delta_char_not2_sq": {
+      "rank_dist": [
+        [
+          3,
+          2400
+        ]
+      ],
+      "rows": 4,
+      "cols": 4
+    },
+    "alt_kind_m4_R_delta_char_not2_nonsq": {
+      "rank_dist": [
+        [
+          2,
+          96
+        ],
+        [
+          3,
+          2304
+        ]
+      ],
+      "rows": 4,
+      "cols": 4
+    }
+  },
+  "11": {
+    "case3_D1": {
+      "rank_dist": [
+        [
+          2,
+          1330
+        ],
+        [
+          4,
+          13310
+        ]
+      ],
+      "rows": 4,
+      "cols": 4,
+      "pf_plane_det_squareclass": 0
+    },
+    "case3_R_delta_char_not2_sq": {
+      "rank_dist": [
+        [
+          2,
+          1220
+        ],
+        [
+          4,
+          13420
+        ]
+      ],
+      "rows": 4,
+      "cols": 4,
+      "pf_plane_det_squareclass": 1
+    },
+    "case3_R_delta_char_not2_nonsq": {
+      "rank_dist": [
+        [
+          2,
+          1440
+        ],
+        [
+          4,
+          13200
+        ]
+      ],
+      "rows": 4,
+      "cols": 4,
+      "pf_plane_det_squareclass": -1
+    },
+    "alt_kind_m6": {
+      "rank_dist": [
+        [
+          3,
+          14640
+        ]
+      ],
+      "rows": 6,
+      "cols": 4
+    },
+    "alt_kind_m5_rank2": {
+      "rank_dist": [
+        [
+          2,
+          120
+        ],
+        [
+          3,
+          14520
+        ]
+      ],
+      "rows": 5,
+      "cols": 4
+    },
+    "alt_kind_m5_rank4": {
+      "rank_dist": [
+        [
+          3,
+          14640
+        ]
+      ],
+      "rows": 5,
+      "cols": 4
+    },
+    "alt_kind_m4_D0": {
+      "rank_dist": [
+        [
+          1,
+          10
+        ],
+        [
+          2,
+          1320
+        ],
+        [
+          3,
+          13310
+        ]
+      ],
+      "rows": 4,
+      "cols": 4
+    },
+    "alt_kind_m4_D1": {
+      "rank_dist": [
+        [
+          2,
+          120
+        ],
+        [
+          3,
+          14520
+        ]
+      ],
+      "rows": 4,
+      "cols": 4
+    },
+    "alt_kind_m4_R_delta_char_not2_sq": {
+      "rank_dist": [
+        [
+          3,
+          14640
+        ]
+      ],
+      "rows": 4,
+      "cols": 4
+    },
+    "alt_kind_m4_R_delta_char_not2_nonsq": {
+      "rank_dist": [
+        [
+          2,
+          240
+        ],
+        [
+          3,
+          14400
+        ]
+      ],
+      "rows": 4,
+      "cols": 4
+    }
+  }
+}
+--- check_char2_models.json ---
+{
+  "GF(2)": {
+    "alt_kind_m4_R_delta_char2": {
+      "field": "GF(2)",
+      "dim": 4,
+      "rank_dist": [
+        [
+          3,
+          15
+        ]
+      ]
+    },
+    "case3_D2_t_char2": {
+      "field": "GF(2)",
+      "dim": 4,
+      "rank_dist": [
+        [
+          2,
+          7
+        ],
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    "case3_R_delta_char2": {
+      "field": "GF(2)",
+      "dim": 4,
+      "rank_dist": [
+        [
+          2,
+          5
+        ],
+        [
+          4,
+          10
+        ]
+      ]
+    }
+  },
+  "GF(4)": {
+    "alt_kind_m4_R_delta_char2": {
+      "field": "GF(4)",
+      "dim": 4,
+      "rank_dist": [
+        [
+          3,
+          255
+        ]
+      ]
+    },
+    "case3_D2_t_char2": {
+      "field": "GF(4)",
+      "dim": 4,
+      "rank_dist": [
+        [
+          2,
+          63
+        ],
+        [
+          4,
+          192
+        ]
+      ]
+    },
+    "case3_R_delta_char2": {
+      "field": "GF(4)",
+      "dim": 4,
+      "rank_dist": [
+        [
+          2,
+          51
+        ],
+        [
+          4,
+          204
+        ]
+      ]
+    }
+  }
+}
+--- enumerate_case1_f2.json ---
+dim 1 total 127 qualified 0
+dim 2 total 2667 qualified 0
+dim 3 total 11811 qualified 3136
+dim 4 total 11811 qualified 7168
+dim 5 total 2667 qualified 2184
+dim 6 total 127 qualified 119
+dim 7 total 1 qualified 1
+[
+  {
+    "dim": 1,
+    "total_subspaces": 127,
+    "qualified": 0,
+    "rank_signatures": {}
+  },
+  {
+    "dim": 2,
+    "total_subspaces": 2667,
+    "qualified": 0,
+    "rank_signatures": {}
+  },
+  {
+    "dim": 3,
+    "total_subspaces": 11811,
+    "qualified": 3136,
+    "rank_signatures": {
+      "(3, ((2, 2), (3, 5)))": 1344,
+      "(3, ((2, 1), (3, 6)))": 1344,
+      "(3, ((3, 7),))": 448
+    }
+  },
+  {
+    "dim": 4,
+    "total_subspaces": 11811,
+    "qualified": 7168,
+    "rank_signatures": {
+      "(4, ((1, 1), (2, 4), (3, 10)))": 1512,
+      "(4, ((1, 1), (2, 2), (3, 12)))": 1512,
+      "(4, ((1, 1), (3, 14)))": 56,
+      "(4, ((1, 1), (2, 6), (3, 8)))": 56,
+      "(4, ((1, 1), (2, 3), (3, 11)))": 2240,
+      "(4, ((1, 1), (2, 1), (3, 13)))": 448,
+      "(4, ((1, 1), (2, 5), (3, 9)))": 1344
+    }
+  },
+  {
+    "dim": 5,
+    "total_subspaces": 2667,
+    "qualified": 2184,
+    "rank_signatures": {
+      "(5, ((1, 3), (2, 6), (3, 22)))": 896,
+      "(5, ((1, 3), (2, 4), (3, 24)))": 308,
+      "(5, ((1, 3), (2, 10), (3, 18)))": 224,
+      "(5, ((1, 3), (2, 8), (3, 20)))": 756
+    }
+  },
+  {
+    "dim": 6,
+    "total_subspaces": 127,
+    "qualified": 119,
+    "rank_signatures": {
+      "(6, ((1, 7), (2, 12), (3, 44)))": 63,
+      "(6, ((1, 7), (2, 16), (3, 40)))": 56
+    }
+  },
+  {
+    "dim": 7,
+    "total_subspaces": 1,
+    "qualified": 1,
+    "rank_signatures": {
+      "(7, ((1, 15), (2, 28), (3, 84)))": 1
+    }
+  }
+]
+--- check_case1_f5_classes.json ---
+E1 {'name': 'E1', 'rank7': 5, 'rank_pqr': 3, 'T_independent': True, 'common_kernel_dim': 0, 'semiprimitive': True, 'semiprim_msg': None, 'rank_dist_S': ((1, 4), (2, 24), (3, 596))}
+E2 {'name': 'E2', 'rank7': 5, 'rank_pqr': 3, 'T_independent': True, 'common_kernel_dim': 0, 'semiprimitive': True, 'semiprim_msg': None, 'rank_dist_S': ((1, 4), (2, 8), (3, 612))}
+INEQUIVALENT_BY_RANKDIST
+[
+  {
+    "name": "E1",
+    "rank7": 5,
+    "rank_pqr": 3,
+    "T_independent": true,
+    "common_kernel_dim": 0,
+    "semiprimitive": true,
+    "semiprim_msg": null,
+    "rank_dist_S": [
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        24
+      ],
+      [
+        3,
+        596
+      ]
+    ]
+  },
+  {
+    "name": "E2",
+    "rank7": 5,
+    "rank_pqr": 3,
+    "T_independent": true,
+    "common_kernel_dim": 0,
+    "semiprimitive": true,
+    "semiprim_msg": null,
+    "rank_dist_S": [
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        8
+      ],
+      [
+        3,
+        612
+      ]
+    ]
+  }
+]
+--- check_nonminimal_family.json ---
+[
+  {
+    "p": 2,
+    "n": 3,
+    "d": 1,
+    "dimS": 3,
+    "dimU": 3,
+    "dimV": 2,
+    "reduced": true,
+    "LLD": true,
+    "nonminimal": true,
+    "eval_rank_counts_on_projective_points": {
+      "1": 4,
+      "2": 3
+    }
+  },
+  {
+    "p": 2,
+    "n": 3,
+    "d": 2,
+    "dimS": 3,
+    "dimU": 4,
+    "dimV": 3,
+    "reduced": true,
+    "LLD": true,
+    "nonminimal": true,
+    "eval_rank_counts_on_projective_points": {
+      "1": 6,
+      "2": 9
+    }
+  },
+  {
+    "p": 2,
+    "n": 3,
+    "d": 3,
+    "dimS": 3,
+    "dimU": 5,
+    "dimV": 4,
+    "reduced": true,
+    "LLD": true,
+    "nonminimal": true,
+    "eval_rank_counts_on_projective_points": {
+      "1": 10,
+      "2": 21
+    }
+  },
+  {
+    "p": 2,
+    "n": 4,
+    "d": 1,
+    "dimS": 4,
+    "dimU": 3,
+    "dimV": 3,
+    "reduced": true,
+    "LLD": true,
+    "nonminimal": true,
+    "eval_rank_counts_on_projective_points": {
+      "1": 3,
+      "2": 1,
+      "3": 3
+    }
+  },
+  {
+    "p": 2,
+    "n": 4,
+    "d": 2,
+    "dimS": 4,
+    "dimU": 4,
+    "dimV": 5,
+    "reduced": true,
+    "LLD": true,
+    "nonminimal": true,
+    "eval_rank_counts_on_projective_points": {
+      "1": 3,
+      "2": 3,
+      "3": 9
+    }
+  },
+  {
+    "p": 2,
+    "n": 4,
+    "d": 3,
+    "dimS": 4,
+    "dimU": 5,
+    "dimV": 7,
+    "reduced": true,
+    "LLD": true,
+    "nonminimal": true,
+    "eval_rank_counts_on_projective_points": {
+      "1": 3,
+      "2": 7,
+      "3": 21
+    }
+  },
+  {
+    "p": 2,
+    "n": 5,
+    "d": 1,
+    "dimS": 5,
+    "dimU": 3,
+    "dimV": 4,
+    "reduced": true,
+    "LLD": true,
+    "nonminimal": true,
+    "eval_rank_counts_on_projective_points": {
+      "1": 3,
+      "3": 1,
+      "4": 3
+    }
+  },
+  {
+    "p": 2,
+    "n": 5,
+    "d": 2,
+    "dimS": 5,
+    "dimU": 4,
+    "dimV": 7,
+    "reduced": true,
+    "LLD": true,
+    "nonminimal": true,
+    "eval_rank_counts_on_projective_points": {
+      "1": 3,
+      "3": 3,
+      "4": 9
+    }
+  },
+  {
+    "p": 2,
+    "n": 5,
+    "d": 3,
+    "dimS": 5,
+    "dimU": 5,
+    "dimV": 10,
+    "reduced": true,
+    "LLD": true,
+    "nonminimal": true,
+    "eval_rank_counts_on_projective_points": {
+      "1": 3,
+      "3": 7,
+      "4": 21
+    }
+  },
+  {
+    "p": 3,
+    "n": 3,
+    "d": 1,
+    "dimS": 3,
+    "dimU": 3,
+    "dimV": 2,
+    "reduced": true,
+    "LLD": true,
+    "nonminimal": true,
+    "eval_rank_counts_on_projective_points": {
+      "1": 5,
+      "2": 8
+    }
+  },
+  {
+    "p": 3,
+    "n": 3,
+    "d": 2,
+    "dimS": 3,
+    "dimU": 4,
+    "dimV": 3,
+    "reduced": true,
+    "LLD": true,
+    "nonminimal": true,
+    "eval_rank_counts_on_projective_points": {
+      "1": 8,
+      "2": 32
+    }
+  },
+  {
+    "p": 3,
+    "n": 3,
+    "d": 3,
+    "dimS": 3,
+    "dimU": 5,
+    "dimV": 4,
+    "reduced": true,
+    "LLD": true,
+    "nonminimal": true,
+    "eval_rank_counts_on_projective_points": {
+      "1": 17,
+      "2": 104
+    }
+  },
+  {
+    "p": 3,
+    "n": 4,
+    "d": 1,
+    "dimS": 4,
+    "dimU": 3,
+    "dimV": 3,
+    "reduced": true,
+    "LLD": true,
+    "nonminimal": true,
+    "eval_rank_counts_on_projective_points": {
+      "1": 4,
+      "2": 1,
+      "3": 8
+    }
+  },
+  {
+    "p": 3,
+    "n": 4,
+    "d": 2,
+    "dimS": 4,
+    "dimU": 4,
+    "dimV": 5,
+    "reduced": true,
+    "LLD": true,
+    "nonminimal": true,
+    "eval_rank_counts_on_projective_points": {
+      "1": 4,
+      "2": 4,
+      "3": 32
+    }
+  },
+  {
+    "p": 3,
+    "n": 4,
+    "d": 3,
+    "dimS": 4,
+    "dimU": 5,
+    "dimV": 7,
+    "reduced": true,
+    "LLD": true,
+    "nonminimal": true,
+    "eval_rank_counts_on_projective_points": {
+      "1": 4,
+      "2": 13,
+      "3": 104
+    }
+  },
+  {
+    "p": 3,
+    "n": 5,
+    "d": 1,
+    "dimS": 5,
+    "dimU": 3,
+    "dimV": 4,
+    "reduced": true,
+    "LLD": true,
+    "nonminimal": true,
+    "eval_rank_counts_on_projective_points": {
+      "1": 4,
+      "3": 1,
+      "4": 8
+    }
+  },
+  {
+    "p": 3,
+    "n": 5,
+    "d": 2,
+    "dimS": 5,
+    "dimU": 4,
+    "dimV": 7,
+    "reduced": true,
+    "LLD": true,
+    "nonminimal": true,
+    "eval_rank_counts_on_projective_points": {
+      "1": 4,
+      "3": 4,
+      "4": 32
+    }
+  },
+  {
+    "p": 3,
+    "n": 5,
+    "d": 3,
+    "dimS": 5,
+    "dimU": 5,
+    "dimV": 10,
+    "reduced": true,
+    "LLD": true,
+    "nonminimal": true,
+    "eval_rank_counts_on_projective_points": {
+      "1": 4,
+      "3": 13,
+      "4": 104
+    }
+  },
+  {
+    "p": 5,
+    "n": 3,
+    "d": 1,
+    "dimS": 3,
+    "dimU": 3,
+    "dimV": 2,
+    "reduced": true,
+    "LLD": true,
+    "nonminimal": true,
+    "eval_rank_counts_on_projective_points": {
+      "1": 7,
+      "2": 24
+    }
+  },
+  {
+    "p": 5,
+    "n": 3,
+    "d": 2,
+    "dimS": 3,
+    "dimU": 4,
+    "dimV": 3,
+    "reduced": true,
+    "LLD": true,
+    "nonminimal": true,
+    "eval_rank_counts_on_projective_points": {
+      "1": 12,
+      "2": 144
+    }
+  },
+  {
+    "p": 5,
+    "n": 3,
+    "d": 3,
+    "dimS": 3,
+    "dimU": 5,
+    "dimV": 4,
+    "reduced": true,
+    "LLD": true,
+    "nonminimal": true,
+    "eval_rank_counts_on_projective_points": {
+      "1": 37,
+      "2": 744
+    }
+  },
+  {
+    "p": 5,
+    "n": 4,
+    "d": 1,
+    "dimS": 4,
+    "dimU": 3,
+    "dimV": 3,
+    "reduced": true,
+    "LLD": true,
+    "nonminimal": true,
+    "eval_rank_counts_on_projective_points": {
+      "1": 6,
+      "2": 1,
+      "3": 24
+    }
+  },
+  {
+    "p": 5,
+    "n": 4,
+    "d": 2,
+    "dimS": 4,
+    "dimU": 4,
+    "dimV": 5,
+    "reduced": true,
+    "LLD": true,
+    "nonminimal": true,
+    "eval_rank_counts_on_projective_points": {
+      "1": 6,
+      "2": 6,
+      "3": 144
+    }
+  },
+  {
+    "p": 5,
+    "n": 4,
+    "d": 3,
+    "dimS": 4,
+    "dimU": 5,
+    "dimV": 7,
+    "reduced": true,
+    "LLD": true,
+    "nonminimal": true,
+    "eval_rank_counts_on_projective_points": {
+      "1": 6,
+      "2": 31,
+      "3": 744
+    }
+  },
+  {
+    "p": 5,
+    "n": 5,
+    "d": 1,
+    "dimS": 5,
+    "dimU": 3,
+    "dimV": 4,
+    "reduced": true,
+    "LLD": true,
+    "nonminimal": true,
+    "eval_rank_counts_on_projective_points": {
+      "1": 6,
+      "3": 1,
+      "4": 24
+    }
+  },
+  {
+    "p": 5,
+    "n": 5,
+    "d": 2,
+    "dimS": 5,
+    "dimU": 4,
+    "dimV": 7,
+    "reduced": true,
+    "LLD": true,
+    "nonminimal": true,
+    "eval_rank_counts_on_projective_points": {
+      "1": 6,
+      "3": 6,
+      "4": 144
+    }
+  },
+  {
+    "p": 5,
+    "n": 5,
+    "d": 3,
+    "dimS": 5,
+    "dimU": 5,
+    "dimV": 10,
+    "reduced": true,
+    "LLD": true,
+    "nonminimal": true,
+    "eval_rank_counts_on_projective_points": {
+      "1": 6,
+      "3": 31,
+      "4": 744
+    }
+  }
+]
+NONMINIMAL_FAMILY_OK

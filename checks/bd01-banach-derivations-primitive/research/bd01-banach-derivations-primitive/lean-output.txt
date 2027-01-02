@@ -1,0 +1,7 @@
+'BD01.derivation_mul_unit_isPhiDerivation' depends on axioms: [propext]
+'BD01.isPhiDerivation_mul_inv_isDerivation' depends on axioms: [propext]
+'BD01.derivation_one_eq_zero' does not depend on any axioms
+'BD01.canonicalD_isDerivation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BD01.derivation_restricts_to_canonical_identities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BD01.canonicalD_isDerivation_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BD01.eq_canonicalD' depends on axioms: [propext, Classical.choice, Quot.sound]

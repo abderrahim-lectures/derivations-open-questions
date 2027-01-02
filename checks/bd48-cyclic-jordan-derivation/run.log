@@ -1,0 +1,47 @@
+BD-48 exact counterexample verification
+========================================
+
+A0: basis e1, e2, e3, z; e1e2=z, e2e1=-z, e1e3=z, e3e1=-z, e2e3=z, e3e2=-z; all other products 0.
+phi: phi(z,e1)=1, phi(e1,z)=-1, all other basis pairings 0.
+
+[A0] dimension 4
+  associativity: checked 256 basis quadruples, failures 0
+  skew-symmetry: checked 16 basis pairs, failures 0
+  Jordan trilinear identity: checked 64 basis triples, failures 0
+  Jordan identity on basis squares: checked 16 pairs, failures 0
+  derivation defect P: checked 64 basis triples, nonzero entries 6
+    first nonzero P(e_1, e_2, e_3) = -1
+  derivation law at (e1,e2,e3): lhs = 0, rhs = -1, fails = True
+  exact dimensions over Q: skew forms = 6, cyclic Jordan derivations = 6, derivations = 5, gap = 1
+  dim [A,A] = dim space of inner derivations = 1
+  anticommutativity xy+yx=0: checked 16 basis pairs, failures 0; squares zero: checked 4, failures 0
+
+[A1 (unital unitization)] dimension 5
+  associativity: checked 625 basis quadruples, failures 0
+  skew-symmetry: checked 25 basis pairs, failures 0
+  Jordan trilinear identity: checked 125 basis triples, failures 0
+  Jordan identity on basis squares: checked 25 pairs, failures 0
+  derivation defect P: checked 125 basis triples, nonzero entries 6
+    first nonzero P(e_2, e_3, e_4) = -1
+  derivation law at (e1,e2,e3): lhs = 0, rhs = -1, fails = True
+  exact dimensions over Q: skew forms = 10, cyclic Jordan derivations = 6, derivations = 5, gap = 1
+  dim [A,A] = dim space of inner derivations = 1
+
+Modular checks (same structure constants and phi reduced modulo p):
+  A0:
+    p=2: associative=True, skew=True, jordan=True, defect_nonzero=True, derivation law 0 vs 1 (fails=True)
+    p=3: associative=True, skew=True, jordan=True, defect_nonzero=True, derivation law 0 vs 2 (fails=True)
+    p=5: associative=True, skew=True, jordan=True, defect_nonzero=True, derivation law 0 vs 4 (fails=True)
+    p=7: associative=True, skew=True, jordan=True, defect_nonzero=True, derivation law 0 vs 6 (fails=True)
+    p=101: associative=True, skew=True, jordan=True, defect_nonzero=True, derivation law 0 vs 100 (fails=True)
+    p=1000003: associative=True, skew=True, jordan=True, defect_nonzero=True, derivation law 0 vs 1000002 (fails=True)
+  A1:
+    p=2: associative=True, skew=True, jordan=True, defect_nonzero=True, derivation law 0 vs 1 (fails=True)
+    p=3: associative=True, skew=True, jordan=True, defect_nonzero=True, derivation law 0 vs 2 (fails=True)
+    p=5: associative=True, skew=True, jordan=True, defect_nonzero=True, derivation law 0 vs 4 (fails=True)
+    p=7: associative=True, skew=True, jordan=True, defect_nonzero=True, derivation law 0 vs 6 (fails=True)
+    p=101: associative=True, skew=True, jordan=True, defect_nonzero=True, derivation law 0 vs 100 (fails=True)
+    p=1000003: associative=True, skew=True, jordan=True, defect_nonzero=True, derivation law 0 vs 1000002 (fails=True)
+
+Certificate written to results/bd48-cyclic-jordan-derivation-certificate.json
+ALL BD-48 EXACT CHECKS PASSED

@@ -1,0 +1,120 @@
+========================================================================
+BD-40 spectral-radius domination: exact finite-dimensional output
+========================================================================
+
+--- research/bd40-range-pairs/check_bd40.py ---
+========================================================================
+BD-40 exact finite-dimensional checks
+========================================================================
+
+[1] Radicals by Dickson's trace criterion Tr(L_{xy}) = 0
+  C                                      dim=1  dim J= 0  nilpotence: J^1=0
+  C x C                                  dim=2  dim J= 0  nilpotence: J^1=0
+  D = C[e]/(e^2)                         dim=2  dim J= 1  nilpotence: J^2=0
+  Q = C[x,y]/(x,y)^2                     dim=3  dim J= 2  nilpotence: J^2=0
+  T2 = upper triangular 2x2              dim=3  dim J= 1  nilpotence: J^2=0
+  M2(C)                                  dim=4  dim J= 0  nilpotence: J^1=0
+  M2(C) x C                              dim=5  dim J= 0  nilpotence: J^1=0
+  N = span{E11,E12} (nonunital)          dim=2  dim J= 1  nilpotence: J^2=0
+  T3 = upper triangular 3x3              dim=6  dim J= 3  nilpotence: J^3=0
+  I(diamond) incidence algebra           dim=9  dim J= 5  nilpotence: J^3=0
+  All radical bases verified as two-sided nilpotent ideals.
+
+[2] Exact pair certificates and counterexample witnesses
+  [HOLD] C                                      a=1,b=2 holds                              cert c=[Fraction(1, 2)] r(c)=1/2 checks={'a - c*b in J': True, '[c, A] subset J': True, 'r(c) <= 1': True}
+  [FAIL] C                                      a=2,b=1 fails                              witness x=[1] r(ax)=2 > r(bx)=1
+  [HOLD] C x C                                  (1,0) <= (1,1)                             cert c=[1, 0] r(c)=1 checks={'a - c*b in J': True, '[c, A] subset J': True, 'r(c) <= 1': True}
+  [FAIL] C x C                                  (2,0) <= (1,1) fails                       witness x=[1, 0] r(ax)=2 > r(bx)=1
+  [HOLD] D = C[e]/(e^2)                         e <= 1                                     cert c=[0, 0] r(c)=0 checks={'a - c*b in J': True, '[c, A] subset J': True, 'r(c) <= 1': True}
+  [FAIL] D = C[e]/(e^2)                         1 <= e fails                               witness x=[1, 0] r(ax)=1 > r(bx)=0
+  [HOLD] D = C[e]/(e^2)                         1+2e <= 3+e                                cert c=[Fraction(1, 3), 0] r(c)=1/3 checks={'a - c*b in J': True, '[c, A] subset J': True, 'r(c) <= 1': True}
+  [FAIL] D = C[e]/(e^2)                         3+e <= 1+2e fails                          witness x=[1, 0] r(ax)=3 > r(bx)=1
+  [HOLD] Q = C[x,y]/(x,y)^2                     y <= x (radical freedom; a not in bA)      cert c=[0, 0, 0] r(c)=0 checks={'a - c*b in J': True, '[c, A] subset J': True, 'r(c) <= 1': True}
+  [HOLD] Q = C[x,y]/(x,y)^2                     1+x <= 1+2y                                cert c=[1, 0, 0] r(c)=1 checks={'a - c*b in J': True, '[c, A] subset J': True, 'r(c) <= 1': True}
+  [FAIL] Q = C[x,y]/(x,y)^2                     2+y <= 1 fails                             witness x=[1, 0, 0] r(ax)=2 > r(bx)=1
+  [HOLD] Q = C[x,y]/(x,y)^2                     y <= 0 (nonzero in radical)                cert c=[0, 0, 0] r(c)=0 checks={'a - c*b in J': True, '[c, A] subset J': True, 'r(c) <= 1': True}
+  [HOLD] Q = C[x,y]/(x,y)^2                     y <= x and z*x=y has no solution           cert c=[0, 0, 0] r(c)=0 checks={'a - c*b in J': True, '[c, A] subset J': True, 'r(c) <= 1': True}
+  [HOLD] D = C[e]/(e^2)                         2e <= e (scalar ratio 2 in radical)        cert c=[0, 0] r(c)=0 checks={'a - c*b in J': True, '[c, A] subset J': True, 'r(c) <= 1': True}
+  [HOLD] D = C[e]/(e^2)                         e <= 2e                                    cert c=[0, 0] r(c)=0 checks={'a - c*b in J': True, '[c, A] subset J': True, 'r(c) <= 1': True}
+  [HOLD] T2 = upper triangular 2x2              2E12 <= E12 (ratio 2 in radical)           cert c=[0, 0, 0] r(c)=0 checks={'a - c*b in J': True, '[c, A] subset J': True, 'r(c) <= 1': True}
+  [HOLD] T2 = upper triangular 2x2              E12+E22 <= E22 (noncommuting)              cert c=[0, 0, 1] r(c)=1 checks={'a - c*b in J': True, '[c, A] subset J': True, 'r(c) <= 1': True}
+  [HOLD] T2 = upper triangular 2x2              E11+2E12 <= I                              cert c=[1, 0, 0] r(c)=1 checks={'a - c*b in J': True, '[c, A] subset J': True, 'r(c) <= 1': True}
+  [HOLD] T2 = upper triangular 2x2              E12 <= E11                                 cert c=[0, 0, 0] r(c)=0 checks={'a - c*b in J': True, '[c, A] subset J': True, 'r(c) <= 1': True}
+  [FAIL] T2 = upper triangular 2x2              E22 <= E11 fails                           witness x=[0, 0, 1] r(ax)=1 > r(bx)=0
+  [FAIL] T2 = upper triangular 2x2              E11 <= E12 fails                           witness x=[1, 0, 0] r(ax)=1 > r(bx)=0
+  [FAIL] T2 = upper triangular 2x2              2I <= I fails                              witness x=[1, 0, 1] r(ax)=2 > r(bx)=1
+  [HOLD] M2(C)                                  E11 <= E11                                 cert c=[1, 0, 0, 1] r(c)=1 checks={'a - c*b in J': True, '[c, A] subset J': True, 'r(c) <= 1': True}
+  [FAIL] M2(C)                                  2E11 <= E11 fails                          witness x=[1, 0, 0, 0] r(ax)=2 > r(bx)=1
+  [FAIL] M2(C)                                  E11 <= I fails; nilpotent witness          witness x=[1, 1, -1, -1] r(ax)=1 > r(bx)=0
+  [FAIL] M2(C)                                  E12 <= I fails                             witness x=[0, 0, 1, 0] r(ax)=1 > r(bx)=0
+  [FAIL] M2(C)                                  E11 <= E11+E12 fails                       witness x=[-1, 0, 1, 0] r(ax)=1 > r(bx)=0
+  [FAIL] M2(C)                                  2E12 <= E12 fails                          witness x=[0, 0, 1, 0] r(ax)=2 > r(bx)=1
+  [HOLD] M2(C)                                  0 <= E11                                   cert c=[0, 0, 0, 0] r(c)=0 checks={'a - c*b in J': True, '[c, A] subset J': True, 'r(c) <= 1': True}
+  [HOLD] M2(C) x C                              ((1/2)I2,0) <= (I2,1)                      cert c=[Fraction(1, 2), 0, 0, Fraction(1, 2), 0] r(c)=1/2 checks={'a - c*b in J': True, '[c, A] subset J': True, 'r(c) <= 1': True}
+  [FAIL] M2(C) x C                              ((1/2)I2,2) <= (I2,1) fails                witness x=[0, 0, 0, 0, 1] r(ax)=2 > r(bx)=1
+  [HOLD] N = span{E11,E12} (nonunital)          E11+E12 <= E11 (nonunital)                 cert c=[1, 0] r(c)=1 checks={'a - c*b in J': True, '[c, A] subset J': True, 'r(c) <= 1': True}
+  [HOLD] N = span{E11,E12} (nonunital)          E11 <= E11+E12 (nonunital)                 cert c=[1, 0] r(c)=1 checks={'a - c*b in J': True, '[c, A] subset J': True, 'r(c) <= 1': True}
+  [HOLD] N = span{E11,E12} (nonunital)          E12 <= E11                                 cert c=[0, 0] r(c)=0 checks={'a - c*b in J': True, '[c, A] subset J': True, 'r(c) <= 1': True}
+  [FAIL] N = span{E11,E12} (nonunital)          E11 <= E12 fails                           witness x=[1, 0] r(ax)=1 > r(bx)=0
+  [HOLD] N = span{E11,E12} (nonunital)          E12 <= 0                                   cert c=[0, 0] r(c)=0 checks={'a - c*b in J': True, '[c, A] subset J': True, 'r(c) <= 1': True}
+  [HOLD] T3 = upper triangular 3x3              E11+5E13 <= I                              cert c=[1, 0, 0, 0, 0, 0] r(c)=1 checks={'a - c*b in J': True, '[c, A] subset J': True, 'r(c) <= 1': True}
+  [HOLD] T3 = upper triangular 3x3              E13 <= I (radical)                         cert c=[0, 0, 0, 0, 0, 0] r(c)=0 checks={'a - c*b in J': True, '[c, A] subset J': True, 'r(c) <= 1': True}
+  [FAIL] T3 = upper triangular 3x3              E11 <= E22 fails                           witness x=[1, 0, 0, 0, 0, 0] r(ax)=1 > r(bx)=0
+  [FAIL] I(diamond) incidence algebra           2 e_aa <= I fails                          witness x=[1, 0, 0, 0, 0, 0, 0, 0, 0] r(ax)=2 > r(bx)=1
+  [HOLD] I(diamond) incidence algebra           e_aa+strict part <= I                      cert c=[1, 0, 0, 0, 0, 0, 0, 0, 0] r(c)=1 checks={'a - c*b in J': True, '[c, A] subset J': True, 'r(c) <= 1': True}
+
+[3] No central multiplier and no left-ideal membership in Q
+  Q = C[x,y]/(x,y)^2: y <= x holds, but the system z*x = y has no solution z in Q,
+  and y is not in x*Q = span{x}; so a <= b does not imply a = z b with z in Z(A), nor a in bA.
+  T2(C): E11+2E12 <= I has certificate c=E11 which is NOT central in T2(C),
+  only central modulo rad(T2)=span{E12}; the central-multiplier statement fails here.
+  T2(C): a=E12+E22 <= b=E22, but ab != ba and a is not in bA = span{E22}.
+        (ab = E12+E22, ba = E22, ab-ba = E12; the difference lies in rad(T2).)
+
+[4] Exact statements checked
+  positive pairs with verified structural certificate: 24
+  negative pairs with exact witness r(ax) > r(bx)   : 17
+
+ALL BD40 EXACT CHECKS PASSED
+
+--- research/bd40-range-pairs/independent_check.py ---
+BD-40 EXACT FINITE-DIMENSIONAL CERTIFICATES
+
+[1] Associativity, units, and radicals (Dickson trace criterion)
+  C x C: dim=2, dim J=0, J^1=0
+  D=C[e]/(e^2): dim=2, dim J=1, J^2=0
+  Q=C[x,y]/(x,y)^2: dim=3, dim J=2, J^2=0
+  T2: dim=3, dim J=1, J^2=0
+  M2: dim=4, dim J=0, J^1=0
+  M2 x C: dim=5, dim J=0, J^1=0
+  I(diamond): dim=9, dim J=5, J^3=0
+
+[2] Positive structural certificates and negative exact witnesses
+  HOLD C x C: (1,0)<<=(1,1); c=[1, 0]; r(c)=1; chi_c(T)=T**2 - T; {'a-cb in J': True, '[c,A] in J': True, 'r(c)<=1': True}
+  FAIL C x C: (2,0)<=/(1,1); x=[1, 0]; r(ax)=2>r(bx)=1; chi_ax(T)=T**2 - 2*T; chi_bx(T)=T**2 - T
+  HOLD D=C[e]/(e^2): 1+2e <= 3+e; c=[Fraction(1, 3), 0]; r(c)=1/3; chi_c(T)=T**2 - 2*T/3 + 1/9; {'a-cb in J': True, '[c,A] in J': True, 'r(c)<=1': True}
+  FAIL D=C[e]/(e^2): 3+e <=/(1+2e); x=[1, 0]; r(ax)=3>r(bx)=1; chi_ax(T)=T**2 - 6*T + 9; chi_bx(T)=T**2 - 2*T + 1
+  HOLD D=C[e]/(e^2): 2e <= e (radical collapse); c=[0, 0]; r(c)=0; chi_c(T)=T**2; {'a-cb in J': True, '[c,A] in J': True, 'r(c)<=1': True}
+  HOLD Q=C[x,y]/(x,y)^2: y <= x; c=[0, 0, 0]; r(c)=0; chi_c(T)=T**3; {'a-cb in J': True, '[c,A] in J': True, 'r(c)<=1': True}
+  HOLD Q=C[x,y]/(x,y)^2: 1+x <= 1+2y; c=[1, 0, 0]; r(c)=1; chi_c(T)=T**3 - 3*T**2 + 3*T - 1; {'a-cb in J': True, '[c,A] in J': True, 'r(c)<=1': True}
+  FAIL Q=C[x,y]/(x,y)^2: 2+y <=/ 1; x=[1, 0, 0]; r(ax)=2>r(bx)=1; chi_ax(T)=T**3 - 6*T**2 + 12*T - 8; chi_bx(T)=T**3 - 3*T**2 + 3*T - 1
+  HOLD T2: E11+2E12 <= I; c=[1, 0, 0]; r(c)=1; chi_c(T)=T**3 - 2*T**2 + T; {'a-cb in J': True, '[c,A] in J': True, 'r(c)<=1': True}
+  HOLD T2: E12+E22 <= E22; c=[0, 0, 1]; r(c)=1; chi_c(T)=T**3 - T**2; {'a-cb in J': True, '[c,A] in J': True, 'r(c)<=1': True}
+  FAIL T2: E22 <=/ E11; x=[0, 0, 1]; r(ax)=1>r(bx)=0; chi_ax(T)=T**3 - T**2; chi_bx(T)=T**3
+  HOLD T2: 2E12 <= E12 (radical collapse); c=[0, 0, 0]; r(c)=0; chi_c(T)=T**3; {'a-cb in J': True, '[c,A] in J': True, 'r(c)<=1': True}
+  HOLD M2: (1/2)(E11+E12) <= E11+E12; c=[Fraction(1, 2), 0, 0, Fraction(1, 2)]; r(c)=1/2; chi_c(T)=T**4 - 2*T**3 + 3*T**2/2 - T/2 + 1/16; {'a-cb in J': True, '[c,A] in J': True, 'r(c)<=1': True}
+  FAIL M2: E12 <=/ I; x=[0, 0, 1, 0]; r(ax)=1>r(bx)=0; chi_ax(T)=T**4 - 2*T**3 + T**2; chi_bx(T)=T**4
+  FAIL M2: 2E12 <=/ E12; x=[0, 0, 1, 0]; r(ax)=2>r(bx)=1; chi_ax(T)=T**4 - 4*T**3 + 4*T**2; chi_bx(T)=T**4 - 2*T**3 + T**2
+  HOLD M2 x C: block central certificate; c=[Fraction(1, 2), 0, 0, Fraction(1, 2), 0]; r(c)=1/2; chi_c(T)=T**5 - 2*T**4 + 3*T**3/2 - T**2/2 + T/16; {'a-cb in J': True, '[c,A] in J': True, 'r(c)<=1': True}
+  FAIL M2 x C: second block obstruction; x=[0, 0, 0, 0, 1]; r(ax)=2>r(bx)=1; chi_ax(T)=T**5 - 2*T**4; chi_bx(T)=T**5 - T**4
+  HOLD I(diamond): e_aa+strict part <= I; c=[1, 0, 0, 0, 0, 0, 0, 0, 0]; r(c)=1; chi_c(T)=T**9 - 4*T**8 + 6*T**7 - 4*T**6 + T**5; {'a-cb in J': True, '[c,A] in J': True, 'r(c)<=1': True}
+  FAIL I(diamond): 2e_aa <=/ I; x=[1, 0, 0, 0, 0, 0, 0, 0, 0]; r(ax)=2>r(bx)=1; chi_ax(T)=T**9 - 8*T**8 + 24*T**7 - 32*T**6 + 16*T**5; chi_bx(T)=T**9 - 4*T**8 + 6*T**7 - 4*T**6 + T**5
+
+[3] Exact counterexamples to naive algebraic consequences
+  T2: E11<=I holds, Z(T2)=C*I, but E11 is not z*I for z in Z(T2).
+  T2: E12+E22<=E22, but a not in bA and ab-ba=(Fraction(0, 1), Fraction(1, 1), Fraction(0, 1)) (basis E11,E12,E22).
+  Q: y<=x holds, but y=z*x has no solution z in Q and y not in x*Q=C*x.
+  D=C[e]/(e^2): 2b<=b holds with b nonzero radical; the unique scalar ratio is 2>1.
+  T2: 2b<=b holds with b nonzero radical; the unique scalar ratio is 2>1.
+
+ALL EXACT CHECKS PASSED

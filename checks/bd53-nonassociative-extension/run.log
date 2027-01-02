@@ -1,0 +1,266 @@
+=== BD-53 MAIN CHECKER (coordinator): 8-dim Q counterexample + finite positive tables ===
+=== BD-53 exact certificate: 8-dimensional unital Q-algebra ===
+PASS: unital associative Q-algebra; all 512 basis associativity triples exact
+Nonzero products among radical basis V (e_i e_j = q(e_i,e_j)):
+  v0*v1 = (1,0,0)
+  v0*v2 = (0,1,0)
+  v0*v3 = (0,0,1)
+  v1*v0 = (-1,0,0)
+  v1*v2 = (0,0,-1)
+  v1*v3 = (0,1,0)
+  v2*v0 = (0,-1,0)
+  v2*v1 = (0,0,1)
+  v2*v3 = (-1,0,0)
+  v3*v0 = (0,0,-1)
+  v3*v1 = (0,-1,0)
+  v3*v2 = (1,0,0)
+  all other V*V products are 0; V*W=W*V=W*W=0; W is central annihilating V.
+PASS: all 64 basis pairs: B skew, x*y-y*x=B(x,y), [x,y]=(0,0,2 q(u,v))
+PASS: q0 has rank 3 and kernel exactly span{J1,J2,J3}
+PASS: J_i^2=-I, J_i J_j + J_j J_i=0, hence (aJ1+bJ2+cJ3)^2=-(a^2+b^2+c^2)I
+PASS: a^2+b^2+c^2 is positive definite over Q (leading minors 1,1,1):
+      every nonzero element of ker q0 is invertible of rank 4
+PASS: q(u,v)=0 iff uv^T-vu^T=0 on all 6561 pairs in {-1,0,1}^4
+PASS: nonfactorization [v0,v1]+[v2,v3]=0 while B(v0,v1)+B(v2,v3)=1
+PASS: x*x=0 all basis x, B alternating; B values central and B(B(x,y),z)=0;
+      all 512 basis Jacobi triples zero (hence * is Lie-admissible and third power-associative)
+PASS: every element of [A,A]=W is a single commutator [v0,(0,(0,w1,w2,w3),0)]=2w
+CONCLUSION: [A,A] central and B does not factor through [,], so Lemmas 9.13/9.15
+and Theorems 9.16/9.17/Corollary 9.20 all fail for this 8-dimensional unital Q-algebra.
+
+=== BD-53 finite positive sanity tables over F_3 / F_2 ===
+zLpd T2           F_3: d=3, dim[A,A]=1, Kdim=8, dim U=8, zLpd=True
+zLpd T3           F_3: d=6, dim[A,A]=3, Kdim=33, dim U=33, zLpd=True
+zLpd M2           F_3: d=4, dim[A,A]=3, Kdim=13, dim U=13, zLpd=True
+zLpd M2xF         F_3: d=5, dim[A,A]=3, Kdim=22, dim U=22, zLpd=True
+zLpd IncV4        F_2: d=7, dim[A,A]=3, Kdim=46, dim U=46, zLpd=True
+zLpd F2[S3]       F_2: d=6, dim[A,A]=3, Kdim=33, dim U=33, zLpd=True
+PASS: all listed small algebras are zLpd (exact tensor-span equality)
+FI(a) F_3: d=3 center_dim=1 vars=18 sol_dim=9 std_dim=9 equal=True
+FI(a) F_3: d=6 center_dim=1 vars=126 sol_dim=28 std_dim=28 equal=True
+FI(a) F_3: d=4 center_dim=1 vars=40 sol_dim=14 std_dim=14 equal=True
+FI(a) F_3: d=5 center_dim=2 vars=75 sol_dim=35 std_dim=35 equal=True
+PASS: commuting quadratic traces equal the centroid-valued standard family in all four cases
+ALL BD-53 MAIN CHECKS PASSED
+
+=== BD-53 INDEPENDENT ORIGINAL m12 CHECKER (SymPy) ===
+PASS quaternion matrices: J_i^2=-I, anticommutators vanish, and
+     (aJ1+bJ2+cJ3)^2=-(a^2+b^2+c^2)I exactly.
+PASS q: Alt_4(Q)->Q^3 has rank 3; its 3-dimensional kernel is
+     exactly span(J1,J2,J3), and q is surjective.
+PASS generic decomposable M=uv^T-vu^T has every column in span(u,v),
+     hence rank(M)<=2; nonzero elements of ker q have rank 4 over Q.
+PASS 8-dimensional algebra: unit and all 512 basis triples satisfy associativity exactly.
+PASS all 64 basis pairs: [x,y]=(0,0,2q(u,v)) and
+     x*y-y*x=B(x,y), where x*y=B(x,y)/2.
+PASS generic x*x=0 (hence third power associativity), all 8
+     basis square checks, and all 512 basis Jacobi triples;
+     B is central-valued and B(B(x,y),z)=0.
+PASS non-factorization certificate:
+     [v0,v1]+[v2,v3]=0, but B(v0,v1)+B(v2,v3)=1 and
+     phi(v0,v1)+phi(v2,v3)=1. No linear T can satisfy B=T[,].
+PASS commutator-surjectivity: [v0,(0,(0,w1,w2,w3),0)]=(0,0,2w),
+     so C=W and every element of C is a single commutator.
+PASS Q^2 product (x1,x2)*(y1,y2)=(x1*y1,0) is commutative, hence
+     third power-associative and Lie-admissible; its bracket is zero.
+PASS commutative normal-form obstruction: exact linear system ranks
+     coefficient=5, augmented=6; hence no
+     Theorem 9.16 or Corollary 9.20 parameters represent star2.
+ALL EXACT CHECKS PASSED
+
+=== BD-53 F-SCALAR / DIRECT-PRODUCT OBSTRUCTIONS (m11, Q/F3/F5/F2) ===
+C1 Q: represented-product system ranks (5, 6) (inconsistent)
+C1 Q: basis structure constants checked; 1*1=e not in span(1)
+C3 Q: FI(b) conclusion system ranks (6, 7) (inconsistent)
+C2 Q: Theorem 9.17/Corollary ranks (9, 10); FI(b) ranks (56, 57) (both inconsistent)
+C2 Q: T inverse, basis pairs/triples, Jacobi, FI(b) premise and obstructions passed
+C1 F3: represented-product system ranks (5, 6) (inconsistent)
+C1 F3: basis structure constants and 9 elements checked exhaustively
+C3 F3: FI(b) conclusion system ranks (6, 7) (inconsistent)
+C2 F3: Theorem 9.17/Corollary ranks (9, 10); FI(b) ranks (56, 57) (both inconsistent)
+C2 F3: T inverse, 1000 basis triples, and all 59049 diagonal PA3 checks passed
+C1 F5: represented-product system ranks (5, 6) (inconsistent)
+C1 F5: basis structure constants and 25 elements checked exhaustively
+C3 F5: FI(b) conclusion system ranks (6, 7) (inconsistent)
+C2 F5: Theorem 9.17/Corollary ranks (9, 10); FI(b) ranks (56, 57) (both inconsistent)
+C2 F5: T inverse, basis pairs/triples, Jacobi, FI(b) premise and obstructions passed
+C3 F2: FI(b) conclusion system ranks (6, 7) (inconsistent)
+C3 F2: characteristic-2 FI(b) obstruction also passed
+ALL EXACT CHECKS PASSED
+Proof coverage: basis checks imply multilinear identities; Q follows from brace=T[,] with T bijective;
+C2 PA3 follows from x*x=(1/2)T([x,x])=0 (also exhaustively checked over F3).
+
+=== BD-53 RING M_n(R) CERTIFICATES (m1, Z, Z/4, Z[1/2]) ===
+=== 1. Integer parity certificate: *=xy over Z (and over Z/4) ===
+[E11,E12] = ((0, 1), (0, 0))  {E11,E12} for *=xy = ((0, 1), (0, 0))
+No S(E12) over Z has 2*S(E12)=E12: entry (1,2) would require 2s=1.
+Reducing mod 4 also impossible: 2s == 1 (mod 4) has no solution.
+
+=== 2. Lemma 9.15 over Z: *=2xy, bijective extension obstruction ===
+4x3 matrix M of T=2 Id_C:
+  [0, 0, 2]
+  [2, 0, 0]
+  [0, 2, 0]
+  [0, 0, -2]
+all 3x3 minors: [8, 0, 0, -8]  gcd = 8
+A completion to a 4x4 unimodular matrix needs the minors to generate Z;
+their ideal is 8Z != Z, so no bijective extension to M_2(Z) exists.
+
+=== 3. Theorem 9.16 over Z[1/2]: *=3xy, injective S exists but no bijection ===
+nonzero 3x3 minor of S = 27/8
+unit in Z[1/2]? False
+So 27/8 is not a unit of Z[1/2]; S admits no bijective extension to A.
+
+=== 4. Finite exact check over R=Z/4 (zero divisors, 2 not invertible) ===
+*=xy mod 4: third power associativity verified exhaustively on all 256 matrices.
+[E11,E12] mod4 = ((0, 1), (0, 0))  {E11,E12} = ((0, 1), (0, 0))
+No matrix M over Z/4 satisfies 2M=E12; hence Theorem 9.16 form is impossible.
+X=E11, Y=2E12: [X,Y] = ((0, 2), (0, 0))  nonzero?  True
+  {X,Y}=2[X,Y] mod4 = ((0, 0), (0, 0))
+Thus X*Y=Y*X although XY != YX: condition (i) fails over Z/4 for *=2xy.
+
+ALL EXACT CHECKS PASSED
+
+=== BD-53 SOCLE / TRANSPOSE F5 CERTIFICATES (m5) ===
+[1] M_3(F_5) mu-constraint: linear system rank = 9 / 9 unknowns; unique solution mu=0. PASS
+[2] M_2(F_5) transpose product: identity, Jacobi, and non-representability certified exactly. PASS
+All exact finite-field checks passed.
+
+=== BD-53 NON-UNITAL / UNITIZATION CERTIFICATES (m2) ===
+== A = T3^+ = strictly upper triangular 3x3 matrices ==
+associativity (exact integer table): OK
+centre dimension over F_3,F_5,F_7: [1, 1, 1]
+zLpd: space of bilinear scalar phi vanishing on commuting pairs has dim 1 (=dim[A,A]) for F_3,F_5,F_7: OK
+FI(a) with central constant c: rank(solution)=rank(representable)=9 over F_3,F_5,F_7,F_11: OK
+FI(b) fails on T3^+ with central c: solution dim 8, representable dim 6 over F_3,5,7,11: OK
+explicit FI(b) counterexample B0 (B(a,c)=a, B(b,c)=-b): cyclic identity OK on 27 basis triples
+B0 not in FI(b) conclusion form (rank inconsistency over F_3,5,7,11): OK
+T3^+ star: x*x=0 symbolically, hence third-power-associative: OK
+T3^+ star: brace {x,y}=omega(x,y) a on basis pairs: OK
+T3^+ star: [x,y]=omega c and {x,y}=omega a, so simultaneous vanishing: OK
+T3^+ star: Lie-admissible (Jacobi for brace on 27 basis triples): OK
+T3^+ star: brace(a,b)=a not in Fc, so literal Thm 9.17 form impossible: OK
+T3^+ star not in literal Cor 9.20 form (rank inconsistency over F_3,5,7): OK
+
+== A = T4^+ = strictly upper triangular 4x4 matrices ==
+associativity (exact integer table): OK
+centre dimension 1 over F_3,F_5,F_7 (center = F e14): OK
+H(x,x) premise [H(x,x),x]=0 as exact polynomial identity: OK
+T4^+ star: skew part equals standard commutator [x,y] exactly: OK => commutativity equivalence
+T4^+ star: third-power associativity as exact polynomial identity: OK
+T4^+ star: at x=e12, x*x=2e13 while literal Thm 9.16 RHS is in span(e12,e14); impossible
+
+== B = A^# = F 1 + T3^+ (unitization) ==
+associativity (exact integer table): OK
+unitization counterexample H: [H(x,x),x]=0 as exact polynomial identity: OK
+unitization counterexample H: at x=1+a, LHS=c not in span(1,a) where RHS lives: impossible
+rank corroboration FI(a) on B: solution dim 24, scalar-constant representable dim 15 over F_3,5,7: OK
+
+ALL EXACT CHECKS PASSED
+
+=== BD-53 PRIME FI / NONVANISHING FINITE CERTIFICATES (m10) ===
+nonvanishing M_2(F_2): 16 scalar/functional cases, rank criterion agrees
+nonvanishing M_2(F_3): 81 scalar/functional cases, rank criterion agrees
+nonvanishing M_2(F_5): 625 scalar/functional cases, rank criterion agrees
+nonvanishing M_2(F_7): 2401 scalar/functional cases, rank criterion agrees
+nonvanishing M_3(F_2): 512 scalar/functional cases, rank criterion agrees
+nonvanishing M_3(F_3): 19683 scalar/functional cases, rank criterion agrees
+nonvanishing M_4(F_2): 65536 scalar/functional cases, rank criterion agrees
+nonvanishing total: 88854 cases
+transpose M_2(F_2): comm-iff 256 pairs, Jacobi 64 unit triples, representations=0
+transpose M_2(F_3): comm-iff 6561 pairs, Jacobi 64 unit triples, representations=0
+transpose M_2(F_5): comm-iff 390625 pairs, Jacobi 64 unit triples, representations=0
+transpose M_2(F_7): comm-iff 16 pairs, Jacobi 64 unit triples, representations=0
+combined formula M_2(F_3): comm-iff 6561 pairs, third-power 81 elements, Jacobi 64 triples
+represented char-2 product M_2(F_2): comm-iff 256 pairs, Jacobi 4096 triples
+ALL EXACT CHECKS PASSED
+
+=== BD-53 PARAMETER KERNELS / FI DIMENSIONS / CHAR-|n COUNTEREXAMPLE (m6) ===
+n p family  #params  rank  nullity
+2 2 K_sym       15     14       1
+    kernel: [('alpha', 1), ('tau_00', 1), ('tau_11', 1), ('sigma_0_3', 1), ('sigma_1_2', 1)]
+2 2 T916        31     20      11
+2 2 T917         4      4       0
+2 2 C920        19     15       4
+2 3 K_sym       15     14       1
+    kernel: [('alpha', 2), ('tau_00', 1), ('tau_11', 1), ('sigma_0_3', 2), ('sigma_1_2', 1)]
+2 3 T916        31     26       5
+2 3 T917         4      4       0
+2 3 C920        19     18       1
+    kernel: [('alpha1', 1), ('alpha2', 1), ('tau_00', 2), ('tau_11', 2), ('sigma_0_3', 1), ('sigma_1_2', 2)]
+2 5 K_sym       15     14       1
+    kernel: [('alpha', 4), ('tau_00', 1), ('tau_11', 1), ('sigma_0_3', 4), ('sigma_1_2', 1)]
+2 5 T916        31     26       5
+2 5 T917         4      4       0
+2 5 C920        19     18       1
+    kernel: [('alpha1', 1), ('alpha2', 1), ('tau_00', 4), ('tau_11', 4), ('sigma_0_3', 1), ('sigma_1_2', 4)]
+2 7 K_sym       15     14       1
+    kernel: [('alpha', 6), ('tau_00', 1), ('tau_11', 1), ('sigma_0_3', 6), ('sigma_1_2', 1)]
+2 7 T916        31     26       5
+2 7 T917         4      4       0
+2 7 C920        19     18       1
+    kernel: [('alpha1', 1), ('alpha2', 1), ('tau_00', 6), ('tau_11', 6), ('sigma_0_3', 1), ('sigma_1_2', 6)]
+3 2 K_sym       55     55       0
+3 2 T916       136    118      18
+3 2 T917         9      9       0
+3 2 C920        64     56       8
+3 3 K_sym       55     55       0
+3 3 T916       136    127       9
+3 3 T917         9      9       0
+3 3 C920        64     64       0
+3 5 K_sym       55     55       0
+3 5 T916       136    127       9
+3 5 T917         9      9       0
+3 5 C920        64     64       0
+3 7 K_sym       55     55       0
+3 7 T916       136    127       9
+3 7 T917         9      9       0
+3 7 C920        64     64       0
+
+n=4 p=2 K_sym: #params=153 rank=153 nullity=0
+n=4 p=2 T917: #params=16 rank=16 nullity=0
+n=4 p=2 C920: #params=169 rank=154 nullity=15
+n=4 p=2 T916: #params=409 rank=377 nullity=32
+n=4 p=3 K_sym: #params=153 rank=153 nullity=0
+n=4 p=3 T917: #params=16 rank=16 nullity=0
+n=4 p=3 C920: #params=169 rank=169 nullity=0
+n=4 p=3 T916: #params=409 rank=393 nullity=16
+n=4 p=5 K_sym: #params=153 rank=153 nullity=0
+n=4 p=5 T917: #params=16 rank=16 nullity=0
+n=4 p=5 C920: #params=169 rank=169 nullity=0
+n=4 p=5 T916: #params=409 rank=393 nullity=16
+
+FI(a) n=2 p=3: dim solution(Q)=14, parametrized family dim=14, param nullity=1, P(param)=0: True, rank eqs=26, unknown dim=40, D=80
+FI(a) n=2 p=5: dim solution(Q)=14, parametrized family dim=14, param nullity=1, P(param)=0: True, rank eqs=26, unknown dim=40, D=80
+FI(a) n=3 p=3: dim solution(Q)=55, parametrized family dim=55, param nullity=0, P(param)=0: True, rank eqs=350, unknown dim=405, D=1485
+FI(a) n=3 p=5: dim solution(Q)=55, parametrized family dim=55, param nullity=0, P(param)=0: True, rank eqs=350, unknown dim=405, D=1485
+FI(b) n=2 p=2: total skew dim=24, dim Jacobi-space=13, dim full family(A,mu,nu)=10, dim (lambda,nu) family=7, P(params)=0 full: True, (lambda,nu) in kernel: True, param nullity=1, rank eqs=11
+FI(b) n=2 p=3: total skew dim=24, dim Jacobi-space=12, dim full family(A,mu,nu)=11, dim (lambda,nu) family=7, P(params)=0 full: False, (lambda,nu) in kernel: True, param nullity=0, rank eqs=12
+FI(b) n=2 p=5: total skew dim=24, dim Jacobi-space=12, dim full family(A,mu,nu)=11, dim (lambda,nu) family=7, P(params)=0 full: False, (lambda,nu) in kernel: True, param nullity=0, rank eqs=12
+FI(b) n=3 p=2: total skew dim=324, dim Jacobi-space=46, dim full family(A,mu,nu)=46, dim (lambda,nu) family=37, P(params)=0 full: True, (lambda,nu) in kernel: True, param nullity=0, rank eqs=278
+FI(b) n=3 p=3: total skew dim=324, dim Jacobi-space=37, dim full family(A,mu,nu)=46, dim (lambda,nu) family=37, P(params)=0 full: False, (lambda,nu) in kernel: True, param nullity=0, rank eqs=287
+FI(b) n=3 p=5: total skew dim=324, dim Jacobi-space=37, dim full family(A,mu,nu)=46, dim (lambda,nu) family=37, P(params)=0 full: False, (lambda,nu) in kernel: True, param nullity=0, rank eqs=287
+
+n=2 p=2: |M_n|=16, |sl_n|=8, #distinct commutators=8, sl_n subset commutators: True, commutators outside sl_n: 0
+n=2 p=3: |M_n|=81, |sl_n|=27, #distinct commutators=27, sl_n subset commutators: True, commutators outside sl_n: 0
+n=2 p=5: |M_n|=625, |sl_n|=125, #distinct commutators=125, sl_n subset commutators: True, commutators outside sl_n: 0
+n=3 p=2: |M_n|=512, |sl_n|=256, #distinct commutators=256, sl_n subset commutators: True, commutators outside sl_n: 0
+ALL COMMUTATOR COVERAGE CHECKS PASSED
+
+CHECK [A,B] = I: True
+A = [[0, 1, 0], [0, 0, 1], [0, 0, 0]]
+B = [[0, 0, 0], [1, 0, 0], [0, 2, 0]]
+CHECK delta(I) = 1: True
+CHECK third power-associative on all 3^9=19683 matrices: True
+CHECK Jacobi on all basis triples (hence Lie-admissible): True
+CHECK A*B = B*A: True
+CHECK AB != BA: True
+CHECK {A,B} = (0, 0, 0, 0, 0, 0, 0, 0, 0)
+CHECK z=I gives (alpha1-alpha2)z + 2 delta(z) I = (0, 0, 0, 0, 0, 0, 0, 0, 0) (zero in F_3)
+ALL CERTIFICATES PASSED
+
+=== BD-53 INFINITE-DIMENSIONAL OPERATOR ALGEBRA FINITE SANITY CHECKS (m7) ===
+ALL D10 EXACT CHECKS PASSED
+covered: recurrence at n=4; shift and central matrix-unit formulas at n=2,3
+infinite-dimensional claims: proved in proof.md, not asserted by finite enumeration
+=== BD-53 REPRODUCTION PASSED ===

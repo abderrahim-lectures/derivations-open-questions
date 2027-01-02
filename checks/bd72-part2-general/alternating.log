@@ -1,0 +1,36 @@
+symbolic outer-block expansion: exact match; corner components zero
+T_2(T_2(F_3)), z[x,y]: dimV=8, dimDer=8, dimGamma=4, dimStd=12, VsubsetStd=True, StdsubsetV=False
+T_2(T_2(F_3)), s3: dimV=9, dimDer=8, dimGamma=4, dimStd=12, VsubsetStd=False, StdsubsetV=False
+T_2(T_2(F_3)), [[x,y],z]: dimV=12, dimDer=8, dimGamma=4, dimStd=12, VsubsetStd=True, StdsubsetV=True
+T_2(T_2(F_3)), [[x,z],y]: dimV=12, dimDer=8, dimGamma=4, dimStd=12, VsubsetStd=True, StdsubsetV=True
+T_2(F_2), D(X)=x11*E_12: 27 basis triples pass; outside Der+all central maps
+T_3(F_2), D(X)=x11*E_13: 216 basis triples pass; outside Der+all central maps
+T_4(F_2), D(X)=x11*E_14: 1000 basis triples pass; outside Der+all central maps
+T_2(F_3), D(X)=x11*E_12: 27 basis triples pass; outside Der+all central maps
+T_3(F_3), D(X)=x11*E_13: 216 basis triples pass; outside Der+all central maps
+T_4(F_3), D(X)=x11*E_14: 1000 basis triples pass; outside Der+all central maps
+T_2(F_5), D(X)=x11*E_12: 27 basis triples pass; outside Der+all central maps
+T_3(F_5), D(X)=x11*E_13: 216 basis triples pass; outside Der+all central maps
+T_4(F_5), D(X)=x11*E_14: 1000 basis triples pass; outside Der+all central maps
+T_5(F_3), D(X)=x11*E_15: 3375 basis triples pass; outside Der+all central maps
+T_2(T_2(F_2)), u=inner E12: 729 basis triples pass; outside Der+all central maps
+T_2(T_2(F_2)): unit, associativity, and commutator annihilation pass
+T_2(T_2(F_3)), u=inner E12: 729 basis triples pass; outside Der+all central maps
+T_2(T_2(F_3)): unit, associativity, and commutator annihilation pass
+T_2(T_2(F_5)), u=inner E12: 729 basis triples pass; outside Der+all central maps
+T_2(T_2(F_5)): unit, associativity, and commutator annihilation pass
+negative control T_2(T_2(F_3)), u=inner E11: identity fails as expected
+BlockUpper(1,F_2), commutative corners: 27 basis triples pass; outside Der+all central maps
+BlockUpper(2,F_2), commutative corners: 64 basis triples pass; outside Der+all central maps
+BlockUpper(3,F_2), commutative corners: 125 basis triples pass; outside Der+all central maps
+BlockUpper(1,F_3), commutative corners: 27 basis triples pass; outside Der+all central maps
+BlockUpper(2,F_3), commutative corners: 64 basis triples pass; outside Der+all central maps
+BlockUpper(3,F_3), commutative corners: 125 basis triples pass; outside Der+all central maps
+BlockUpper(1,F_5), commutative corners: 27 basis triples pass; outside Der+all central maps
+BlockUpper(2,F_5), commutative corners: 64 basis triples pass; outside Der+all central maps
+BlockUpper(3,F_5), commutative corners: 125 basis triples pass; outside Der+all central maps
+Star3Min(F_2), maximal u=E_01: 343 basis triples pass; outside Der+all central maps
+Diamond4(F_2), maximal u=E_03: 729 basis triples pass; outside Der+all central maps
+Star3Min(F_3), maximal u=E_01: 343 basis triples pass; outside Der+all central maps
+Diamond4(F_3), maximal u=E_03: 729 basis triples pass; outside Der+all central maps
+ALL ALTERNATING-OBSTRUCTION CHECKS PASSED

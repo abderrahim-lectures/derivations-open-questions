@@ -1,0 +1,15 @@
+Zbl 1044.46046  https://zbmath.org/1916638  (zbMATH id 1916638)
+title:      Range-inclusive maps on \(C^*\)-algebras.
+authors:    Kissin, E. [kissin.edward-v]; Shulman, V. S. [shulman.victor-s]
+source:     Q. J. Math. 53, No. 4, 455-465 (2002).
+year:       2002 | journal article | English | database Zbl
+MSC 2020:   46L05 (primary) General theory of \(C^*\)-algebras
+            47B48 Linear operators on Banach algebras
+keywords:   maps on C*-algebras; range-inclusive maps
+links:      doi 10.1093/qjmath/53.4.455 https://doi.org/10.1093/qjmath/53.4.455
+references: 18, 18 of them matched to zbMATH documents
+
+[review by Cătălin Badea (signed Cătălin Badea (Villeneuve d'Ascq)), English]
+Much work has been done on functional identities satisfied by derivations, automorphisms and some other special additive maps on rings. The aim of this paper is to introduce into this subject the techniques of the theory of range inclusion for normal derivations on C*-algebras. Several results are obtained for the so-called range-inclusive maps.
+
+zbMATH Open data, CC BY-SA 4.0 unless the record names another licence; a review is by the reviewer named above.

@@ -1,0 +1,235 @@
+BD-76 exact reproduction (exact arithmetic only; no floating point, no randomized checks)
+=== check_bd76.py (coordinator checker) ===
+BD-76 exact finite-field census (all arithmetic exact)
+Right ideals of M_d(F_q): all right ideals are rho_W = {maps with image in W}
+for a subspace W of F_q^d; GL_d(F_q) acts transitively on subspaces of fixed
+dimension and conjugation preserves the problem, so one coordinate subspace per
+dimension k (rows=[0..k-1], |S|=k=dim W) tests every isomorphism class.
+Additive maps are F_p-linear; [f(x),x]_n=0 is linear in f for fixed x.
+
+=== trace formula [y,x]_n = tr(x)^(n-1) [y,x] in M_2(F), char F = 2 ===
+  GF(2): formula checked for all x,y in M_2 and n=1..5: True
+  GF(4): formula checked for all x,y in M_2 and n=1..5: True
+
+=== [rho,rho]rho = 0 criterion for small right ideals of M_d(F) ===
+  d=2 GF(2) |S|=1 |rho|=4: [rho,rho]rho=0 -> True (criterion True)
+  d=2 GF(2) |S|=2 |rho|=16: [rho,rho]rho=0 -> False (criterion False)
+  d=2 GF(3) |S|=1 |rho|=9: [rho,rho]rho=0 -> True (criterion True)
+  d=2 GF(3) |S|=2 |rho|=81: skipped exhaustive; criterion [rho,rho]rho=0 -> False
+  d=3 GF(2) |S|=1 |rho|=8: [rho,rho]rho=0 -> True (criterion True)
+  d=3 GF(2) |S|=2 |rho|=64: skipped exhaustive; criterion [rho,rho]rho=0 -> False
+  d=3 GF(2) |S|=3 |rho|=512: skipped exhaustive; criterion [rho,rho]rho=0 -> False
+
+=== M_2(F_2) minimal right ideal: explicit nonstandard witness ===
+  n=2: [f(x),x]_n = 0 for all x in rho: True
+  n=3: [f(x),x]_n = 0 for all x in rho: True
+  n=4: [f(x),x]_n = 0 for all x in rho: True
+  n=5: [f(x),x]_n = 0 for all x in rho: True
+  n=6: [f(x),x]_n = 0 for all x in rho: True
+  n=7: [f(x),x]_n = 0 for all x in rho: True
+  [f(E12),E12] = E12 != 0: True
+
+=== semiprime one-sided-ideal counterexample R=M2(F2)xM2(F2) ===
+  R semiprime (aRa=0 => a=0, exhaustive): True
+  rho nonzero right ideal: True
+  [rho,rho]rho != 0 (witness [E12,E21]E21 = E21): True
+  [f(x),x]_n=0 for all x in rho, n=1..5: True
+  f is a standard form lambda*x+mu(x), mu:rho->C: False
+  (exhausted all 4 choices of lambda and all 256 additive mu: none works)
+  SEMIPRIME ONE-SIDED COUNTEREXAMPLE VERIFIED
+
+=== census: solution space S_n vs standard-form space T ===
+  d=2 field=GF(2) rows=[0] |S|=1 dim_Fp(rho)=2 nvars=8 [rho,rho]rho=0:True
+    n=1: rank=5 dimS=3 dimT=3 equal=True early_stop=False time=0.0s
+    n=2: rank=4 dimS=4 dimT=3 equal=False early_stop=False time=0.0s
+    n=3: rank=4 dimS=4 dimT=3 equal=False early_stop=False time=0.0s
+    n=4: rank=4 dimS=4 dimT=3 equal=False early_stop=False time=0.0s
+    n=5: rank=4 dimS=4 dimT=3 equal=False early_stop=False time=0.0s
+    n=6: rank=4 dimS=4 dimT=3 equal=False early_stop=False time=0.0s
+  d=2 field=GF(2) rows=[0, 1] |S|=2 dim_Fp(rho)=4 nvars=16 [rho,rho]rho=0:False
+    n=1: rank=11 dimS=5 dimT=5 equal=True early_stop=True time=0.0s
+    n=2: rank=11 dimS=5 dimT=5 equal=True early_stop=True time=0.0s
+    n=3: rank=11 dimS=5 dimT=5 equal=True early_stop=True time=0.0s
+    n=4: rank=11 dimS=5 dimT=5 equal=True early_stop=True time=0.0s
+    n=5: rank=11 dimS=5 dimT=5 equal=True early_stop=True time=0.0s
+    n=6: rank=11 dimS=5 dimT=5 equal=True early_stop=True time=0.0s
+  d=2 field=GF(3) rows=[0] |S|=1 dim_Fp(rho)=2 nvars=8 [rho,rho]rho=0:True
+    n=1: rank=5 dimS=3 dimT=3 equal=True early_stop=True time=0.0s
+    n=2: rank=5 dimS=3 dimT=3 equal=True early_stop=True time=0.0s
+    n=3: rank=5 dimS=3 dimT=3 equal=True early_stop=True time=0.0s
+    n=4: rank=5 dimS=3 dimT=3 equal=True early_stop=True time=0.0s
+  d=2 field=GF(3) rows=[0, 1] |S|=2 dim_Fp(rho)=4 nvars=16 [rho,rho]rho=0:False
+    n=1: rank=11 dimS=5 dimT=5 equal=True early_stop=True time=0.0s
+    n=2: rank=11 dimS=5 dimT=5 equal=True early_stop=True time=0.0s
+    n=3: rank=11 dimS=5 dimT=5 equal=True early_stop=True time=0.0s
+    n=4: rank=11 dimS=5 dimT=5 equal=True early_stop=True time=0.0s
+  d=2 field=GF(5) rows=[0] |S|=1 dim_Fp(rho)=2 nvars=8 [rho,rho]rho=0:True
+    n=1: rank=5 dimS=3 dimT=3 equal=True early_stop=True time=0.0s
+    n=2: rank=5 dimS=3 dimT=3 equal=True early_stop=True time=0.0s
+    n=3: rank=5 dimS=3 dimT=3 equal=True early_stop=True time=0.0s
+    n=4: rank=5 dimS=3 dimT=3 equal=True early_stop=True time=0.0s
+  d=2 field=GF(5) rows=[0, 1] |S|=2 dim_Fp(rho)=4 nvars=16 [rho,rho]rho=0:False
+    n=1: rank=11 dimS=5 dimT=5 equal=True early_stop=True time=0.01s
+    n=2: rank=11 dimS=5 dimT=5 equal=True early_stop=True time=0.01s
+    n=3: rank=11 dimS=5 dimT=5 equal=True early_stop=True time=0.01s
+    n=4: rank=11 dimS=5 dimT=5 equal=True early_stop=True time=0.02s
+  d=2 field=GF(4) rows=[0] |S|=1 dim_Fp(rho)=4 nvars=32 [rho,rho]rho=0:True
+    n=1: rank=22 dimS=10 dimT=10 equal=True early_stop=True time=0.0s
+    n=2: rank=22 dimS=10 dimT=10 equal=True early_stop=True time=0.0s
+    n=3: rank=22 dimS=10 dimT=10 equal=True early_stop=True time=0.0s
+    n=4: rank=22 dimS=10 dimT=10 equal=True early_stop=True time=0.0s
+  d=2 field=GF(4) rows=[0, 1] |S|=2 dim_Fp(rho)=8 nvars=64 [rho,rho]rho=0:False
+    n=1: rank=46 dimS=18 dimT=18 equal=True early_stop=True time=0.01s
+    n=2: rank=46 dimS=18 dimT=18 equal=True early_stop=True time=0.02s
+    n=3: rank=46 dimS=18 dimT=18 equal=True early_stop=True time=0.03s
+    n=4: rank=46 dimS=18 dimT=18 equal=True early_stop=True time=0.03s
+  d=2 field=GF(8) rows=[0] |S|=1 dim_Fp(rho)=6 nvars=72 [rho,rho]rho=0:True
+    n=1: rank=51 dimS=21 dimT=21 equal=True early_stop=True time=0.0s
+    n=2: rank=51 dimS=21 dimT=21 equal=True early_stop=True time=0.01s
+    n=3: rank=51 dimS=21 dimT=21 equal=True early_stop=True time=0.01s
+  d=2 field=GF(8) rows=[0, 1] |S|=2 dim_Fp(rho)=12 nvars=144 [rho,rho]rho=0:False
+    n=1: rank=105 dimS=39 dimT=39 equal=True early_stop=True time=0.78s
+  d=3 field=GF(2) rows=[0] |S|=1 dim_Fp(rho)=3 nvars=27 [rho,rho]rho=0:True
+    n=1: rank=18 dimS=9 dimT=4 equal=False early_stop=False time=0.0s
+    n=2: rank=14 dimS=13 dimT=4 equal=False early_stop=False time=0.0s
+    n=3: rank=14 dimS=13 dimT=4 equal=False early_stop=False time=0.0s
+    n=4: rank=14 dimS=13 dimT=4 equal=False early_stop=False time=0.0s
+  d=3 field=GF(2) rows=[0, 1] |S|=2 dim_Fp(rho)=6 nvars=54 [rho,rho]rho=0:False
+    n=1: rank=47 dimS=7 dimT=7 equal=True early_stop=True time=0.01s
+    n=2: rank=47 dimS=7 dimT=7 equal=True early_stop=True time=0.01s
+    n=3: rank=47 dimS=7 dimT=7 equal=True early_stop=True time=0.02s
+    n=4: rank=47 dimS=7 dimT=7 equal=True early_stop=True time=0.02s
+  d=3 field=GF(2) rows=[0, 1, 2] |S|=3 dim_Fp(rho)=9 nvars=81 [rho,rho]rho=0:False
+    n=1: rank=71 dimS=10 dimT=10 equal=True early_stop=True time=0.06s
+    n=2: rank=71 dimS=10 dimT=10 equal=True early_stop=True time=0.07s
+    n=3: rank=71 dimS=10 dimT=10 equal=True early_stop=True time=0.09s
+  d=4 field=GF(2) rows=[0] |S|=1 dim_Fp(rho)=4 nvars=64 [rho,rho]rho=0:True
+    n=1: rank=42 dimS=22 dimT=5 equal=False early_stop=False time=0.0s
+    n=2: rank=33 dimS=31 dimT=5 equal=False early_stop=False time=0.01s
+    n=3: rank=33 dimS=31 dimT=5 equal=False early_stop=False time=0.01s
+  d=4 field=GF(2) rows=[0, 1] |S|=2 dim_Fp(rho)=8 nvars=128 [rho,rho]rho=0:False
+    n=1: rank=119 dimS=9 dimT=9 equal=True early_stop=True time=0.05s
+    n=2: rank=119 dimS=9 dimT=9 equal=True early_stop=True time=0.08s
+  d=4 field=GF(2) rows=[0, 1, 2] |S|=3 dim_Fp(rho)=12 nvars=192 [rho,rho]rho=0:False
+    n=1: rank=179 dimS=13 dimT=13 equal=True early_stop=True time=0.79s
+    n=2: rank=179 dimS=13 dimT=13 equal=True early_stop=True time=1.29s
+
+ALL BD-76 CHECKS PASSED in 15.9s
+=== independent_audit/independent_bd76.py special ===
+trace formula GF(2) n=1..5: True
+trace formula GF(4) n=1..5: True
+exception witness n=1: False
+exception witness n=2: True
+exception witness n=3: True
+exception witness n=4: True
+exception witness n=5: True
+exception witness n=6: True
+exception witness [f(E12),E12] != 0: True
+semiprime=True right_ideal=True bracket_nonzero=True engel_n1_to_5=True standard=False
+=== independent_audit/independent_bd76.py basic ===
+d=2 GF(2) rows=[0] nvars=8 dimT=3
+  n=1 rank=5 dimS=3 dimT=3 equal=True early=True x_seen=4 time=0.000s
+  n=2 rank=4 dimS=4 dimT=3 equal=False early=False x_seen=4 time=0.000s
+    nonstandard_witness=True
+    witness=[((0, 0, 0), (1, 0, 0, 0)), ((0, 1, 0), (0, 0, 0, 1))]
+  n=3 rank=4 dimS=4 dimT=3 equal=False early=False x_seen=4 time=0.000s
+    nonstandard_witness=True
+    witness=[((0, 0, 0), (1, 0, 0, 0)), ((0, 1, 0), (0, 0, 0, 1))]
+  n=4 rank=4 dimS=4 dimT=3 equal=False early=False x_seen=4 time=0.000s
+    nonstandard_witness=True
+    witness=[((0, 0, 0), (1, 0, 0, 0)), ((0, 1, 0), (0, 0, 0, 1))]
+  n=5 rank=4 dimS=4 dimT=3 equal=False early=False x_seen=4 time=0.000s
+    nonstandard_witness=True
+    witness=[((0, 0, 0), (1, 0, 0, 0)), ((0, 1, 0), (0, 0, 0, 1))]
+  n=6 rank=4 dimS=4 dimT=3 equal=False early=False x_seen=4 time=0.000s
+    nonstandard_witness=True
+    witness=[((0, 0, 0), (1, 0, 0, 0)), ((0, 1, 0), (0, 0, 0, 1))]
+d=2 GF(2) rows=[0, 1] nvars=16 dimT=5
+  n=1 rank=11 dimS=5 dimT=5 equal=True early=True x_seen=11 time=0.000s
+  n=2 rank=11 dimS=5 dimT=5 equal=True early=True x_seen=11 time=0.000s
+  n=3 rank=11 dimS=5 dimT=5 equal=True early=True x_seen=11 time=0.000s
+  n=4 rank=11 dimS=5 dimT=5 equal=True early=True x_seen=11 time=0.001s
+  n=5 rank=11 dimS=5 dimT=5 equal=True early=True x_seen=11 time=0.001s
+  n=6 rank=11 dimS=5 dimT=5 equal=True early=True x_seen=11 time=0.001s
+d=2 GF(3) rows=[0] nvars=8 dimT=3
+  n=1 rank=5 dimS=3 dimT=3 equal=True early=True x_seen=5 time=0.000s
+  n=2 rank=5 dimS=3 dimT=3 equal=True early=True x_seen=6 time=0.000s
+  n=3 rank=5 dimS=3 dimT=3 equal=True early=True x_seen=6 time=0.000s
+  n=4 rank=5 dimS=3 dimT=3 equal=True early=True x_seen=6 time=0.000s
+d=2 GF(3) rows=[0, 1] nvars=16 dimT=5
+  n=1 rank=11 dimS=5 dimT=5 equal=True early=True x_seen=31 time=0.001s
+  n=2 rank=11 dimS=5 dimT=5 equal=True early=True x_seen=31 time=0.002s
+  n=3 rank=11 dimS=5 dimT=5 equal=True early=True x_seen=31 time=0.002s
+  n=4 rank=11 dimS=5 dimT=5 equal=True early=True x_seen=31 time=0.003s
+d=2 GF(5) rows=[0] nvars=8 dimT=3
+  n=1 rank=5 dimS=3 dimT=3 equal=True early=True x_seen=7 time=0.000s
+  n=2 rank=5 dimS=3 dimT=3 equal=True early=True x_seen=8 time=0.000s
+  n=3 rank=5 dimS=3 dimT=3 equal=True early=True x_seen=8 time=0.000s
+  n=4 rank=5 dimS=3 dimT=3 equal=True early=True x_seen=8 time=0.001s
+d=2 GF(5) rows=[0, 1] nvars=16 dimT=5
+  n=1 rank=11 dimS=5 dimT=5 equal=True early=True x_seen=131 time=0.012s
+  n=2 rank=11 dimS=5 dimT=5 equal=True early=True x_seen=131 time=0.011s
+  n=3 rank=11 dimS=5 dimT=5 equal=True early=True x_seen=131 time=0.011s
+  n=4 rank=11 dimS=5 dimT=5 equal=True early=True x_seen=131 time=0.014s
+d=2 GF(4) rows=[0] nvars=32 dimT=10
+  n=1 rank=22 dimS=10 dimT=10 equal=True early=True x_seen=10 time=0.001s
+  n=2 rank=22 dimS=10 dimT=10 equal=True early=True x_seen=11 time=0.001s
+  n=3 rank=22 dimS=10 dimT=10 equal=True early=True x_seen=11 time=0.001s
+  n=4 rank=22 dimS=10 dimT=10 equal=True early=True x_seen=11 time=0.001s
+d=2 GF(4) rows=[0, 1] nvars=64 dimT=18
+  n=1 rank=46 dimS=18 dimT=18 equal=True early=True x_seen=133 time=0.012s
+  n=2 rank=46 dimS=18 dimT=18 equal=True early=True x_seen=133 time=0.017s
+  n=3 rank=46 dimS=18 dimT=18 equal=True early=True x_seen=133 time=0.022s
+  n=4 rank=46 dimS=18 dimT=18 equal=True early=True x_seen=133 time=0.025s
+d=2 GF(8) rows=[0] nvars=72 dimT=21
+  n=1 rank=51 dimS=21 dimT=21 equal=True early=True x_seen=34 time=0.004s
+  n=2 rank=51 dimS=21 dimT=21 equal=True early=True x_seen=34 time=0.005s
+  n=3 rank=51 dimS=21 dimT=21 equal=True early=True x_seen=34 time=0.007s
+  n=4 rank=51 dimS=21 dimT=21 equal=True early=True x_seen=34 time=0.007s
+d=2 GF(8) rows=[0, 1] nvars=144 dimT=39
+  n=1 rank=105 dimS=39 dimT=39 equal=True early=True x_seen=2057 time=0.581s
+  n=2 rank=105 dimS=39 dimT=39 equal=True early=True x_seen=2057 time=1.068s
+d=3 GF(2) rows=[0] nvars=27 dimT=4
+  n=1 rank=18 dimS=9 dimT=4 equal=False early=False x_seen=8 time=0.001s
+    nonstandard_witness=True
+    witness=[((0, 0, 0), (0, 0, 0, 0, 1, 0, 0, 0, 0)), ((0, 1, 0), (0, 1, 0, 0, 0, 0, 0, 0, 0)), ((0, 2, 0), (0, 0, 0, 0, 0, 0, 0, 0, 0))]
+  n=2 rank=14 dimS=13 dimT=4 equal=False early=False x_seen=8 time=0.001s
+    nonstandard_witness=True
+    witness=[((0, 0, 0), (1, 0, 0, 0, 0, 0, 0, 0, 0)), ((0, 1, 0), (0, 0, 0, 0, 1, 0, 0, 0, 0)), ((0, 2, 0), (0, 0, 0, 0, 0, 0, 0, 0, 1))]
+  n=3 rank=14 dimS=13 dimT=4 equal=False early=False x_seen=8 time=0.001s
+    nonstandard_witness=True
+    witness=[((0, 0, 0), (1, 0, 0, 0, 0, 0, 0, 0, 0)), ((0, 1, 0), (0, 0, 0, 0, 1, 0, 0, 0, 0)), ((0, 2, 0), (0, 0, 0, 0, 0, 0, 0, 0, 1))]
+  n=4 rank=14 dimS=13 dimT=4 equal=False early=False x_seen=8 time=0.002s
+    nonstandard_witness=True
+    witness=[((0, 0, 0), (1, 0, 0, 0, 0, 0, 0, 0, 0)), ((0, 1, 0), (0, 0, 0, 0, 1, 0, 0, 0, 0)), ((0, 2, 0), (0, 0, 0, 0, 0, 0, 0, 0, 1))]
+d=3 GF(2) rows=[0, 1] nvars=54 dimT=7
+  n=1 rank=47 dimS=7 dimT=7 equal=True early=True x_seen=37 time=0.004s
+  n=2 rank=47 dimS=7 dimT=7 equal=True early=True x_seen=37 time=0.006s
+  n=3 rank=47 dimS=7 dimT=7 equal=True early=True x_seen=37 time=0.008s
+  n=4 rank=47 dimS=7 dimT=7 equal=True early=True x_seen=37 time=0.009s
+d=3 GF(2) rows=[0, 1, 2] nvars=81 dimT=10
+  n=1 rank=71 dimS=10 dimT=10 equal=True early=True x_seen=261 time=0.040s
+  n=2 rank=71 dimS=10 dimT=10 equal=True early=True x_seen=261 time=0.055s
+  n=3 rank=71 dimS=10 dimT=10 equal=True early=True x_seen=261 time=0.070s
+  n=4 rank=71 dimS=10 dimT=10 equal=True early=True x_seen=261 time=0.084s
+d=4 GF(2) rows=[0, 1] nvars=128 dimT=9
+  n=1 rank=119 dimS=9 dimT=9 equal=True early=True x_seen=137 time=0.037s
+  n=2 rank=119 dimS=9 dimT=9 equal=True early=True x_seen=137 time=0.052s
+=== independent_audit/additional_checks.py ===
+additive subgroups of M2(F2): 67
+right ideals (mask, cardinality, F2-dimension):
+  0001 size=1 dim=0
+  000f size=4 dim=2
+  1111 size=4 dim=2
+  8421 size=4 dim=2
+  ffff size=16 dim=4
+base row ideal mask=1111
+minimal mask=000f conjugate_to_row=True triple_product_zero=True
+minimal mask=1111 conjugate_to_row=True triple_product_zero=True
+minimal mask=8421 conjugate_to_row=True triple_product_zero=True
+E22*E11R == 0: True E22 nonzero: True
+map census mask=000f standard=8 n=1:S=8,nonstd=0, n=2:S=16,nonstd=8, n=3:S=16,nonstd=8, n=4:S=16,nonstd=8
+map census mask=1111 standard=8 n=1:S=8,nonstd=0, n=2:S=16,nonstd=8, n=3:S=16,nonstd=8, n=4:S=16,nonstd=8
+map census mask=8421 standard=8 n=1:S=8,nonstd=0, n=2:S=16,nonstd=8, n=3:S=16,nonstd=8, n=4:S=16,nonstd=8
+ALL ADDITIONAL EXACT CHECKS PASSED
+ALL BD-76 REPRODUCTION CHECKS PASSED

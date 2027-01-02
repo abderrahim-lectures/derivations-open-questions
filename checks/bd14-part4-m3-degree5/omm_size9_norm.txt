@@ -1,0 +1,20 @@
+=== BD-14 part 4: size-9 residual census and cut templates ===
+BUILD: scan9p and template9 compiled
+SCAN c=1: pinned exact residual file verified: 19 supports, SHA-256 61a92b09d8382bdeddd08b2bedd153bcaaba630005138f4980c4ecd6c71e1bc3
+SCAN c=2: pinned exact residual file verified: 652 supports, SHA-256 bf7ef7eb5976c4fb50ce3ae37c0194af4c867837809a6407bcffd0858a782219
+SCAN c=3: pinned exact residual file verified: 930 supports, SHA-256 4ac9fed14227aa2773c7dec51c9f81b7f564cfc458c489c0f17235bdd8a5f191
+SCAN c=4: pinned exact residual file verified: 5156 supports, SHA-256 6cedc53a6bb9ab561c800f3d07f804260de934a4667c2973ae991280a7d7144e
+SCAN pinned total: 19+652+930+5156 = 6757 residual supports
+TEMPLATE SEARCH: 752 cases / 752 connected spanning trees / 911 edges | MATCH stored certificate
+CHECK residual scan counts: c=1..4 = [19, 652, 930, 5156] total 6757
+CHECK all 6757 raw residual supports pass the exact residual filters
+CHECK orbit census: 670 orbits, size distribution 654x240 + 16x120 = 158880 supports
+CHECK c=1 residual orbits = exact 2,280-support C_9 class (11 orbits); 659 orbits = 156600 supports outside C_9
+CHECK all 659 outside-C9 residual reps have K cap P[S]=0 over every field (120x9 SNF = 1^9)
+CHECK all 10050 cut matrices have unit nonzero Smith invariant factors (10038 rank-deficient, 12 full rank)
+CHECK 752 full-support-eligible (rep,cut) cases: unit basis SNF, component-supported, private coordinates
+CHECK 911 exact matrix-unit template edges on 752 cases: all evaluations and sparse criteria pass; every component graph connected
+CHECK eligible-case coverage: 752 cases, 657 reps with eligible cuts, 2 outside-C9 reps with none
+=== ALL BD-14 PART-4 SIZE-9 CHECKS PASSED (EVERY FIELD) ===
+ALL M9 RESIDUAL-EXTENSION CERTIFICATES PASSED OVER EVERY FIELD
+verification seconds 87.861

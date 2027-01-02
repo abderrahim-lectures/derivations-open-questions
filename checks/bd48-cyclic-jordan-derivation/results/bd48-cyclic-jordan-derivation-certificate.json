@@ -1,0 +1,645 @@
+{
+  "task": "BD-48",
+  "source": "Bresar 2021, Zero Product Determined Algebras, p. 103, Question (1) after Theorem 6.16",
+  "status": "REFUTED by a 4-dimensional counterexample",
+  "A0": {
+    "basis": [
+      "e1",
+      "e2",
+      "e3",
+      "z"
+    ],
+    "structure_constants": [
+      [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    ],
+    "phi_matrix": [
+      [
+        0,
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "checks": {
+      "name": "A0 (4-dimensional, nonunital)",
+      "n": 4,
+      "associativity_checked": 256,
+      "associativity_failures": [],
+      "skew_checked": 16,
+      "skew_failures": [],
+      "jordan_trilinear_checked": 64,
+      "jordan_trilinear_failures": [],
+      "basis_square_jordan_checked": 16,
+      "basis_square_jordan_failures": [],
+      "derivation_defect_checked": 64,
+      "derivation_defect_nonzero": [
+        [
+          0,
+          1,
+          2,
+          -1
+        ],
+        [
+          0,
+          2,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          2,
+          0,
+          -1
+        ],
+        [
+          2,
+          0,
+          1,
+          -1
+        ],
+        [
+          2,
+          1,
+          0,
+          1
+        ]
+      ],
+      "dimensions": {
+        "skew_forms": 6,
+        "jordan_equations_checked": 64,
+        "jordan_rank": 0,
+        "cyclic_jordan_dim": 6,
+        "derivation_rank": 1,
+        "derivation_dim": 5,
+        "gap": 1
+      },
+      "commutator_span_dim": 1,
+      "inner_derivation_dim": 1,
+      "anticommute_and_squares_zero": [
+        16,
+        [],
+        4,
+        []
+      ]
+    },
+    "derivation_law_at_e1_e2_e3": {
+      "lhs": 0,
+      "rhs": -1,
+      "fails": true
+    }
+  },
+  "A1_unitization": {
+    "basis": [
+      "1",
+      "e1",
+      "e2",
+      "e3",
+      "z"
+    ],
+    "structure_constants": [
+      [
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    ],
+    "phi_matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "checks": {
+      "name": "A1 (5-dimensional, unital unitization)",
+      "n": 5,
+      "associativity_checked": 625,
+      "associativity_failures": [],
+      "skew_checked": 25,
+      "skew_failures": [],
+      "jordan_trilinear_checked": 125,
+      "jordan_trilinear_failures": [],
+      "basis_square_jordan_checked": 25,
+      "basis_square_jordan_failures": [],
+      "derivation_defect_checked": 125,
+      "derivation_defect_nonzero": [
+        [
+          1,
+          2,
+          3,
+          -1
+        ],
+        [
+          1,
+          3,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          3,
+          1
+        ],
+        [
+          2,
+          3,
+          1,
+          -1
+        ],
+        [
+          3,
+          1,
+          2,
+          -1
+        ],
+        [
+          3,
+          2,
+          1,
+          1
+        ]
+      ],
+      "dimensions": {
+        "skew_forms": 10,
+        "jordan_equations_checked": 125,
+        "jordan_rank": 4,
+        "cyclic_jordan_dim": 6,
+        "derivation_rank": 5,
+        "derivation_dim": 5,
+        "gap": 1
+      },
+      "commutator_span_dim": 1,
+      "inner_derivation_dim": 1,
+      "anticommute_and_squares_zero": null
+    },
+    "derivation_law_at_e1_e2_e3": {
+      "lhs": 0,
+      "rhs": -1,
+      "fails": true
+    }
+  },
+  "mod_p_checks": {
+    "A0": [
+      {
+        "p": 2,
+        "associative": true,
+        "skew": true,
+        "jordan_trilinear": true,
+        "defect_nonzero": true,
+        "derivation_law_lhs": 0,
+        "derivation_law_rhs": 1,
+        "derivation_law_fails": true
+      },
+      {
+        "p": 3,
+        "associative": true,
+        "skew": true,
+        "jordan_trilinear": true,
+        "defect_nonzero": true,
+        "derivation_law_lhs": 0,
+        "derivation_law_rhs": 2,
+        "derivation_law_fails": true
+      },
+      {
+        "p": 5,
+        "associative": true,
+        "skew": true,
+        "jordan_trilinear": true,
+        "defect_nonzero": true,
+        "derivation_law_lhs": 0,
+        "derivation_law_rhs": 4,
+        "derivation_law_fails": true
+      },
+      {
+        "p": 7,
+        "associative": true,
+        "skew": true,
+        "jordan_trilinear": true,
+        "defect_nonzero": true,
+        "derivation_law_lhs": 0,
+        "derivation_law_rhs": 6,
+        "derivation_law_fails": true
+      },
+      {
+        "p": 101,
+        "associative": true,
+        "skew": true,
+        "jordan_trilinear": true,
+        "defect_nonzero": true,
+        "derivation_law_lhs": 0,
+        "derivation_law_rhs": 100,
+        "derivation_law_fails": true
+      },
+      {
+        "p": 1000003,
+        "associative": true,
+        "skew": true,
+        "jordan_trilinear": true,
+        "defect_nonzero": true,
+        "derivation_law_lhs": 0,
+        "derivation_law_rhs": 1000002,
+        "derivation_law_fails": true
+      }
+    ],
+    "A1": [
+      {
+        "p": 2,
+        "associative": true,
+        "skew": true,
+        "jordan_trilinear": true,
+        "defect_nonzero": true,
+        "derivation_law_lhs": 0,
+        "derivation_law_rhs": 1,
+        "derivation_law_fails": true
+      },
+      {
+        "p": 3,
+        "associative": true,
+        "skew": true,
+        "jordan_trilinear": true,
+        "defect_nonzero": true,
+        "derivation_law_lhs": 0,
+        "derivation_law_rhs": 2,
+        "derivation_law_fails": true
+      },
+      {
+        "p": 5,
+        "associative": true,
+        "skew": true,
+        "jordan_trilinear": true,
+        "defect_nonzero": true,
+        "derivation_law_lhs": 0,
+        "derivation_law_rhs": 4,
+        "derivation_law_fails": true
+      },
+      {
+        "p": 7,
+        "associative": true,
+        "skew": true,
+        "jordan_trilinear": true,
+        "defect_nonzero": true,
+        "derivation_law_lhs": 0,
+        "derivation_law_rhs": 6,
+        "derivation_law_fails": true
+      },
+      {
+        "p": 101,
+        "associative": true,
+        "skew": true,
+        "jordan_trilinear": true,
+        "defect_nonzero": true,
+        "derivation_law_lhs": 0,
+        "derivation_law_rhs": 100,
+        "derivation_law_fails": true
+      },
+      {
+        "p": 1000003,
+        "associative": true,
+        "skew": true,
+        "jordan_trilinear": true,
+        "defect_nonzero": true,
+        "derivation_law_lhs": 0,
+        "derivation_law_rhs": 1000002,
+        "derivation_law_fails": true
+      }
+    ]
+  }
+}

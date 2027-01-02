@@ -1,0 +1,134 @@
+=== BD-85 exact reproduction ===
+--- 1. m_2 = 4 over every field (integer rank certificate + degree-4 polynomial) ---
+LOWER BOUND: 39 words, 11 integer matrices, 11^3 tuples
+LOWER BOUND: 2849 nonzero exact centrality rows; sha256=cc8ddea9f9523a13ca460dec1ab30cf0a916426daccf3f47c5f524136929e71e
+LOWER BOUND: minor A det=-729 (Bareiss and SymPy agree)
+LOWER BOUND: minor B det=-512 (Bareiss and SymPy agree)
+LOWER BOUND: gcd(|det A|,|det B|)=1; full column rank 39 in characteristic 0 and every prime characteristic
+LOWER BOUND: provenance certificate written to /workspace/nucleus/work/projects/p-056943786827427e8709baf8c3143d70/repo/research/bd85-central-polynomial-degree/m2_all_fields/output/certificate.json
+UPPER BOUND: generic commutator has trace zero over Z[a,b,c,d,e,f,g,h]
+UPPER BOUND: [[a,b],[c,-a]]^2=(a^2+bc)I verified symbolically over Z
+UPPER BOUND: [x1,x2]^2 has four degree-4 words and zero constant term
+UPPER BOUND: at (E12,E21), [x1,x2]^2=I; nonzero scalar in every characteristic
+ALL M2 ALL-FIELD CHECKS PASSED: m_2=4 over every field
+--- 2. m_3 <= 8 over every field (1440-term degree-8 central polynomial) ---
+eebb14a39ed5bebf5391fb002c67d3db25d6e5a1ed83c02de47d82756aace105  research/bd85-central-polynomial-degree/m3_degree8_upper/w_terms.tsv
+46a45abd2a5357eb386b1458af1ed47920b4976a3b20ac50fb0422dbc66d06ac  research/bd85-central-polynomial-degree/m3_degree8_upper/c_terms.tsv
+PASS input: 360 terms in w and 1440 terms in c; all words multilinear, coefficients +/-1
+PASS compression: 20 seeds x (3 weak cycles) x (6 signed strong permutations) reconstruct w exactly
+PASS symmetries over Z: weak 3-cycles; strong alternation; repeated strong variables give zero
+PASS construction: c = f* for f=w(x0,[x1,x2],[x3,x4],x5,x6,x7), term by term over Z
+PASS weak identity over Z: all 43008 basis tuples and 15482880 word evaluations are zero
+CERT sparsity/overflow: at most 2 signed matrix units per word; global entry bound 720; maximum actually seen 16
+PASS non-PI witness over Z: c(E13,E11,E21,E31,E11,E11,E12,E33)=I and last E22 gives -I
+CERT first witness: all 7 nonzero contributions follow
+  word 07346215  coefficient -1  value E11
+  word 21073456  coefficient 1  value E22
+  word 34621507  coefficient -1  value E33
+  word 50734621  coefficient 1  value E11
+  word 56210734  coefficient 1  value E11
+  word 73456210  coefficient 1  value E33
+  word 73462150  coefficient 1  value E33
+CERT second witness: all 5 nonzero contributions follow
+  word 03456721  coefficient 1  value E11
+  word 03467215  coefficient -1  value E11
+  word 21503467  coefficient -1  value E22
+  word 34567210  coefficient -1  value E33
+  word 67215034  coefficient -1  value E11
+ALL EXACT M3 DEGREE-8 UPPER-BOUND CHECKS PASSED
+--- 3. m_3(F_2) = 7 (support-decomposition lower bound + 28-term degree-7 example) ---
+data/f2_m3_central_deg7.txt: OK
+data/f2_m3_deg6_support_n1.txt: OK
+data/f2_m3_deg6_support_n2.txt: OK
+data/f2_m3_deg6_support_n3.txt: OK
+data/f2_m3_deg6_support_n4.txt: OK
+data/f2_m3_deg6_support_n5.txt: OK
+data/f2_m3_deg6_support_n6.txt: OK
+Independent exact certificate for M_3(F_2)
+degree<=6 full support n=1: words=6, recorded tuples=3, rank=6 (full)
+degree<=6 full support n=2: words=114, recorded tuples=22, rank=114 (full)
+degree<=6 full support n=3: words=732, recorded tuples=95, rank=732 (full)
+degree<=6 full support n=4: words=1824, recorded tuples=231, rank=1824 (full)
+degree<=6 full support n=5: words=1920, recorded tuples=241, rank=1920 (full)
+degree<=6 full support n=6: words=720, recorded tuples=92, rank=719; all-ones vector is in the kernel
+s_6 identity: all 531441 matrix-unit tuples vanish
+degree-7 example: all 262144 matrix pairs are scalar; nonzero at 53760 pairs; first witness A=10, B=70, value=273 (I_3=273)
+mixed-degree check: degree-6 part alone is nonscalar at A=10, B=5; degree-7 part is necessary
+ALL CHECKS PASSED: m_3(F_2)=7 (support reduction in report.md)
+--- 4. independent degree-7 example check over M_3(F_2) ---
+terms=28 degree6=8 degree7=20
+matrix pairs exhaustively evaluated=262144
+nonscalar evaluations=0
+nonzero evaluations=53760
+identity evaluations=53760
+first nonzero witness A=[[0,1,0],[1,0,0],[0,0,0]] B=[[0,1,1],[0,0,0],[1,0,0]] value=[[1,0,0],[0,1,0],[0,0,1]]
+PASS: the 28-term degree-7 polynomial is central and non-PI over M_3(F_2)
+ALL INDEPENDENT M3(F2) DEGREE-7 CHECKS PASSED
+--- 5. one-variable finite-field M_3 checks (F_2 threshold 10, F_3 through 8) ---
+q=2: 13 constructive minimal-polynomial classes; exhaustive audit covered 512 matrices
+  degree 1: class-rank entry/central = (1, 1)
+  degree 2: class-rank entry/central = (2, 2)
+  degree 3: class-rank entry/central = (3, 3)
+  degree 4: class-rank entry/central = (4, 4)
+  degree 5: class-rank entry/central = (5, 5)
+  degree 6: class-rank entry/central = (6, 6)
+  degree 7: class-rank entry/central = (7, 7)
+  degree 8: class-rank entry/central = (8, 8)
+  degree 9: class-rank entry/central = (9, 9)
+  degree 10: class-rank entry/central = (10, 9)
+  class enumeration also gives the unique central mask 952
+q=3: 36 constructive minimal-polynomial classes; exhaustive audit covered 19683 matrices
+  degree 1: class-rank entry/central = (1, 1)
+  degree 2: class-rank entry/central = (2, 2)
+  degree 3: class-rank entry/central = (3, 3)
+  degree 4: class-rank entry/central = (4, 4)
+  degree 5: class-rank entry/central = (5, 5)
+  degree 6: class-rank entry/central = (6, 6)
+  degree 7: class-rank entry/central = (7, 7)
+  degree 8: class-rank entry/central = (8, 8)
+Certificate written to /workspace/nucleus/work/projects/p-056943786827427e8709baf8c3143d70/repo/research/bd85-central-polynomial-degree/finite_fields_m3/output/minimal-classes.json
+ALL MINIMAL-POLYNOMIAL-CLASS CHECKS PASSED
+--- 6. multilinear AL degree-4 uniqueness for M_2 and degree-7 rank audit ---
+s_4 vanishes on all 256 matrix-unit tuples (1024 entry constraints)
+ranks over Q,F2,F3,F5,F7: [23, 23, 23, 23, 23]
+nullity is 1 in each case; the nonzero standard polynomial spans the PI space
+ALL M2 MULTILINEAR DEGREE-4 AL UNIQUENESS CHECKS PASSED
+valid generators: 56; saved file agrees term by term
+top polarization: 2880 distinct nonzero terms; saved file agrees
+invalid generator 14 evaluates to E_13, not zero:
+[[0, 0, 1], [0, 0, 0], [0, 0, 0]]
+p=2: valid rank=42, valid+polarized=42, invalid rank=48
+p=3: valid rank=48, valid+polarized=49, invalid rank=48
+p=5: valid rank=48, valid+polarized=49, invalid rank=48
+p=7: valid rank=48, valid+polarized=49, invalid rank=48
+independent GF(2) bit-elimination ranks: 42 and 42
+ALL DEGREE-7 GENERATOR AND RANK AUDITS PASSED
+--- 7. external Schutzer (2026) tables: offline integrity and quoted summary ---
+SHA256 OK central-records.csv febd92a382cca808e993688de0db39f84ce0ca4359d533af11a9eb70a74a996b
+SHA256 OK m3.csv b7fc4ffdfd3e7092c02292224fb575b95b239bc7fe99ce2bdbfe910cada104fe
+SHA256 OK m4.csv 80b173b14c6e9d33e80e85a6519e15dc1df352c31d26471d2ebc22259fbb8f69
+SHA256 OK m5.csv ce753b9cd12f1b8ff31c20a6f28e384d3540ffc67176692fd92f14c405d49bf2
+EXTERNAL TABLE: central quotient bounds (lower, upper) aggregated by partition
+M_2: degree 3 all zero: True | degree 4 positive: [((2, 2), 1, 1)]
+M_3 degree 6: parts=11/11 nonzero=[]
+M_3 degree 7: parts=15/15 nonzero=[]
+M_3 degree 8: parts=22/22 nonzero=[((2, 2, 2, 2), 1, 1), ((3, 2, 2, 1), 1, 1), ((3, 3, 1, 1), 2, 2)]
+M_3 degree 8 positive exact: [((2, 2, 2, 2), 1, 1), ((3, 2, 2, 1), 1, 1), ((3, 3, 1, 1), 2, 2)]
+M_4 degree 8: recorded=22 missing=0 nonzero/open=[]
+M_4 degree 9: recorded=30 missing=0 nonzero/open=[]
+M_4 degree 10: recorded=42 missing=0 nonzero/open=[]
+M_4 degree 11: recorded=56 missing=0 nonzero/open=[]
+M_4 degree 12: recorded=77 missing=0 nonzero/open=[((2, 2, 2, 2, 2, 2), 1, 1), ((3, 2, 2, 2, 2, 1), 1, 1), ((3, 3, 2, 2, 1, 1), 1, 1), ((3, 3, 3, 1, 1, 1), 1, 1), ((6, 2, 1, 1, 1, 1), 0, 1)]
+M_4 degree 12 positive exact (external): [((2, 2, 2, 2, 2, 2), 1, 1), ((3, 2, 2, 2, 2, 1), 1, 1), ((3, 3, 2, 2, 1, 1), 1, 1), ((3, 3, 3, 1, 1, 1), 1, 1)]
+M_5 degree 9: recorded=4 nonzero/open=[]
+M_5 degree 10: recorded=42 nonzero/open=[]
+M_5 degree 11: recorded=56 nonzero/open=[]
+M_5 degree 12: recorded=77 nonzero/open=[]
+M_5 degree 13: recorded=101 nonzero/open=[]
+M_5 degree 14: recorded=103 nonzero/open=[((3, 2, 2, 2, 1, 1, 1, 1, 1), 0, 11), ((3, 3, 2, 1, 1, 1, 1, 1, 1), 0, 38), ((4, 2, 2, 1, 1, 1, 1, 1, 1), 0, 150)]
+M_5 degree 15: recorded=99 nonzero/open=[((3, 2, 2, 2, 1, 1, 1, 1, 1, 1), 0, 4105), ((3, 3, 2, 1, 1, 1, 1, 1, 1, 1), 0, 5424), ((3, 3, 2, 2, 1, 1, 1, 1, 1), 0, 8352)]
+M_5 degree 16: recorded=77 nonzero/open=[((2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1), 0, 1), ((2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1), 0, 8), ((2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1), 0, 34)]
+M_5 degree 16 positive certified lower bound (external): [((2, 2, 2, 2, 2, 2, 2, 2), 1, 20)]
+m4.csv type=c rows: [('12', '(2,2,2,2,2,2)', '1', 'exact', '1', '1'), ('12', '(3,2,2,2,2,1)', '1', 'exact', '1', '1'), ('12', '(3,3,3,1,1,1)', '1', 'exact', '1', '1'), ('12', '(3,3,2,2,1,1)', '1', 'exact', '1', '1'), ('15', '(10,1,1,1,1,1)', '1', 'lower bound', '1', '2'), ('16', '(12,4)', '1', 'probable', '0', '1')]
+ALL EXTERNAL SCHUTZER TABLE INTEGRITY CHECKS PASSED
+=== ALL BD-85 REPRODUCTION CHECKS PASSED ===

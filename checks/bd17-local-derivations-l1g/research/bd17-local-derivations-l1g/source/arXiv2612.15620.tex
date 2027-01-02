@@ -1,0 +1,814 @@
+% ------------------------------------------------------------------------
+% bjourdoc.tex for birkjour.cls*******************************************
+% ------------------------------------------------------------------------
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\documentclass{birkjour}
+\usepackage{amssymb}
+%
+%
+% THEOREM Environments (Examples)-----------------------------------------
+%
+ \newtheorem{thm}{Theorem}[section]
+ \newtheorem{cor}[thm]{Corollary}
+ \newtheorem{lem}[thm]{Lemma}
+ \newtheorem{prop}[thm]{Proposition}
+ \theoremstyle{definition}
+ \newtheorem{defn}[thm]{Definition}
+ \theoremstyle{remark}
+ \newtheorem{rem}[thm]{Remark}
+ \newtheorem*{rem*}{Remark}
+ \newtheorem*{ex}{Example}
+ \numberwithin{equation}{section}
+
+% the class writes \ref via \@firstoftwo, which leaks the extra fields of a
+% five-field \newlabel (hyperref is active); restore the standard behaviour
+ \makeatletter
+ \renewcommand\ref[1]{{\rm\expandafter\@setref\csname r@#1\endcsname\@firstoffive{#1}}}
+ \renewcommand\pageref[1]{{\rm\expandafter\@setref\csname r@#1\endcsname\@secondoffive{#1}}}
+ \makeatother
+
+
+\begin{document}
+
+%-------------------------------------------------------------------------
+% editorial commands: to be inserted by the editorial office
+%
+%\firstpage{1} \volume{228} \Copyrightyear{2004} \DOI{003-0001}
+%
+%
+%\seriesextra{Just an add-on}
+%\seriesextraline{This is the Concrete Title of this Book\br H.E. R and S.T.C. W, Eds.}
+%
+% for journals:
+%
+%\firstpage{1}
+%\issuenumber{1}
+%\Volumeandyear{1 (2004)}
+%\Copyrightyear{2004}
+%\DOI{003-xxxx-y}
+%\Signet
+%\commby{inhouse}
+%\submitted{March 14, 2003}
+%\received{March 16, 2000}
+%\revised{June 1, 2000}
+%\accepted{July 22, 2000}
+%
+%
+%
+%---------------------------------------------------------------------------
+%Insert here the title, affiliations and abstract:
+%
+
+
+\title
+ {The 2-local derivations of C$^{\ast}$-algebras and group algebras}
+
+
+%----------Author 1
+\author{Wenbo Huang}
+\address{School of Mathematics and Physics, Jiangsu University of Technology, Changzhou,
+Jiangsu 213001, P.R. China}
+\email{huangwenbo2015@126.com}
+
+
+
+
+\author{Jiankui Li}
+\address{School of Mathematics, East China University of Science and Technology, Shanghai
+200237, P.R. China}
+\email{jkli@ecust.edu.cn}
+
+\author{Shan Li}
+\address{School of Mathematics and Physics, Jiangsu University of Technology, Changzhou,
+Jiangsu 213001, P.R. China}
+%\email{}
+\email{lishan\_math@163.com}
+
+%----------classification, keywords, date
+\subjclass{Primary 47B47; Secondary 46L05, 43A20}
+
+\keywords{2-local derivation, Banach $^{\ast}$-algebra, C$^{\ast}$-algebra, derivation,
+group algebra}
+
+
+%----------additions
+
+%%% ----------------------------------------------------------------------
+
+\begin{abstract}
+
+In this paper, we prove that every 2-local derivation on any C$^{\ast}$-algebra or group
+algebra is a derivation.
+\end{abstract}
+
+%%% ----------------------------------------------------------------------
+\maketitle
+%%% ----------------------------------------------------------------------
+%\tableofcontents
+\section{Introduction}
+
+Recall that a map $\Delta:\mathcal{A}\to\mathcal{A}$ on an algebra $\mathcal{A}$ is called a
+2-local derivation if, for every $x,y\in\mathcal{A}$, there exists a derivation
+$D_{x,y}:\mathcal{A}\to\mathcal{A}$ such that
+\[
+\Delta(x)=D_{x,y}(x),\qquad \Delta(y)=D_{x,y}(y).
+\]
+Here the implementing derivation may depend on the chosen pair $(x,y)$, and no linearity or
+continuity is assumed for $\Delta$.
+
+Since every derivation is linear, a 2-local derivation is automatically homogeneous. However,
+this does not directly imply additivity. For semiprime complex Banach algebras, once additivity
+is established, the map becomes a Jordan derivation, and hence a derivation by Bre\v{s}ar's
+theorem \cite{bre}. Thus, recovering additivity from the local realizations associated with
+different pairs of elements is the central difficulty in the 2-local derivation problem.
+
+\v{S}emrl \cite{Se} initiated the study of 2-local derivations on operator algebras and proved
+that every 2-local derivation on $B(\mathcal{H})$, where $\mathcal{H}$ is an
+infinite-dimensional separable Hilbert space, is a derivation. This result was subsequently
+extended to arbitrary von Neumann algebras by Ayupov and Arzikulov \cite{aa} and Ayupov and
+Kudaybergenov \cite{Ay2}.
+
+Techniques for studying 2-local maps, introduced by Moln\'ar \cite{mol} and Kim and Kim
+\cite{kim} on finite-dimensional von Neumann algebras, were subsequently widely applied to the
+study of 2-local derivations on matrix algebras, and abundant results were obtained (for more
+details we refer to \cite{AKA1,ak16,aka17,he,hlq}). More precisely, for a commutative algebra
+$\mathcal{A}$ and $n\ge 2$, every 2-local derivation on the matrix algebra $M_n(\mathcal{A})$ is
+a derivation \cite{hlq}; for a non-commutative Banach algebra $\mathcal{A}$ and $n\ge 3$, every
+2-local derivation on $M_n(\mathcal{A})$ is again a derivation \cite{aka17}. It is worth
+mentioning that, since the corresponding 2-local derivations can be extended and then restricted,
+the above results do not require $\mathcal{A}$ to be unital.
+
+However, the derivation property does not hold for 2-local derivations on arbitrary algebras.
+Two interesting counterexamples illustrate this phenomenon. First, let $\mathcal{M}$ be a
+commutative von Neumann algebra and let $S(\mathcal{M})$ denote the algebra of all measurable
+operators affiliated with $\mathcal{M}$. Ayupov, Kudaybergenov and Alauadinov \cite{AKA1}
+proved that $S(\mathcal{M})$ admits a 2-local derivation which is not a derivation if and only
+if the projection lattice of $\mathcal{M}$ is non-atomic. 
+Second, Huang and Li \cite{hl25}
+studied the algebra of $2\times2$ upper triangular matrices over a field $F$.
+They gave a complete description of its 2-local derivations, showing that their linear space
+decomposes as the direct sum of the space of ordinary derivations and an additional component
+isomorphic to the space of functions $f:F\to F$ satisfying $f(0)=0$. In particular, this
+provides 2-local derivations which are not derivations. 
+
+On the other hand, non-self-adjointness
+alone does not lead to such counterexamples: Huang and Li \cite{huang1} proved the derivation
+property for semisimple Banach algebras with minimal left ideals whose socle is an essential
+ideal. The algebras covered by this result include strongly double triangle subspace lattice
+algebras and $\mathcal{J}$-subspace lattice algebras.
+
+These results indicate that the validity of the 2-local derivation problem depends
+substantially on the underlying algebraic structure. This leads naturally to the question of
+whether every 2-local derivation on an arbitrary C$^{\ast}$-algebra is a derivation
+\cite[Open problem 6.25]{akp}. Unlike von
+Neumann algebras, a general C$^{\ast}$-algebra need not have a sufficiently rich projection
+structure, minimal ideals or a suitable matrix decomposition. Although every C$^{\ast}$-algebra
+$\mathcal{A}$ is contained in its bidual von Neumann algebra $\mathcal{A}^{\ast\ast}$, this
+inclusion does not directly resolve the problem, since a 2-local derivation is not assumed to
+be continuous and therefore cannot be extended to $\mathcal{A}^{\ast\ast}$ in general.
+
+Important progress on this question was made by Huang and Li \cite{hl24}. They proved that
+every 2-local derivation on several important classes of C$^{\ast}$-algebras, including
+properly infinite, type I and residually finite-dimensional C$^{\ast}$-algebras, is a
+derivation. More importantly, they established that the problem for arbitrary
+C$^{\ast}$-algebras is equivalent to the corresponding problem for unital primitive antiliminal
+C$^{\ast}$-algebras which are not properly infinite (Theorem~3.9 of \cite{hl24}). This
+reduction identifies a particularly challenging class for the general problem.
+
+The main result of this paper is a general theorem for Banach $^{\ast}$-algebras admitting a
+faithful continuous $^{\ast}$-representation on a Hilbert space. We consider maps whose values
+at any two elements can be simultaneously implemented by commutators with an operator in the
+ambient $B(\mathcal{H})$; here $[a,z]=az-za$ denotes the commutator. More precisely, we prove the following.
+
+\medskip
+\noindent\textbf{Theorem~\ref{thm:2local}.}\ Let $\mathcal{B}$ be a Banach $^{\ast}$-algebra
+whose involution is continuous with respect to its Banach algebra norm. Suppose that
+$\mathcal{B}$ is continuously embedded as a $^{\ast}$-subalgebra of $B(\mathcal{H})$ for some
+Hilbert space $\mathcal{H}$. Let $\Gamma:\mathcal{B}\to\mathcal{B}$ be a map such that, for
+every $a,b\in\mathcal{B}$, there exists $z_{a,b}\in B(\mathcal{H})$ satisfying
+\[
+\Gamma(a)=[a,z_{a,b}],\qquad \Gamma(b)=[b,z_{a,b}].
+\]
+Then $\Gamma$ is a derivation on $\mathcal{B}$.
+\medskip
+
+The proof is based on convex analysis and the geometry of states. By considering self-adjoint
+elements with unique maximizing states and passing to their GNS representations, we construct a
+linear scalar-valued functional that controls the local spatial realizations. This enables us to
+establish additivity without assuming any linearity or continuity of the original map. The
+derivation property then follows from the semiprimeness of $\mathcal{B}$ and Bre\v{s}ar's
+theorem \cite{bre}.
+
+We apply Theorem~\ref{thm:2local} to two important settings. First, using Losert's description
+of derivations on group algebras \cite{los} and the left regular representation, we obtain that
+every 2-local derivation on the group algebra $L^{1}(\mathcal{G})$ of an arbitrary locally compact group
+$\mathcal{G}$ is a derivation. Second, combining Theorem~\ref{thm:2local} with the reduction theorem of
+Huang and Li \cite[Theorem 3.9]{hl24}, we obtain the corresponding result for arbitrary
+C$^{\ast}$-algebras.
+\section{Main results}\label{sec:main}
+
+%\setcounter{thm}{1}  % 若需按原稿从编号 2 起排，可取消本行注释
+
+\begin{thm}\label{thm:2local}
+Let $(\mathcal{B},\|\cdot\|_{\mathcal{B}})$ be a Banach $*$-algebra whose involution
+is continuous with respect to the Banach algebra norm. Suppose that $\mathcal{B}$
+is continuously embedded into $B(\mathcal{H})$ and regarded as a $*$-subalgebra of it,
+i.e., there exists a constant $C>0$ such that for every $b\in\mathcal{B}$,
+\[
+\|b\|_{\mathrm{op}}\le C\|b\|_{\mathcal{B}}.
+\]
+Let $\Gamma:\mathcal{B}\to\mathcal{B}$ be a map satisfying: for any $a,b\in\mathcal{B}$
+there exists $z_{a,b}\in B(\mathcal{H})$ such that
+\[
+\Gamma(a)=[a,z_{a,b}],\qquad \Gamma(b)=[b,z_{a,b}].
+\]
+Then $\Gamma$ is a derivation on $\mathcal{B}$.
+\end{thm}
+
+\begin{rem*}
+This theorem does not require that $\mathcal{B}$ be unital, nor that
+$\mathcal{B}$ be complete with respect to the operator norm; moreover,
+no linearity, continuity or boundedness is required of the map $\Gamma$.
+\end{rem*}
+
+\begin{lem}\label{lem:dense-states}
+Let $(\mathcal{D},\|\cdot\|_{\mathcal{D}})$ be a separable Banach $*$-algebra which
+can be continuously embedded into $B(\mathcal{H})$, that is, there exists a constant
+$C>0$ such that for every $b\in\mathcal{D}$,
+\[
+\|b\|_{\mathrm{op}}\le C\|b\|_{\mathcal{D}}.
+\]
+Set
+\[
+\mathcal{A}_0=\overline{\mathcal{D}+\mathbb{C}I}^{\ \|\cdot\|_{\mathrm{op}}}
+\subseteq B(\mathcal{H}),
+\]
+and denote by $S(\mathcal{A}_0)$ the state space of $\mathcal{A}_0$. Then there
+exists a subset $\mathcal{G}$ of $\mathcal{D}_{sa}$ which is dense in
+$\mathcal{D}_{sa}$ with respect to $\|\cdot\|_{\mathcal{D}}$, and such that for
+every $a\in\mathcal{G}$ there is a unique $\omega_a\in S(\mathcal{A}_0)$ satisfying
+\begin{equation}\label{eq:state}
+\omega_a(a)=\max_{\omega\in S(\mathcal{A}_0)}\omega(a).
+\end{equation}
+\end{lem}
+
+\begin{proof}
+By the Banach--Alaoglu theorem, the unit ball of $\mathcal{A}_0^{*}$ is
+weak$^{*}$-compact, and $S(\mathcal{A}_0)$ is weak$^{*}$-closed, hence
+$S(\mathcal{A}_0)$ is weak$^{*}$-compact. For every $a\in(\mathcal{A}_0)_{sa}$ the
+function $\omega\mapsto\omega(a)$ is weak$^{*}$-continuous and real-valued, so it
+attains its maximum on the non-empty compact set $S(\mathcal{A}_0)$, that is, for
+every $a\in(\mathcal{A}_0)_{sa}$ there exists $\omega_a\in S(\mathcal{A}_0)$
+satisfying \eqref{eq:state}.
+
+On the separable real Banach space $\mathcal{D}_{sa}$ define
+\begin{equation}\label{eq:F}
+F:\mathcal{D}_{sa}\to\mathbb{R},\qquad
+F(a)=\max_{\omega\in S(\mathcal{A}_0)}\omega(a).
+\end{equation}
+For $a,b\in\mathcal{D}_{sa}$ and $t\in[0,1]$ we have
+\[
+F\big(ta+(1-t)b\big)
+=\max_{\omega\in S(\mathcal{A}_0)}\big(t\,\omega(a)+(1-t)\,\omega(b)\big)
+\le tF(a)+(1-t)F(b),
+\]
+so $F$ is convex. On the other hand,
+\[
+|F(a)-F(b)|\le\sup_{\omega\in S(\mathcal{A}_0)}|\omega(a-b)|
+\le\|a-b\|_{\mathrm{op}}\le C\|a-b\|_{\mathcal{D}},
+\]
+so $F$ is Lipschitz with respect to the Banach norm of $\mathcal{D}$. By Mazur's
+theorem on G\^ateaux differentiability there is a $G_\delta$ set
+$\mathcal{G}\subseteq\mathcal{D}_{sa}$ such that $F$ is G\^ateaux
+differentiable at every point of $\mathcal{G}$.
+
+Next, we show that for every $a\in\mathcal{G}$ the state satisfying \eqref{eq:state}
+is unique.
+
+ Fix $a\in\mathcal{G}$ and let $\omega$ be a maximizing state of $a$,
+i.e.\ $\omega(a)=F(a)$. For $b\in\mathcal{D}_{sa}$ and $t\in\mathbb{R}$ we have
+\[
+F(a+tb)\ge\omega(a+tb)=F(a)+t\,\omega(b).
+\]
+For $t>0$ this yields
+\[
+\frac{F(a+tb)-F(a)}{t}\ge\omega(b),
+\]
+and letting $t\to0^{+}$ we obtain $F'(a)(b)\ge\omega(b)$. For $t<0$ the same
+computation yields
+\[
+\frac{F(a+tb)-F(a)}{t}\le\omega(b),
+\]
+and letting $t\to0^{-}$ we obtain $F'(a)(b)\le\omega(b)$. Since the left and
+right directional derivatives coincide,
+\begin{equation}\label{eq:deriv}
+\omega(b)=F'(a)(b),\qquad b\in\mathcal{D}_{sa}.
+\end{equation}
+If $\omega_1,\omega_2$ are maximizing states of $a$, then \eqref{eq:deriv}
+gives $\omega_1=\omega_2$ on $\mathcal{D}_{sa}$, and hence
+$\omega_1(d)=\omega_2(d)$ for every $d\in\mathcal{D}$. Since
+$\omega_1(I)=\omega_2(I)=1$, the two states coincide on $\mathcal{D}+\mathbb{C}I$.
+Finally, $\mathcal{D}+\mathbb{C}I$ is dense in $\mathcal{A}_0$ in the operator
+norm and states are continuous with respect to this norm, so
+$\omega_1=\omega_2$.
+\end{proof}
+
+\begin{lem}\label{lem:nonzero}
+Let $\mathcal{D}$ and $\mathcal{A}_0$ satisfy the assumptions of
+Lemma~\ref{lem:dense-states}. Then for every non-zero element $h\in\mathcal{D}$
+there exists $a\in\mathcal{D}_{sa}$ such that the maximizing state $\omega_a$
+of $a$ satisfies
+\[
+\omega_a(h)\neq 0.
+\]
+\end{lem}
+
+\begin{proof}
+Put $h_1=\dfrac{h+h^{*}}{2}$ and $h_2=\dfrac{h-h^{*}}{2i}$. Since $h\neq0$, the
+elements $h_1$ and $h_2$ do not vanish simultaneously. Choose
+$d\in\{h_1,-h_1,h_2,-h_2\}$ such that
+\[
+\|d\|_{\mathrm{op}}=\max\sigma_{\mathcal{A}_0}(d)=r>0 ,
+\]
+where $\sigma_{\mathcal{A}_0}(\cdot)$ denotes the spectrum in $\mathcal{A}_0$.
+By \eqref{eq:F} we have $F(d)=r$. By Lemma~\ref{lem:dense-states}, the elements
+possessing a unique maximizing state are dense in $\mathcal{D}_{sa}$ with respect
+to $\|\cdot\|_{\mathcal{D}}$; using $\|b\|_{\mathrm{op}}\le C\|b\|_{\mathcal{D}}$
+for $b\in\mathcal{D}$, we may choose $a\in\mathcal{D}_{sa}$ such that
+$\|a-d\|_{\mathrm{op}}<r/4$. Hence
+\begin{align*}
+\omega_a(d)&\ge\omega_a(a)-\|a-d\|_{\mathrm{op}}\\
+&=F(a)-\|a-d\|_{\mathrm{op}}\\
+&\ge F(d)-2\|a-d\|_{\mathrm{op}}\\
+&>r-\frac{r}{2}=\frac{r}{2}>0 .
+\end{align*}
+Since $\omega_a(d)>0$, we conclude that $\omega_a(h)\neq0$.
+\end{proof}
+
+\begin{lem}\label{lem:eigenspace}
+Let $\mathcal{A}$ be a unital separable C$^{\ast}$-algebra, and let $\omega_a$ be
+the unique maximizing state of a non-zero self-adjoint element $a\in\mathcal{A}$.
+Let $(\rho,\mathcal{H},\xi)$ be the GNS representation of $\omega_a$ and put
+\[
+\lambda=\omega_a(a).
+\]
+Then
+\[
+E_\lambda=\ker(\rho(a)-\lambda I)=\mathbb{C}\xi.
+\]
+\end{lem}
+
+\begin{proof}
+Since
+\[
+\lambda=\omega_a(a)=\max_{\omega\in S(\mathcal{A})}\omega(a)=\max\sigma(a),
+\]
+we have $\omega(\lambda I_{\mathcal{A}}-a)\ge0$ for every $\omega\in S(\mathcal{A})$,
+i.e.\ $\lambda I_{\mathcal{A}}-a$ is a positive element of $\mathcal{A}$. Hence
+$\rho(\lambda I_{\mathcal{A}}-a)\ge0$, that is,
+\[
+\lambda I_{\mathcal{K}}-\rho(a)\ge0 .
+\]
+On the other hand, $\omega_a(\lambda I_{\mathcal{A}}-a)=0$, hence
+\[
+\big\langle\rho(\lambda I_{\mathcal{A}}-a)\xi,\xi\big\rangle=0,
+\]
+that is,
+\[
+0=\big\langle(\lambda I_{\mathcal{K}}-\rho(a))\xi,\xi\big\rangle
+=\big\|(\lambda I_{\mathcal{K}}-\rho(a))^{1/2}\xi\big\|^{2},
+\]
+and therefore $(\lambda I_{\mathcal{K}}-\rho(a))\xi=0$, i.e.\
+$\mathbb{C}\xi\subseteq E_\lambda$.
+
+We next show that $\dim E_\lambda=1$. Take a unit vector $\eta\in E_\lambda$ and
+define
+\[
+\omega(b)=\langle\rho(b)\eta,\eta\rangle,\qquad b\in\mathcal{A}.
+\]
+Clearly $\omega$ is positive and $\omega(I_{\mathcal{A}})=1$, so
+$\omega\in S(\mathcal{A})$. Since $\eta\in E_\lambda$ we have
+$\rho(a)\eta=\lambda\eta$, hence
+\[
+\omega(a)=\lambda=\omega_a(a).
+\]
+By the uniqueness of $\omega_a$ we obtain $\omega=\omega_a$, that is,
+\begin{equation}
+\langle\rho(b)\eta,\eta\rangle=\omega_a(b)\|\eta\|^{2},
+\qquad b\in\mathcal{A},\ \eta\in E_\lambda .
+\end{equation}
+By the polarization identity,
+\begin{equation}\label{eq:polar}
+\langle\rho(b)\eta,\zeta\rangle=\omega_a(b)\langle\eta,\zeta\rangle,
+\qquad b\in\mathcal{A},\ \eta,\zeta\in E_\lambda .
+\end{equation}
+
+Assume that $\dim E_\lambda\ge2$. Since $\xi\in E_\lambda$, there is a non-zero
+vector $\zeta\in E_\lambda$ with $\langle\xi,\zeta\rangle=0$. By \eqref{eq:polar},
+\[
+\langle\rho(b)\xi,\zeta\rangle=0,\qquad b\in\mathcal{A},
+\]
+so $\zeta$ is orthogonal to $\rho(\mathcal{A})\xi$. Since
+$\overline{\rho(\mathcal{A})\xi}=\mathcal{K}$, we get $\zeta=0$, a contradiction.
+Hence $\dim E_\lambda=1$.
+\end{proof}
+
+Let $\mathcal{A}_0\subseteq B(\mathcal{H})$ be a C$^{\ast}$-subalgebra containing the
+unit $I_{\mathcal{H}}$, and let $\omega\in S(\mathcal{A}_0)$. By the Hahn--Banach
+theorem, $\omega$ extends to a state $\tilde\omega\in S(B(\mathcal{H}))$. Let
+$(\pi,\tilde{\mathcal{K}},\xi)$ be the GNS representation of $\tilde\omega$ and set
+\[
+\mathcal{K}=\overline{\pi(\mathcal{A}_0)\xi}\subseteq\tilde{\mathcal{K}},
+\]
+with $P$ the orthogonal projection of $\tilde{\mathcal{K}}$ onto $\mathcal{K}$.
+Since $\pi(a)\pi(\mathcal{A}_0)\xi\subseteq\pi(\mathcal{A}_0)\xi$ for
+$a\in\mathcal{A}_0$, the subspace $\mathcal{K}$ is invariant under
+$\pi(\mathcal{A}_0)$; as $\pi(a^{*})=\pi(a)^{*}$, it is reducing, so $P$ commutes
+with $\pi(\mathcal{A}_0)$:
+\begin{equation}\label{eq:commute}
+\pi(a)P=P\pi(a),\qquad a\in\mathcal{A}_0 .
+\end{equation}
+Hence $\rho(a):=P\pi(a)P=\pi(a)P$ ($a\in\mathcal{A}_0$) defines a representation of
+$\mathcal{A}_0$ on $\mathcal{K}$, and by $P\xi=\xi$ and
+$\overline{\pi(\mathcal{A}_0)\xi}=\mathcal{K}$,
+\[
+\langle\rho(a)\xi,\xi\rangle=\langle\pi(a)\xi,\xi\rangle
+=\tilde\omega(a)=\omega(a),
+\]
+with $\xi$ cyclic; thus $(\rho,\mathcal{K},\xi)$ is a GNS representation of
+$\omega$. We shall identify the corner algebra $PB(\tilde{\mathcal{K}})P$ with
+$B(\mathcal{K})$, and write $PTP\in B(\mathcal{K})$ for $T\in B(\tilde{\mathcal{K}})$.
+
+\begin{lem}\label{lem:Lambda}
+Let $\mathcal{B}$ and $\Gamma$ satisfy the assumptions of Theorem~\ref{thm:2local},
+and let $\mathcal{D}\subset\mathcal{B}$ be a Banach $*$-subalgebra. Put
+\[
+\mathcal{A}_0=\overline{\mathcal{D}+\mathbb{C}I_{\mathcal{H}}}^{\ \|\cdot\|_{\mathrm{op}}}.
+\]
+Let $\omega\in S(\mathcal{A}_0)$, let $\mathcal{K}$ be the Hilbert space obtained
+above, and let $(\rho,\mathcal{K},\xi)$ be the GNS representation of $\omega$.
+Define the map
+\[
+\Lambda:\mathcal{D}\to B(\mathcal{K}),\qquad
+\Lambda(b)=P\pi\big(\Gamma(b)\big)P,\quad b\in\mathcal{D}.
+\]
+Then for any $b,c\in\mathcal{D}$ there exists $Z_{b,c}\in B(\mathcal{K})$ such that
+\[
+\Lambda(b)=[\rho(b),Z_{b,c}],\qquad \Lambda(c)=[\rho(c),Z_{b,c}],
+\]
+and if $\Gamma(b)\in\mathcal{D}$, then
+\[
+\Lambda(b)=\rho\big(\Gamma(b)\big).
+\]
+\end{lem}
+
+\begin{proof}
+By the definition of $\Gamma$, for any $b,c\in\mathcal{D}$ there exists
+$z_{b,c}\in B(\mathcal{H})$ such that
+\[
+\Gamma(b)=[b,z_{b,c}],\qquad \Gamma(c)=[c,z_{b,c}].
+\]
+Hence, using $P\pi(b)P=\rho(b)$ for $b\in\mathcal{D}$,
+\begin{align*}
+\Lambda(b)&=P\pi\big(\Gamma(b)\big)P
+=P\pi\big(bz_{b,c}-z_{b,c}b\big)P\\
+&=\big(P\pi(b)P\big)\big(P\pi(z_{b,c})P\big)
+-\big(P\pi(z_{b,c})P\big)\big(P\pi(b)P\big)\\
+&=\big[\rho(b),\,P\pi(z_{b,c})P\big].
+\end{align*}
+Similarly $\Lambda(c)=[\rho(c),P\pi(z_{b,c})P]$. Put
+$Z_{b,c}=P\pi(z_{b,c})P\in B(\mathcal{K})$; then
+\[
+\Lambda(b)=[\rho(b),Z_{b,c}],\qquad \Lambda(c)=[\rho(c),Z_{b,c}].
+\]
+Finally, if $\Gamma(b)\in\mathcal{D}\subset\mathcal{A}_0$, then
+\[
+\Lambda(b)=P\pi\big(\Gamma(b)\big)P=\rho\big(\Gamma(b)\big).
+\]
+The proof is complete.
+\end{proof}
+
+\begin{lem}\label{lem:varphi}
+Let $\mathcal{D}$, $\rho$ and $\Lambda$ satisfy the assumptions of
+Lemma~\ref{lem:Lambda}. If there exist $a\in\mathcal{D}_{sa}$, a unit vector
+$\xi\in\mathcal{K}$ and $\lambda\in\mathbb{R}$ such that
+\begin{equation}\label{eq:kernel}
+\ker\big(\rho(a)-\lambda I_{\mathcal{K}}\big)=\mathbb{C}\xi,
+\end{equation}
+then
+\[
+\varphi:\mathcal{D}\to\mathbb{C},\qquad
+\varphi(b)=\langle \Lambda(b)\xi,\xi\rangle
+\]
+is a linear functional on $\mathcal{D}$.
+\end{lem}
+
+\begin{proof}
+By Lemma~\ref{lem:Lambda}, fix $Z_a\in B(\mathcal{K})$ with
+\[
+\Lambda(a)=[\rho(a),Z_a].
+\]
+For $b\in\mathcal{D}$, let $Z_{a,b}$ be a joint realizing element of $a$ and $b$,
+that is,
+\[
+\Lambda(a)=[\rho(a),Z_{a,b}],\qquad \Lambda(b)=[\rho(b),Z_{a,b}].
+\]
+Put $W_b=Z_{a,b}-Z_a$. Then
+\[
+[\rho(a),W_b]=0 .
+\]
+Taking adjoints in $[\rho(a),W_b]=0$ and using that $\rho(a)$ is self-adjoint, we
+obtain
+\[
+[\rho(a),W_b^{*}]=0 .
+\]
+By \eqref{eq:kernel}, and since $W_b$ and $W_b^{*}$ both commute with $\rho(a)$,
+there exist $\alpha_b,\beta_b\in\mathbb{C}$ such that
+\[
+W_b\xi=\alpha_b\xi,\qquad W_b^{*}\xi=\beta_b\xi .
+\]
+Then
+\[
+\alpha_b=\langle W_b\xi,\xi\rangle=\overline{\beta_b},
+\]
+i.e.\ $\beta_b=\bar\alpha_b$. Hence
+\begin{align*}
+\big\langle[\rho(b),W_b]\xi,\xi\big\rangle
+&=\big\langle\rho(b)W_b\xi,\xi\big\rangle
+-\big\langle W_b\rho(b)\xi,\xi\big\rangle\\
+&=\alpha_b\big\langle\rho(b)\xi,\xi\big\rangle
+-\big\langle\rho(b)\xi,W_b^{*}\xi\big\rangle\\
+&=\alpha_b\big\langle\rho(b)\xi,\xi\big\rangle
+-\alpha_b\big\langle\rho(b)\xi,\xi\big\rangle=0 .
+\end{align*}
+Consequently
+\begin{align*}
+\varphi(b)&=\big\langle\Lambda(b)\xi,\xi\big\rangle\\
+&=\big\langle[\rho(b),Z_{a,b}]\xi,\xi\big\rangle\\
+&=\big\langle[\rho(b),Z_a+W_b]\xi,\xi\big\rangle\\
+&=\big\langle[\rho(b),Z_a]\xi,\xi\big\rangle .
+\end{align*}
+Since $Z_a$ is fixed and $\rho$ is linear, the map $b\mapsto[\rho(b),Z_a]$ is
+linear, and so is $\varphi$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:2local}]
+We first prove that $\Gamma$ is additive. Suppose the contrary. Then there exist
+non-zero $x,y\in\mathcal{B}$ such that
+\[
+h=\Gamma(x+y)-\Gamma(x)-\Gamma(y)\neq0 .
+\]
+Let $\mathcal{D}$ be the closure, with respect to $\|\cdot\|_{\mathcal{B}}$, of the
+$*$-subalgebra generated by $x$, $y$, $\Gamma(x)$, $\Gamma(y)$, $\Gamma(x+y)$ and
+their adjoints. Then $\mathcal{D}$ is a separable Banach $*$-subalgebra of
+$\mathcal{B}$ containing $h$. Put
+\[
+\mathcal{A}_0=\overline{\mathcal{D}+\mathbb{C}I_{\mathcal{H}}}^{\ \|\cdot\|_{\mathrm{op}}};
+\]
+then $\mathcal{A}_0$ is a separable C$^{\ast}$-subalgebra of $B(\mathcal{H})$, and
+$I_{\mathcal{H}}$ belongs to $\mathcal{A}_0$. By Lemma~\ref{lem:dense-states}, there exists a
+$G_\delta$-subset $\mathcal{G}$ of $\mathcal{D}_{sa}$ such that every element of
+$\mathcal{G}$ has a unique maximizing state in $S(\mathcal{A}_0)$. By
+Lemma~\ref{lem:nonzero}, there exists $a\in\mathcal{D}_{sa}$ whose unique maximizing
+state $\omega_a$ satisfies
+\begin{equation}\label{eq:hne0}
+\omega_a(h)\neq0 .
+\end{equation}
+
+Extend $\omega_a$ to a state $\tilde\omega_a\in S(B(\mathcal{H}))$ and let
+$(\pi,\tilde{\mathcal{K}},\xi)$ be the GNS representation of $\tilde\omega_a$. Put
+\[
+\mathcal{K}=\overline{\pi(\mathcal{A}_0)\xi},
+\]
+and let $P$ be the orthogonal projection of $\tilde{\mathcal{K}}$ onto
+$\mathcal{K}$. As before we identify the corner algebra $PB(\tilde{\mathcal{K}})P$
+with $B(\mathcal{K})$, and define
+\[
+\rho:\mathcal{A}_0\to B(\mathcal{K}),\qquad \rho(a)=P\pi(a)P .
+\]
+Then $(\rho,\mathcal{K},\xi)$ is a GNS representation of $\omega_a$, whence
+\[
+\omega_a(h)=\langle\rho(h)\xi,\xi\rangle\neq0 .
+\]
+Put $\lambda=\omega_a(a)$. By Lemma~\ref{lem:eigenspace},
+\begin{equation}\label{eq:ker2}
+\ker\big(\rho(a)-\lambda I_{\mathcal{K}}\big)=\mathbb{C}\xi .
+\end{equation}
+
+Define the map
+\[
+\Lambda:\mathcal{D}\to B(\mathcal{K}),\qquad
+\Lambda(b)=P\pi\big(\Gamma(b)\big)P,\quad b\in\mathcal{D}.
+\]
+By Lemma~\ref{lem:Lambda}, for any $b,c\in\mathcal{D}$ there exists
+$Z_{b,c}\in B(\mathcal{K})$ such that
+\[
+\Lambda(b)=[\rho(b),Z_{b,c}],\qquad \Lambda(c)=[\rho(c),Z_{b,c}].
+\]
+In particular, since $\Gamma(x),\Gamma(y),\Gamma(x+y)\in\mathcal{D}$,
+Lemma~\ref{lem:Lambda} gives
+\[
+\Lambda(x)=\rho\big(\Gamma(x)\big),\quad
+\Lambda(y)=\rho\big(\Gamma(y)\big),\quad
+\Lambda(x+y)=\rho\big(\Gamma(x+y)\big).
+\]
+Define
+\[
+\varphi:\mathcal{D}\to\mathbb{C},\qquad
+\varphi(b)=\langle\Lambda(b)\xi,\xi\rangle .
+\]
+By Lemma~\ref{lem:varphi} the map $\varphi$ is linear. Hence
+\begin{align*}
+0&=\varphi(x+y)-\varphi(x)-\varphi(y)\\
+&=\langle\Lambda(x+y)\xi,\xi\rangle-\langle\Lambda(x)\xi,\xi\rangle
+-\langle\Lambda(y)\xi,\xi\rangle\\
+&=\langle\rho(\Gamma(x+y))\xi,\xi\rangle-\langle\rho(\Gamma(x))\xi,\xi\rangle
+-\langle\rho(\Gamma(y))\xi,\xi\rangle\\
+&=\big\langle\rho\big(\Gamma(x+y)-\Gamma(x)-\Gamma(y)\big)\xi,\xi\big\rangle\\
+&=\langle\rho(h)\xi,\xi\rangle=\omega_a(h),
+\end{align*}
+which contradicts \eqref{eq:hne0}. Thus $\Gamma$ is additive.
+
+Next we show that $\Gamma$ is a Jordan derivation. For $x\in\mathcal{B}$ and
+$\alpha\in\mathbb{C}$, let $z_{x,\alpha x}$ be a joint realizing element of the
+pair $(x,\alpha x)$. Then
+\[
+\Gamma(\alpha x)=[\alpha x,z_{x,\alpha x}]
+=\alpha[x,z_{x,\alpha x}]=\alpha\Gamma(x).
+\]
+Together with the additivity this shows that $\Gamma$ is linear.
+
+For the pair $(x,x^{2})$, let $z_{x,x^{2}}$ be a joint realizing element. Then
+\[
+\Gamma\big(x^{2}\big)=\big[x^{2},z_{x,x^{2}}\big]
+=x\big[x,z_{x,x^{2}}\big]+\big[x,z_{x,x^{2}}\big]x
+=x\Gamma(x)+\Gamma(x)x .
+\]
+Hence $\Gamma$ is a Jordan derivation.
+
+Finally we prove that $\Gamma$ is a derivation. Suppose that there exists
+$b\in\mathcal{B}$ such that $b\mathcal{B}b=\{0\}$. Since $b^{*}\in\mathcal{B}$, we
+have
+\[
+bb^{*}b=0,
+\]
+and hence
+\[
+(b^{*}b)^{2}=b^{*}\big(bb^{*}b\big)=0 .
+\]
+Since $b^{*}b$ is a positive operator on $\mathcal{H}$, we get $b^{*}b=0$, and
+therefore $b=0$. Thus $\mathcal{B}$ is a semiprime complex Banach algebra. By
+Bre\v{s}ar's theorem \cite{bre}, every Jordan derivation on a semiprime Banach
+algebra is a derivation; consequently $\Gamma$ is a derivation.
+\end{proof}
+
+\begin{cor}\label{cor:group}
+Let $\mathcal{G}$ be a locally compact group. Then every 2-local derivation on the group
+algebra $L^{1}(\mathcal{G})$ is a derivation.
+\end{cor}
+
+\begin{proof}
+Let $\Delta:L^{1}(\mathcal{G})\to L^{1}(\mathcal{G})$ be a 2-local derivation. By Losert's theorem
+\cite{los} on derivations of group algebras, for any $f,g\in L^{1}(\mathcal{G})$ there exists
+$\mu_{f,g}\in M(\mathcal{G})$, where $M(\mathcal{G})$ is the measure algebra of $\mathcal{G}$ and the
+multiplication is convolution, such that
+\[
+\Delta(f)=[f,\mu_{f,g}],\qquad \Delta(g)=[g,\mu_{f,g}].
+\]
+Consider the left regular representation $\lambda:L^{1}(\mathcal{G})\to B(L^{2}(\mathcal{G}))$, which
+is faithful and extends naturally to a bounded representation of $M(\mathcal{G})$ on
+$L^{2}(\mathcal{G})$. Put
+\[
+\mathcal{B}=\lambda\big(L^{1}(\mathcal{G})\big)
+\]
+and, for $f\in L^{1}(\mathcal{G})$, set $\|\lambda(f)\|_{\mathcal{B}}=\|f\|_{1}$; then
+$\mathcal{B}$ is a Banach $*$-algebra with $\|\lambda(f)\|_{\mathrm{op}}\le\|f\|_{1}$. Define
+\[
+\Gamma:\mathcal{B}\to\mathcal{B},\qquad
+\Gamma\big(\lambda(f)\big)=\lambda\big(\Delta(f)\big).
+\]
+Then
+\[
+\Gamma\big(\lambda(f)\big)=\lambda\big([f,\mu_{f,g}]\big)
+=\big[\lambda(f),\lambda(\mu_{f,g})\big],
+\]
+and similarly $\Gamma(\lambda(g))=[\lambda(g),\lambda(\mu_{f,g})]$. Thus $\Gamma$
+satisfies the assumptions of Theorem~\ref{thm:2local} with
+$z=\lambda(\mu_{f,g})\in B(L^{2}(\mathcal{G}))$, and hence $\Gamma$ is a derivation on
+$\mathcal{B}$. Since $\lambda$ is faithful, $\Delta$ is a derivation.
+\end{proof}
+Combining Theorem~10.6 of \cite{Davidson} and Theorem~3.9 of \cite{hl24} with
+Theorem~\ref{thm:2local}, we obtain the following result.
+
+\begin{cor}\label{cor:Cstar}
+Let $\mathcal{A}$ be a C$^{\ast}$-algebra. Then every 2-local derivation on
+$\mathcal{A}$ is a derivation.
+\end{cor}
+
+
+
+\medskip
+\noindent\textbf{Use of artificial intelligence.}
+The mathematical ideas and the overall strategy of the arguments in this paper are due to the
+authors. The AI assistant Doubao took part in working out the proof techniques and the details
+of the arguments in a few places. Doubao was also
+used for the English language editing of the manuscript, for typesetting, and for the
+verification of bibliographic data. The authors have checked all the arguments and take full
+responsibility for the content of the paper.
+
+\begin{thebibliography}{99}
+
+\bibitem{AKA1}
+	Sh.~Ayupov, K.~Kudaybergenov, A.~Alauadinov,
+	\emph{2-local derivations on matrix algebras over commutative regular algebras},
+	Linear Algebra Appl. \textbf{439} (2013), 1294--1311.
+
+\bibitem{aa}
+	Sh.~Ayupov, F.~Arzikulov,
+	\emph{2-local derivations on semi-finite von Neumann algebras},
+	Glasgow Math. J. \textbf{56} (2014), 9--12.
+
+\bibitem{Ay2}
+	Sh.~Ayupov, K.~Kudaybergenov,
+	\emph{$2$-local derivations on von Neumann algebras},
+	Positivity \textbf{19} (2015), 445--455.
+
+\bibitem{ak16}
+	Sh.~Ayupov, K.~Kudaybergenov,
+	\emph{2-local derivations on matrix algebras over semi-prime Banach algebras and on
+	AW$^{\ast}$-algebras},
+	J. Phys. Conf. Ser. \textbf{697} (2016), 1--10.
+
+\bibitem{akp}
+	Sh.~Ayupov, K.~Kudaybergenov, A.~Peralta,
+	\emph{A survey on local and 2-local derivations on C$^{\ast}$- and von Neumann algebras},
+	in: \emph{Topics in Functional Analysis and Algebra}, Contemp. Math. \textbf{672},
+	Amer. Math. Soc., Providence, RI, 2016, 73--126.
+
+\bibitem{aka17}
+	Sh.~Ayupov, K.~Kudaybergenov, A.~Alauadinov,
+	\emph{2-local derivations on matrix algebras and algebras of measurable operators},
+	Adv. Oper. Theory \textbf{2} (2017), 494--505.
+
+\bibitem{bre}
+	M.~Bre\v{s}ar,
+	\emph{Jordan derivations on semiprime rings},
+	Proc. Amer. Math. Soc. \textbf{104} (1988), 1003--1006.
+
+\bibitem{Davidson}
+	K.~Davidson,
+	\emph{Nest algebras},
+	Pitman Research Notes in Math. Series \textbf{191}, 1988.
+
+\bibitem{he}
+	J.~He, J.~Li, G.~An, W.~Huang,
+	\emph{Characterization of 2-local derivations and local Lie derivations on some algebras},
+	Sib. Math. J. \textbf{59} (2018), 721--730.
+
+\bibitem{hlq}
+	W.~Huang, J.~Li, W.~Qian,
+	\emph{Derivations and 2-local derivations on matrix algebras and algebras of locally
+	measurable operators},
+	Bull. Malays. Math. Sci. Soc. \textbf{43} (2020), 227--240.
+
+\bibitem{huang1}
+	W.~Huang, J.~Li,
+	\emph{$2$-local derivations on semisimple Banach algebras with minimal left ideals},
+	J. Aust. Math. Soc. \textbf{110} (2021), 321--332.
+
+\bibitem{hl24}
+	W.~Huang, J.~Li,
+	\emph{2-local derivations on $C^{\ast}$-algebras},
+	Bull. Korean Math. Soc. \textbf{61} (2024), 813--823.
+
+\bibitem{hl25}
+	W.~Huang, S.~Li,
+	\emph{2-local automorphisms and derivations of triangular matrices},
+	Adv. Oper. Theory \textbf{10} (2025), Paper No.~42, 11 pp.
+
+\bibitem{kim}
+	S.~Kim, J.~Kim,
+	\emph{Local automorphisms and derivations on $M_n$},
+	Proc. Amer. Math. Soc. \textbf{132} (2004), 1389--1392.
+
+\bibitem{los}
+	V.~Losert,
+	\emph{The derivation problem for group algebras},
+	Ann. of Math. (2) \textbf{168} (2008), 221--246.
+
+\bibitem{mol}
+	L.~Moln\'ar,
+	\emph{Local automorphisms of operator algebras on Banach spaces},
+	Proc. Amer. Math. Soc. \textbf{131} (2003), 1867--1874.
+
+\bibitem{Se}
+	P.~\v{S}emrl,
+	\emph{Local automorphisms and derivations on $\mathcal{B}(\mathcal{H})$},
+	Proc. Amer. Math. Soc. \textbf{125} (1997), 2677--2680.
+
+\end{thebibliography}
+
+% ------------------------------------------------------------------------
+\end{document}
+% ------------------------------------------------------------------------

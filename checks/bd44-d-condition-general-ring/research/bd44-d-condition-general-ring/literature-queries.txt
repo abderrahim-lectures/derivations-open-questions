@@ -1,0 +1,66 @@
+BD-44 literature queries and located results (2027-01-01)
+
+zbMATH Open API via .skill/zbmath-query/scripts/zbmath.py:
+
+1. search 'ti:"d-free"' --limit 20
+   18 documents. Relevant: Zbl 1068.16027 (Bresar 2003, On d-Free Rings,
+   Comm. Algebra 31, 2287-2309, DOI 10.1081/AGB-120018998); Zbl 0991.16017
+   and Zbl 0991.16018 (Beidar-Chebotar 2000, functional identities and
+   d-free subsets of rings I, II); Zbl 1135.16025 (Bresar 2007, Functional
+   identities and d-free sets: fundamental contributions of Kostia Beidar).
+
+2. search 'ut:"functional identities" & ut:"d-free"' --limit 20
+   15 documents. Relevant: Zbl 1132.16001 (Bresar-Chebotar-Martindale 2007,
+   Functional identities, Birkhauser); Zbl 1545.16022 (Bresar 2023,
+   Functional identities and their applications, Bull. Math. Sci. 13,
+   2330002, DOI 10.1142/S1664360723300025, arXiv:2302.10451);
+   Zbl 1361.16014 (Bresar 2016, Functional identities and rings of
+   quotients, Algebr. Represent. Theory 19, 1437-1450, DOI
+   10.1007/s10468-016-9625-4); Zbl 1342.16020 (Bresar 2016, Functional
+   identities on tensor products of algebras, J. Algebra 455, 108-136);
+   Zbl 1341.16023 (Eremita 2016, Functional identities in upper triangular
+   matrix rings, LAA 493, 580-605); Zbl 1451.16018 (Yuan-Chen 2020,
+   Functional identities on upper triangular matrix rings, Open Math. 18,
+   182-193); Zbl 1078.16017 (Beidar-Mikhalev-Chebotar 2004, Functional
+   identities in rings and their applications, Russ. Math. Surv. 59).
+
+3. search 'ut:"d-free" & cc:*16*' --limit 30
+   14 documents (same core set as query 2).
+
+4. search 'ab:"d-free" & ab:"functional identit*"' --limit 30
+   13 documents (same core set plus Wang 2013 Lie superhomomorphisms).
+
+5. show Zbl 1068.16027; show Zbl 1132.16001; show Zbl 1545.16022
+   Retrieved titles, sources, review summaries (zbMATH Open CC BY-SA 4.0);
+   records confirm the reviewed scope of Bresar 2003 (independence of the
+   two d-free conditions), BCM 2007 (monograph), Bresar 2023 (survey with
+   d-free rings, free algebra d-free every d, matrix rings M_d(S) d-free,
+   upper triangular Example 3.33).
+
+Web queries (linkup provider, via search_web):
+- '"d-free" ring "functional identities" Bresar "formidable problem" OR "condition (a)"':
+  returned the 2002/2004 FI survey PDF, Bresar 2016 Functional identities
+  and rings of quotients, Bresar 2016 tensor products, the arXiv HTML of
+  2302.10451, and the 2023 survey statements.
+- 'Bresar "On d-free rings" Communications in Algebra 2003 d-free ring must
+  contain identity element': returned Taylor & Francis page for DOI
+  10.1081/AGB-120018998, arXiv:2302.10451 (which states "By a ring we will
+  mean an associative ring, not necessarily with unity..."), and Bresar
+  2016 FI rings of quotients (stating the free algebra is d-free for every
+  d).
+
+Conclusion: no located source states the literal d=1 characterization, the
+unital direct-product counterexample prod_n M_n(F), or a classification of
+all rings admitting some d. The d=1 obstruction is implicit in Bresar 2003,
+p. 2291 ("a d-free ring must necessarily contain an identity element"),
+which uses the same identity-map FI but for d-freeness; condition (a) alone
+is made explicit in this report.
+
+Correction recorded after exact audit: Bresar 2023 Example 3.33 prints
+"S any unital ring (possibly a field)" and E(X)=e_{1n}X, but for
+noncommutative S this E fails: with S=M_2(F_2), X=diag(0,E_{12}),
+Y=diag(0,E_{21}) in T_2(S) subset M_4(F_2), e_{12}[X,Y] has nonzero
+entries (0,2) and (1,3) (see research/bd44-d-condition-general-ring/
+check_bd44.py section D). The valid displayed statement is for
+commutative S, where diagonal commutators vanish; the noncommutative-S
+case at d=2 remains open in this report.

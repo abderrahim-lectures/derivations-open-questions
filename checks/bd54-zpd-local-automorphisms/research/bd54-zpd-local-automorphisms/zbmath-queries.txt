@@ -1,0 +1,122 @@
+zbMATH Open queries — BD-54 — 2027-01-01
+
+Q1: ab:"zero product determined" AND ab:"local automorphism*"
+No documents match ab:"zero product determined" AND ab:"local automorphism*". Words match exactly: add * for other endings (geometr*), check the spelling and field names, or drop a condition. No result is not proof that no such paper exists.
+
+Q2: ti:"local automorphism*"
+96 documents match ti:"local automorphism*":
+1. Zbl 1044.46040 | 2004 | Hadwin, Don; Li, Jiankui
+   Local derivations and local automorphisms.
+   J. Math. Anal. Appl. 290, No. 2, 702-714 (2004).
+   MSC 46H35 46L57 | review by Armando R. Villena (Granada) | doi:10.1016/j.jmaa.2003.10.015 | https://zbmath.org/2056395
+2. Zbl 0887.47030 | 1997 | Šemrl, Peter
+   Local automorphisms and derivations on \({\mathcal{B}}(H)\)
+   Proc. Am. Math. Soc. 125, No. 9, 2677-2680 (1997).
+   MSC 47B47 | summary | doi:10.1090/S0002-9939-97-04073-2 | https://zbmath.org/1096419
+3. Zbl 1202.47040 | 2010 | Šemrl, Peter
+   Local automorphisms of standard operator algebras
+   J. Math. Anal. Appl. 371, No. 2, 403-406 (2010).
+   MSC 47B49 46L40 47B48 | review by Nadia Boudi (Meknes) | doi:10.1016/j.jmaa.2010.05.038 | https://zbmath.org/5777317
+4. arXiv:2604.24299 | 2026 | Lajos Molnár; Peter Šemrl
+   Local automorphisms of some classical groups
+   Preprint, arXiv:2604.24299 [math.GR] (2026)
+   MSC 11E57 20E36 | summary not in the API (licence) | https://zbmath.org/903023777
+5. Zbl 0713.47045 | 1990 | Larson, David R.; Sourour, Ahmed R.
+   Local derivations and local automorphisms of \({\mathcal B}(X)\)
+   Operator theory, operator algebras and applications, Proc. Summer Res. Inst., Durham/NH (USA) 1988, Proc. Symp. Pure Math. 51, Pt. 2, 187-194 (1990).
+   MSC 47L10 47B47 46L40 46L57 47L30 | review by J.Danesova | https://zbmath.org/4173736
+6. Zbl 0796.15001 | 1993 | Brešar, Matej; Šemrl, Peter
+   Mappings which preserve idempotents, local automorphisms, and local derivations
+   Can. J. Math. 45, No. 3, 483-496 (1993).
+   MSC 15A04 15A30 47B47 47L10 46J05 | editorial not in the API (licence) | doi:10.4153/CJM-1993-025-4 | https://zbmath.org/561688
+7. Zbl 0835.47020 | 1995 | Brešar, Matej; Šemrl, Peter
+   On local automorphisms and mappings that preserve idempotents
+   Stud. Math. 113, No. 2, 101-108 (1995).
+   MSC 47B49 47L30 46L40 | summary | doi:10.4064/sm-113-2-101-108 | https://zbmath.org/762076
+8. Zbl 1051.47031 | 2004 | Kim, Sang Og; Kim, Ju Seon
+   Local automorphisms and derivations on \(\mathbb{M}_n\)
+   Proc. Am. Math. Soc. 132, No. 5, 1389-1392 (2004).
+   MSC 47B49 15A60 | review by Jianlian Cui (Beijing) | doi:10.1090/S0002-9939-03-07171-5 | https://zbmath.org/2041134
+9. Zbl 0948.47063 | 2000 | Crist, Randall
+   Local automorphisms
+   Proc. Am. Math. Soc. 128, No. 5, 1409-1414 (2000).
+   MSC 47L35 | review by M.Brešar (Maribor) | doi:10.1090/S0002-9939-99-05282-X | https://zbmath.org/1415050
+10. Zbl 1043.47030 | 2003 | Molnár, Lajos
+   Local automorphisms of operator algebras on Banach spaces
+   Proc. Am. Math. Soc. 131, No. 6, 1867-1874 (2003).
+   MSC 47B49 16S50 47B48 47L10 | review by Volker Runde (Edmonton) | doi:10.1090/S0002-9939-02-06786-2 | https://zbmath.org/1871563
+(results 1-10 of 96; next: --page 2)
+
+Q3: au:Bresar AND ti:local
+5 documents match au:Bresar ti:local:
+1. Zbl 0796.15001 | 1993 | Brešar, Matej; Šemrl, Peter
+   Mappings which preserve idempotents, local automorphisms, and local derivations
+   Can. J. Math. 45, No. 3, 483-496 (1993).
+   MSC 15A04 15A30 47B47 47L10 46J05 | editorial not in the API (licence) | doi:10.4153/CJM-1993-025-4 | https://zbmath.org/561688
+2. Zbl 0835.47020 | 1995 | Brešar, Matej; Šemrl, Peter
+   On local automorphisms and mappings that preserve idempotents
+   Stud. Math. 113, No. 2, 101-108 (1995).
+   MSC 47B49 47L30 46L40 | summary | doi:10.4064/sm-113-2-101-108 | https://zbmath.org/762076
+3. Zbl 1293.16021 | 2013 | Brešar, Matej; Klep, Igor
+   A local-global principle for linear dependence of noncommutative polynomials.
+   Isr. J. Math. 193, 71-82 (2013).
+   MSC 16S10 16R50 16S36 15A24 | review by Wei Feng (Beijing) | doi:10.1007/s11856-012-0066-4 | https://zbmath.org/6176902
+4. Zbl 1357.05037 | 2017 | Brešar, Boštjan; Klavžar, Sandi; Rall, Douglas F.; Wash, Kirsti
+   Packing chromatic number under local changes in a graph
+   Discrete Math. 340, No. 5, 1110-1115 (2017).
+   MSC 05C15 05C70 | summary not in the API (licence) | doi:10.1016/j.disc.2016.09.030 | https://zbmath.org/6689498
+5. Zbl 1232.05141 | 2011 | Brešar, Boštjan; Gologranc, Tanja
+   On a local 3-Steiner convexity
+   Eur. J. Comb. 32, No. 8, 1222-1235 (2011).
+   MSC 05C62 05C05 | summary not in the API (licence) | doi:10.1016/j.ejc.2011.06.001 | https://zbmath.org/5982470
+(results 1-5 of 5)
+
+Q4: au:Bresar AND ab:"Jordan automorphisms"
+1 documents match au:Bresar ab:"Jordan automorphisms":
+1. Zbl 1510.16037 | 2022 | Brešar, Matej
+   Automorphisms and derivations of finite-dimensional algebras
+   J. Algebra 599, 104-121 (2022).
+   MSC 16W20 16W25 16R60 | review by Sania Asif (Nanjing) | doi:10.1016/j.jalgebra.2022.02.010 | https://zbmath.org/7496439
+(results 1-1 of 1)
+
+Q5: ti:"finitary incidence algebras" AND ti:"local automorphisms"
+No documents match ti:"finitary incidence algebras" AND ti:"local automorphisms". Words match exactly: add * for other endings (geometr*), check the spelling and field names, or drop a condition. No result is not proof that no such paper exists.
+
+Q6: ti:"local automorphisms" AND (ab:incidence OR ab:triangular)
+1 documents match ab:"local automorphism*" AND ab:incidence:
+1. Zbl 1415.16036 | 2018 | Courtemanche, Jordan; Dugas, Manfred; Herden, Daniel
+   Local automorphisms of finitary incidence algebras
+   Linear Algebra Appl. 541, 221-257 (2018).
+   MSC 16W20 06A11 16G20 | summary not in the API (licence) | doi:10.1016/j.laa.2017.12.008 | https://zbmath.org/6825629
+(results 1-1 of 1)
+
+Q7: an:0948.47063
+Zbl 0948.47063  https://zbmath.org/1415050  (zbMATH id 1415050)
+title:      Local automorphisms
+authors:    Crist, Randall [crist.randall-l]
+source:     Proc. Am. Math. Soc. 128, No. 5, 1409-1414 (2000).
+year:       2000 | journal article | English | database Zbl
+MSC 2020:   47L35 (primary) Nest algebras, CSL algebras
+keywords:   local automorphism; CSL-algebras
+links:      doi 10.1090/S0002-9939-99-05282-X https://doi.org/10.1090/S0002-9939-99-05282-X
+
+[review by Matej Brešar (signed M.Brešar (Maribor)), English]
+A local automorphism of an algebra \({\mathcal A}\) is a linear map \(\alpha:{\mathcal A}\to{\mathcal A}\) such that for every \(A\in{\mathcal A}\) there is an automorphism \(\beta_A\) of \({\mathcal A}\) such that \(\alpha(A)= \beta_A(A)\). The main result describes the structure of local automorphisms of finite-dimensional CSL-algebras. Some new nontrivial examples of local maps are also constructed.
+
+zbMATH Open data, CC BY-SA 4.0 unless the record names another licence; a review is by the reviewer named above.
+
+Q8: au:Molnar AND ti:"local maps"
+1 documents match au:Molnar ti:"local maps":
+1. zbMATH id 7493775 | 2022 | Molnár, Lajos
+   A new look at local maps on algebraic structures of matrices and operators
+   New York J. Math. 28, 557-579 (2022)
+   MSC 47B49 46L40 46L57 47B47 47B65 | summary not in the API (licence) | https://zbmath.org/7493775
+(results 1-1 of 1)
+
+Q9: ti:"Local and 2-local rigidity on C*-algebras"
+1 documents match ti:"Local and 2-local rigidity":
+1. arXiv:2612.09527 | 2026 | Yulong Tian; Jinli Xu
+   Local and 2-Local Rigidity on C*-Algebras
+   Preprint, arXiv:2612.09527 [math.FA] (2026)
+   MSC 46L05 46L57 47B47 | summary not in the API (licence) | https://zbmath.org/903286136
+(results 1-1 of 1)

@@ -1,0 +1,175 @@
+{
+  "algebra": "K^2 with coordinatewise multiplication; K arbitrary for (9.6),(9.7), and K=C or F_5 for nonrepresentation",
+  "omega": "omega((a,b),(c,d))=a*d+b*c",
+  "phi_nonzero_structure": "phi(u,u,v,v)=1 and symmetry; all other unordered idempotent-basis values are zero",
+  "phi_uuvv": 1,
+  "97_convention": "slots I are replaced by 1 and the arguments from those slots are multiplied into the last slot",
+  "symmetry_bad_cases": [],
+  "97_basis_checks": [
+    {
+      "basis_tuple": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alternating_sum": 0
+    },
+    {
+      "basis_tuple": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "alternating_sum": 0
+    },
+    {
+      "basis_tuple": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "alternating_sum": 0
+    },
+    {
+      "basis_tuple": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "alternating_sum": 0
+    },
+    {
+      "basis_tuple": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "alternating_sum": 0
+    },
+    {
+      "basis_tuple": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "alternating_sum": 0
+    },
+    {
+      "basis_tuple": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "alternating_sum": 0
+    },
+    {
+      "basis_tuple": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "alternating_sum": 0
+    },
+    {
+      "basis_tuple": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "alternating_sum": 0
+    },
+    {
+      "basis_tuple": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "alternating_sum": 0
+    },
+    {
+      "basis_tuple": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "alternating_sum": 0
+    },
+    {
+      "basis_tuple": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "alternating_sum": 0
+    },
+    {
+      "basis_tuple": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "alternating_sum": 0
+    },
+    {
+      "basis_tuple": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "alternating_sum": 0
+    },
+    {
+      "basis_tuple": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "alternating_sum": 0
+    },
+    {
+      "basis_tuple": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "alternating_sum": 0
+    }
+  ],
+  "96_F5_configurations_checked": 16641,
+  "96_F5_violations": 0,
+  "diagonal_evaluations_over_integers": {
+    "P(u)": 0,
+    "P(v)": 0,
+    "P(u+v)": 6,
+    "u^4": [
+      1,
+      0
+    ],
+    "v^4": [
+      0,
+      1
+    ],
+    "(u+v)^4": [
+      1,
+      1
+    ]
+  },
+  "no_tau": "P(u)=P(v)=0 force tau(u)=tau(v)=0 since u^4=u,v^4=v; then tau((u+v)^4)=0, but P(u+v)=6",
+  "95_fails": "For the k=2 block (u,u | v,v), all four cross products are zero but phi=1"
+}

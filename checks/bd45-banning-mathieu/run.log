@@ -1,0 +1,35 @@
+=== BD-45 audit: symbolic constraint rank vs direct evaluation ===
+M2(F3): symbolic_rank=26, direct_rank=26, vars=40, expected=26
+M2(F3)xF3: symbolic_rank=40, direct_rank=40, vars=75, expected=40
+M2(F5): symbolic_rank=26, direct_rank=26, vars=40, expected=26
+M2(F2): symbolic_rank=25, direct_rank=25, vars=40, expected=25
+DIRECT_RANK_AUDIT_PASSED
+
+=== BD-45 exact finite semisimple algebra check ===
+=== characteristic != 2: commuting traces = standard form (T subset S) ===
+M2(F3): p=3, comps=[(2, 1)], D=4, dimC=1, vars=40, rank_comm=26, dim_comm_traces=14, dim_standard=14, T_subset_S=True
+M2(F3)xF3: p=3, comps=[(2, 1), (1, 1)], D=5, dimC=2, vars=75, rank_comm=40, dim_comm_traces=35, dim_standard=35, T_subset_S=True
+M2(F3)xM2(F3): p=3, comps=[(2, 1), (2, 1)], D=8, dimC=2, vars=288, rank_comm=200, dim_comm_traces=88, dim_standard=88, T_subset_S=True
+M2(F9): p=3, comps=[(2, 2)], D=8, dimC=2, vars=288, rank_comm=200, dim_comm_traces=88, dim_standard=88, T_subset_S=True
+M2(F9)xF3: p=3, comps=[(2, 2), (1, 1)], D=9, dimC=3, vars=405, rank_comm=252, dim_comm_traces=153, dim_standard=153, T_subset_S=True
+M2(F9)xM2(F3): p=3, comps=[(2, 2), (2, 1)], D=12, dimC=3, vars=936, rank_comm=666, dim_comm_traces=270, dim_standard=270, T_subset_S=True
+M2(F3)xM3(F3): p=3, comps=[(2, 1), (3, 1)], D=13, dimC=2, vars=1183, rank_comm=974, dim_comm_traces=209, dim_standard=209, T_subset_S=True
+M3(F3): p=3, comps=[(3, 1)], D=9, dimC=1, vars=405, rank_comm=350, dim_comm_traces=55, dim_standard=55, T_subset_S=True
+M2(F3)xM2(F3)xF3: p=3, comps=[(2, 1), (2, 1), (1, 1)], D=9, dimC=3, vars=405, rank_comm=252, dim_comm_traces=153, dim_standard=153, T_subset_S=True
+M2(F5): p=5, comps=[(2, 1)], D=4, dimC=1, vars=40, rank_comm=26, dim_comm_traces=14, dim_standard=14, T_subset_S=True
+M2(F5)xF5: p=5, comps=[(2, 1), (1, 1)], D=5, dimC=2, vars=75, rank_comm=40, dim_comm_traces=35, dim_standard=35, T_subset_S=True
+M2(F5)xM2(F5): p=5, comps=[(2, 1), (2, 1)], D=8, dimC=2, vars=288, rank_comm=200, dim_comm_traces=88, dim_standard=88, T_subset_S=True
+=== characteristic 2: boundary counterexamples (T not subset S) ===
+M2(F2): p=2, comps=[(2, 1)], D=4, dimC=1, vars=40, rank_comm=25, dim_comm_traces=15, dim_standard=14, T_subset_S=False
+M2(F2)xF2: p=2, comps=[(2, 1), (1, 1)], D=5, dimC=2, vars=75, rank_comm=39, dim_comm_traces=36, dim_standard=35, T_subset_S=False
+M2(F2)xM2(F2): p=2, comps=[(2, 1), (2, 1)], D=8, dimC=2, vars=288, rank_comm=198, dim_comm_traces=90, dim_standard=88, T_subset_S=False
+M2(F4): p=2, comps=[(2, 2)], D=8, dimC=2, vars=288, rank_comm=198, dim_comm_traces=90, dim_standard=88, T_subset_S=False
+ALL_CHAR_NEQ_2_CASES_CONTAINED
+ALL_CHAR_2_BOUNDARY_CASES_HAVE_NONSTANDARD_TRACES
+
+=== BD-45 characteristic-2 exact counterexample on M_2(F_2) ===
+CHAR2_COUNTEREXAMPLE_VERIFIED
+q(a,b,c,d) = (0, b(a+b+d), c(a+c+d), 0) on M_2(F_2)
+checked all 16 matrices for commuting and trace; all 32768 standard-form parameters fail
+
+=== ALL BD-45 CHECKS PASSED ===

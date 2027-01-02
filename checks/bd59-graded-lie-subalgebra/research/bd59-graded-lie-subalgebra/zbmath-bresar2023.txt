@@ -1,0 +1,23 @@
+Zbl 1545.16022  https://zbmath.org/7787069  (zbMATH id 7787069)
+title:      Functional identities and their applications
+authors:    Brešar, Matej [bresar.matej]
+source:     Bull. Math. Sci. 13, No. 3, Article ID 2330002, 73 p. (2023).
+year:       2023 | journal article | English | database Zbl
+MSC 2020:   16R60 (primary) Functional identities (associative rings and algebras)
+            15A86 Linear preserver problems
+            16N60 Prime and semiprime associative rings
+            16R20 Semiprime p.i. rings, rings embeddable in matrices over commutative rings
+keywords:   functional identity; standard solution; \(d\)-free set; commuting function; biderivation; quasi-polynomial; polynomial identity; generalized polynomial identity; generalized functional identity; Cayley-Hamilton polynomial; prime ring; simple ring; rings of quotients; symmetric fractional degree; ring with involution; Lie ideal; Lie homomorphism; Lie derivation; group grading; Poisson algebra; Lie superhomomorphism; Lie-admissible algebra; Jordan homomorphism; Jordan \(\ast\)-derivation; \(f\)-homomorphism; near-derivation; linear preserver problems; zero product determined algebra
+links:      doi 10.1142/S1664360723300025 https://doi.org/10.1142/S1664360723300025
+            arxiv 2302.10451 https://arxiv.org/abs/2302.10451
+licence:    https://creativecommons.org/licenses/by/4.0/ (named in this record)
+references: 138, 138 of them matched to zbMATH documents
+
+[review by Allan Berele (signed Allan Berele (Chicago)), English]
+This is an expository article on the subject of functional identities. It is accessible to readers with no knowledge of the subject -- although knowledge of non-commutative ring theory is helpful -- and gives a generous amount of examples, history and applications. For a familiar example of a functional identity, for any ring \(R\), let \(F=[,]:R\times R\rightarrow R\) be the Lie bracket. Then \(F\) satisfies the functional (Lie) identity \(F(xy,z)=xF(y,z)+F(x,z)y\). A unifying theme in the subject seems to be: Given rings \(R\) and \(Q\) of various types, which functions from \(R\) to \(Q\) satisfy various natural identities?
+
+The body of the paper is divided into three sections. In section~2 the author introduces the subject and its main themes by discussing seven interesting functional identities and their consequences. In section~3, he introduces the machinery of \(d\)-free sets and \(d\)-free rings. Unfortunately, the definitions are too long to quote in a review. Finally, in section~4, he demonstrates the power of these techniques by showing how they have been used to solve of wide variety of classic problems all across algebra. Just to give a flavor of the subject, we quote the first one:
+
+Let \(\alpha\) be a Lie homomorphism from a ring \(M\) to a unital ring~\(Q\) with center \(C\) (meaning that \(\alpha\) is additive and respects the Lie bracket). If \(M^\alpha\) (the image of \(\alpha\)) is a 3-free subset of~\(Q\), then \(\alpha=\varphi+\tau\) where \(\varphi:M\rightarrow Q\) is the direct sum of a homomorphism and the negative of an antihomomorphism and \(\tau:M\rightarrow C\) is an additive map which vanishes on commutators.
+
+zbMATH Open data, CC BY-SA 4.0 unless the record names another licence; a review is by the reviewer named above.

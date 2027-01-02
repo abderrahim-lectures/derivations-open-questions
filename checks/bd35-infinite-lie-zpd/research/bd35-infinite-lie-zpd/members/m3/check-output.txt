@@ -1,0 +1,15 @@
+Exact certificates for L_K (all non-zpd):
+   K field  dimL  dimW  dimZ  dimM  dimS defect  dimK spanD
+  K1     Q     9     5     5    31    30      1     1     0
+  K2     Q     8     4     4    24    23      1     2     1
+  K3     Q     7     3     3    18    17      1     3     2
+  K1   F_2     9     5     5    31    30      1     1     0
+  K2   F_2     8     4     4    24    23      1     2     1
+  K3   F_2     7     3     3    18    17      1     3     2
+  K1   F_3     9     5     5    31    30      1     1     0
+  K2   F_3     8     4     4    24    23      1     2     1
+  K3   F_3     7     3     3    18    17      1     3     2
+ K2p     Q     8     4     4    24    22      2     2     0
+ K3p     Q     7     3     3    18    15      3     3     0
+
+All exact certificate checks passed.

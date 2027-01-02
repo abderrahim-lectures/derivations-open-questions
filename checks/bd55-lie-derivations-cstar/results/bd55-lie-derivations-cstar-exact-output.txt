@@ -1,0 +1,32 @@
+BD-55 exact certificate verification (rational arithmetic only)
+===============================================================
+
+=== 1. Non-C*-algebra: A=Q[t]/(t^3), M twisted by phi(t)=t+t^2 ===
+bimodule axioms: PASS
+dim LieDer(A,M) = 7
+dim Der(A,M)    = 2
+dim Z_A(M)      = 2
+dim Tau maps    = 6
+dim Standard    = 6
+explicit delta: delta(1)=0, delta(t)=1, delta(t^2)=0
+  Lie derivation: YES (basis check)
+  standard: NO (its value at t is 1; Z_A(M)=span{t,t^2} and dim Standard=6<7)
+  dim Der(A,M)=2 (the explicit delta is not one of them)
+
+=== 2. Finite-dimensional C*-algebra samples: A=M_2(Q), arbitrary modules ===
+M=regular: dimM=4, dimLieDer=4, dimDer=3, dimZ=1, dimStd=4
+M=left-unital right-zero: dimM=4, dimLieDer=4, dimDer=4, dimZ=0, dimStd=4
+M=regular doubled: dimM=8, dimLieDer=8, dimDer=6, dimZ=2, dimStd=8
+All Lie derivations standard in three exact M_2(Q) samples: PASS
+
+=== 3. Symmetric 2-cocycles for A=Q^2, Z=Q^3 ===
+dim symmetric 2-cocycles = 6
+dim 2-coboundaries       = 6
+Every symmetric 2-cocycle is a coboundary: PASS
+Contraction formula with exact symmetric diagonal: PASS
+
+=== 4. Commutative reduction identities F(x,x) in Z_A(M) ===
+F(x,x) in Z_A(M) for all 7 basis Lie derivations on twisted Q[t]/(t^3): PASS
+F(x,x) in Z_A(M) for all 13 basis Lie derivations on twisted Q[x,y]/(x^2,y^2): PASS
+
+ALL BD-55 EXACT CHECKS PASSED

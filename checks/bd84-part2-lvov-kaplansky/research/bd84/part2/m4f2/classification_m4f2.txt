@@ -1,0 +1,65 @@
+# mask c012021102120201210 E O S image proof
+00 000000 E=0 O=0 S=0 image=0 proof=zero_polynomial
+01 100000 E=1 O=0 S=1 image=M4 proof=f(x,I,I)=x
+02 010000 E=0 O=1 S=1 image=M4 proof=f(x,I,I)=x
+03 110000 E=1 O=1 S=0 image=M4 proof=rank16_orbit (orbit rep 03)
+04 001000 E=0 O=1 S=1 image=M4 proof=f(x,I,I)=x
+05 101000 E=1 O=1 S=0 image=M4 proof=rank16_orbit (orbit rep 03)
+06 011000 E=0 O=0 S=0 image=sl4 proof=unit_specialization_commutator (orbit rep 06)
+07 111000 E=1 O=0 S=1 image=M4 proof=f(x,I,I)=x
+08 000100 E=1 O=0 S=1 image=M4 proof=f(x,I,I)=x
+09 100100 E=0 O=0 S=0 image=sl4 proof=unit_specialization_commutator (orbit rep 06)
+10 010100 E=1 O=1 S=0 image=M4 proof=rank_normal_form_commutator (orbit rep 10)
+11 110100 E=0 O=1 S=1 image=M4 proof=f(x,I,I)=x
+12 001100 E=1 O=1 S=0 image=M4 proof=rank16_orbit (orbit rep 03)
+13 101100 E=0 O=1 S=1 image=M4 proof=f(x,I,I)=x
+14 011100 E=1 O=0 S=1 image=M4 proof=f(x,I,I)=x
+15 111100 E=0 O=0 S=0 image=sl4 proof=rank15_orbit (orbit rep 15)
+16 000010 E=1 O=0 S=1 image=M4 proof=f(x,I,I)=x
+17 100010 E=0 O=0 S=0 image=sl4 proof=unit_specialization_commutator (orbit rep 06)
+18 010010 E=1 O=1 S=0 image=M4 proof=rank16_orbit (orbit rep 03)
+19 110010 E=0 O=1 S=1 image=M4 proof=f(x,I,I)=x
+20 001010 E=1 O=1 S=0 image=M4 proof=rank_normal_form_commutator (orbit rep 10)
+21 101010 E=0 O=1 S=1 image=M4 proof=f(x,I,I)=x
+22 011010 E=1 O=0 S=1 image=M4 proof=f(x,I,I)=x
+23 111010 E=0 O=0 S=0 image=sl4 proof=rank15_orbit (orbit rep 15)
+24 000110 E=0 O=0 S=0 image=sl4 proof=unit_specialization_commutator (orbit rep 06)
+25 100110 E=1 O=0 S=1 image=M4 proof=f(x,I,I)=x
+26 010110 E=0 O=1 S=1 image=M4 proof=f(x,I,I)=x
+27 110110 E=1 O=1 S=0 image=M4 proof=rank16_orbit (orbit rep 27)
+28 001110 E=0 O=1 S=1 image=M4 proof=f(x,I,I)=x
+29 101110 E=1 O=1 S=0 image=M4 proof=rank16_orbit (orbit rep 27)
+30 011110 E=0 O=0 S=0 image=sl4 proof=double_commutator_cover (orbit rep 30)
+31 111110 E=1 O=0 S=1 image=M4 proof=f(x,I,I)=x
+32 000001 E=0 O=1 S=1 image=M4 proof=f(x,I,I)=x
+33 100001 E=1 O=1 S=0 image=M4 proof=rank_normal_form_commutator (orbit rep 10)
+34 010001 E=0 O=0 S=0 image=sl4 proof=unit_specialization_commutator (orbit rep 06)
+35 110001 E=1 O=0 S=1 image=M4 proof=f(x,I,I)=x
+36 001001 E=0 O=0 S=0 image=sl4 proof=unit_specialization_commutator (orbit rep 06)
+37 101001 E=1 O=0 S=1 image=M4 proof=f(x,I,I)=x
+38 011001 E=0 O=1 S=1 image=M4 proof=f(x,I,I)=x
+39 111001 E=1 O=1 S=0 image=M4 proof=rank16_orbit (orbit rep 27)
+40 000101 E=1 O=1 S=0 image=M4 proof=rank16_orbit (orbit rep 03)
+41 100101 E=0 O=1 S=1 image=M4 proof=f(x,I,I)=x
+42 010101 E=1 O=0 S=1 image=M4 proof=f(x,I,I)=x
+43 110101 E=0 O=0 S=0 image=sl4 proof=double_commutator_cover (orbit rep 30)
+44 001101 E=1 O=0 S=1 image=M4 proof=f(x,I,I)=x
+45 101101 E=0 O=0 S=0 image=sl4 proof=rank15_orbit (orbit rep 15)
+46 011101 E=1 O=1 S=0 image=M4 proof=rank16_orbit (orbit rep 27)
+47 111101 E=0 O=1 S=1 image=M4 proof=f(x,I,I)=x
+48 000011 E=1 O=1 S=0 image=M4 proof=rank16_orbit (orbit rep 03)
+49 100011 E=0 O=1 S=1 image=M4 proof=f(x,I,I)=x
+50 010011 E=1 O=0 S=1 image=M4 proof=f(x,I,I)=x
+51 110011 E=0 O=0 S=0 image=sl4 proof=rank15_orbit (orbit rep 15)
+52 001011 E=1 O=0 S=1 image=M4 proof=f(x,I,I)=x
+53 101011 E=0 O=0 S=0 image=sl4 proof=double_commutator_cover (orbit rep 30)
+54 011011 E=1 O=1 S=0 image=M4 proof=rank16_orbit (orbit rep 27)
+55 111011 E=0 O=1 S=1 image=M4 proof=f(x,I,I)=x
+56 000111 E=0 O=1 S=1 image=M4 proof=f(x,I,I)=x
+57 100111 E=1 O=1 S=0 image=M4 proof=rank16_orbit (orbit rep 27)
+58 010111 E=0 O=0 S=0 image=sl4 proof=rank15_orbit (orbit rep 15)
+59 110111 E=1 O=0 S=1 image=M4 proof=f(x,I,I)=x
+60 001111 E=0 O=0 S=0 image=sl4 proof=rank15_orbit (orbit rep 15)
+61 101111 E=1 O=0 S=1 image=M4 proof=f(x,I,I)=x
+62 011111 E=0 O=1 S=1 image=M4 proof=f(x,I,I)=x
+63 111111 E=1 O=1 S=0 image=M4 proof=standard_s3_block_construction (orbit rep 63)

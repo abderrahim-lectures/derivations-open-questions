@@ -1,0 +1,29 @@
+=== BD-06 exact finite checks ===
+M_2(F_2): 16 elements, s-deg histogram {1: 2, 2: 14} ; max = 2
+M_2(F_2) commutator subspace: dim 3, s-deg histogram {1: 2, 2: 6} ; max = 2
+M_3(F_2): 512 elements, s-deg histogram {1: 2, 2: 98, 3: 412} ; max = 3
+T_2(F_2): 8 elements, all s-deg 1
+T_3(F_2): 64 elements, all s-deg 1
+T_4(F_2): 1024 elements, all s-deg 1
+T_2(F_3): 27 elements, all s-deg 1
+3-dimensional unital F_2 algebras: 76 associative tables, 7 isomorphism classes; every element of every table has s-deg 1
+  class 0x3f9: oriented=4, commutative=True, all 4096 elements of M_2(A) have s-deg <= 2, histogram={1: 512, 2: 3584}
+  class 0xff9: oriented=24, commutative=True, all 4096 elements of M_2(A) have s-deg <= 2, histogram={1: 960, 2: 3136}
+  class 0xede: oriented=12, commutative=True, all 4096 elements of M_2(A) have s-deg <= 2, histogram={1: 512, 2: 3584}
+  class 0x9e1: oriented=12, commutative=False, all 4096 elements of M_2(A) have s-deg <= 2, histogram={1: 960, 2: 3136}
+  class 0xe92: oriented=12, commutative=True, all 4096 elements of M_2(A) have s-deg <= 2, histogram={1: 568, 2: 3528}
+  class 0xfb5: oriented=8, commutative=True, all 4096 elements of M_2(A) have s-deg <= 2, histogram={1: 8, 2: 4088}
+  class 0x9fa: oriented=4, commutative=True, all 4096 elements of M_2(A) have s-deg <= 2, histogram={1: 1352, 2: 2744}
+M_2(T_2(F_2)): dim 12, 4096 elements, histogram {1: 960, 2: 3136} ; max = 2 = 2*s-deg(T_2(F_2))
+  commutator subspace: dim 10, s-deg histogram {1: 448, 2: 576} ; max = 2
+A4 = F_2<1,x,y,xy>/(x^2,y^2,yx): dim 4, 16 elements, histogram {1: 16}
+M_2(A4): dim 16, 65536 elements, histogram {1: 8192, 2: 57344} ; max = 2 = 2*s-deg(A4)
+  commutator subspace: dim 13, s-deg histogram {1: 2048, 2: 6144} ; max = 2
+Split square-zero extension M_2(F_2) ltimes M_2(F_2): dim 8, 256 elements, histogram {1: 32, 2: 224}
+  radical-invariance mismatches = 0, nonzero radical elements not of degree 1 = 0
+Products: M_2(F_2)xF_2 histogram {1: 32} (max 1 = min(2,1))
+          M_2(F_2)xM_2(F_2) histogram {1: 60, 2: 196} (max 2 = min(2,2))
+          M_2(F_2)xM_3(F_2) histogram {1: 1052, 2: 7140} (max 2 = min(2,3))
+Truncated free algebra F_2<x,y>/(length>=3): dim 7, 128 elements, histogram {1: 128}
+  T=E_01*1+E_10*x in M_2(A): s-deg = 2
+ALL BD-06 FINITE CHECKS PASSED

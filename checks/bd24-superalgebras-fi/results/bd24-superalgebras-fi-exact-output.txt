@@ -1,0 +1,151 @@
+=== BD-24 exact verification output ===
+=== 1. two-sided supercentral functional identities ===
+Q(1): exact certificates over Q
+  eta^2 = 1; e_+/- are central orthogonal idempotents
+  e_+ + e_- = 1 and e_+ - e_- = eta
+  e_+ y e_- = 0 for y in {1, eta, e_+, e_-}; hence for all y by linearity
+  graded simplicity: eta*A_0 not in A_0 and eta*A_1 not in A_1
+  [eta,eta]_s = 2*1, so Z_s(Q(1)) = Q*1 (even ordinary center)
+  e_+/- are nonhomogeneous: both have nonzero even and odd coordinates
+Q(2): exact certificates over Q (graded simplicity is proved in report.md)
+  eta^2=1 and e_+/- are nonhomogeneous central orthogonal idempotents
+  e_+ y e_-=0 on all 8 even/odd block-basis elements; hence on all Q(2)
+  the odd block basis has 4 elements, so dim Q(2)_1=4
+Dual numbers D=Q[eps]/(eps^2), |eps|=1: exact certificates
+  eps^2 = 0 and eps*y*eps = 0 for y in {1,eps,1+eps}; hence for all y
+  all homogeneous basis pairs supercommute; therefore Z_s(D)=D
+  E=F=1 is nonstandard for the supercentral FI; E=F=eps is nonstandard for the zero FI
+Characteristic-2 certificate (algebraic, not a finite-sample proof)
+  over F_2: [t,t]_s = t^2 + t^2 = 0, while t^2 != 0
+  commutativity gives Z_s(F_2[t])=F_2[t]; E=F=1 is nonstandard
+Trivial-grading certificate
+  A=Q, A_0=Q, A_1=0: Z_s(A)=Q and E=F=1 is nonstandard
+ALL EXACT ASSERTIONS PASSED
+
+=== 2. centers, supercenters, and the Clifford field ===
+Exact BD-24 certificates
+Domains: QQ, GF(2), QQ<sqrt(2)>, GF(2)(u); all ranks/nullspaces are exact.
+Clifford over Q: ordinary center: dimension 2; nullspace basis [[1, 0], [0, 1]]
+Clifford over Q: supercenter: dimension 1; nullspace basis [[1, 0]]
+Same Clifford algebra with trivial grading: supercenter: dimension 2; nullspace basis [[1, 0], [0, 1]]
+Clifford superbracket [a+bt,c+dt]_s = [4*b*d, 0]
+For f(x), first iterated bracket = [4*a*b*v0 + 4*b**2*v1, 0]
+For f(x), second iterated bracket = [0, 0]
+k=1 forces v0=v1=0; hence f(x)=(a*u0+b*u1)*1 lies in the supercenter.
+k=2 imposes no condition on u0,u1,v0,v1; every linear f is 2-supercommuting.
+Identity map certificate: first bracket [4*b^2,0], second bracket [0,0], but t is not supercentral.
+Clifford over Q(sqrt2): ordinary center: dimension 2; nullspace basis [[1, 0], [0, 1]]
+Clifford over Q(sqrt2): supercenter: dimension 1; nullspace basis [[4, 0]]
+Exterior algebra on two odd generators: ordinary center: dimension 2; nullspace basis [[1, 0, 0, 0], [0, 0, 0, 1]]
+Exterior algebra on two odd generators: supercenter: dimension 4; nullspace basis [[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0], [0, 0, 0, 1]]
+M_2(Q), diagonal/off-diagonal grading: ordinary center: dimension 1; nullspace basis [[1, 1, 0, 0]]
+M_2(Q), diagonal/off-diagonal grading: supercenter: dimension 1; nullspace basis [[1, 1, 0, 0]]
+Even diagonal subalgebra alone: ordinary center: dimension 2; nullspace basis [[1, 0], [0, 1]]
+Dual numbers over F_2: ordinary center: dimension 2; nullspace basis [[1, 0], [0, 1]]
+Dual numbers over F_2: supercenter: dimension 2; nullspace basis [[1, 0], [0, 1]]
+Prime field GF(2)(t) over GF(2)(t^2): ordinary center: dimension 2; nullspace basis [[1, 0], [0, 1]]
+Prime field GF(2)(t) over GF(2)(t^2): supercenter: dimension 2; nullspace basis [[1, 0], [0, 1]]
+ALL EXACT CHECKS PASSED
+
+=== 3. linear k-supercommuting maps on M_{1,1} ===
+Q right A0 k=1: rows=12 rank=4 nullity=4 expected=4 PASS
+Q right A0 k=2: rows=16 rank=4 nullity=4 expected=4 PASS
+Q right A0 k=3: rows=20 rank=4 nullity=4 expected=4 PASS
+Q right A0 k=4: rows=24 rank=4 nullity=4 expected=4 PASS
+Q left A0 k=1: rows=12 rank=4 nullity=4 expected=4 PASS
+Q left A0 k=2: rows=16 rank=4 nullity=4 expected=4 PASS
+Q left A0 k=3: rows=20 rank=4 nullity=4 expected=4 PASS
+Q left A0 k=4: rows=24 rank=4 nullity=4 expected=4 PASS
+Q right A1 k=1: rows=12 rank=5 nullity=3 expected=3 PASS
+Q right A1 k=2: rows=16 rank=0 nullity=8 expected=8 PASS
+Q right A1 k=3: rows=20 rank=0 nullity=8 expected=8 PASS
+Q right A1 k=4: rows=24 rank=0 nullity=8 expected=8 PASS
+Q left A1 k=1: rows=12 rank=5 nullity=3 expected=3 PASS
+Q left A1 k=2: rows=16 rank=0 nullity=8 expected=8 PASS
+Q left A1 k=3: rows=20 rank=0 nullity=8 expected=8 PASS
+Q left A1 k=4: rows=24 rank=0 nullity=8 expected=8 PASS
+Q right A k=1: rows=40 rank=12 nullity=4 expected=4 PASS
+Q right A k=2: rows=80 rank=11 nullity=5 expected=5 PASS
+Q right A k=3: rows=140 rank=11 nullity=5 expected=5 PASS
+Q right A k=4: rows=224 rank=11 nullity=5 expected=5 PASS
+Q right A k=5: rows=336 rank=11 nullity=5 expected=5 PASS
+Q right A k=6: rows=480 rank=11 nullity=5 expected=5 PASS
+Q left A k=1: rows=40 rank=12 nullity=4 expected=4 PASS
+Q left A k=2: rows=80 rank=11 nullity=5 expected=5 PASS
+Q left A k=3: rows=140 rank=11 nullity=5 expected=5 PASS
+Q left A k=4: rows=224 rank=11 nullity=5 expected=5 PASS
+Q left A k=5: rows=336 rank=11 nullity=5 expected=5 PASS
+Q left A k=6: rows=480 rank=11 nullity=5 expected=5 PASS
+F_2 right A0 k=1: points=4 rank=4 nullity=4 expected=4 PASS
+F_2 right A0 k=2: points=4 rank=4 nullity=4 expected=4 PASS
+F_2 right A0 k=3: points=4 rank=4 nullity=4 expected=4 PASS
+F_2 right A0 k=4: points=4 rank=4 nullity=4 expected=4 PASS
+F_2 left A0 k=1: points=4 rank=4 nullity=4 expected=4 PASS
+F_2 left A0 k=2: points=4 rank=4 nullity=4 expected=4 PASS
+F_2 left A0 k=3: points=4 rank=4 nullity=4 expected=4 PASS
+F_2 left A0 k=4: points=4 rank=4 nullity=4 expected=4 PASS
+F_2 right A1 k=1: points=4 rank=5 nullity=3 expected=3 PASS
+F_2 right A1 k=2: points=4 rank=0 nullity=8 expected=8 PASS
+F_2 right A1 k=3: points=4 rank=0 nullity=8 expected=8 PASS
+F_2 right A1 k=4: points=4 rank=0 nullity=8 expected=8 PASS
+F_2 left A1 k=1: points=4 rank=5 nullity=3 expected=3 PASS
+F_2 left A1 k=2: points=4 rank=0 nullity=8 expected=8 PASS
+F_2 left A1 k=3: points=4 rank=0 nullity=8 expected=8 PASS
+F_2 left A1 k=4: points=4 rank=0 nullity=8 expected=8 PASS
+F_2 right A k=1: points=16 rank=11 nullity=5 expected=5 PASS
+F_2 right A k=2: points=16 rank=11 nullity=5 expected=5 PASS
+F_2 right A k=3: points=16 rank=11 nullity=5 expected=5 PASS
+F_2 right A k=4: points=16 rank=11 nullity=5 expected=5 PASS
+F_2 left A k=1: points=16 rank=11 nullity=5 expected=5 PASS
+F_2 left A k=2: points=16 rank=11 nullity=5 expected=5 PASS
+F_2 left A k=3: points=16 rank=11 nullity=5 expected=5 PASS
+F_2 left A k=4: points=16 rank=11 nullity=5 expected=5 PASS
+F_3 right A0 k=1: points=9 rank=4 nullity=4 expected=4 PASS
+F_3 right A0 k=2: points=9 rank=4 nullity=4 expected=4 PASS
+F_3 right A0 k=3: points=9 rank=4 nullity=4 expected=4 PASS
+F_3 right A0 k=4: points=9 rank=4 nullity=4 expected=4 PASS
+F_3 left A0 k=1: points=9 rank=4 nullity=4 expected=4 PASS
+F_3 left A0 k=2: points=9 rank=4 nullity=4 expected=4 PASS
+F_3 left A0 k=3: points=9 rank=4 nullity=4 expected=4 PASS
+F_3 left A0 k=4: points=9 rank=4 nullity=4 expected=4 PASS
+F_3 right A1 k=1: points=9 rank=5 nullity=3 expected=3 PASS
+F_3 right A1 k=2: points=9 rank=0 nullity=8 expected=8 PASS
+F_3 right A1 k=3: points=9 rank=0 nullity=8 expected=8 PASS
+F_3 right A1 k=4: points=9 rank=0 nullity=8 expected=8 PASS
+F_3 left A1 k=1: points=9 rank=5 nullity=3 expected=3 PASS
+F_3 left A1 k=2: points=9 rank=0 nullity=8 expected=8 PASS
+F_3 left A1 k=3: points=9 rank=0 nullity=8 expected=8 PASS
+F_3 left A1 k=4: points=9 rank=0 nullity=8 expected=8 PASS
+F_3 right A k=1: points=81 rank=12 nullity=4 expected=4 PASS
+F_3 right A k=2: points=81 rank=11 nullity=5 expected=5 PASS
+F_3 right A k=3: points=81 rank=11 nullity=5 expected=5 PASS
+F_3 right A k=4: points=81 rank=11 nullity=5 expected=5 PASS
+F_3 left A k=1: points=81 rank=12 nullity=4 expected=4 PASS
+F_3 left A k=2: points=81 rank=11 nullity=5 expected=5 PASS
+F_3 left A k=3: points=81 rank=11 nullity=5 expected=5 PASS
+F_3 left A k=4: points=81 rank=11 nullity=5 expected=5 PASS
+F_5 right A0 k=1: points=25 rank=4 nullity=4 expected=4 PASS
+F_5 right A0 k=2: points=25 rank=4 nullity=4 expected=4 PASS
+F_5 right A0 k=3: points=25 rank=4 nullity=4 expected=4 PASS
+F_5 right A0 k=4: points=25 rank=4 nullity=4 expected=4 PASS
+F_5 left A0 k=1: points=25 rank=4 nullity=4 expected=4 PASS
+F_5 left A0 k=2: points=25 rank=4 nullity=4 expected=4 PASS
+F_5 left A0 k=3: points=25 rank=4 nullity=4 expected=4 PASS
+F_5 left A0 k=4: points=25 rank=4 nullity=4 expected=4 PASS
+F_5 right A1 k=1: points=25 rank=5 nullity=3 expected=3 PASS
+F_5 right A1 k=2: points=25 rank=0 nullity=8 expected=8 PASS
+F_5 right A1 k=3: points=25 rank=0 nullity=8 expected=8 PASS
+F_5 right A1 k=4: points=25 rank=0 nullity=8 expected=8 PASS
+F_5 left A1 k=1: points=25 rank=5 nullity=3 expected=3 PASS
+F_5 left A1 k=2: points=25 rank=0 nullity=8 expected=8 PASS
+F_5 left A1 k=3: points=25 rank=0 nullity=8 expected=8 PASS
+F_5 left A1 k=4: points=25 rank=0 nullity=8 expected=8 PASS
+F_5 right A k=1: points=625 rank=12 nullity=4 expected=4 PASS
+F_5 right A k=2: points=625 rank=11 nullity=5 expected=5 PASS
+F_5 right A k=3: points=625 rank=11 nullity=5 expected=5 PASS
+F_5 right A k=4: points=625 rank=11 nullity=5 expected=5 PASS
+F_5 left A k=1: points=625 rank=12 nullity=4 expected=4 PASS
+F_5 left A k=2: points=625 rank=11 nullity=5 expected=5 PASS
+F_5 left A k=3: points=625 rank=11 nullity=5 expected=5 PASS
+F_5 left A k=4: points=625 rank=11 nullity=5 expected=5 PASS
+ALL CHECKS PASSED; wrote certificates.json and exact-output.txt

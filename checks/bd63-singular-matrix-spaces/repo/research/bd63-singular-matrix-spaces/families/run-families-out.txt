@@ -1,0 +1,85 @@
+=== BD-63 families and higher-n exact checks ===
+-- Draisma sl3 on Sym^6 (N=28) and Sym^3 (N=10): tangent certificates --
+RESULT: PASS
+RESULT: PASS
+-- F_2 small checks: Pare n=4 counterexample, Alt_3(F_2), Alt_5(F_2) --
+Pare cyclic over F_2, n=4 counterexample B=
+0 0 1 0 
+0 0 1 0 
+0 0 0 0 
+0 0 0 0 
+det(M_cyc(x)+B)=0 for all 16 x in F_2^4: YES
+B not in B_cyc (entry (0,2) outside cyclic bidiagonal support): YES
+=> B_cyc is NOT maximal singular over F_2 for n=4
+---
+Alt_3(F_2): all 8 alternating matrices singular: YES
+Alt_3(F_2): nontrivial cosets B+Alt all singular: 0 (0 => maximal)
+---
+Alt_5(F_2): quadratic-form cosets (dimension 15) represented by at least one invertible 5x5 matrix: 32767/32767
+q=0 represented by invertible matrix? NO (expected NO for odd 5 alternating)
+>= all nonzero cosets represented => Alt_5(F_2) is maximal singular
+-- Alt_3(F_4) exhaustive check --
+Alt_3(F_4): all 64 alternating matrices singular: YES
+Alt_3(F_4): nontrivial cosets B+Alt all singular: 0 (0 => maximal)
+-- Cyclic Pare tangent support over F_1000003 for n=3..7 --
+n=3: regular points tested in {0,1,-1}^n: 26, tangent rank=6, expected n(n-1)=6, intersection dim=3 (expected n)
+n=4: regular points tested in {0,1,-1}^n: 64, tangent rank=12, expected n(n-1)=12, intersection dim=4 (expected n)
+n=5: regular points tested in {0,1,-1}^n: 152, tangent rank=20, expected n(n-1)=20, intersection dim=5 (expected n)
+n=6: regular points tested in {0,1,-1}^n: 352, tangent rank=30, expected n(n-1)=30, intersection dim=6 (expected n)
+n=7: regular points tested in {0,1,-1}^n: 800, tangent rank=42, expected n(n-1)=42, intersection dim=7 (expected n)
+-- Finite-field non-geometric maximal examples (m6 checker) --
+BD-63 finite-field exact checker
+Bases are row-major; matrices in M_n(F_q).
+
+--- W3_F2: 5 basis matrices
+    [[1, 0, 0], [0, 1, 0], [0, 0, 0]]  int= 17
+    [[0, 0, 0], [0, 1, 0], [0, 0, 1]]  int= 272
+    [[0, 1, 0], [0, 0, 0], [0, 0, 0]]  int= 2
+    [[0, 0, 1], [0, 0, 0], [0, 0, 0]]  int= 4
+    [[0, 0, 0], [0, 0, 1], [0, 0, 0]]  int= 32
+[W3_F2] F_2 n=3: dim=5 |W|=32 nonzero_cosets=15 det_tests=90 witness_digest=9391c097bd0b7f37b24aee9e4fc21a0637f9df204d5d55076ab0cf13cb183532
+--- W4_F2: 9 basis matrices
+    [[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]]  int= 33
+    [[0, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0], [0, 0, 0, 0]]  int= 1056
+    [[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 1]]  int= 32768
+    [[0, 1, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]]  int= 2
+    [[0, 0, 1, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]]  int= 4
+    [[0, 0, 0, 1], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]]  int= 8
+    [[0, 0, 0, 0], [0, 0, 1, 0], [0, 0, 0, 0], [0, 0, 0, 0]]  int= 64
+    [[0, 0, 0, 0], [0, 0, 0, 1], [0, 0, 0, 0], [0, 0, 0, 0]]  int= 128
+    [[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 1], [0, 0, 0, 0]]  int= 2048
+[W4_F2] F_2 n=4: dim=9 |W|=512 nonzero_cosets=127 det_tests=2362 witness_digest=e6ba3eb80ba2878941892813521e986ddd9d3ecb75cd85b9d88ddb0a15fbf412
+--- W5_F2: 15 basis matrices
+    [[1, 0, 0, 0, 0], [0, 1, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0]]  int= 65
+    [[0, 0, 0, 0, 0], [0, 1, 0, 0, 0], [0, 0, 1, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0]]  int= 4160
+    [[0, 1, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0]]  int= 2
+    [[0, 0, 1, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0]]  int= 4
+    [[0, 0, 0, 0, 0], [0, 0, 1, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0]]  int= 128
+    [[0, 0, 0, 1, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0]]  int= 8
+    [[0, 0, 0, 0, 1], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0]]  int= 16
+    [[0, 0, 0, 0, 0], [0, 0, 0, 1, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0]]  int= 256
+    [[0, 0, 0, 0, 0], [0, 0, 0, 0, 1], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0]]  int= 512
+    [[0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 1, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0]]  int= 8192
+    [[0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 1], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0]]  int= 16384
+    [[0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 1, 0], [0, 0, 0, 0, 0]]  int= 262144
+    [[0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 1], [0, 0, 0, 0, 0]]  int= 524288
+    [[0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 1, 0]]  int= 8388608
+    [[0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 1]]  int= 16777216
+[W5_F2] F_2 n=5: dim=15 |W|=32768 nonzero_cosets=1023 det_tests=1790637 witness_digest=47aee9ee14e1640fb7580237f6363340ab863383f95b4130fc172ea02f33f891
+--- W4_F3: 8 basis matrices
+    [(1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 0)]
+    [(0, 0, 0, 0), (0, 1, 0, 0), (0, 0, 2, 0), (0, 0, 0, 1)]
+    [(0, 1, 0, 0), (0, 0, 0, 0), (0, 0, 0, 0), (0, 0, 0, 0)]
+    [(0, 0, 1, 0), (0, 0, 0, 0), (0, 0, 0, 0), (0, 0, 0, 0)]
+    [(0, 0, 0, 1), (0, 0, 0, 0), (0, 0, 0, 0), (0, 0, 0, 0)]
+    [(0, 0, 0, 0), (0, 0, 1, 0), (0, 0, 0, 0), (0, 0, 0, 0)]
+    [(0, 0, 0, 0), (0, 0, 0, 1), (0, 0, 0, 0), (0, 0, 0, 0)]
+    [(0, 0, 0, 0), (0, 0, 0, 0), (0, 0, 0, 1), (0, 0, 0, 0)]
+[W4_F3] F_3 n=4: dim=8 |W|=6561 nonzero_cosets=6560 det_tests=564358 witness_digest=123ed9f7ff2d7f272354ffe1c580ef073f9bca1026d7050e0affca9de8611c14
+
+--- extension-field non-singularity witnesses (det polynomial nonzero)
+W3_F2 diagonal (omega, omega+1, 1): det = (1, 0) nonzero = True
+W4_F2 diagonal (omega, omega+1, 1, 1): det = (1, 0) nonzero = True
+W5_F2 block diag(W3(omega), I2): det = (1, 0) nonzero = True
+W4_F3 diagonal (t, t+1, t+2, 1): det = (0, 1) nonzero = True
+ALL FAMILY CHECKS PASSED

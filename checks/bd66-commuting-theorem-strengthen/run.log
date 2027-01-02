@@ -1,0 +1,78 @@
+=== 1. Exact finite-field census (commuting traces vs standard form) ===
+columns: m kind X n p dimX dimC dimStd contained
+m= 2 orth transpose X=S n=1 p=3 dimX= 3 dimC=   4 dimStd=   4 contained=True  OK
+m= 2 orth transpose X=S n=2 p=3 dimX= 3 dimC=   9 dimStd=   9 contained=True  OK
+m= 2 orth transpose X=S n=3 p=5 dimX= 3 dimC=  16 dimStd=  16 contained=True  OK
+m= 3 orth transpose X=S n=1 p=3 dimX= 6 dimC=   7 dimStd=   7 contained=True  OK
+m= 3 orth transpose X=S n=2 p=3 dimX= 6 dimC=  28 dimStd=  28 contained=True  OK
+m= 3 orth transpose X=S n=3 p=5 dimX= 6 dimC=  83 dimStd=  83 contained=True  OK
+m= 3 orth transpose X=S n=4 p=5 dimX= 6 dimC= 203 dimStd= 203 contained=True  OK
+m= 3 orth transpose X=S n=5 p=7 dimX= 6 dimC= 434 dimStd= 434 contained=True  OK
+m= 4 orth transpose X=S n=1 p=3 dimX=10 dimC=  11 dimStd=  11 contained=True  OK
+m= 4 orth transpose X=S n=1 p=5 dimX=10 dimC=  11 dimStd=  11 contained=True  OK
+m= 4 orth transpose X=S n=2 p=3 dimX=10 dimC=  66 dimStd=  66 contained=True  OK
+m= 5 orth transpose X=S n=1 p=3 dimX=15 dimC=  16 dimStd=  16 contained=True  OK
+m= 5 orth transpose X=S n=2 p=3 dimX=15 dimC= 136 dimStd= 136 contained=True  OK
+m= 6 orth transpose X=S n=1 p=3 dimX=21 dimC=  22 dimStd=  22 contained=True  OK
+m= 2 orth transpose X=K n=1 p=3 dimX= 1 dimC=   2 dimStd=   2 contained=True  OK
+m= 2 orth transpose X=K n=2 p=3 dimX= 1 dimC=   2 dimStd=   2 contained=True  OK
+m= 3 orth transpose X=K n=1 p=3 dimX= 3 dimC=   4 dimStd=   4 contained=True  OK
+m= 3 orth transpose X=K n=2 p=3 dimX= 3 dimC=  10 dimStd=  10 contained=True  OK
+m= 3 orth transpose X=K n=3 p=5 dimX= 3 dimC=  19 dimStd=  19 contained=True  OK
+m= 3 orth transpose X=K n=4 p=5 dimX= 3 dimC=  31 dimStd=  31 contained=True  OK
+m= 3 orth transpose X=K n=5 p=7 dimX= 3 dimC=  46 dimStd=  46 contained=True  OK
+m= 4 orth transpose X=K n=1 p=3 dimX= 6 dimC=   8 dimStd=   7 contained=False OK
+m= 4 orth transpose X=K n=1 p=5 dimX= 6 dimC=   8 dimStd=   7 contained=False OK
+m= 4 orth transpose X=K n=2 p=3 dimX= 6 dimC=  34 dimStd=  28 contained=False OK
+m= 4 orth transpose X=K n=2 p=5 dimX= 6 dimC=  34 dimStd=  28 contained=False OK
+m= 4 orth transpose X=K n=3 p=5 dimX= 6 dimC= 104 dimStd=  84 contained=False OK
+m= 4 orth transpose X=K n=4 p=5 dimX= 6 dimC= 259 dimStd= 209 contained=False OK
+m= 5 orth transpose X=K n=1 p=3 dimX=10 dimC=  11 dimStd=  11 contained=True  OK
+m= 5 orth transpose X=K n=2 p=3 dimX=10 dimC=  66 dimStd=  66 contained=True  OK
+m= 5 orth transpose X=K n=3 p=5 dimX=10 dimC= 286 dimStd= 286 contained=True  OK
+m= 6 orth transpose X=K n=1 p=3 dimX=15 dimC=  16 dimStd=  16 contained=True  OK
+m= 6 orth transpose X=K n=2 p=3 dimX=15 dimC= 137 dimStd= 136 contained=False OK
+m= 8 orth transpose X=K n=1 p=3 dimX=28 dimC=  29 dimStd=  29 contained=True  OK
+m= 2 sympl        X=S n=1 p=3 dimX= 1 dimC=   4 dimStd=   1 contained=False OK
+m= 2 sympl        X=S n=2 p=3 dimX= 1 dimC=   4 dimStd=   1 contained=False OK
+m= 4 sympl        X=S n=1 p=3 dimX= 6 dimC=  17 dimStd=   7 contained=False OK
+m= 4 sympl        X=S n=1 p=5 dimX= 6 dimC=  17 dimStd=   7 contained=False OK
+m= 4 sympl        X=S n=2 p=3 dimX= 6 dimC=  82 dimStd=  27 contained=False OK
+m= 6 sympl        X=S n=1 p=3 dimX=15 dimC=  16 dimStd=  16 contained=True  OK
+m= 6 sympl        X=S n=2 p=3 dimX=15 dimC= 157 dimStd= 136 contained=False OK
+m= 2 sympl        X=K n=1 p=3 dimX= 3 dimC=   4 dimStd=   4 contained=True  OK
+m= 2 sympl        X=K n=2 p=3 dimX= 3 dimC=   9 dimStd=   9 contained=True  OK
+m= 2 sympl        X=K n=3 p=5 dimX= 3 dimC=  16 dimStd=  16 contained=True  OK
+m= 4 sympl        X=K n=1 p=3 dimX=10 dimC=  11 dimStd=  11 contained=True  OK
+m= 4 sympl        X=K n=2 p=3 dimX=10 dimC=  66 dimStd=  66 contained=True  OK
+m= 4 sympl        X=K n=3 p=5 dimX=10 dimC= 286 dimStd= 286 contained=True  OK
+m= 6 sympl        X=K n=1 p=3 dimX=21 dimC=  22 dimStd=  22 contained=True  OK
+Census assertions: OK
+
+=== 2. Pfaffian-cofactor counterexamples ===
+Pfaffian cofactor m=4 p=3: XP=pf I True, PX=pf I True, P skew True, degrees ok True, pf terms 3, P terms 12
+Pfaffian cofactor m=4 p=5: XP=pf I True, PX=pf I True, P skew True, degrees ok True, pf terms 3, P terms 12
+Pfaffian cofactor m=6 p=3: XP=pf I True, PX=pf I True, P skew True, degrees ok True, pf terms 15, P terms 90
+Pfaffian cofactor m=6 p=5: XP=pf I True, PX=pf I True, P skew True, degrees ok True, pf terms 15, P terms 90
+m=4 n=1 p=3: dimStd=7, rank(Std + P)=8, P outside Std=True
+m=6 n=2 p=3: dimStd=136, rank(Std + P)=137, P outside Std=True
+Pfaffian-cofactor assertions: OK
+
+=== 3. Degree-2 symbolic counterexamples ===
+Symplectic M_2: S=FI, t(aI)=a^n E12 commuting, t(I)=E12 noncentral: OK
+Transposed M_2 over Q(sqrt2): v^n not divisible by u+v*sqrt2 for n=1..7: OK
+
+=== 3b. Symplectic M_4 symmetric generic characteristic polynomial is a square ===
+Generic J-symmetric 4x4 matrix: charpoly is a square of a quadratic: OK
+
+=== 4. Exact F_{p^2} linear-system check for K(M_2) quadratic counterexample ===
+columns: n p d variables equations rankA rankAug inconsistent
+n=1 p=3 d=2 variables=6 equations=36 rankA=6 rankAug=7 inconsistent=True
+n=2 p=3 d=2 variables=12 equations=36 rankA=10 rankAug=11 inconsistent=True
+n=1 p=5 d=2 variables=6 equations=100 rankA=6 rankAug=7 inconsistent=True
+n=2 p=5 d=2 variables=12 equations=100 rankA=10 rankAug=11 inconsistent=True
+n=1 p=7 d=3 variables=6 equations=196 rankA=6 rankAug=7 inconsistent=True
+n=2 p=7 d=3 variables=12 equations=196 rankA=10 rankAug=11 inconsistent=True
+F_{p^2} linear-system assertions: OK
+
+ALL BD-66 CHECKS PASSED

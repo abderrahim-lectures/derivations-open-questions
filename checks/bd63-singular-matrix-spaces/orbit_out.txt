@@ -1,0 +1,48 @@
+F_2 maximal singular subspaces: 1848 total, 6 left-right orbits
+orbit signatures (dimension, geometric flag): count:
+  (3, 1): 1
+  (4, 0): 1
+  (5, 0): 1
+  (5, 1): 1
+  (6, 1): 2
+orbit sizes: {7: 2, 49: 1, 168: 1, 441: 1, 1176: 1}
+orbit representatives (rows are 3-bit binary matrices):
+  dim=3 geo=1 size=168 key=1420421
+    100/001/000
+    010/000/001
+    000/010/100
+  dim=4 geo=0 size=1176 key=281130429
+    100/101/000
+    010/000/011
+    001/000/100
+    000/010/100
+  dim=5 geo=0 size=441 key=10442100401
+    100/000/000
+    010/000/000
+    001/000/010
+    000/100/010
+    000/010/000
+  dim=5 geo=1 size=49 key=40040100401
+    100/000/000
+    010/000/000
+    001/000/000
+    000/100/000
+    000/000/100
+  dim=6 geo=1 size=7 key=4010040100401
+    100/000/000
+    010/000/000
+    001/000/000
+    000/100/000
+    000/010/000
+    000/001/000
+  dim=6 geo=1 size=7 key=10040080200401
+    100/000/000
+    010/000/000
+    000/100/000
+    000/010/000
+    000/000/100
+    000/000/010
+non-geometric orbit dim=4: all 16 F_2 points singular; F_4 witness coeffs [0, 0, 1, 2] has det 1 != 0
+non-geometric orbit dim=5: all 32 F_2 points singular; F_4 witness coeffs [0, 0, 1, 2, 0] has det 1 != 0
+J_3(F_2) belongs to the dim-5 non-geometric orbit
+ALL M_3(F_2) CENSUS AND ORBIT CHECKS PASSED

@@ -1,0 +1,111 @@
+EXACT CERTIFICATES FOR M_{1,1} -- ALL CHECKS PASSED
+No floating point and no randomization.
+Q systems use every formal polynomial coefficient; finite systems enumerate every point.
+
+SYMBOLIC
+Q    right A0 k=1 rank= 4 nullity= 4 expected_dim= 4 rows=  12 sha256=e661994fab7793f3effc98749005da9cb0f48c483edfe9a0310c6b74c5589296
+Q    right A0 k=2 rank= 4 nullity= 4 expected_dim= 4 rows=  16 sha256=46d4e17f325f439b97d0508a8261d08867919b66e15c7573bfaba97183aacefe
+Q    right A0 k=3 rank= 4 nullity= 4 expected_dim= 4 rows=  20 sha256=29024c29c05ecf761b8fcabd586f9d8eab66ce1722c7daabdca1527e42da0c28
+Q    right A0 k=4 rank= 4 nullity= 4 expected_dim= 4 rows=  24 sha256=1be6e423f41a21084ce0068e7fd957562601a055ea6d35cb81d221df1ea310d9
+Q    left  A0 k=1 rank= 4 nullity= 4 expected_dim= 4 rows=  12 sha256=fe346ea982d70aababc81459cda82952ee81a633a785ef6f8ba5e4e664e41ac7
+Q    left  A0 k=2 rank= 4 nullity= 4 expected_dim= 4 rows=  16 sha256=46d4e17f325f439b97d0508a8261d08867919b66e15c7573bfaba97183aacefe
+Q    left  A0 k=3 rank= 4 nullity= 4 expected_dim= 4 rows=  20 sha256=db24fbb50a40f4e6b95ac08ef8b31e9c7ebe4be715036b3aedf29027d535f123
+Q    left  A0 k=4 rank= 4 nullity= 4 expected_dim= 4 rows=  24 sha256=1be6e423f41a21084ce0068e7fd957562601a055ea6d35cb81d221df1ea310d9
+Q    right A1 k=1 rank= 5 nullity= 3 expected_dim= 3 rows=  12 sha256=7ebff2a2f597611abb9fe5e3c27c8d9947c18431d64a95e40b2f927e6564ba22
+Q    right A1 k=2 rank= 0 nullity= 8 expected_dim= 8 rows=  16 sha256=aa42cee5cc71dfa9e76ef04b674677c526caf65e1ab69b5d48f5cc770884c7b5
+Q    right A1 k=3 rank= 0 nullity= 8 expected_dim= 8 rows=  20 sha256=52df77e2f458f4c7c9315e2a0bd47fabe789bfd34c3c40f0efdc5bb737da711d
+Q    right A1 k=4 rank= 0 nullity= 8 expected_dim= 8 rows=  24 sha256=8196d171d434351ad472a0dec53b39b007a219f243d64466451bc0f3e1fb10de
+Q    left  A1 k=1 rank= 5 nullity= 3 expected_dim= 3 rows=  12 sha256=22d08df6837cdd52693c03c76a549535313e456dfead773ee609f24a264b4fb3
+Q    left  A1 k=2 rank= 0 nullity= 8 expected_dim= 8 rows=  16 sha256=aa42cee5cc71dfa9e76ef04b674677c526caf65e1ab69b5d48f5cc770884c7b5
+Q    left  A1 k=3 rank= 0 nullity= 8 expected_dim= 8 rows=  20 sha256=52df77e2f458f4c7c9315e2a0bd47fabe789bfd34c3c40f0efdc5bb737da711d
+Q    left  A1 k=4 rank= 0 nullity= 8 expected_dim= 8 rows=  24 sha256=8196d171d434351ad472a0dec53b39b007a219f243d64466451bc0f3e1fb10de
+Q    right A  k=1 rank=12 nullity= 4 expected_dim= 4 rows=  40 sha256=3be48f5abff97aada85c5ea079a6905540b931d094bffeca9ab066712cfdd8ae
+Q    right A  k=2 rank=11 nullity= 5 expected_dim= 5 rows=  80 sha256=e111b96ae6c38480010494979645bf726905643bfbf750a1c687c276ce414b6d
+Q    right A  k=3 rank=11 nullity= 5 expected_dim= 5 rows= 140 sha256=18afa157ed3ab085f91c7d27f7ce9695abacffa5b19bac6a4d8b7ed29eaf95c7
+Q    right A  k=4 rank=11 nullity= 5 expected_dim= 5 rows= 224 sha256=fe05c62bf05cee0c2402f813b3785db5d80a4c39823585124c902ba8e3451639
+Q    right A  k=5 rank=11 nullity= 5 expected_dim= 5 rows= 336 sha256=5b0dc250050f2f35ea4883b095b395eea4c192d14eb95ec3f7c8069a07f1fda5
+Q    right A  k=6 rank=11 nullity= 5 expected_dim= 5 rows= 480 sha256=7fe42462766cdf797a41aa511842b6836c66609fd61a4fb46d459c10bfc47779
+Q    left  A  k=1 rank=12 nullity= 4 expected_dim= 4 rows=  40 sha256=7bdb8c96065e9c6febd55dbaa5f132f4471d1ae58d265626b67f5d69ccfb0b9d
+Q    left  A  k=2 rank=11 nullity= 5 expected_dim= 5 rows=  80 sha256=6eef4c5a398f68d75130e4e2da5da58dc74bd83672481554cf7f8d65ed32ba58
+Q    left  A  k=3 rank=11 nullity= 5 expected_dim= 5 rows= 140 sha256=cc705b9289aeee1e377bab76b1c42208f7699b1c3f83b05847ee23edff043f75
+Q    left  A  k=4 rank=11 nullity= 5 expected_dim= 5 rows= 224 sha256=ff706de75781de3ab9e2a80280e33cac07544e4921f078abf44c8769a2c4a15a
+Q    left  A  k=5 rank=11 nullity= 5 expected_dim= 5 rows= 336 sha256=5f79fd4bf9fa013648941a74b135b2ed33c8cf4801a0df6946eb9c3c61b05928
+Q    left  A  k=6 rank=11 nullity= 5 expected_dim= 5 rows= 480 sha256=128fe9fa3cc70d6fea4b174c7178fbdd8af17e53b7ff11442609df4879779f20
+
+FINITE
+F_2  right A0 k=1 rank= 4 nullity= 4 expected_dim= 4 rows=  16 sha256=7a31e5d74bd43da97a5673b1c7341f2af188f596d43c7a639a33ece668e94aaa
+F_2  right A0 k=2 rank= 4 nullity= 4 expected_dim= 4 rows=  16 sha256=7a31e5d74bd43da97a5673b1c7341f2af188f596d43c7a639a33ece668e94aaa
+F_2  right A0 k=3 rank= 4 nullity= 4 expected_dim= 4 rows=  16 sha256=7a31e5d74bd43da97a5673b1c7341f2af188f596d43c7a639a33ece668e94aaa
+F_2  right A0 k=4 rank= 4 nullity= 4 expected_dim= 4 rows=  16 sha256=7a31e5d74bd43da97a5673b1c7341f2af188f596d43c7a639a33ece668e94aaa
+F_2  left  A0 k=1 rank= 4 nullity= 4 expected_dim= 4 rows=  16 sha256=7a31e5d74bd43da97a5673b1c7341f2af188f596d43c7a639a33ece668e94aaa
+F_2  left  A0 k=2 rank= 4 nullity= 4 expected_dim= 4 rows=  16 sha256=7a31e5d74bd43da97a5673b1c7341f2af188f596d43c7a639a33ece668e94aaa
+F_2  left  A0 k=3 rank= 4 nullity= 4 expected_dim= 4 rows=  16 sha256=7a31e5d74bd43da97a5673b1c7341f2af188f596d43c7a639a33ece668e94aaa
+F_2  left  A0 k=4 rank= 4 nullity= 4 expected_dim= 4 rows=  16 sha256=7a31e5d74bd43da97a5673b1c7341f2af188f596d43c7a639a33ece668e94aaa
+F_2  right A1 k=1 rank= 5 nullity= 3 expected_dim= 3 rows=  16 sha256=faa6677ba6a691618c7927ce5ae5ff5a6b59bfd01f9fe05415eb0619c13dabb2
+F_2  right A1 k=2 rank= 0 nullity= 8 expected_dim= 8 rows=  16 sha256=9c965f822022123b76e1215485f5a5d7cde574f6c37aa42089daf31f696ac8c2
+F_2  right A1 k=3 rank= 0 nullity= 8 expected_dim= 8 rows=  16 sha256=9c965f822022123b76e1215485f5a5d7cde574f6c37aa42089daf31f696ac8c2
+F_2  right A1 k=4 rank= 0 nullity= 8 expected_dim= 8 rows=  16 sha256=9c965f822022123b76e1215485f5a5d7cde574f6c37aa42089daf31f696ac8c2
+F_2  left  A1 k=1 rank= 5 nullity= 3 expected_dim= 3 rows=  16 sha256=faa6677ba6a691618c7927ce5ae5ff5a6b59bfd01f9fe05415eb0619c13dabb2
+F_2  left  A1 k=2 rank= 0 nullity= 8 expected_dim= 8 rows=  16 sha256=9c965f822022123b76e1215485f5a5d7cde574f6c37aa42089daf31f696ac8c2
+F_2  left  A1 k=3 rank= 0 nullity= 8 expected_dim= 8 rows=  16 sha256=9c965f822022123b76e1215485f5a5d7cde574f6c37aa42089daf31f696ac8c2
+F_2  left  A1 k=4 rank= 0 nullity= 8 expected_dim= 8 rows=  16 sha256=9c965f822022123b76e1215485f5a5d7cde574f6c37aa42089daf31f696ac8c2
+F_2  right A  k=1 rank=11 nullity= 5 expected_dim= 5 rows=  64 sha256=62ba8ada461b51d24544d3c66325352dea6255cbde2545a8d9017a887fa164cc
+F_2  right A  k=2 rank=11 nullity= 5 expected_dim= 5 rows=  64 sha256=2082edbecc19c8f8bd94b944cd69c7f2d39ef75d5cf1f71ff0e282925705c2da
+F_2  right A  k=3 rank=11 nullity= 5 expected_dim= 5 rows=  64 sha256=2082edbecc19c8f8bd94b944cd69c7f2d39ef75d5cf1f71ff0e282925705c2da
+F_2  right A  k=4 rank=11 nullity= 5 expected_dim= 5 rows=  64 sha256=2082edbecc19c8f8bd94b944cd69c7f2d39ef75d5cf1f71ff0e282925705c2da
+F_2  left  A  k=1 rank=11 nullity= 5 expected_dim= 5 rows=  64 sha256=62ba8ada461b51d24544d3c66325352dea6255cbde2545a8d9017a887fa164cc
+F_2  left  A  k=2 rank=11 nullity= 5 expected_dim= 5 rows=  64 sha256=2082edbecc19c8f8bd94b944cd69c7f2d39ef75d5cf1f71ff0e282925705c2da
+F_2  left  A  k=3 rank=11 nullity= 5 expected_dim= 5 rows=  64 sha256=2082edbecc19c8f8bd94b944cd69c7f2d39ef75d5cf1f71ff0e282925705c2da
+F_2  left  A  k=4 rank=11 nullity= 5 expected_dim= 5 rows=  64 sha256=2082edbecc19c8f8bd94b944cd69c7f2d39ef75d5cf1f71ff0e282925705c2da
+F_3  right A0 k=1 rank= 4 nullity= 4 expected_dim= 4 rows=  36 sha256=81c773c793cf1fd003edcb75a8457d490c30fca391dab03630c013ed80ca8ea7
+F_3  right A0 k=2 rank= 4 nullity= 4 expected_dim= 4 rows=  36 sha256=f9193d66334916145984c4d4c6ca64dee6177d57fef7f83d2f9c344c0858f631
+F_3  right A0 k=3 rank= 4 nullity= 4 expected_dim= 4 rows=  36 sha256=81c773c793cf1fd003edcb75a8457d490c30fca391dab03630c013ed80ca8ea7
+F_3  right A0 k=4 rank= 4 nullity= 4 expected_dim= 4 rows=  36 sha256=f9193d66334916145984c4d4c6ca64dee6177d57fef7f83d2f9c344c0858f631
+F_3  left  A0 k=1 rank= 4 nullity= 4 expected_dim= 4 rows=  36 sha256=5e60ec0ef9384a2e1ba90118fc61d92c8dc6f2c4379112830202ea6e520f24fb
+F_3  left  A0 k=2 rank= 4 nullity= 4 expected_dim= 4 rows=  36 sha256=f9193d66334916145984c4d4c6ca64dee6177d57fef7f83d2f9c344c0858f631
+F_3  left  A0 k=3 rank= 4 nullity= 4 expected_dim= 4 rows=  36 sha256=5e60ec0ef9384a2e1ba90118fc61d92c8dc6f2c4379112830202ea6e520f24fb
+F_3  left  A0 k=4 rank= 4 nullity= 4 expected_dim= 4 rows=  36 sha256=f9193d66334916145984c4d4c6ca64dee6177d57fef7f83d2f9c344c0858f631
+F_3  right A1 k=1 rank= 5 nullity= 3 expected_dim= 3 rows=  36 sha256=a252df574a79f0f1786fc290604a8a1f42797d13eb155461a34f5ebffc6a852b
+F_3  right A1 k=2 rank= 0 nullity= 8 expected_dim= 8 rows=  36 sha256=6b2bdc4409aa52b604fd019711357d74a806d6f440408e234b63ae753d06e247
+F_3  right A1 k=3 rank= 0 nullity= 8 expected_dim= 8 rows=  36 sha256=6b2bdc4409aa52b604fd019711357d74a806d6f440408e234b63ae753d06e247
+F_3  right A1 k=4 rank= 0 nullity= 8 expected_dim= 8 rows=  36 sha256=6b2bdc4409aa52b604fd019711357d74a806d6f440408e234b63ae753d06e247
+F_3  left  A1 k=1 rank= 5 nullity= 3 expected_dim= 3 rows=  36 sha256=3d7be3a9df1f861b6239774898189d9732db083dc714f52d11114ec625059e4d
+F_3  left  A1 k=2 rank= 0 nullity= 8 expected_dim= 8 rows=  36 sha256=6b2bdc4409aa52b604fd019711357d74a806d6f440408e234b63ae753d06e247
+F_3  left  A1 k=3 rank= 0 nullity= 8 expected_dim= 8 rows=  36 sha256=6b2bdc4409aa52b604fd019711357d74a806d6f440408e234b63ae753d06e247
+F_3  left  A1 k=4 rank= 0 nullity= 8 expected_dim= 8 rows=  36 sha256=6b2bdc4409aa52b604fd019711357d74a806d6f440408e234b63ae753d06e247
+F_3  right A  k=1 rank=12 nullity= 4 expected_dim= 4 rows= 324 sha256=fca62c84ae63f177d08403e81c76c9b64601720ab3b32fa62995f4727dca6151
+F_3  right A  k=2 rank=11 nullity= 5 expected_dim= 5 rows= 324 sha256=e774d181b2c8ffef023190f91e91dc78307fd055226d380b38ce7ef1ace358fb
+F_3  right A  k=3 rank=11 nullity= 5 expected_dim= 5 rows= 324 sha256=2ba27c35b1608e21d160b348820cb7cae722868c8023e928404e182651564dc7
+F_3  right A  k=4 rank=11 nullity= 5 expected_dim= 5 rows= 324 sha256=e774d181b2c8ffef023190f91e91dc78307fd055226d380b38ce7ef1ace358fb
+F_3  left  A  k=1 rank=12 nullity= 4 expected_dim= 4 rows= 324 sha256=ecc5176b20c950ed9119014ed15b14f8953159157bc94e5c6166d3fc23c691eb
+F_3  left  A  k=2 rank=11 nullity= 5 expected_dim= 5 rows= 324 sha256=4fc9bbdb0066791cf1a69d5980f076c0a836c5a699feb66854a5e6f19366c23d
+F_3  left  A  k=3 rank=11 nullity= 5 expected_dim= 5 rows= 324 sha256=ecf7532242f51b324239aa3003a680ff3d232313d7e1a3253560a923bec7ac21
+F_3  left  A  k=4 rank=11 nullity= 5 expected_dim= 5 rows= 324 sha256=4fc9bbdb0066791cf1a69d5980f076c0a836c5a699feb66854a5e6f19366c23d
+F_5  right A0 k=1 rank= 4 nullity= 4 expected_dim= 4 rows= 100 sha256=f0bf2da898e7c19d3be90ebed2828a3770628a71aa9bbb914c010a8bb52b0934
+F_5  right A0 k=2 rank= 4 nullity= 4 expected_dim= 4 rows= 100 sha256=b55699c13c19a1a697f82d25508778d636184b71dbcc403ab60845e2a84bc684
+F_5  right A0 k=3 rank= 4 nullity= 4 expected_dim= 4 rows= 100 sha256=ef3a15e0bd0d3fe6004e7766b8270ceffb8faca6ff144cfd2d5a9894a010e3da
+F_5  right A0 k=4 rank= 4 nullity= 4 expected_dim= 4 rows= 100 sha256=bb02a53568406b75cbfde6e6125b65db57e403f1650402526de1a22ff244399f
+F_5  left  A0 k=1 rank= 4 nullity= 4 expected_dim= 4 rows= 100 sha256=f93d9f27dec29eb39713b822fde759f654abdd6a9112db64d7ee352afb8e1bc8
+F_5  left  A0 k=2 rank= 4 nullity= 4 expected_dim= 4 rows= 100 sha256=b55699c13c19a1a697f82d25508778d636184b71dbcc403ab60845e2a84bc684
+F_5  left  A0 k=3 rank= 4 nullity= 4 expected_dim= 4 rows= 100 sha256=c96861367e0aca552700ab33c6129b6e8abce9370cf3adec38f73937898fa69e
+F_5  left  A0 k=4 rank= 4 nullity= 4 expected_dim= 4 rows= 100 sha256=bb02a53568406b75cbfde6e6125b65db57e403f1650402526de1a22ff244399f
+F_5  right A1 k=1 rank= 5 nullity= 3 expected_dim= 3 rows= 100 sha256=744db46076e3164a2220f4b7dbf10d58486150b060a56f43e7614190cfcea729
+F_5  right A1 k=2 rank= 0 nullity= 8 expected_dim= 8 rows= 100 sha256=37fa4711396130dcc8af0365bf389db6cff0ee76894b9245f1f993a146c29b35
+F_5  right A1 k=3 rank= 0 nullity= 8 expected_dim= 8 rows= 100 sha256=37fa4711396130dcc8af0365bf389db6cff0ee76894b9245f1f993a146c29b35
+F_5  right A1 k=4 rank= 0 nullity= 8 expected_dim= 8 rows= 100 sha256=37fa4711396130dcc8af0365bf389db6cff0ee76894b9245f1f993a146c29b35
+F_5  left  A1 k=1 rank= 5 nullity= 3 expected_dim= 3 rows= 100 sha256=a2dae76a7b33e38102681680f95525ef709629af0ea3c9d50a0285bbe631d8bd
+F_5  left  A1 k=2 rank= 0 nullity= 8 expected_dim= 8 rows= 100 sha256=37fa4711396130dcc8af0365bf389db6cff0ee76894b9245f1f993a146c29b35
+F_5  left  A1 k=3 rank= 0 nullity= 8 expected_dim= 8 rows= 100 sha256=37fa4711396130dcc8af0365bf389db6cff0ee76894b9245f1f993a146c29b35
+F_5  left  A1 k=4 rank= 0 nullity= 8 expected_dim= 8 rows= 100 sha256=37fa4711396130dcc8af0365bf389db6cff0ee76894b9245f1f993a146c29b35
+F_5  right A  k=1 rank=12 nullity= 4 expected_dim= 4 rows=2500 sha256=2a1921eb5acdde20c5bc4e8825d21306fa299eec9aed423eba82e7908e55301c
+F_5  right A  k=2 rank=11 nullity= 5 expected_dim= 5 rows=2500 sha256=8a3e08f9f31c4c9bfc6449b06fa61892708c7de9eaedf1db1d4ac84a836ed50c
+F_5  right A  k=3 rank=11 nullity= 5 expected_dim= 5 rows=2500 sha256=45c7c10a1d7e0e9505304f5fad25222b708c8ccd3c14ef55165b2a1bdc66fbdc
+F_5  right A  k=4 rank=11 nullity= 5 expected_dim= 5 rows=2500 sha256=f640c9a1d6971dcf2688d5611dad7513055f2e1ae181fd60765c92afe69ad8c6
+F_5  left  A  k=1 rank=12 nullity= 4 expected_dim= 4 rows=2500 sha256=a7c5c1dc0608fd28c39a7a17753defead232ce29f176a3bafb76c4147f41f431
+F_5  left  A  k=2 rank=11 nullity= 5 expected_dim= 5 rows=2500 sha256=c150609ae0db9dfa83a60c9ca4a5824c8f43b8aeded1aa0b109612a16372694b
+F_5  left  A  k=3 rank=11 nullity= 5 expected_dim= 5 rows=2500 sha256=05b7184ef2c6d0ad6970b5840107a39d903b9245772303fad08091aeb91bf3b8
+F_5  left  A  k=4 rank=11 nullity= 5 expected_dim= 5 rows=2500 sha256=40ee276579d357203e28787e329106223f7d8faff2824688ca7a4fc2c6f61246
+
+All explicit expected bases are independent and consist of solutions.
+Equality with the computed nullity proves that each expected basis spans all solutions.
+The symbolic full-algebra cases also verify the bracket, iteration, and left/right component-sign formulas used in proof.md.

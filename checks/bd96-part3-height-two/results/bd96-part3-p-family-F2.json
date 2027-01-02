@@ -1,0 +1,462 @@
+{
+  "P1": {
+    "poset": "P1",
+    "field": 2,
+    "dim": 10,
+    "strict_relations": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "covers": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "noncovers": [
+      [
+        0,
+        2
+      ]
+    ],
+    "bridges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "nonbridge_covers": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "ambient_4spaces_checked": 2295,
+    "abelian_4_spaces": 207,
+    "self_centralizing": 207,
+    "D_spectrum": {
+      "0": 1,
+      "1": 2,
+      "2": 4,
+      "3": 6,
+      "4": 3
+    },
+    "candidates": 72,
+    "H1_bad_candidates": 0,
+    "H2_bad_candidates": 0,
+    "blocked_candidates": 0,
+    "constructively_normalized": 72,
+    "shift_solution_dim": 14,
+    "shift_variables": 50,
+    "bijective_strong_shifts": 2048,
+    "units": 32,
+    "distinct_inner_conjugates_D": 32,
+    "elapsed_seconds": 0.246
+  },
+  "P2": {
+    "poset": "P2",
+    "field": 2,
+    "dim": 10,
+    "strict_relations": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "covers": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "noncovers": [
+      [
+        0,
+        2
+      ]
+    ],
+    "bridges": [
+      [
+        0,
+        3
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "nonbridge_covers": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "ambient_4spaces_checked": 2295,
+    "abelian_4_spaces": 207,
+    "self_centralizing": 207,
+    "D_spectrum": {
+      "0": 1,
+      "1": 2,
+      "2": 4,
+      "3": 6,
+      "4": 3
+    },
+    "candidates": 72,
+    "H1_bad_candidates": 0,
+    "H2_bad_candidates": 0,
+    "blocked_candidates": 0,
+    "constructively_normalized": 72,
+    "shift_solution_dim": 14,
+    "shift_variables": 50,
+    "bijective_strong_shifts": 2048,
+    "units": 32,
+    "distinct_inner_conjugates_D": 32,
+    "elapsed_seconds": 0.238
+  },
+  "P3": {
+    "poset": "P3",
+    "field": 2,
+    "dim": 10,
+    "strict_relations": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        4,
+        3
+      ]
+    ],
+    "covers": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        4,
+        3
+      ]
+    ],
+    "noncovers": [
+      [
+        0,
+        2
+      ]
+    ],
+    "bridges": [
+      [
+        0,
+        3
+      ],
+      [
+        4,
+        3
+      ]
+    ],
+    "nonbridge_covers": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "ambient_4spaces_checked": 2295,
+    "abelian_4_spaces": 207,
+    "self_centralizing": 207,
+    "D_spectrum": {
+      "0": 1,
+      "1": 2,
+      "2": 4,
+      "3": 6,
+      "4": 3
+    },
+    "candidates": 72,
+    "H1_bad_candidates": 0,
+    "H2_bad_candidates": 0,
+    "blocked_candidates": 0,
+    "constructively_normalized": 72,
+    "shift_solution_dim": 14,
+    "shift_variables": 50,
+    "bijective_strong_shifts": 2048,
+    "units": 32,
+    "distinct_inner_conjugates_D": 32,
+    "elapsed_seconds": 0.247
+  },
+  "P4": {
+    "poset": "P4",
+    "field": 2,
+    "dim": 10,
+    "strict_relations": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "covers": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "noncovers": [
+      [
+        0,
+        2
+      ]
+    ],
+    "bridges": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "nonbridge_covers": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "ambient_4spaces_checked": 2295,
+    "abelian_4_spaces": 207,
+    "self_centralizing": 207,
+    "D_spectrum": {
+      "0": 1,
+      "1": 2,
+      "2": 4,
+      "3": 6,
+      "4": 3
+    },
+    "candidates": 72,
+    "H1_bad_candidates": 0,
+    "H2_bad_candidates": 0,
+    "blocked_candidates": 0,
+    "constructively_normalized": 72,
+    "shift_solution_dim": 14,
+    "shift_variables": 50,
+    "bijective_strong_shifts": 2048,
+    "units": 32,
+    "distinct_inner_conjugates_D": 32,
+    "elapsed_seconds": 0.242
+  },
+  "P5": {
+    "poset": "P5",
+    "field": 2,
+    "dim": 10,
+    "strict_relations": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "covers": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "noncovers": [
+      [
+        0,
+        2
+      ]
+    ],
+    "bridges": [
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "nonbridge_covers": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "ambient_4spaces_checked": 2295,
+    "abelian_4_spaces": 207,
+    "self_centralizing": 207,
+    "D_spectrum": {
+      "0": 1,
+      "1": 2,
+      "2": 4,
+      "3": 6,
+      "4": 3
+    },
+    "candidates": 72,
+    "H1_bad_candidates": 0,
+    "H2_bad_candidates": 0,
+    "blocked_candidates": 0,
+    "constructively_normalized": 72,
+    "shift_solution_dim": 14,
+    "shift_variables": 50,
+    "bijective_strong_shifts": 2048,
+    "units": 32,
+    "distinct_inner_conjugates_D": 32,
+    "elapsed_seconds": 0.246
+  }
+}

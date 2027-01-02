@@ -1,0 +1,38 @@
+=== BD-86 exact checks (Kissin--Shulman Problem 3.10, prime C*-algebras) ===
+No floating point, no randomized checks. All ranks below are exact.
+
+A. Finite-dimensional certificates for M_n(C), n=1,2,3
+M_1(C): unknowns=2; every C-linear map C->C is x->lambda x, hence standard (the lambda,mu parametrization is not injective for n=1)
+M_2(C): unknowns=32, standard dim=10, target rank=22
+  p=2147483647: rank(mod p)=22, nullity=10, test matrices used=9
+  p=1000000007: rank(mod p)=22, nullity=10, test matrices used=9
+  => CERTIFIED: rank_Q = 22 by rank_Q >= rank_Fp, and standard maps lie in the kernel, so solution space over Q has real dimension exactly 10.
+
+M_3(C): unknowns=162, standard dim=20, target rank=142
+  p=2147483647: rank(mod p)=142, nullity=20, test matrices used=194
+  p=1000000007: rank(mod p)=142, nullity=20, test matrices used=194
+  => CERTIFIED: rank_Q = 142 by rank_Q >= rank_Fp, and standard maps lie in the kernel, so solution space over Q has real dimension exactly 20.
+
+B. Finite-dimensional range-inclusion equivalence samples (T(X) in C[X])
+  range-equivalence sample: dim_C C[X]=2, adjoint-closed=True
+  range-equivalence sample: dim_C C[X]=3, adjoint-closed=True
+
+C. Symbolic identities
+C. polarization identity: [T(a+ib),a+ib] = [Ta,a] + i([Ta,b]+[Tb,a]) - [Tb,b]: True
+   reduced form (when [Ta,a]=[Tb,b]=0): i([Ta,b]+[Tb,a]): True
+
+D. Non-prime example
+D. non-prime C^2 example: T(x1,x2)=(x2,0) is range-inclusive;
+   standard form would force lam=0 from e1 and lam=-1 from e2: contradiction.
+
+E. Subspace sample
+E. subspace L=sl_2(C) in M_2(C): unknowns=24, rank(mod 2147483647)=16, nullity=8
+   standard space lambda X + mu(X) I has real dim 8; sampled Hermitian X used: 5
+   imposing T(L) subset L (trace(T(S_k))=0): rank(mod 2147483647)=22, nullity=2 (scalar maps, real dim 2)
+
+ALL BD-86 EXACT FINITE CHECKS PASSED
+Summary: for M_2(C) and M_3(C) the exact solution space of complex-linear
+maps satisfying self-adjoint range inclusion equals the standard-form
+space lambda id + mu(.) I of real dimension 2(1+n^2) (10 and 20);
+for M_1(C) every C-linear map is standard (real dimension 2).
+The main proof for all prime C*-algebras is in results/bd86-kissin-shulman.md.

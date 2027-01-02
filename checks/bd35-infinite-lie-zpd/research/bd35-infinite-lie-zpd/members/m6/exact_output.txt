@@ -1,0 +1,8 @@
+F_2: commuting ordered pairs checked = 640
+F_3: commuting ordered pairs checked = 18225
+basis brackets: {'[e1,e2]': [3], '[e1,e3]': [4], '[e1,e4]': [5], '[e2,e3]': [5], '[e1,e5]': [6], '[e2,e4]': [6]}
+lower central dimensions: [6, 4, 3, 2, 1, 0]
+center basis (Q): [['0', '0', '0', '0', '0', '1']]
+omega = -e1^e4 + e2^e3; bracket(omega) = [0, 0, 0, 0, 0, 0]
+c(e1,e4)=1, c(omega)=-1, c vanishes on every commuting pair by Plucker: OK
+ALL EXACT CHECKS PASSED

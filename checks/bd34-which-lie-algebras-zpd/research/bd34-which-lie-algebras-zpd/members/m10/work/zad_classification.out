@@ -1,0 +1,31 @@
+F_2: 40 ordered matrix pairs satisfying [B,E]=E
+  ('E=0', True): 16
+  ('invertible E (char 2)', False): 12
+  ('nilpotent E', True): 12
+  parameters (category, parameter, zad): count
+    ('E=0', None, True): 16
+    ('invertible E (char 2)', 1, False): 12
+    ('nilpotent E', 0, True): 6
+    ('nilpotent E', 1, True): 6
+  examples (B,E,dim M,dim span K):
+    ('E=0', None, True): (((0, 0), (0, 0)), ((0, 0), (0, 0)), 4, 4)
+    ('invertible E (char 2)', 1, False): (((0, 0), (0, 1)), ((0, 1), (1, 0)), 2, 1)
+    ('nilpotent E', 0, True): (((0, 0), (0, 1)), ((0, 1), (0, 0)), 2, 2)
+    ('nilpotent E', 1, True): (((0, 0), (0, 1)), ((0, 0), (1, 0)), 3, 3)
+F_3: 153 ordered matrix pairs satisfying [B,E]=E
+  ('E=0', True): 81
+  ('nilpotent E', False): 24
+  ('nilpotent E', True): 48
+  parameters (category, parameter, zad): count
+    ('E=0', None, True): 81
+    ('nilpotent E', 0, True): 24
+    ('nilpotent E', 1, True): 24
+    ('nilpotent E', 2, False): 24
+  examples (B,E,dim M,dim span K):
+    ('E=0', None, True): (((0, 0), (0, 0)), ((0, 0), (0, 0)), 4, 4)
+    ('nilpotent E', 0, True): (((0, 0), (0, 2)), ((0, 1), (0, 0)), 2, 2)
+    ('nilpotent E', 1, True): (((0, 0), (0, 1)), ((0, 0), (1, 0)), 3, 3)
+    ('nilpotent E', 2, False): (((0, 1), (1, 0)), ((1, 1), (2, 2)), 2, 1)
+certificate nilpotent_a2_F3: verified on 513 commuting ordered pairs; M' witness nonzero
+certificate invertible_F2: verified on 64 commuting ordered pairs; M' witness nonzero
+ALL EXACT CHECKS PASSED

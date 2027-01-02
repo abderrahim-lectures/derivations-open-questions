@@ -1,0 +1,63 @@
+cyclic Pare n=3 field=F_2 dimension=3 cosets=63 determinant_tests=204 exceptions=0
+cyclic Pare n=5 field=F_2 dimension=5 cosets=1048575 determinant_tests=4895031 exceptions=86
+exception canonical matrix (rows):
+0 0 1 0 0
+0 0 1 0 0
+0 0 0 0 0
+0 0 0 0 0
+0 0 0 0 0
+exception canonical matrix (rows):
+0 0 0 1 0
+0 0 0 1 0
+0 0 0 0 0
+0 0 0 0 0
+0 0 0 0 0
+exception canonical matrix (rows):
+0 0 1 1 0
+0 0 1 1 0
+0 0 0 0 0
+0 0 0 0 0
+0 0 0 0 0
+exception canonical matrix (rows):
+0 0 0 1 0
+0 0 0 0 0
+0 0 0 1 0
+0 0 0 0 0
+0 0 0 0 0
+exception canonical matrix (rows):
+0 0 1 1 0
+0 0 1 0 0
+0 0 0 1 0
+0 0 0 0 0
+0 0 0 0 0
+exception canonical matrix (rows):
+0 0 0 0 0
+0 0 0 1 0
+0 0 0 1 0
+0 0 0 0 0
+0 0 0 0 0
+exception canonical matrix (rows):
+0 0 1 0 0
+0 0 1 1 0
+0 0 0 1 0
+0 0 0 0 0
+0 0 0 0 0
+exception canonical matrix (rows):
+0 0 0 0 0
+0 0 0 0 1
+0 0 0 0 1
+0 0 0 0 0
+0 0 0 0 0
+exception canonical matrix (rows):
+0 0 1 0 0
+0 0 1 0 1
+0 0 0 0 1
+0 0 0 0 0
+0 0 0 0 0
+exception canonical matrix (rows):
+0 0 0 1 0
+0 0 0 1 1
+0 0 0 0 1
+0 0 0 0 0
+0 0 0 0 0
+... further exceptions suppressed ...

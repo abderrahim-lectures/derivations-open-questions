@@ -1,0 +1,4 @@
+'BD63.isSingularSubspace_zeroColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BD63.det_eq_zero_of_rank_lt_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BD63.isMaximalSingularSubspace_map_leftRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BD63.isMaximalSingularSubspace_map_transpose' depends on axioms: [propext, Classical.choice, Quot.sound]

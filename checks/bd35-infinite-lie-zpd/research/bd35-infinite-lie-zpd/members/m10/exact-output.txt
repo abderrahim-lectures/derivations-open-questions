@@ -1,0 +1,15 @@
+p=5: JSON certificate, kernel wedge, and basis formulas OK
+p=7: JSON certificate, kernel wedge, and basis formulas OK
+p=11: JSON certificate, kernel wedge, and basis formulas OK
+p=13: JSON certificate, kernel wedge, and basis formulas OK
+p=5, degree<=3: 390625 ordered pairs, 3745 commuting; 745 positive commuting; OK
+p=7, degree<=2: 117649 ordered pairs, 2737 commuting; 385 positive commuting; OK
+p=11, degree<=1: 14641 ordered pairs, 1441 commuting; 121 positive commuting; OK
+p=5: 16 rational K-dependent commuting pairs OK
+p=7: 16 rational K-dependent commuting pairs OK
+p=11: 16 rational K-dependent commuting pairs OK
+p=2 W: distinct-component bracket images OK: [(0, 1, [(1,), (0,)])]
+p=2 W_+: distinct-component bracket images OK: [(0, 1, [(1,), (0,)])]
+p=3 W: distinct-component bracket images OK: [(0, 1, [(1,), (0,), (0,)]), (0, 2, [(0,), (2,), (0,)]), (1, 2, [(0,), (0,), (1,)])]
+p=3 W_+: distinct-component bracket images OK: [(0, 1, [(1,), (0,), (0,)]), (0, 2, [(0,), (0, 2), (0,)]), (1, 2, [(0,), (0,), (1,)])]
+ALL EXACT CHECKS PASSED

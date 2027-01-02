@@ -1,0 +1,10 @@
+CHECK dim2_f2_orbit_census PASS 28 labeled associative tables; 8 GL(2,2) orbits; 6 both, 2 zLpd-only, 0 zpd-only
+CHECK dim3_f2_orbit_census PASS 1688 labeled associative tables; 28 GL(3,2) orbits; 18 both, 10 zLpd-only, 0 zpd-only, 0 neither
+CHECK dim3_f3_orbit_census PASS 40873 labeled associative tables; 30 GL(3,3) orbits; 13 both, 7 zpd-only, 10 neither, 0 zJpd-only
+CHECK dim3_f5_census PASS 31 source classes over F_5; 15 both, 7 zpd-only, 9 neither, 0 zJpd-only; As22(1)~As19 certified det=2
+CHECK unital_f2_dims456_lower_bound PASS all zpd candidates (raw 12/42/187, distinct tables 11/41/186) are zJpd; no zpd-not-zJpd in dim<=6, minimal >=7
+CHECK dim13_counterexample PASS unital F_2 dim 13 is zpd (U/ker 156/156) and not zJpd=zLpd (U/ker 157/158); explicit admissible witness beta(T)=0, phi(T)=1
+CHECK unitization_correction PASS dim12 idempotent-generated I is not zpd (U/ker 131/132) while I# is zpd (156/156)
+CHECK rank3_kernel_census PASS codim 0..4 zero failures; codim 5 has 5733/3309747 failures; first failure H=1,2,132,136,16 is the dim-13 example; no dim<=12 in this mechanism
+CHECK char2_boundary_table PASS dim-2 and dim-3 complete exact F_2 censuses; unital dim<=6 no zpd-not-zLpd; dim13 certified
+ALL BD36 PART2 CHECKS PASSED

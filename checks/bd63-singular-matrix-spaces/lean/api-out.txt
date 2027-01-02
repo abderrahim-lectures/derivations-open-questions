@@ -1,0 +1,96 @@
+Matrix.rank.{um, un, uR} {m : Type um} {n : Type un} {R : Type uR} [Semiring R] (A : Matrix m n R) : ℕ
+Matrix.mulVecLin.{u_1, u_4, u_5} {R : Type u_1} [CommSemiring R] {m : Type u_4} {n : Type u_5} [Fintype n]
+  (M : Matrix m n R) : (n → R) →ₗ[R] m → R
+Matrix.det_mulVecLin.{u_1, u_4} {R : Type u_1} [CommRing R] {ι : Type u_4} [DecidableEq ι] [Fintype ι]
+  (f : Matrix ι ι R) : LinearMap.det f.mulVecLin = f.det
+Submodule.span.{u_1, u_2} (R : Type u_1) {M : Type u_2} [Semiring R] [AddCommMonoid M] [Module R M] (s : Set M) :
+  Submodule R M
+Matrix.rank_of_det_ne_zero.{um, u_1} {m : Type um} {R : Type u_1} [CommRing R] [IsDomain R] [Fintype m] [DecidableEq m]
+  {A : Matrix m m R} (h : A.det ≠ 0) : A.rank = Fintype.card m
+Matrix.rank_eq_finrank_range_toLin.{um, un, uR, u_1, u_2} {m : Type um} {n : Type un} {R : Type uR} [Fintype n]
+  [Finite m] [DecidableEq n] {M₁ : Type u_1} {M₂ : Type u_2} [CommSemiring R] [AddCommMonoid M₁] [AddCommMonoid M₂]
+  [Module R M₁] [Module R M₂] (A : Matrix m n R) (v₁ : Module.Basis m R M₁) (v₂ : Module.Basis n R M₂) :
+  A.rank = Module.finrank R ↥((Matrix.toLin v₂ v₁) A).range
+Matrix.exists_rank_normal_form.{um, uR} {m : Type um} {R : Type uR} [Field R] [Fintype m] [DecidableEq m]
+  (M : Matrix m m R) : ∃ V U e, IsUnit V ∧ IsUnit U ∧ V * M * U = (Matrix.fromBlocks 1 0 0 0).submatrix ⇑e ⇑e
+Matrix.det_eq_zero_of_column_eq_zero.{v, u_2} {n : Type u_2} [DecidableEq n] [Fintype n] {R : Type v} [CommRing R]
+  {A : Matrix n n R} (j : n) (h : ∀ (i : n), A i j = 0) : A.det = 0
+Matrix.det_eq_zero_of_not_linearIndependent_cols.{v, u_1} {m : Type u_1} [DecidableEq m] [Fintype m] {R : Type v}
+  [CommRing R] [IsDomain R] {A : Matrix m m R} (hA : ¬LinearIndependent R A.col) : A.det = 0
+Matrix.det_mul.{v, u_2} {n : Type u_2} [DecidableEq n] [Fintype n] {R : Type v} [CommRing R] (M N : Matrix n n R) :
+  (M * N).det = M.det * N.det
+Matrix.det_transpose.{v, u_2} {n : Type u_2} [DecidableEq n] [Fintype n] {R : Type v} [CommRing R] (M : Matrix n n R) :
+  M.transpose.det = M.det
+Matrix.det_ne_zero_of_left_inverse.{u', v} {n : Type u'} {α : Type v} [Fintype n] [DecidableEq n] [CommRing α]
+  {A B : Matrix n n α} [Nontrivial α] (h : B * A = 1) : A.det ≠ 0
+Matrix.det_ne_zero_of_right_inverse.{u', v} {n : Type u'} {α : Type v} [Fintype n] [DecidableEq n] [CommRing α]
+  {A B : Matrix n n α} [Nontrivial α] (h : A * B = 1) : A.det ≠ 0
+Matrix.Nonsingular.{u_1, u_3} {n : Type u_1} {R : Type u_3} [Fintype n] [DecidableEq n] [CommSemiring R]
+  (A : Matrix n n R) : Prop
+Matrix.nonsingular_iff_det_ne_zero.{u_3, u_4} {n : Type u_3} [Fintype n] [DecidableEq n] {R : Type u_4} [CommRing R]
+  [IsDomain R] {A : Matrix n n R} : A.Nonsingular ↔ A.det ≠ 0
+Matrix.isUnit_iff_isUnit_det.{u', v} {n : Type u'} {α : Type v} [Fintype n] [DecidableEq n] [CommRing α]
+  (A : Matrix n n α) : IsUnit A ↔ IsUnit A.det
+Matrix.mul_adjugate.{v, w} {n : Type v} {α : Type w} [DecidableEq n] [Fintype n] [CommRing α] (A : Matrix n n α) :
+  A * A.adjugate = A.det • 1
+Matrix.adjugate_mul.{v, w} {n : Type v} {α : Type w} [DecidableEq n] [Fintype n] [CommRing α] (A : Matrix n n α) :
+  A.adjugate * A = A.det • 1
+Matrix.adjugate_apply.{v, w} {n : Type v} {α : Type w} [DecidableEq n] [Fintype n] [CommRing α] (A : Matrix n n α)
+  (i j : n) : A.adjugate i j = (A.updateRow j (Pi.single i 1)).det
+Matrix.det_updateCol_add.{v, u_2} {n : Type u_2} [DecidableEq n] [Fintype n] {R : Type v} [CommRing R]
+  (M : Matrix n n R) (j : n) (u v : n → R) : (M.updateCol j (u + v)).det = (M.updateCol j u).det + (M.updateCol j v).det
+Matrix.det_updateCol_smul.{v, u_2} {n : Type u_2} [DecidableEq n] [Fintype n] {R : Type v} [CommRing R]
+  (M : Matrix n n R) (j : n) (s : R) (u : n → R) : (M.updateCol j (s • u)).det = s * (M.updateCol j u).det
+Matrix.trace_mul_comm.{u_2, u_3, u_6} {m : Type u_2} {n : Type u_3} {R : Type u_6} [Fintype m] [Fintype n]
+  [AddCommMonoid R] [CommMagma R] (A : Matrix m n R) (B : Matrix n m R) : (A * B).trace = (B * A).trace
+Matrix.GeneralLinearGroup.{u, v} (n : Type u) (R : Type v) [DecidableEq n] [Fintype n] [Semiring R] : Type (max v u)
+Matrix.GeneralLinearGroup.det.{u, v} {n : Type u} [DecidableEq n] [Fintype n] {R : Type v} [CommRing R] : GL n R →* Rˣ
+Matrix.GeneralLinearGroup.val_det_apply.{u, v} {n : Type u} [DecidableEq n] [Fintype n] {R : Type v} [CommRing R]
+  (A : GL n R) : ↑(Matrix.GeneralLinearGroup.det A) = (↑A).det
+Submodule.map.{u_1, u_2, u_4, u_5} {R : Type u_1} {R₂ : Type u_2} {M : Type u_4} {M₂ : Type u_5} [Semiring R]
+  [Semiring R₂] [AddCommMonoid M] [AddCommMonoid M₂] [Module R M] [Module R₂ M₂] {σ₁₂ : R →+* R₂}
+  [RingHomSurjective σ₁₂] (f : M →ₛₗ[σ₁₂] M₂) (p : Submodule R M) : Submodule R₂ M₂
+Submodule.orderIsoMapComap.{u_1, u_2, u_4, u_5} {R : Type u_1} {R₂ : Type u_2} {M : Type u_4} {M₂ : Type u_5}
+  [Semiring R] [Semiring R₂] [AddCommMonoid M] [AddCommMonoid M₂] [Module R M] [Module R₂ M₂] {σ₁₂ : R →+* R₂}
+  [RingHomSurjective σ₁₂] {σ₂₁ : R₂ →+* R} [RingHomInvPair σ₁₂ σ₂₁] [RingHomInvPair σ₂₁ σ₁₂] (f : M ≃ₛₗ[σ₁₂] M₂) :
+  Submodule R M ≃o Submodule R₂ M₂
+Submodule.orderIsoMapComap_apply.{u_1, u_2, u_4, u_5} {R : Type u_1} {R₂ : Type u_2} {M : Type u_4} {M₂ : Type u_5}
+  [Semiring R] [Semiring R₂] [AddCommMonoid M] [AddCommMonoid M₂] [Module R M] [Module R₂ M₂] {σ₁₂ : R →+* R₂}
+  [RingHomSurjective σ₁₂] {σ₂₁ : R₂ →+* R} [RingHomInvPair σ₁₂ σ₂₁] [RingHomInvPair σ₂₁ σ₁₂] (f : M ≃ₛₗ[σ₁₂] M₂)
+  (p : Submodule R M) : (Submodule.orderIsoMapComap f) p = Submodule.map (↑f) p
+Submodule.orderIsoMapComap_symm_apply.{u_1, u_2, u_4, u_5} {R : Type u_1} {R₂ : Type u_2} {M : Type u_4} {M₂ : Type u_5}
+  [Semiring R] [Semiring R₂] [AddCommMonoid M] [AddCommMonoid M₂] [Module R M] [Module R₂ M₂] {σ₁₂ : R →+* R₂}
+  [RingHomSurjective σ₁₂] {σ₂₁ : R₂ →+* R} [RingHomInvPair σ₁₂ σ₂₁] [RingHomInvPair σ₂₁ σ₁₂] (f : M ≃ₛₗ[σ₁₂] M₂)
+  (p : Submodule R₂ M₂) : (Submodule.orderIsoMapComap f).symm p = Submodule.comap (↑f) p
+Submodule.equivMapOfInjective.{u_1, u_2, u_4, u_5} {R : Type u_1} {R₂ : Type u_2} {M : Type u_4} {M₂ : Type u_5}
+  [Semiring R] [Semiring R₂] [AddCommMonoid M] [AddCommMonoid M₂] [Module R M] [Module R₂ M₂] {σ₁₂ : R →+* R₂}
+  {σ₂₁ : R₂ →+* R} [RingHomInvPair σ₁₂ σ₂₁] [RingHomInvPair σ₂₁ σ₁₂] (f : M →ₛₗ[σ₁₂] M₂) (i : Function.Injective ⇑f)
+  (p : Submodule R M) : ↥p ≃ₛₗ[σ₁₂] ↥(Submodule.map f p)
+LinearEquiv.toLinearMap.{u_14, u_15, u_16, u_17} {R : Type u_14} {S : Type u_15} [Semiring R] [Semiring S] {σ : R →+* S}
+  {σ' : S →+* R} [RingHomInvPair σ σ'] [RingHomInvPair σ' σ] {M : Type u_16} {M₂ : Type u_17} [AddCommMonoid M]
+  [AddCommMonoid M₂] [Module R M] [Module S M₂] (self : M ≃ₛₗ[σ] M₂) : M →ₛₗ[σ] M₂
+LinearEquiv.ofBijective.{u_1, u_2, u_4, u_6} {R : Type u_1} {R₂ : Type u_2} {M : Type u_4} {M₂ : Type u_6} [Semiring R]
+  [Semiring R₂] [AddCommMonoid M] [AddCommMonoid M₂] {module_M : Module R M} {module_M₂ : Module R₂ M₂} {σ₁₂ : R →+* R₂}
+  {σ₂₁ : R₂ →+* R} (f : M →ₛₗ[σ₁₂] M₂) [RingHomInvPair σ₁₂ σ₂₁] [RingHomInvPair σ₂₁ σ₁₂] (hf : Function.Bijective ⇑f) :
+  M ≃ₛₗ[σ₁₂] M₂
+Matrix.reindexLinearEquiv.{u_1, u_2, u_4, u_5, u_9, u_10} {m : Type u_1} {n : Type u_2} {m' : Type u_4} {n' : Type u_5}
+  (R : Type u_9) (A : Type u_10) [Semiring R] [AddCommMonoid A] [Module R A] (eₘ : m ≃ m') (eₙ : n ≃ n') :
+  Matrix m n A ≃ₗ[R] Matrix m' n' A
+Matrix.transposeLinearEquiv.{u_2, u_3, u_4, u_8} (m : Type u_2) (n : Type u_3) (R : Type u_4) (α : Type u_8)
+  [Semiring R] [AddCommMonoid α] [Module R α] : Matrix m n α ≃ₗ[R] Matrix n m α
+Matrix.detRowAlternating.{v, u_2} {n : Type u_2} [DecidableEq n] [Fintype n] {R : Type v} [CommRing R] :
+  (n → R) [⋀^n]→ₗ[R] R
+Matrix.cramer.{v, w} {n : Type v} {α : Type w} [DecidableEq n] [Fintype n] [CommRing α] (A : Matrix n n α) :
+  (n → α) →ₗ[α] n → α
+Matrix.cramer_eq_adjugate_mulVec.{v, w} {n : Type v} {α : Type w} [DecidableEq n] [Fintype n] [CommRing α]
+  (A : Matrix n n α) (b : n → α) : A.cramer b = A.adjugate.mulVec b
+Matrix.derivative_det_one_add_X_smul.{u, v} {R : Type u} [CommRing R] {n : Type v} [DecidableEq n] [Fintype n]
+  (M : Matrix n n R) : Polynomial.eval 0 (Polynomial.derivative (1 + Polynomial.X • M.map ⇑Polynomial.C).det) = M.trace
+Matrix.coeff_det_one_add_X_smul_one.{u, v} {R : Type u} [CommRing R] {n : Type v} [DecidableEq n] [Fintype n]
+  (M : Matrix n n R) : (1 + Polynomial.X • M.map ⇑Polynomial.C).det.coeff 1 = M.trace
+LinearMap.det_eq_zero_iff_ker_ne_bot.{u_1, u_2} {R : Type u_1} [CommRing R] {M : Type u_2} [AddCommGroup M] [Module R M]
+  [IsDomain R] [Module.Free R M] [Module.Finite R M] {f : M →ₗ[R] M} : LinearMap.det f = 0 ↔ f.ker ≠ ⊥
+MvPolynomial.determinantalIdeal.{u_1, u_3, u_4, u_5} (R : Type u_1) [CommRing R] (m : Type u_3) (n : Type u_4)
+  (t : Type u_5) [Fintype t] [DecidableEq t] : Ideal (MvPolynomial (m × n) R)
+Matrix.mvPolynomialX.{u_1, u_2, u_3} (m : Type u_1) (n : Type u_2) (R : Type u_3) [CommSemiring R] :
+  Matrix m n (MvPolynomial (m × n) R)

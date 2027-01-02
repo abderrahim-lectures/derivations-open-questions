@@ -1,0 +1,15 @@
+n=4: R13=x1^2*x2*tail; R23=-x1*x2^2*tail; det(M+B)=x1*x2*(x1+x2)*tail (exact over Z)
+  hence in characteristic 2: det=x1*x2*(x1+x2)*tail, identically zero as a function on F_2^n
+n=5: R13=x1^2*x2*tail; R23=-x1*x2^2*tail; det(M+B)=x1*x2*(x1+x2)*tail (exact over Z)
+  hence in characteristic 2: det=x1*x2*(x1+x2)*tail, identically zero as a function on F_2^n
+n=6: R13=x1^2*x2*tail; R23=-x1*x2^2*tail; det(M+B)=x1*x2*(x1+x2)*tail (exact over Z)
+  hence in characteristic 2: det=x1*x2*(x1+x2)*tail, identically zero as a function on F_2^n
+n=7: R13=x1^2*x2*tail; R23=-x1*x2^2*tail; det(M+B)=x1*x2*(x1+x2)*tail (exact over Z)
+  hence in characteristic 2: det=x1*x2*(x1+x2)*tail, identically zero as a function on F_2^n
+n=8: R13=x1^2*x2*tail; R23=-x1*x2^2*tail; det(M+B)=x1*x2*(x1+x2)*tail (exact over Z)
+  hence in characteristic 2: det=x1*x2*(x1+x2)*tail, identically zero as a function on F_2^n
+n=9: R13=x1^2*x2*tail; R23=-x1*x2^2*tail; det(M+B)=x1*x2*(x1+x2)*tail (exact over Z)
+  hence in characteristic 2: det=x1*x2*(x1+x2)*tail, identically zero as a function on F_2^n
+n=10: R13=x1^2*x2*tail; R23=-x1*x2^2*tail; det(M+B)=x1*x2*(x1+x2)*tail (exact over Z)
+  hence in characteristic 2: det=x1*x2*(x1+x2)*tail, identically zero as a function on F_2^n
+All symbolic assertions passed for 4 <= n <= 10; the proof in bd63-n5.md is the general cofactor expansion.

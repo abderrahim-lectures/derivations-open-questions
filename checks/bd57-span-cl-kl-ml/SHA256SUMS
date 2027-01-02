@@ -1,0 +1,10 @@
+6ed3ad9189f1c2157aa29c7525736b93958d2e69c3e52d11613ee66f8e13d620  README.md
+68ad35d241f92c9f4090889f5579b139661553a8fb2838cbd8f1a2e01f9f8306  research/bd57-span-cl-kl-ml/bd57_core.py
+9a44743360ab2871d27044705cec09209300aa0f153dc640eb58c081882f6006  research/bd57-span-cl-kl-ml/check_examples.py
+0cdfa3a318226cd847ed77e1acfddfe7de047ca0ea5359ad1c7c2b9573d7256b  research/bd57-span-cl-kl-ml/check_f2_dim4_census.py
+8e6dba9dcacf0260eead61609cc70802482b13163c8a45f5f14228a67714fbd7  research/bd57-span-cl-kl-ml/check_small_fields.py
+74c7a69abe7652ddaec5b3fc408f1734e4af0074cadb172f2b91ce3e81f57e54  research/bd57-span-cl-kl-ml/check_two_step.py
+a2ab337fd43539a5248da04394b574c9f9903b858b0a87c4c3ee5a964d95b086  research/bd57-span-cl-kl-ml/reproduce.sh
+7493bffead1a81e4374edbb84a7fe1e2f8aadcafea0ce2c9132d5100531fc9aa  results/bd34-f2-dim4-census.json
+ce9cf6b92401d64a37786514ad6e8167e1c59c8565d777508785a26d19bb040f  results/bd57-span-cl-kl-ml-exact-output.txt
+c34d85c41fd5eda35d3375159d252bc5110a8d8572854f3dd677d5f569220524  run_checks.sh

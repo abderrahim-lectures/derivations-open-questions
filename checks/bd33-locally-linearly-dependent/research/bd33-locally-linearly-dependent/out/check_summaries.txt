@@ -1,0 +1,9 @@
+matrix models checked: 11 all LLD/dim4: True
+n=2 finite tests: [(2, 2, 2, 64, 0), (2, 3, 2, 232, 0), (2, 2, 3, 316, 0), (2, 3, 3, 1828, 0), (3, 2, 2, 513, 0), (3, 3, 2, 3537, 0), (3, 2, 3, 5409, 0), (5, 2, 2, 6625, 0)]
+F2 triple models checked: 13 all dim3/LLD/reduced/minimal: True
+F2 case1 counts: [(1, 0, 0), (2, 0, 0), (3, 3136, 3), (4, 7168, 7), (5, 2184, 4), (6, 119, 2), (7, 1, 1)]
+F5 case1 classes: [('E1', [[1, 4], [2, 24], [3, 596]]), ('E2', [[1, 4], [2, 8], [3, 612]])]
+finite-field invariants distinct within each row count and pfaffian square classes OK: True
+char2 GF(2),GF(4) model dims and D2/R_delta distinction OK
+nonminimal family cases checked (p=2,3,5; n=3,4,5; d=1,2,3): 27
+ALL BD33 CHECKS PASSED

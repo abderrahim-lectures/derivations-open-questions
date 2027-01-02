@@ -1,0 +1,40 @@
+x=00000 det(B+phi(x))=0
+x=00001 det(B+phi(x))=0
+x=00010 det(B+phi(x))=0
+x=00011 det(B+phi(x))=0
+x=00100 det(B+phi(x))=0
+x=00101 det(B+phi(x))=0
+x=00110 det(B+phi(x))=0
+x=00111 det(B+phi(x))=0
+x=01000 det(B+phi(x))=0
+x=01001 det(B+phi(x))=0
+x=01010 det(B+phi(x))=0
+x=01011 det(B+phi(x))=0
+x=01100 det(B+phi(x))=0
+x=01101 det(B+phi(x))=0
+x=01110 det(B+phi(x))=0
+x=01111 det(B+phi(x))=0
+x=10000 det(B+phi(x))=0
+x=10001 det(B+phi(x))=0
+x=10010 det(B+phi(x))=0
+x=10011 det(B+phi(x))=0
+x=10100 det(B+phi(x))=0
+x=10101 det(B+phi(x))=0
+x=10110 det(B+phi(x))=0
+x=10111 det(B+phi(x))=0
+x=11000 det(B+phi(x))=0
+x=11001 det(B+phi(x))=0
+x=11010 det(B+phi(x))=0
+x=11011 det(B+phi(x))=0
+x=11100 det(B+phi(x))=0
+x=11101 det(B+phi(x))=0
+x=11110 det(B+phi(x))=0
+x=11111 det(B+phi(x))=0
+B=
+0 0 1 0 0
+0 0 1 0 0
+0 0 0 0 0
+0 0 0 0 0
+0 0 0 0 0
+CERTIFIED: dim span(phi)=5, B not in span(phi), and all 32 matrices B+phi(x) are singular over F_2.
+The cyclic Pare space is therefore NOT inclusion-maximal for n=5 over F_2.

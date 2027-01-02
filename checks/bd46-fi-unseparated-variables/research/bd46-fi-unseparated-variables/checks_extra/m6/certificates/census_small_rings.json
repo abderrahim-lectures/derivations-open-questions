@@ -1,0 +1,725 @@
+{
+  "F_3": {
+    "ring": "F_3",
+    "num_elements": 3,
+    "num_arbitrary_maps": 27,
+    "automorphism_count": 1,
+    "counts": {
+      "xy": 65,
+      "yx": 65,
+      "prod": 33
+    },
+    "orbits_under_Aut": {
+      "xy": 65,
+      "yx": 65,
+      "prod": 33
+    },
+    "unit_endpoint_check_xy": {
+      "num_units": 2,
+      "num_unital_mult_maps": 3,
+      "predicted_unit_solutions": 12,
+      "actual_unit_solutions": 12,
+      "equal": true,
+      "predicted_subset_of_sol": true,
+      "units": [
+        1,
+        2
+      ],
+      "psis": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "unit_endpoint_check_yx": {
+      "num_units": 2,
+      "num_unital_mult_maps": 3,
+      "predicted_unit_solutions": 12,
+      "actual_unit_solutions": 12,
+      "equal": true,
+      "predicted_subset_of_sol": true,
+      "units": [
+        1,
+        2
+      ],
+      "psis": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "regular_endpoint_check_xy": {
+      "predicted": 48,
+      "actual": 48,
+      "equal": true,
+      "predicted_subset_of_sol": true
+    },
+    "regular_endpoint_check_yx": {
+      "predicted": 48,
+      "actual": 48,
+      "equal": true,
+      "predicted_subset_of_sol": true
+    },
+    "xy_equals_yx": true,
+    "field_theorem_check_xy": {
+      "num_unital_mult_maps": 3,
+      "predicted_size": 65,
+      "actual_size": 65,
+      "equal": true,
+      "psis": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "field_theorem_check_yx": {
+      "num_unital_mult_maps": 3,
+      "predicted_size": 65,
+      "actual_size": 65,
+      "equal": true,
+      "psis": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Eprod_domain_check": {
+      "predicted_size": 33,
+      "actual_size": 33,
+      "equal": true,
+      "num_unital_mult_maps": 3,
+      "psis": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    }
+  },
+  "F_4": {
+    "ring": "F_4",
+    "num_elements": 4,
+    "num_arbitrary_maps": 256,
+    "automorphism_count": 2,
+    "counts": {
+      "xy": 547,
+      "yx": 547,
+      "prod": 268
+    },
+    "orbits_under_Aut": {
+      "xy": 346,
+      "yx": 346,
+      "prod": 169
+    },
+    "unit_endpoint_check_xy": {
+      "num_units": 3,
+      "num_unital_mult_maps": 4,
+      "predicted_unit_solutions": 36,
+      "actual_unit_solutions": 36,
+      "equal": true,
+      "predicted_subset_of_sol": true,
+      "units": [
+        1,
+        2,
+        3
+      ],
+      "psis": [
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          3,
+          2
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "unit_endpoint_check_yx": {
+      "num_units": 3,
+      "num_unital_mult_maps": 4,
+      "predicted_unit_solutions": 36,
+      "actual_unit_solutions": 36,
+      "equal": true,
+      "predicted_subset_of_sol": true,
+      "units": [
+        1,
+        2,
+        3
+      ],
+      "psis": [
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          3,
+          2
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "regular_endpoint_check_xy": {
+      "predicted": 420,
+      "actual": 420,
+      "equal": true,
+      "predicted_subset_of_sol": true
+    },
+    "regular_endpoint_check_yx": {
+      "predicted": 420,
+      "actual": 420,
+      "equal": true,
+      "predicted_subset_of_sol": true
+    },
+    "xy_equals_yx": true,
+    "field_theorem_check_xy": {
+      "num_unital_mult_maps": 4,
+      "predicted_size": 547,
+      "actual_size": 547,
+      "equal": true,
+      "psis": [
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          3,
+          2
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "field_theorem_check_yx": {
+      "num_unital_mult_maps": 4,
+      "predicted_size": 547,
+      "actual_size": 547,
+      "equal": true,
+      "psis": [
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          3,
+          2
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Eprod_domain_check": {
+      "predicted_size": 268,
+      "actual_size": 268,
+      "equal": true,
+      "num_unital_mult_maps": 4,
+      "psis": [
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          3,
+          2
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ]
+    }
+  },
+  "F_2[e]/e^2": {
+    "ring": "F_2[e]/e^2",
+    "num_elements": 4,
+    "num_arbitrary_maps": 256,
+    "automorphism_count": 1,
+    "counts": {
+      "xy": 820,
+      "yx": 820,
+      "prod": 298
+    },
+    "orbits_under_Aut": {
+      "xy": 820,
+      "yx": 820,
+      "prod": 298
+    },
+    "unit_endpoint_check_xy": {
+      "num_units": 2,
+      "num_unital_mult_maps": 5,
+      "predicted_unit_solutions": 20,
+      "actual_unit_solutions": 20,
+      "equal": true,
+      "predicted_subset_of_sol": true,
+      "units": [
+        1,
+        3
+      ],
+      "psis": [
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "unit_endpoint_check_yx": {
+      "num_units": 2,
+      "num_unital_mult_maps": 5,
+      "predicted_unit_solutions": 20,
+      "actual_unit_solutions": 20,
+      "equal": true,
+      "predicted_subset_of_sol": true,
+      "units": [
+        1,
+        3
+      ],
+      "psis": [
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "regular_endpoint_check_xy": {
+      "predicted": 340,
+      "actual": 340,
+      "equal": true,
+      "predicted_subset_of_sol": true
+    },
+    "regular_endpoint_check_yx": {
+      "predicted": 340,
+      "actual": 340,
+      "equal": true,
+      "predicted_subset_of_sol": true
+    },
+    "xy_equals_yx": true
+  },
+  "F_2 x F_2": {
+    "ring": "F_2 x F_2",
+    "num_elements": 4,
+    "num_arbitrary_maps": 256,
+    "automorphism_count": 2,
+    "counts": {
+      "xy": 1225,
+      "yx": 1225,
+      "prod": 400
+    },
+    "orbits_under_Aut": {
+      "xy": 757,
+      "yx": 757,
+      "prod": 250
+    },
+    "unit_endpoint_check_xy": {
+      "num_units": 1,
+      "num_unital_mult_maps": 16,
+      "predicted_unit_solutions": 16,
+      "actual_unit_solutions": 16,
+      "equal": true,
+      "predicted_subset_of_sol": true,
+      "units": [
+        3
+      ],
+      "psis": [
+        [
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          0,
+          3,
+          3
+        ],
+        [
+          0,
+          1,
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          0,
+          3
+        ],
+        [
+          0,
+          2,
+          1,
+          3
+        ],
+        [
+          0,
+          3,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          3
+        ],
+        [
+          1,
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          3,
+          1,
+          3
+        ],
+        [
+          2,
+          2,
+          2,
+          3
+        ],
+        [
+          2,
+          2,
+          3,
+          3
+        ],
+        [
+          2,
+          3,
+          2,
+          3
+        ],
+        [
+          3,
+          3,
+          3,
+          3
+        ]
+      ]
+    },
+    "unit_endpoint_check_yx": {
+      "num_units": 1,
+      "num_unital_mult_maps": 16,
+      "predicted_unit_solutions": 16,
+      "actual_unit_solutions": 16,
+      "equal": true,
+      "predicted_subset_of_sol": true,
+      "units": [
+        3
+      ],
+      "psis": [
+        [
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          0,
+          3,
+          3
+        ],
+        [
+          0,
+          1,
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          0,
+          3
+        ],
+        [
+          0,
+          2,
+          1,
+          3
+        ],
+        [
+          0,
+          3,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          3
+        ],
+        [
+          1,
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          3,
+          1,
+          3
+        ],
+        [
+          2,
+          2,
+          2,
+          3
+        ],
+        [
+          2,
+          2,
+          3,
+          3
+        ],
+        [
+          2,
+          3,
+          2,
+          3
+        ],
+        [
+          3,
+          3,
+          3,
+          3
+        ]
+      ]
+    },
+    "regular_endpoint_check_xy": {
+      "predicted": 272,
+      "actual": 272,
+      "equal": true,
+      "predicted_subset_of_sol": true
+    },
+    "regular_endpoint_check_yx": {
+      "predicted": 272,
+      "actual": 272,
+      "equal": true,
+      "predicted_subset_of_sol": true
+    },
+    "xy_equals_yx": true
+  }
+}

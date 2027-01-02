@@ -1,0 +1,1 @@
+All BD-63 d5 exact checks passed; all regenerated outputs and certificates are byte-identical.

@@ -1,0 +1,40 @@
+=== BD-13: exact checks ===
+BD-13 exact cyclotomic idempotent checks over Q(zeta_m)
+  m= 2:  2 orthogonal idempotents; p_k*p_l=delta_kl*p_k and delta_g=sum_k zeta^k p_k verified exactly
+  m= 3:  3 orthogonal idempotents; p_k*p_l=delta_kl*p_k and delta_g=sum_k zeta^k p_k verified exactly
+  m= 4:  4 orthogonal idempotents; p_k*p_l=delta_kl*p_k and delta_g=sum_k zeta^k p_k verified exactly
+  m= 5:  5 orthogonal idempotents; p_k*p_l=delta_kl*p_k and delta_g=sum_k zeta^k p_k verified exactly
+  m= 6:  6 orthogonal idempotents; p_k*p_l=delta_kl*p_k and delta_g=sum_k zeta^k p_k verified exactly
+  m= 7:  7 orthogonal idempotents; p_k*p_l=delta_kl*p_k and delta_g=sum_k zeta^k p_k verified exactly
+  m= 8:  8 orthogonal idempotents; p_k*p_l=delta_kl*p_k and delta_g=sum_k zeta^k p_k verified exactly
+  m= 9:  9 orthogonal idempotents; p_k*p_l=delta_kl*p_k and delta_g=sum_k zeta^k p_k verified exactly
+  m=10: 10 orthogonal idempotents; p_k*p_l=delta_kl*p_k and delta_g=sum_k zeta^k p_k verified exactly
+ALL 54 CYCLOTOMIC IDEMPOTENT IDENTITIES PASSED
+BD-13 exact finite group-algebra commutator ranks (F_1009 certificate)
+  S3    |G|= 6, classes=3, dim [A,A]= 3, dim [[A,A],[A,A]]= 3 (mod 1009; exact over Q)
+  S4    |G|=24, classes=5, dim [A,A]=19, dim [[A,A],[A,A]]=19 (mod 1009; exact over Q)
+  A4    |G|=12, classes=4, dim [A,A]= 8, dim [[A,A],[A,A]]= 8 (mod 1009; exact over Q)
+  A5    |G|=60, classes=5, dim [A,A]=55, dim [[A,A],[A,A]]=55 (mod 1009; exact over Q)
+ALL FINITE GROUP-ALGEBRA RANK CHECKS PASSED
+BD-13 exact group certificates
+  C2*C3 -> C6: a -> 3 (order 2), b -> 2 (order 3); coset action transitive on 6 points
+  chi(C2*C3) = -1/6; index-6 torsion-free kernel has chi = -1, hence free rank 2
+  torsion images in C6: a->3, b->2, b^2->4 (all nonzero; kernel torsion-free)
+  C_m * C_n Euler characteristics for 2 <= m <= n <= 6:
+    nonnegative (amenable/finite cases): (2,2):0
+    negative (nonamenable cases): (2,3):-1/6, (2,4):-1/4, (2,5):-3/10, (2,6):-1/3, (3,3):-1/3, (3,4):-5/12, (3,5):-7/15, (3,6):-1/2, (4,4):-1/2, (4,5):-11/20, (4,6):-7/12, (5,5):-3/5 ...
+  SL_2(Q_p) compact identities: s^2=u^2=-I and s*u=diag(t,t^-1) verified over Q(t)
+ALL GROUP CERTIFICATES PASSED
+BD-13 exact double-coset convolution identity check in Z[F_2]
+  test 1: 16 nonzero coefficients; coeff_(x^r y x^s)(A*B+B*A) = (a*u)_r v_s + u_r (a*v)_s verified
+  test 2: 12 nonzero coefficients; coeff_(x^r y x^s)(A*B+B*A) = (a*u)_r v_s + u_r (a*v)_s verified
+  commutator delta_xy - delta_yx has double-coset coordinates (1,0) and (0,1), sums 1 and 1
+ALL DOUBLE-COSET IDENTITY CHECKS PASSED
+BD-13 exact Magnus quotient R_3 check for algebraic C[F_2]
+  R_3 associative on all 7^3 = 343 basis triples
+  (1+x)(1-x+x^2)=1 and (1+y)(1-y+y^2)=1
+  Phi([delta_a,delta_b]) = [1+x,1+y] = xy - yx != 0
+  degree-two Jordan equations ac=0, bd=0, ad+bc=0; Groebner basis proves ad^2 in ideal, hence uv=0 over C
+  therefore J(R_3)={0}, while [delta_a,delta_b] maps to xy-yx != 0
+ALL MAGNUS QUOTIENT CHECKS PASSED
+ALL BD13 CHECKS PASSED

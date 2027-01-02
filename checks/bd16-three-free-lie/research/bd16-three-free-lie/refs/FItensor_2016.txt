@@ -1,0 +1,1339 @@
+     FUNCTIONAL IDENTITIES ON TENSOR PRODUCTS OF
+                      ALGEBRAS
+
+                                        MATEJ BREŠAR
+
+
+        Abstract. Let R and S be unital algebras. We show that if X is a d-free subset
+        of R and S is finite dimensional, then the set X = {x ⊗ s | x ∈ X, s ∈ S} is a d-free
+        subset of the algebra R ⊗ S. The assumption that S is finite dimensional turns
+        out to be necessary in general. However, we show that some important functional
+        identities have only standard solutions on X even when S is infinite dimensional.
+
+
+
+
+                                       1. Introduction
+   A functional identity is, roughly speaking, an identical relation involving arbitrary
+elements from a subset of a ring along with with arbitrary functions that are con-
+sidered as unknowns. Basic definitions and sample results will be given below, but
+for details and a more clear picture we refer the reader to the book [8].
+   The theory of functional identities is based on the concept of a d-free set, which is
+briefly described in Section 2. On a d-free set one can handle quite general functional
+identities [8, Chapter 4], and, more importantly, one can solve a variety of problems
+arising in different mathematical areas [8, Chapters 6–8]. The major problem is to
+show that d-free sets actually exist. The fundamental theorem in this context states
+that under a mild (and necessary) assumption every prime ring A is a d-free subset
+of its maximal left ring of quotients Qml (A) [8, Theorem 5.11]. Using this one can
+then find various d-free subsets of prime rings, such as ideals, Lie and Jordan ideals,
+symmetric and skew-symmetric elements if the ring is equipped with involution, etc.
+[8, Section 5.2]. Most of known examples of d-free sets are actually subsets of prime
+rings. Among other examples, we list the following:
+   (a) If S is an arbitrary ring, then the matrix ring Mn (S) is a d-free subset of
+       itself, as long as n ≥ d [8, Corollary 2.22].
+   (b) If a unital ring A is a d-free subset of a unital ring R, then Tn (A), the ring
+       of all upper triangular matrices over A, is a d-free subset of Tn (R). This was
+       recently established by Eremita [9].
+   (c) The tensor product A ⊗ S of a prime algebra A (satisfying the usual re-
+       strictions) and an arbitrary finite dimensional algebra S is a d-free subset of
+       Qml (A) ⊗ S; moreover, if A is a simple unital algebra, then S can be infinite
+       dimensional. See [1].
+
+  Key words and phrases. Functional identities, d-free set, tensor product of algebras.
+  2010 Math. Subj. Class. 16R60.
+  Supported by ARRS Grant P1-0288.
+                                                 1
+2                                   MATEJ BREŠAR
+
+In this paper we will deal, partially for simplicity, only with algebras over a field,
+which we denote by F. Within this framework, all statements (a), (b), and (c) get
+the same form: If an algebra A is a d-free subset of an algebra R, then A ⊗ S is a
+d-free subset of R ⊗ S. In (a), A = Mn (F) and S is an arbitrary unital algebra. In
+(b), A is an arbitrary d-free algebra and S = Tn (F). In (c), A is a prime algebra and
+S is an arbitrary finite dimensional unital algebra, or an arbitrary unital algebra in
+case A is simple and unital (A = Mn (F) is of course just a special case). All this
+indicates that a more general phenomenon might be hidden behind these results.
+The purpose of this paper is to explore it.
+   In Section 3 we restrict ourselves to the case where S is a finite dimensional
+(but otherwise arbitrary) unital algebra. In this context, the result that we obtain
+(Theorem 3.2) is definitive of its kind: If X is a d-free subset of an algebra R, then
+{x ⊗ s | x ∈ X, s ∈ S} is a d-free subset of the algebra R ⊗ S. In this way we obtain
+a new, large family of d-free sets for which the general theory from [8] is directly
+applicable.
+   The restriction to finite dimensions is necessary in general. This is shown in
+Section 4. We actually give an example of a simple non-unital algebra A which is
+a d-free subset of a larger algebra R for every d ≥ 1, yet A ⊗ F[ξ] is not a 2-free
+subset of R ⊗ F[ξ]. The second result from (c) therefore does not hold without the
+assumption that A is unital.
+   The example just mentioned shows that, unfortunately, we have no control of
+general functional identities if S is infinite dimensional. However, in Section 5 we
+will see that in this case we can still handle some indeed quite special, but par-
+ticularly important identities. First of all, this turns out to be the case for the
+“one-sided” identities (Theorem 5.1). The main theme of Section 5 is the identity
+[F (y, z), w] + [F (w, y), z] + [F (z, w), y] = 0, which is a prototype of a functional
+identity appearing in different problems (cf. [8, Section 1.4]). The main result of the
+section (Theorem 5.2) tells us that this identity has only standard solutions under an
+additional technical assumption, which is fulfilled in the case where the first algebra
+is prime (Corollary 5.4). Among possible applications, we discuss only the one con-
+cerning Lie isomorphisms (Corollary 5.6). The reason for this is that, as shown in [1]
+and [2], Lie automorphisms of the tensor product between a “nice” algebra A and an
+arbitrary unital algebra S naturally appear in the study of gradings of Lie algebras
+(see [10] for the recent survey of this theory). In [1] only the case where S is finite
+dimensional was treated, while in [2] the need for treating an infinite dimensional
+algebra S appeared. In that paper, the problem was solved by relying on special
+properties of the algebra A that was considered. Now it seems plausible that one
+could obtain similar results for considerably more general algebras A.
+
+
+
+                        2. Preliminaries on d-free sets
+  The purpose of this preliminary section is to recall the definition of a d-free set,
+which is due to Beidar and Chebotar [4]. Simultaneously we will introduce some
+necessary notation.
+                      FUNCTIONAL IDENTITIES ON TENSOR PRODUCTS                              3
+
+   Let R be a unital ring with center Z = ZR , let X be a nonempty subset of R, and
+let m be a positive integer. For elements xi ∈ X, i = 1, 2, . . . , m, we set
+                xm = (x1 , . . . , xm ) ∈ X m ,
+                xim = (x1 , . . . , xi−1 , xi+1 , . . . , xm ) ∈ X m−1 ,
+         xij   ji
+          m = xm = (x1 , . . . , xi−1 , xi+1 , . . . , xj−1 , xj+1 . . . , xm ) ∈ X
+                                                                                    m−2
+                                                                                        .
+Let I, J be subsets of {1, 2, . . . , m}. For each i ∈ I and j ∈ J let
+                         Ei : X m−1 → R              and Fj : X m−1 → R
+be arbitrary functions. For m = 1 we regard Ei and Fj as elements in R. The basic
+functional identities are
+              X                  X
+(2.1)              Ei (xim )xi +   xj Fj (xjm ) = 0 for all xm ∈ X m ,
+               i∈I                   j∈J
+               X                     X
+(2.2)                Ei (xim )xi +         xj Fj (xjm ) ∈ Z         for all xm ∈ X m .
+               i∈I                   j∈J
+
+Note that (2.1) trivially implies (2.2), so one should not understand that (2.1) and
+(2.2) are satisfied simultaneously by the same functions Ei and Fj . Each of the two
+identities should be treated separately.
+   The standard solution of both functional identities (2.1) and (2.2) is defined as
+                                X
+                    Ei (xim ) =     xj pij (xij         i
+                                             m ) + λi (xm ), i ∈ I,
+                                      j∈J,
+                                      j6=i
+                                           X
+(2.3)                Fj (xjm ) = −                pij (xij           j
+                                                        m )xi − λj (xm ),   j ∈ J,
+                                           i∈I,
+                                           i6=j
+
+                                      λk = 0         if k 6∈ I ∩ J,
+where
+                             pij : X m−2 → R, i ∈ I, j ∈ J, i 6= j,
+                             λk : X m−1 → Z, k ∈ I ∪ J,
+are arbitrary functions (for m = 1 one should understand this as that pij = 0 and λk
+is an element in Z). Note that (2.3) indeed implies (2.1), and hence also (2.2). The
+standard solutions can be viewed as the “obvious”, or, more precisely, as unavoidable
+solutions that always exist, independently of the structure of the ring in question.
+   We remark that the cases where one of the sets I and J is empty are not excluded.
+We will follow the convention that the sum over ∅ is 0. Thus, if J = ∅, (2.1) reads
+as                       X
+                             Ei (xim )xi = 0 for all xm ∈ X m ,
+                            i∈I
+and the standard solution of this functional identity is Ei = 0 for all i ∈ I. Similarly,
+the standard solution of
+                        X
+                           xj Fj (xjm ) = 0 for all xm ∈ X m
+                            j∈J
+4                                    MATEJ BREŠAR
+
+is Fj = 0 for each j.
+Definition 2.1. Let d be a positive integer. We say that X is d-free subset of R if
+the following two conditions hold for all m ≥ 1 and all I, J ⊆ {1, 2, . . . , m}:
+    (a) If max{|I|, |J|} ≤ d, then (2.1) implies (2.3).
+    (b) If max{|I|, |J|} ≤ d − 1, then (2.2) implies (2.3).
+    Note that (b) can be replaced by
+    (b’) If max{|I|, |J|} ≤ d − 1, then (2.2) implies (2.1).
+Namely, (2.3) trivially implies (2.1), and, according to (a), (2.1) implies (2.3) if
+max{|I|, |J|} ≤ d − 1.
+  We remark that conditions (a) and (b) are usually handled in a similar manner,
+but are independent in general. In applications of functional identities one usually
+uses both, so each of them is necessary.
+Remark 2.2. Suppose that X is a d-free subset of R and (2.1) with |I| ≤ d and
+|J| ≤ d − 1 holds for some functions Ei , Fj . Assume further that i ∈ I is such that
+i ∈
+  / J and Ei maps into Z. Then Ei = 0. Namely, by definition of d-freeness we
+know that Ei is of the form
+                                     X
+                         Ei (xim ) =   xj pij (xij         i
+                                                m ) + λi (xm ).
+                                      j∈J
+
+Now, since i ∈
+             / I ∩ J we have λi = 0, and since
+                                X
+                                    xj pij (xij
+                                             m) ∈ Z
+                                   j∈J,
+                                   j6=i
+
+
+it follows from (b) that each pij = 0.
+
+                          3. The finite dimensional case
+  We now assume that R is an algebra over a field F, X is a nonempty subset of R,
+and S is a finite dimensional unital algebra over F. Fix a basis
+                                       {b1 , . . . , bN }
+of S over F. Set
+                                          R=R⊗S
+and
+                              X = {x ⊗ s | x ∈ X, s ∈ S}.
+We will show that X is a d-free subset of R if X is a d-free subset of R. We identify
+X by X ⊗ 1 ⊆ X. Accordingly, we will often write x ⊗ 1 simply as x. By ZS we
+denote the center of S. As is well-known, the center of R ⊗ S is equal to
+                               Z = Z ⊗ ZS (= ZR ⊗ ZS ).
+                         FUNCTIONAL IDENTITIES ON TENSOR PRODUCTS                                                   5
+
+   Throughout, we assume that X is a d-free subset of R. Our goal is to show that
+then X is a d-free subset of R. Thus, we have to show that functions Ei , Fj : Xm−1 →
+R, i ∈ I, j ∈ J satisfying either
+                  X                  X
+(3.1)                 Ei (y im )yi +   yj Fj (y jm ) = 0 for all y m ∈ Xm
+                     i∈I                     j∈J
+or
+                     X                      X
+(3.2)                      Ei (y im )yi +            yj Fj (y jm ) ∈ Z for all y m ∈ Xm
+                     i∈I                     j∈J
+
+are of standard form if max{|I|, |J|} ≤ d (in case of (3.1)) and max{|I|, |J|} ≤ d − 1
+(in case of (3.2)). We remark that in (3.2) we could replace Z by Z ⊗ S, but we will
+not bother with this generalization.
+   In the first lemma we consider (3.1) and (3.2) restricted to X m−1 (here, X stands
+for X ⊗ 1). As we will see, it is rather straightforward to derive that the functions
+are of the desired form (2.3), however, with λk mapping into Z ⊗ S rather than into
+Z = Z ⊗ ZS . Note that one cannot say more in this setting.
+Lemma 3.1. Let Ei , Fj : X m−1 → R, i ∈ I, j ∈ J, and set
+                              X                X
+                    Φ(xm ) =     Ei (xim )xi +   xj Fj (xjm ).
+                                             i∈I                     j∈J
+
+Suppose that either
+   (a) Φ(xm ) = 0 for all xm ∈ X m and max{|I|, |J|} ≤ d, or
+   (b) Φ(xm ) ∈ Z for all xm ∈ X m and max{|I|, |J|} ≤ d − 1.
+Then there exist pij : X m−2 → R, i ∈ I, j ∈ J, i 6= j, and λk : X m−1 → Z ⊗ S,
+k ∈ I ∪ J, such that (2.3) holds.
+Proof. Let us write
+                                                        N
+                                                        X
+                                         Ei (xim ) =          eit (xim ) ⊗ bt ,
+                                                        t=1
+                                                        XN
+                                         Fj (xjm ) =          fjt (xjm ) ⊗ bt ,
+                                                        t=1
+
+where eit , fjt   : X m−1 → R. We have
+                     N
+                   XX                                              X                   N
+                                                                                        X                      
+        Φ(xm ) =               eit (xim ) ⊗ bt       · (xi ⊗ 1) +          (xj ⊗ 1) ·         fjt (xjm ) ⊗ bt
+                   i∈I   t=1                                         j∈J                t=1
+                               N X
+                               X                              X                  
+                           =               eit (xim )xi +           xj fjt (xjm ) ⊗ bt .
+                               t=1   i∈I                      j∈J
+
+Consequently, for all xm          ∈ X m and all 1 ≤ t ≤ N we have
+                                  X                       X
+                                         eit (xim )xi +         xj fjt (xjm ) = 0
+                                   i∈I                    j∈J
+6                                           MATEJ BREŠAR
+
+if (a) holds, and
+                            X                        X
+                                   eit (xim )xi +           xj fjt (xjm ) ∈ Z
+                             i∈I                      j∈J
+
+if (b) holds. Since X is a d-free subset of R, in each of the two cases we get the same
+conlusion, namely that for each t there exist
+                            pijt : X m−2 → R, i ∈ I, j ∈ J, i 6= j,
+                            λkt : X m−1 → Z, k ∈ I ∪ J,
+such that
+                                     X
+                    eit (xim ) =            xj pijt (xij          i
+                                                      m ) + λit (xm ),         i ∈ I,
+                                     j∈J,
+                                     j6=i
+                                       X
+                    fjt (xjm ) = −             pijt (xij            j
+                                                      m )xi − λjt (xm ),         j ∈ J,
+                                        i∈I,
+                                        i6=j
+
+                                     λkt = 0         if k 6∈ I ∩ J.
+Now define pij : X m−2 → R, i ∈ I, j ∈ J, i 6= j, and λk : X m−1 → Z ⊗ S, k ∈ I ∪ J,
+by
+                                                    N
+                                                    X
+                              pij (xij
+                                    m) =                   pijt (xij
+                                                                  m ) ⊗ bt ,
+                                                    t=1
+                                                    XN
+                              λk (xkm ) =                  λkt (xkm ) ⊗ bt .
+                                                     t=1
+
+Note that
+                                     N X
+                                     X                                         
+                    Ei (xim ) =                     xj pijt (xij
+                                                              m  ) + λ   (x
+                                                                       it m
+                                                                            i
+                                                                              )  ⊗ bt
+                                     t=1     j∈J,
+                                             j6=i
+                                     X
+                               =            xj pij (xij         i
+                                                     m ) + λi (xm )
+                                     j∈J,
+                                     j6=i
+
+for every i ∈ I, and similarly,
+                                            X
+                        Fj (xjm ) = −              pij (xij           j
+                                                         m )xi − λj (xm )
+                                            i∈I,
+                                            i6=j
+
+for every j ∈ J. We also have λk = 0 if k 6∈ I ∩ J.                                       
+
+  Let us introduce some auxiliary terminology and notation that will be used in the
+proof of the main theorem. For any 1 ≤ s ≤ m we write
+                        Is = I ∩ {1, . . . , s},        Js = J ∩ {1, . . . , s},
+
+                                   Is0 = I \ Is ,       Js0 = J \ Js ,
+                     FUNCTIONAL IDENTITIES ON TENSOR PRODUCTS                                                7
+
+and
+                      xs,m = (xs , . . . , xm ),
+                      xis,m = (xs , . . . , xi−1 , xi+1 , . . . , xm ),
+             xij     ji
+              s,m = xs,m = (xs , . . . , xi−1 , xi+1 , . . . , xj−1 , xj+1 . . . , xm ).
+
+We also set xs,m = ∅ for s > m.
+ We now assume that Ei , Fj , i ∈ I, j ∈ J, are defined on Xm−1 . Let 0 ≤ r ≤ m − 1.
+We will say that Ei , Fj are standard on Xr × X m−r−1 if for every i ∈ Ir+1 we have
+
+                                      yj pij (y ij
+                                   X
+           Ei (y ir+1 , xr+2,m ) =              r+1 , xr+2,m )
+                                      j∈Jr+1 ,
+                                        j6=i
+(3.3)
+                                                       xj pij (y ir+1 , xjr+2,m ) + λi (y ir+1 , xr+2,m ),
+                                             X
+                                      +
+                                             0
+                                          j∈Jr+1
+
+               0
+for every i ∈ Ir+1 we have
+                                      X
+              Ei (y r , xir+1,m ) =          yj pij (y jr , xir+1,m )
+                                      j∈Jr
+(3.4)
+                                                    xj pij (y r , xij
+                                          X
+                                                                                        i
+                                      +                            r+1,m ) + λi (y r , xr+1,m ),
+                                          j∈Jr0 ,
+                                           j6=i
+
+and, similarly, for every j ∈ Jr+1 we have
+
+            Fj (y jr+1 , xr+2,m ) = −   pij (y ij
+                                      X
+                                               r+1 , xr+2,m )yi
+                                           i∈Ir+1 ,
+                                             i6=j
+(3.5)
+                                                       pij (y jr+1 , xir+2,m )xi − λj (y jr+1 , xr+2,m ),
+                                             X
+                                      −
+                                             0
+                                          i∈Ir+1
+
+                   0
+and for every j ∈ Jr+1 we have
+
+               Fj (y r , xjr+1,m ) = −              pij (y ir , xjr+1,m )yi
+                                          X
+
+                                          i∈Ir
+(3.6)
+                                                     pij (y r , xij                     j
+                                           X
+                                      −                          r+1,m )xi − λj (y r , xr+1,m )
+                                          i∈Ir0,
+                                           i6=j
+
+for all xi ∈ X and all yi ∈ X, where pij map into R and λk map into Z; moreover,
+λk = 0 if k ∈/ I ∩ J. In an analogous fashion we define when Ei , Fj are standard on
+Xu1 × X v1 × · · · × Xul × X vl for any choice of ui , vi ≥ 0 such that li=1 ui + vi =
+                                                                         P
+m − 1. Further, we will say that Ei , Fj are r-standard if they are standard on
+Xu1 × X v1 × · · · × Xul × X vl whenever li=1 ui = r (and hence li=1 vi = m − r − 1).
+                                          P                        P
+If all conditions in this definition are fulfilled except that λk map into Z ⊗ S rather
+than into Z, then we will say that Ei , Fj are r-standard modulo Z (Lemma 3.1 thus
+states that Ei , Fj are 0-standard modulo Z). Note that saying that Ei and Fj are
+8                                           MATEJ BREŠAR
+
+standard solutions of (3.1) and (3.2) is the same as saying that they are (m − 1)-
+standard.
+   We can now prove our main result in this section.
+Theorem 3.2. Let R and S be unital algebras with S finite dimensional. If X is a
+d-free subset of R, then X = {x ⊗ s | x ∈ X, s ∈ S} is a d-free subset of R = R ⊗ S.
+Proof. We have to show that conditions (a) and (b) from Definition 2.1 are fulfilled.
+We will deal with (a) and at the end mention what modifications are necessary to
+establish (b). Assume, therefore, that (3.1) holds with max{|I|, |J|} ≤ d.
+   The proof of the validity of (a) consists of two parts. We begin by introducing the
+setting needed for both. Let 0 ≤ r ≤ m − 1. A special case of (3.1), where yi ∈ X if
+i ≤ r + 1 and yi = xi ∈ X if i > r + 1, reads as follows:
+                X                              X
+                     Ei (y ir+1 , xr+2,m )yi +    Ei (y r+1 , xir+2,m )xi
+                  i∈Ir+1                               0
+                                                    i∈Ir+1
+(3.7)
+                           yj Fj (y jr+1 , xr+2,m ) +            xj Fj (y r+1 , xjr+2,m ) = 0.
+                   X                                     X
+              +
+                  j∈Jr+1                                   0
+                                                        j∈Jr+1
+
+Assume that Ei , Fj are standard on Xr × X m−r−1 modulo Z. Applying (3.3) and
+(3.5) to (3.7) we obtain
+                     X               X          X
+(3.8)                        λk , yk +   Gi x i +   xj Hj = 0,
+                    k∈Ir+1 ∩Jr+1                   0
+                                                i∈Ir+1                 0
+                                                                    j∈Jr+1
+
+where
+                                       λk = λk (y kr+1 , xr+2,m ),
+
+                                                                                yj pij (y jr+1 , xir+2,m ),
+                                                                         X
+(3.9)     Gi = Gi (y r+1 , xir+2,m ) = Ei (y r+1 , xir+2,m ) −
+                                                                       j∈Jr+1
+
+and
+           Hj = Hj (y r+1 , xjr+2,m ) = Fj (y r+1 , xjr+2,m ) +                   pij (y ir+1 , xjr+2,m )yi .
+                                                                          X
+(3.10)
+                                                                         i∈Ir+1
+
+Let us add a little comment before we start. In the first part we will deal with
+functions with indices from Ir+1 ∩ Jr+1 , and in the second part with functions with
+              0
+indices from Ir+1    0
+                  ∩ Jr+1 . The only reason is that this is notationally easier.
+    We now proceed to the first part of the proof.
+   Claim 1. Let 0 ≤ r ≤ m − 1. If Ei , Fj are r-standard modulo Z, then they are
+r-standard.
+   Proof of Claim 1. We will only consider the set Xr × X m−r−1 and show that λk
+from (3.3) and (3.5), i.e., λk for k ∈ Ir+1 ∩ Jr+1 , maps into Z. Other cases can be
+handled analogously, just the notation is (even) heavier (even the proof that λk from
+(3.4) and (3.6) maps into Z is notationally slightly more involved for one also has to
+deal with the set Xr × X k−r−1 × X × X m−k−1 ).
+                        FUNCTIONAL IDENTITIES ON TENSOR PRODUCTS                                            9
+
+  By our assumption, (3.3) and (3.5) are fulfilled, and so (3.8) holds. We can write
+                                                   N
+                                                   X
+                                            λk =         λkt ⊗ bt ,
+                                                   t=1
+where
+                                    λkt = λkt (y kr+1 , xr+2,m ) ∈ Z.
+Similarly we write
+                              N
+                              X                                       N
+                                                                      X
+                       Gi =         Giw ⊗ bw       and Hw =                 Hjw ⊗ bw ,
+                              w=1                                     w=1
+where
+                                  Giw = Giw (y r+1 , xir+2,m ) ∈ R
+and
+                           Hjw = Hjw (y r+1 , xjr+2,m ) ∈ R.
+There is nothing to prove if Ir+1 ∩ Jr+1 = ∅. We may therefore assume, without loss
+of generality, that
+                               Ir+1 ∩ Jr+1 = {1, . . . , q}
+for some q ≤ r + 1. Let us set
+                                    yk = xk ⊗ sk ,        k = 1, . . . , q.
+We can now write (3.8) as
+         q
+         X N
+           X                                X N
+                                              X                               X N
+                                                                                X
+(3.11)             λkt xk ⊗ [bt , sk ] +                Giw xi ⊗ bw +                    xj Hjw ⊗ bw = 0.
+         k=1 t=1                              0
+                                           i∈Ir+1 w=1                          0
+                                                                            j∈Jr+1 w=1
+
+For each t and k take αktw ∈ F, w = 1, . . . , N , such that
+                                                       N
+                                                       X
+                                        [bt , sk ] =         αktw bw .
+                                                       w=1
+Hence (3.11) becomes
+            N         q
+                      X N
+                                                                                           !
+            X           X                             X                    X
+(3.12)                          αktw λkt xk +                Giw xi +             xj Hjw       ⊗ bw = 0.
+            w=1       k=1 t=1                         0
+                                                   i∈Ir+1                   0
+                                                                         j∈Jr+1
+
+This, of course, implies
+               X q  N
+                    X                X          X
+(3.13)                  αktw λkt xk +   Giw xi +   xj Hjw = 0.
+                   k=1 t=1                         0
+                                                i∈Ir+1                   0
+                                                                      j∈Jr+1
+
+for every w = 1, . . . , N . Note that we are now in a position to apply Remark 2.2
+                          0
+(with (Ir+1 ∩ Jr+1 ) ∪ Ir+1                                  0
+                              ⊆ I playing the role of I and Jr+1 ⊆ J \ {1} playing the
+role of J). Accordingly,
+                                     XN
+                                        αktw λkt = 0
+                                             t=1
+10                                        MATEJ BREŠAR
+
+for every k = 1, . . . , q and every w = 1, . . . , N . This yields
+                            XN                        X N
+                                                      N    X           
+         [λk , xk ⊗ sk ] =      λkt xk ⊗ [bt , sk ] =          αktw λkt xk ⊗ bw = 0
+                          t=1                          w=1    t=1
+for every k = 1, . . . , q, every xk ∈ X and every sk ∈ S. This means that
+                                      λk = λk (y kr+1 , xr+2,m )
+commutes with every element of the form xk ⊗ sk , and hence with every element in
+R. Therefore λk ∈ Z for all k ∈ Ir+1 ∩ Jr+1 , which is the desired conclusion.
+   We proceed to the second part of the proof.
+   Claim 2. Let 0 ≤ r ≤ m − 2. If Ei , Fj are r-standard, then they are also
+(r + 1)-standard.
+   Proof of Claim 2. Again (3.3) and (3.5) hold by our assumption, and so (3.8)
+holds, too. However, since now we are assuming that λk map into Z, this identity
+reduces to
+                            X             X
+(3.14)                           Gi x i +      xj Hj = 0,
+                                    0
+                                 i∈Ir+1             0
+                                                 j∈Jr+1
+
+where Gi and Hj are given by (3.9) and (3.10), respectively. We can now use Lemma
+3.1 (for any fixed yi and xk with k ∈       0
+                                       / Ir+1       0
+                                                 ∪ Jr+1                                0
+                                                        ). Accordingly, for every i ∈ Ir+1
+we have
+                             xj pij (y r+1 , xij
+                        X
+                                                                     i
+                 Gi =                         r+2,m ) + λi (y r+1 , xr+2,m ),
+                           0
+                        j∈Jr+1 ,
+                          j6=i
+                   0
+and for every j ∈ Jr+1 we have
+                                     pij (y r+1 , xij                       j
+                           X
+                 Hj = −                            r+2,m )xi − λj (y r+1 , xr+2,m ),
+                             0
+                          i∈Ir+1 ,
+                            i6=j
+
+where pij map into R (if r = m − 1 then they are all zero) and λk map into Z ⊗ S.
+Moreover, λk = 0 if k ∈    / I ∩ J. From (3.9) and (3.10) we now see that Ei and
+Fj are of the desired form on Xr+1 × X m−r−2 for i ∈ Ir+1       0   and j ∈ Jr+1  0 , except
+that λk have their ranges in Z ⊗ S. The same (just notationally more annoying)
+proof shows that this is also true for i ∈ Ir+1 and j ∈ Jr+1 , and for all other sets
+Xu1 × X v1 × · · · × Xul × X vl with u1 + · · · + ul = r + 1 and v1 + · · · + vl = m − r − 2.
+Accordingly, we can make use of Claim 1 telling us that λk map into Z. This
+completes the proof of Claim 2.
+   Both claims together with Lemma 3.1 imply the validity of condition (a). Namely,
+the lemma and Claim 1 show that the assumption of Claim 2 is fulfilled for r = 0.
+Claim 2 then yields (a) by induction on r.
+   It remains to verify the validity of condition (b). Assume that (3.2) holds with
+max{|I|, |J|} ≤ d − 1, and just follow step by step the proof of the validity of (a).
+The first change that occurs is that in (3.7) and (3.8) one has to replace “= 0” by
+“∈ Z”. The same replacement must therefore be made in the identities (3.11) and
+(3.12) from the proof of Claim 1. This implies that the expression in (3.13) lies in Z
+                   FUNCTIONAL IDENTITIES ON TENSOR PRODUCTS                           11
+
+rather then being equal to zero. However, since max{|I|, |J|} ≤ d−1, this expression
+must be zero anyway (see the comment on condition (b’) following Definition 2.1).
+The rest of the proof of Claim 1 is thus the same as above. At the beginning of the
+proof of Claim 2 one has to substitute “∈ Z” for “= 0” in (3.14). However, since
+Lemma 3.1 also covers the central case, this change does not affect the proof. Thus,
+the condition (b) is fulfilled, too.                                               
+   Those d-free sets that appear in applications usually have some algebraic structure;
+the least one usually requires is that they are additive subgroups. Let us therefore
+record the following immediate corollary to Theorem 3.2.
+Corollary 3.3. Let R and S be unital algebras with S finite dimensional, and let X
+be a linear subspace of R. If X is a d-free subset of R, then X ⊗ S is a d-free subset
+of R ⊗ S.
+Proof. The space X ⊗ S is the linear span of X = {x ⊗ s | x ∈ X, s ∈ S}. The desired
+conclusion therefore follows from the fact that if a set is d-free, then a larger set is
+d-free, too [8, Corollary 3.5].                                                       
+
+                 4. A counterexample in infinite dimensions
+   In this short section we give an example showing that the result of the previous
+section in general does not hold if S is infinite dimensional, not even if the set X is
+a simple algebra which is a d-free subset of some larger algebra R for any d ≥ 1.
+Example 4.1. Let R be an F-algebra and let X be its linear subspace. Suppose there
+exists a sequence (en )∞
+                       n=1 of elements in R which satisfies the following conditions:
+    (a) For each n there exists x ∈ X such that xen 6= 0.
+    (b) For each x ∈ X we have xen = en x = 0 for all but finitely many n.
+Let us show that then X ⊗ F[ξ] is a not a 2-free subset of R ⊗ F[ξ]. We identify
+R ⊗ F[ξ] with R[ξ] (and hence X ⊗ F[ξ] with X[ξ]). Define E, F : X[ξ] → R[ξ] by
+                                k
+                               X                        ∞
+                                                        k X
+                                                        X
+                           E         xi ξ   i
+                                                    =             xi en ξ n+i ,
+                               i=0                      i=0 n=1
+                               l
+                              X                       Xl X ∞
+                          F          uj ξ j =                     en uj ξ n+j .
+                               j=0                      j=0 n=1
+
+In view of (b), each of this summations contains only finitely many nonzero terms.
+The definitions therefore make sense. As one immediately checks,
+                                      E(y)z = yF (z)
+holdsPfor all y, z ∈ X[ξ]. If X[ξ] was a 2-free subset of R[ξ], there would exist
+p= m           k
+       t=1 rk ξ such that E(y) = yp and F (z) = pz for all y, z ∈ R[ξ]. Therefore
+E(x0 ) had degree at most m for every x0 ∈ X. However, by (a) we can choose x0 so
+that x0 em+1 6= 0, and so E(x0 ) has degree at least m + 1 in light of definition of E.
+Therefore X[ξ] is not 2-free in R[ξ].
+12                                     MATEJ BREŠAR
+
+   The point we wish to make is that, under the above conditions, X can still be
+a 2-free subset of R. Consider the following concrete example. Let X = A be the
+algebra all (countably) infinite matrices with finitely many nonzero entries. It is
+well-known that A is a (non-unital) simple algebra. Moreover, A does not satisfy a
+nontrivial polynomial identity. The general theory therefore tells us that there exist
+algebras R containing A such that A is their d-free subsets for every d ≥ 1; say,
+the maximal left algebra of quotients of A is an example of such an algebra R [8,
+Corollary 5.12]. Let en ∈ A be the diagonal matrix whose only nonzero term is 1
+on the (n, n) position. It is immediate that the sequence (en )∞
+                                                               n=1 satisfies conditions
+(a) and (b). Therefore A ⊗ F[ξ] is a not a 2-free subset of R ⊗ F[ξ].
+
+                          5. The infinite dimensional case
+   In Section 3 we were assuming that S is finite dimensional. This assumption was
+actually used only at one place, namely in the definition of pij and λk in the proof of
+Lemma 3.1, where summations make sense only if they are finite. If J = ∅ and S is
+infinite dimensional, then by following the proof of this lemma (the only difference
+is that a basis of S is now infinite) we see that all pijt and λkt are 0, so one simply
+defines pij = 0 and λk = 0. With reference to the notation introduced in the previous
+sections, we can thus state the following theorem.
+Theorem 5.1. Let R and S be unital algebras, and let X be a d-free subset of R.
+Set X = {x ⊗ s | x ∈ X, s ∈ S} and let Ei : Xm−1 → R ⊗ S, i ∈ I, be arbitrary
+functions. Suppose that either
+              E (y i )yi = 0 for all y m ∈ Xm and |I| ≤ d, or
+        P
+    (a)
+        Pi∈I i m    i                        m
+   (b)    i∈I Ei (y m )yi ∈ Z for all y m ∈ X and |I| ≤ d − 1.
+Then each Ei = 0.
+     A similar theorem of course holds for functional identities
+                      X                         X
+                          yj Fy (y im ) = 0 and     yj Fy (y im ) ∈ Z.
+                       j∈J                         j∈J
+
+  As we saw, Theorem 3.2 does not hold for infinite dimensional algebras S. In
+the next theorem we will see that a special but important functional identity can be
+handled in infinite dimensions under the following mild technical assumptions:
+    (∗) There exist x1 , x2 ∈ X such that for all α1 , α2 in the center Z of R,
+                             α1 x1 x2 + α2 x2 x1 ∈ Zx1 + Zx2 + Z
+          implies α1 = α2 = 0.
+     (∗∗) For each x ∈ X there exists u ∈ X such that for all α ∈ Z,
+                                       αu ∈ Zx + Z
+        implies α = 0.
+Later we will see that these conditions are satisfied in the situation in which we are
+primarily interested.
+   In the course of the proof we will make use of the results on the so-called quasi-
+polynomials. We refer the reader to [8, Chapter 4] (or to the original source [4]) for
+                    FUNCTIONAL IDENTITIES ON TENSOR PRODUCTS                            13
+
+a complete account on this topic. Let us give here only a brief informal introduction.
+Let R be a ring with center Z. A quasi-polynomial of degree 2 on X ⊆ R is a function
+F : X 2 → R of the form
+          F (x1 , x2 ) = λ1 x1 x2 + λ2 x2 x1 + µ1 (x1 )x2 + µ2 (x2 )x1 + ν(x1 , x2 ),
+where λ1 , λ2 ∈ Z, µ1 , µ2 : X → Z and ν : X 2 → Z. We call λi , µi and ν the coeffi-
+cients of F . The coefficient ν plays a special role; we call it the central coefficient.
+A quasi-polynomial of degree m is defined analogously, i.e., as a sum of functions of
+the form
+                      (x1 , . . . , xm ) 7→ λ(xi1 , . . . , xik )xik+1 . . . xim
+where λ : X k → Z. If a quasi-polynomial of degree at most m is zero on X m and
+X is (m + 1)-free, then all its coefficients are zero; moreover, under the assumption
+that its central coefficient is 0 it is enough to assume that X is m-free. This is the
+content of [8, Lemma 4.4]. This result is very useful, although fairly easy. The next
+one is deeper. It states that if the function
+                                           X
+                                               Ei (xim ), xi
+                                                             
+                                Q(xm ) =
+                                            i∈I
+
+is a quasi-polynomial (of degree at most m) on X, then all Ei are quasi-polynomials,
+provided that X is (m + 1)-free, or, if the central coefficient of Q is 0, m-free. This
+is a special case of [8, Theorem 4.13].
+   We now have enough information to prove the next theorem which, roughly speak-
+ing, states that under appropriate assumptions the functional identity (5.1) below
+has only standard solutions.
+Theorem 5.2. Let R and S be unital algebras, and let X be a 3-free subset of R
+which satisfies conditions (∗) and (∗∗). Set X = {x⊗s | x ∈ X, s ∈ S} and R = R⊗S.
+If F : X2 → R satisfies
+(5.1)       F (y, z)w + F (w, y)z + F (z, w)y = wF (y, z) + zF (w, y) + yF (z, w)
+for all y, z, w ∈ X, then F is of the form
+                    F (y, z) = εyz + ε0 zy + µ(y)z + µ(z)y + ν(y, z)
+for all y, z ∈ X, where ε, ε0 lie in the center Z of R, and µ : X → Z, ν : X2 → Z.
+Proof. Pick a basis {bt | t ∈ T } of S. We can write
+                                          X
+                               F (y, z) =    ft (y, z) ⊗ bt ,
+                                            t∈T
+
+where ft : X2 → R and for each pair y, z ∈ X we have ft (y, z) = 0 for all but finitely
+many t ∈ T .
+   We first consider (5.1) in the case where all elements lie in X ⊗ 1. As above, we
+identify X with X ⊗ 1 and sometimes write x for x ⊗ 1. We have
+X                                          X                                   
+     ft (x, u)v +ft (v, x)u+ft (u, v)x ⊗bt =      vft (x, u)+uft (v, x)+xft (u, v) ⊗bt
+t∈T                                               t∈T
+14                                             MATEJ BREŠAR
+
+for all x, u, v ∈ X. Consequently,
+
+(5.2)             ft (x, u)v + ft (v, x)u + ft (u, v)x = vft (x, u) + uft (v, x) + xft (u, v)
+
+for each t ∈ T . Since R is 3-free, we may use [8, Theorem 4.13] to conclude that
+each ft is a quasi-polynomial. This means that there exist t , 0t ∈ Z and functions
+µt , µ0t : X → Z, νt : X 2 → Z such that
+
+(5.3)                  ft (x, u) = εt xu + ε0t ux + µt (x)u + µ0t (u)x + νt (x, u)
+
+for all x, u ∈ X. A little more can be said, namely,
+
+(5.4)                                             µt = µ0t .
+
+Indeed, using (5.3) in (5.2) we obtain
+
+                  (µt − µ0t )(x)[u, v] + (µt − µ0t )(u)[v, x] + (µt − µ0t )(v)[x, u] = 0,
+
+which yields (5.4) by [8, Lemma 4.4].
+   Let x1 , x2 be elements satisfying (∗). Since ft (x1 , x2 ) = 0 for all but finitely many
+t ∈ T , it follows from (5.3) that εt and ε0t are 0 for all but finitely many t ∈ T . This
+makes it possible for us to define
+                              X                        X
+                         ε=      εt ⊗ bt and ε0 =           ε0t ⊗ bt .
+                                    t∈T                        t∈T
+
+Let us point out that ε, ε0 are elements in Z ⊗ S – only later we will see that they
+actually lie in Z. Now take x ∈ X and let u be an element satisfying (∗∗). Since the
+identities ft (x, u) = 0 and εt = ε0t = 0 hold for all but finitely many t ∈ T , it follows
+from (5.3) that µt (x) = 0 for all but finitely many t ∈ T . Finally, since, for each
+pair x, u ∈ X, the elements εt , ε0t , µt (x), µt (u), ft (x, u) are 0 for all but finitely many
+t, the same is true for νt (x, u).
+   Now take x, u, v ∈ X and s ∈ S. Consider the following special case of (5.1):
+
+              F (x, u)(v ⊗ s) + F (v ⊗ s, x)u + F (u, v ⊗ s)x
+                                  = (v ⊗ s)F (x, u) + uF (v ⊗ s, x) + xF (u, v ⊗ s).
+
+That is,
+            X                           X                             X
+                  ft (x, u)v ⊗ bt s +         fw (v ⊗ s, x)u ⊗ bw +         fw (u, v ⊗ s)x ⊗ bw
+            t∈T                         w∈T                           w∈T
+            X                           X                             X
+        =         vft (x, u) ⊗ sbt +          ufw (v ⊗ s, x) ⊗ bw +         xfw (u, v ⊗ s) ⊗ bw .
+            t∈T                         w∈T                           w∈T
+
+Let βtw , γtw ∈ F be such that
+                              X                                  X
+(5.5)                  bt s =   βtw bw              and sbt =          γtw bw .
+                                    w∈T                         w∈T
+                        FUNCTIONAL IDENTITIES ON TENSOR PRODUCTS                        15
+
+Of course, for each t ∈ T there can be only finitely many nonzero βtw and γtw . Using
+(5.5) in the last identity it readily follows that
+                   X
+                       βtw ft (x, u)v + fw (v ⊗ s, x)u + fw (u, v ⊗ s)x
+                    t∈T
+(5.6)                    X
+                    =          γtw vft (x, u) + ufw (v ⊗ s, x) + xfw (u, v ⊗ s)
+                         t∈T
+                                                                  P
+P every w ∈ T . Fix s ∈ S; since, by (5.3), the functions t∈T βtw ft (x, u)v and
+for
+   t∈T γtw vft (x, u) are quasi-polynomials, it follows from [8, Theorem 4.13] that the
+functions fw (v ⊗ s, x) and fw (u, v ⊗ s) are quasi-polynomials, too. Therefore we have
+(5.7)      fw (v ⊗ s, x) = λw vx + λ0w xv + µw (v ⊗ s)x + ηw (x)v + νw (v ⊗ s, x),
+and
+                                    0
+(5.8)      fw (u, v ⊗ s) = δw uv + δw vu + σw (u)v + µ0w (v ⊗ s)u + νw (u, v ⊗ s),
+where λw , λ0w , βw , βw
+                       0 are elements in Z (they depend on s) and the functions µ , η
+                                                                                    w w
+etc. map into Z (we have used the same notation µw , νw as above since these new
+functions are in fact extensions of the old µw , νw ). Rewriting (5.6) according to (5.7),
+(5.8), and (5.3) we get
+              X                 X                X
+                   βtw εt xuv +    βtw ε0t uxv +    βtw µt (x)uv
+             t∈T                    t∈T                   t∈T
+                  X                       X
+              +         βtw µt (u)xv +          βtw νt (x, u)v
+                  t∈T                     t∈T
+              + λw vxu + λ0w xvu + µw (v ⊗ s)xu + ηw (x)vu + νw (v ⊗ s, x)u
+                          0
+             + δw uvx + δw  vux + σw (u)vx + µ0w (v ⊗ s)ux + νw (u, v ⊗ s)x
+(5.9)        X               X                X
+           =    γtw εt vxu +    γtw ε0t vux +    γtw µt (x)vu
+             t∈T                    t∈T                  t∈T
+                  X                       X
+              +         γtw µt (u)vx +          γtw νt (x, u)v
+                  t∈T                     t∈T
+              + λw uvx + λ0w uxv + µw (v ⊗ s)ux + ηw (x)uv + νw (v ⊗ s, x)u
+                          0
+              + δw xuv + δw xvu + σw (u)xv + µ0w (v ⊗ s)xu + νw (u, v ⊗ s)x.
+We can interpret (5.9) as equality of two quasi-polynomials of degree 3 with zero cen-
+tral coefficients. By [8, Lemma 4.4], this is possible only if these quasi-polynomials
+have identical coefficients. Comparing the coefficients at vxu we obtain λw =
+P
+   t∈T γtw εt . On thePother hand, examining the coefficients at uvx and xuv we get
+δw = λw and δw = t∈T βtw εt . Thus,
+                                       X           X
+(5.10)                      λw = δw =     βtw εt =     γtw εt .
+                                                t∈T               t∈T
+Similarly we see that
+                                                X                 X
+(5.11)                           λ0w = δw
+                                        0
+                                          =           βtw ε0t =         γtw ε0t ,
+                                                t∈T               t∈T
+16                                                 MATEJ BREŠAR
+
+and also that
+                                                 X                    X
+                                  ηw (x) =             βtw µt (x) =         γtw µt (x),
+                                                 t∈T                  t∈T
+                                                 X                    X
+                                  σw (u) =             βtw µt (u) =         γtw µt (u),
+                                                 t∈T                  t∈T
+                                           µw (v ⊗ s) = µ0w (v ⊗ s).
+We can now rewrite (5.7) and (5.8) as
+                          X              X        
+          fw (v ⊗ s, x) =      βtw εt vx +    βtw ε0t xv
+                                           t∈T                      t∈T
+(5.12)                                                       X               
+                                   + µw (v ⊗ s)x +                  βtw µt (x) v + νw (v ⊗ s, x)
+                                                              t∈T
+and
+                                           X                 X        
+                     fw (u, v ⊗ s) =               βtw εt uv +    βtw ε0t vu
+                                             t∈T                       t∈T
+(5.13)                                     X                
+                                       +           βtw µt (u) v + µw (v ⊗ s)u + νw (u, v ⊗ s).
+                                             t∈T
+
+Similarly as above we see that for every s ∈ S we have t∈T βtw εt = t∈T βtw ε0t = 0
+                                                         P             P
+for all but finitely many w, and consequently, for every v⊗s ∈ X we have µw (v⊗s) = 0
+for all but finitely many w. This makes it possible for us to define µ : X → Z ⊗ S by
+                                        X
+                             µ(v ⊗ s) =    µw (v ⊗ s) ⊗ bw .
+                                                        w∈T
+
+There is another important relation that we can deduce from (5.10), namely
+                X                      X
+    [ε,v ⊗ s] =    [εt ⊗ bt , v ⊗ s] =   εt v ⊗ [bt , s]
+                       t∈T                             t∈T
+               X              X                     X X               
+           =         εt v ⊗           (βtw − γtw )bw =     (βtw − γtw )εt v ⊗ bw = 0.
+               t∈T              w∈T                            w∈T        t∈T
+
+Similarly we infer from (5.11) that [ε0 , v ⊗ s] = 0. Accordingly, ε, ε0 ∈ Z.
+     Now take x, u, v ∈ X and q, s ∈ S. As a special case of (5.1)we have
+                     F (x, u ⊗ q)(v ⊗ s) + F (v ⊗ s, x)(u ⊗ q) + F (u ⊗ q, v ⊗ s)x
+               = (v ⊗ s)F (x, u ⊗ q) + (u ⊗ q)F (v ⊗ s, x) + xF (u ⊗ q, v ⊗ s).
+That is,
+                          X                                   X
+                                ft (x, u ⊗ q)v ⊗ bt s +             ft (v ⊗ s, x)u ⊗ bt q
+                          t∈T                                 t∈T
+                          X                                          X
+(5.14)                +         fw (u ⊗ q, v ⊗ s)x ⊗ bw =                  vft (x, u ⊗ q) ⊗ sbt
+                          w∈T                                        t∈T
+                          X                                   X
+                      +         uft (v ⊗ s, x) ⊗ qbt +              xfw (u ⊗ q, v ⊗ s) ⊗ bw .
+                          t∈T                                 w∈T
+                        FUNCTIONAL IDENTITIES ON TENSOR PRODUCTS                                    17
+
+Let βtw , γtw be scalars satisfying (5.5), and let ρtw , τtw be scalars satisfying
+
+
+
+                                    X                               X
+                           bt q =         ρtw bw     and qbt =            τtw bw .
+                                    w∈T                             w∈T
+
+
+
+
+Note that (5.14) implies that for every w ∈ T we have
+
+
+
+                  X                                X
+                        βtw ft (x, u ⊗ q)v +             ρtw ft (v ⊗ s, x)u + fw (u ⊗ q, v ⊗ s)x
+                  t∈T                              t∈T
+(5.15)            X                                X
+              =         γtw vft (x, u ⊗ q) +             τtw uft (v ⊗ s, x) + xfw (u ⊗ q, v ⊗ s).
+                  t∈T                              t∈T
+
+
+
+
+Fix s and q. Since ft (x, u ⊗ q) and ft (v ⊗ s, x) are quasi-polynomials by (5.12) and
+(5.13), [8, Theorem 4.13] implies that fw (u ⊗ q, v ⊗ s) is a quasi-polynomial, too.
+Thus,
+
+
+
+                                            0
+               fw (u ⊗ q, v ⊗ s) = αw uv + αw vu
+(5.16)
+                                      + ζw (u ⊗ q)v + ζw0 (v ⊗ s)u + νw (u ⊗ q, v ⊗ s)
+
+
+
+
+where αw , αw 0 ∈ Z and ζ , ζ 0 , ν                          0
+                           w w w map into Z (αw and αw depend on q and s,
+                        0
+ζw depends on s, and ζw depends on q). The usual argument in particular shows
+that for each pair u ⊗ q, v ⊗ s ∈ X there can be only finitely many w such that
+νw (u ⊗ q, v ⊗ s) = 0. We can therefore define ν : X2 → Z ⊗ S by
+
+
+
+                                                   X
+                         ν(u ⊗ q, v ⊗ s) =               νw (u ⊗ q, v ⊗ s) ⊗ bw .
+                                                   w∈T
+18                                               MATEJ BREŠAR
+
+   Setting (5.16), as well as (5.12) and (5.13) (with some notational adjustments) to
+(5.15) we obtain
+            XX                        XX
+                     βtw ρzt εz xuv +       βtw ρzt ε0z uxv
+              t∈T z∈T                            t∈T z∈T
+                  XX                                      X                               X
+              +               βtw ρzt µz (x)uv +                βtw µt (u ⊗ q)xv +              βtw νt (x, u ⊗ q)v
+                  t∈T z∈T                                 t∈T                             t∈T
+                  XX                                  XX
+              +               ρtw βzt εz vxu +                   ρtw βzt ε0z xvu
+                  t∈T z∈T                             t∈T z∈T
+                  X                                  XX                                   X
+              +         ρtw µt (v ⊗ s)xu +                      ρtw βzt µz (x)vu +              ρtw νt (v ⊗ s, x)u
+                  t∈T                                t∈T z∈T                              t∈T
+                         0
+           + αw uvx + αw   vux + ζw (u ⊗ q)vx + ζw0 (v ⊗ s)ux + νw (u ⊗ q, v ⊗ s)x
+(5.17)     XX                      XX
+         =        γtw ρzt εz vxu +        γtw ρzt ε0z vux
+              t∈T z∈T                            t∈T z∈T
+                  XX                                      X                               X
+              +               γtw ρzt µz (x)vu +                γtw µt (u ⊗ q)vx +              γtw νt (x, u ⊗ q)v
+                  t∈T z∈T                                 t∈T                             t∈T
+                  XX                                 XX
+              +               τtw βzt εz uvx +                   τtw βzt ε0z uxv
+                  t∈T z∈T                             t∈T z∈T
+                  X                                  XX                                  X
+              +         τtw µt (v ⊗ s)ux +                      τtw βzt µz (x)uv +              τtw νt (v ⊗ s, x)u
+                  t∈T                                t∈T z∈T                             t∈T
+                          0
+              + αw xuv + αw xvu + ζw (u ⊗ q)xv + ζw0 (v ⊗ s)xu + νw (u ⊗ q, v ⊗ s)x.
+
+We are again at a position to apply [8, Lemma 4.4]. In particular we infer that
+                                    XX
+                              αw =         βtw ρzt εz .
+                                                      t∈T z∈T
+
+This yields
+                                        X                   
+              ε(u ⊗ q)(v ⊗ s) =                   εz u ⊗ bz q (v ⊗ s)
+                                          z∈T
+                                                     !
+                  X              X                                  XX                   
+          =             εz u ⊗          ρzt bt           (v ⊗ s) =                    ρzt εz uv ⊗ bt s
+(5.18)            z∈T             t∈T                                 t∈T       z∈T
+              XX                          X                         X XX                         
+          =                   ρzt εz uv ⊗                 βtw bw =                          βtw ρzt εz uv ⊗ bw
+              t∈T       z∈T                      w∈T                    w∈T       t∈T z∈T
+              X
+          =         αw uv ⊗ bw .
+              w∈T
+
+Similarly we see that
+                                                      XX
+                                           0
+                                          αw =                    ρtw βzt ε0z
+                                                      t∈T z∈T
+                         FUNCTIONAL IDENTITIES ON TENSOR PRODUCTS                     19
+
+and hence
+                                                         X
+(5.19)                         ε0 (v ⊗ s)(u ⊗ q) =              0
+                                                               αw vu ⊗ bw .
+                                                         w∈T
+
+Next we infer from (5.17) that
+                              X                  X
+                 ζw (u ⊗ q) =   βtw µt (u ⊗ q) =   γtw µt (u ⊗ q).
+                                     t∈T                        t∈T
+
+On the one hand, this implies
+                                         X
+                µ(u ⊗ q)(v ⊗ s) =              µt (u ⊗ q)v ⊗ bt s
+                                         t∈T
+                   X                     X             X X               
+(5.20)         =         µt (u ⊗ q)v ⊗           βtw bw =     βtw µt (u ⊗ q) v ⊗ bw
+                   t∈T                     w∈T                 w∈T    t∈T
+                   X
+               =         ζw (u ⊗ q)v ⊗ bw ,
+                   w∈T
+
+and, on the other hand, it can be easily checked that it also implies
+                               µ(u ⊗ q)(v ⊗ s) = (v ⊗ s)µ(u ⊗ q).
+Therefore, µ(u ⊗ q) ∈ Z.
+  Further, (5.17) yields
+                                                   X
+                                  ζw0 (v ⊗ s) =          ρtw µt (v ⊗ s),
+                                                   t∈T
+
+from which
+                                                    X
+(5.21)                       µ(v ⊗ s)(u ⊗ q) =             ζw0 (v ⊗ s)u ⊗ bw
+                                                    w∈T
+
+follows.
+   Let us gather together all information obtained so far. From (5.18), (5.19), (5.20),
+(5.21), along with (5.16) we see that
+                           X
+        F (u ⊗ q, v ⊗ s) =     fw (u ⊗ q, v ⊗ s) ⊗ bw
+                               w∈T
+         X                                                                  
+                        0
+     =         αw uv + αw vu + ζw (u ⊗ q)v + ζw0 (v ⊗ s)u + νw (u ⊗ q, v ⊗ s) ⊗ bw
+         w∈T
+     =ε(u ⊗ q)(v ⊗ s) + ε0 (v ⊗ s)(u ⊗ q) + µ(u ⊗ q)(v ⊗ s)
+         + µ(v ⊗ s)(u ⊗ q) + ν(u ⊗ q, v ⊗ s).
+
+The only thing that remains to be shown is that ν(u ⊗ q, v ⊗ s) lies in Z. To this
+end, we first observe that (5.1) now reduces to
+           ν(y, z)w + ν(w, y)z + ν(z, w)y = wν(y, z) + zν(w, y) + yν(z, w).
+20                                             MATEJ BREŠAR
+
+Writing x ⊗ p for y, u ⊗ q for z, and v ⊗ s for w and using the definition of ν we
+obtain
+            X                                   X
+                νt (x ⊗ p, u ⊗ q)v ⊗ [bt , s] +   νt (v ⊗ s, x ⊗ p)u ⊗ [bt , q]
+               t∈T                                       t∈T
+(5.22)                     X
+                     +           νt (u ⊗ q, v ⊗ s)x ⊗ [bt , p] = 0.
+                           t∈T
+
+Take σtw , ξtw , ωtw ∈ F such that
+                       X                      X                                     X
+            [bt , s] =    σtw bw , [bt , q] =   ξtw bw ,               [bt , p] =         ωtw bw ,
+                           w∈T                        w∈T                           w∈T
+
+and note that (5.22) implies that for each w ∈ T we have
+              X                            X                      
+                   σtw νt (x ⊗ p, u ⊗ q) v +    ξtw νt (v ⊗ s, x ⊗ p) u
+                     t∈T                                    t∈T
+                                 X                          
+                           +            ωtw νt (u ⊗ q, v ⊗ s) x = 0.
+                                  t∈T
+
+Using [8, Lemma 4.4] (or Remark 2.2) it follows that all the coefficients of this
+quasi-polynomial are 0. In particular,
+                            X
+                                ωtw νt (u ⊗ q, v ⊗ s) = 0,
+                                        t∈T
+
+which readily yields [ν(u⊗q, v ⊗s), x⊗p] = 0. This shows that ν(u⊗q, v ⊗s) ∈ Z. 
+
+   Assume now that A is a prime ring. Recall that the center C of the maximal left
+ring of quotients Qml (A) of A is a field, called the extended centroid of A. Given
+t ∈ A, we denote by deg(t) the degree of algebraicity of t over C if t is algebraic, or
+∞ if it is not algebraic. We set deg(A) = sup{deg(t) | t ∈ A}. It is well-known that
+deg(A) ≤ n < ∞ if and only if A satisfies the standard polynomial identity of degree
+2n. Equivalently, A can be embedded into the ring of n × n matrices over some field.
+The fundamental theorem on functional identities, which is due to Beidar [3], states
+that A is a d-free subset of Qml (A) if and only if deg(A) ≥ d [8, Corollary 5.12]. This
+theorem combined with Theorem 5.2 will yield the next corollary. We also need the
+following auxiliary result, based on basic results on polynomial identities.
+Lemma 5.3. Let A be a prime ring. The following conditions are equivalent:
+      (i) For each pair x1 , x2 ∈ A, the elements x1 x2 , x2 x1 , x1 , x2 and 1 are linearly
+          dependent over the extended centroid C of A.
+     (ii) deg(A) ≤ 2.
+Proof. (i) ⇒ (ii). Let c5 be the 5th Capelli polynomial, i.e.,
+                 c5 = c5 (ξ1 ,ξ2 , ξ3 , ξ4 , ξ5 , , η1 , η2 , η3 , η4 )
+                               X
+                           =          sgn(σ)ξσ(1) η1 ξσ(2) η2 ξσ(3) η3 ξσ(4) η4 ξσ(5) ;
+                                     σ∈S5
+                       FUNCTIONAL IDENTITIES ON TENSOR PRODUCTS                                           21
+
+here, ξi and ηj are noncommuting indeterminates. The condition (i) implies that
+           f = f (ξ1 , ξ2 , η1 , η2 , η3 , η4 ) = c5 (ξ1 ξ2 , ξ2 ξ1 , ξ1 , ξ2 , 1, η1 , η2 , η3 , η4 )
+is a polynomial identity of A (see, e.g., [6, Section 6.3]). Since A satisfies a nontrivial
+polynomial identity, its center Z is nonzero and C is the field of quotients of Z [6,
+Corollary 7.57]. Multiplying
+                     c5 (x1 x2 , x2 x1 , x1 , x2 , 1, y1 , y2 , y3 , y4 ) = 0
+     −3 −3 −1 −1 −1 −1
+by λ1 λ2 µ1 µ2 µ3 µ4 where λi , µj are nonzero elements in Z, it thus follows
+that f is a polynomial identity of the ring of central quotients QZ (A) of A, which
+is a finite dimensional central simple algebra over C [6, Theorem 7.58], and hence,
+by Wedderburn’s structure theorem [6, Corollary 2.62], isomorphic to the matrix
+algebra Mn (D) for some n ≥ 1 and a finite dimensional central division algebra D
+over C. If C is finite, then D is a field by Wedderburn’s theorem on finite division
+rings [6, Theorem 1.38]. Assume that C is infinite. Then f is a stable identity for
+QZ (A) [6, Theorem 6.29], so that f is also a polynomial identity of C ⊗C QZ (A)
+where C is the algebraic closure of C. Since the algebra C ⊗C QZ (A) is isomorphic
+to Mn (C) for some n ≥ 1 [6, Theorem 4.39], in both cases we have arrived at the
+same conclusion: there exist n ≥ 1 and a field K such that A can be embedded into
+Mn (K) and f is a polynomial identity of Mn (K). Suppose that n ≥ 3. Take the
+matrix unit e12 for
+                  Pnx1 and the matrix unit e21 for x2 . Then x1 x2 = e11 , x2 x1 = e22 ,
+x1 , x2 and 1 =     i=1 eii are linearly independent matrices. Consequently, by [6,
+Theorem 7.45] there exist y1 , y2 , y3 , y4 ∈ Mn (K) such that
+          f (x1 , x2 , y1 , y2 , y3 , y4 ) = c5 (x1 x2 , x2 x1 , x1 , x2 , 1, y1 , y2 , y3 , y4 ) 6= 0.
+This contradiction shows that n ≥ 2, and hence that deg(A) ≤ 2.
+   (ii) ⇒ (i). Using the Cayley-Hamilton theorem one can show that deg(A) ≤ 2
+implies that there exist an additive map τ : A → C and a biadditive map δ : A2 → C
+such that x2 +τ (x)x+δ(x, x) = 0 for every x ∈ A [8, Theorem C.2]. The linearization
+of this identity gives
+             x1 x2 + x2 x1 + τ (x1 )x2 + τ (x2 )x1 + δ(x1 , x2 ) + δ(x2 , x1 ) = 0,
+which implies (i).                                                                                        
+   We remark that in Lemma 5.3 we did not assume that A is unital. The unity 1
+from (i) may belong to QZ (A) \ A.
+   We now have enough information to prove the following corollary.
+Corollary 5.4. Let A be a prime algebra with deg(A) ≥ 3 and let S be an arbitrary
+unital algebra. Set A = A ⊗ S and Z = C ⊗ ZS where C is the extended centroid of
+A and ZS is the center of S. If a bilinear map F : A2 → A satisfies
+         F (y, z)w + F (w, y)z + F (z, w)y = wF (y, z) + zF (w, y) + yF (z, w)
+for all y, z, w ∈ A, then F is of the form
+(5.23)                 F (y, z) = εyz + ε0 zy + µ(y)z + µ(z)y + ν(y, z)
+for all y, z ∈ A, where ε, ε0 ∈ Z, µ : A → Z is a linear and ν : A2 → Z is a bilinear
+map.
+22                                        MATEJ BREŠAR
+
+Proof. Lemma 5.3 of course shows that A satisfies the condition (∗) (with C playing
+the role of Z). Since A is noncommutative (i.e., deg(A) 6= 1), it trivially satisfies (∗∗).
+In view of [8, Corollary 5.12], we may now use Theorem 5.2 (with Qml (A) playing
+the role of R) to conclude that F is of the desired form on X = {x ⊗ s | x ∈ A, s ∈ S}.
+Thus, there exist ε, ε0 ∈ Z, µ : X → Z, and ν : X2 → Z such that (5.23) holds for all
+y, z ∈ X. By assumption, F (λy, z) = λF (y, z) for every λ ∈ F. Consequently
+                                      
+(5.24)                   µ(λy − λµ(y) z = λν(y, z) − ν(λy, z) ∈ Z.
+                                            
+We claim that this implies that a = µ(λy −λµ(y) ∈ Z is 0. Indeed,
+                                                                P     since a(x⊗1) ∈ Z,
+we have [a(x ⊗ 1), y ⊗ 1] = 0 for all x, y ∈ A. Writing   P a =    α
+                                                                  t t ⊗ bt where αt ∈ C
+and bt ∈ S are linearly independent, it follows that t αt [x, y] ⊗ bt = 0. Therefore
+αt [x, y] = 0 for all x, y ∈ A and all t, implying that αt = 0; consequently, a = 0. We
+have thus proved that µ(λy) = λµ(y) for all λ ∈ F and all y ∈ X, and hence, by (5.24),
+also ν(λy, z) = λν(y, z) for all λ ∈ F and all y, z ∈ X. Similarly, ν(y, λz) = λν(y, z).
+   We have to extend µ from X to A = span X. We do this in the obvious way, i.e.,
+                                    X  X
+                                  µ       yi =      µ(yi ),
+                                           i             i
+                                                                        P
+however, we have to show that this is well-defined. Suppose that          i yi = 0. Then
+                        X                  X         
+                            F (yi , z) = F      yi , z = 0,
+                              i                          i
+
+which in light of (5.23) yields
+                          X                      X
+                                      µ(yi ) z = −   νi (yi , z) ∈ Z.
+                              i                      i
+                                                     P
+As we saw in the previous paragraph,
+                                  P this implies i µ(yi ) =P      0. Thus, µ is well-
+defined. We P
+            have also shown that
+                             P     i ν(yi , z) = 0 follows   from  i yi = 0. Similarly
+we see that j zj = 0 implies j ν(y, zj ) = 0. Accordingly, we can extend ν from
+X2 to A2 by
+                         X X  XX
+                       ν     yi ,  zj =             ν(yi , zj ).
+                                  i        j             i   j
+
+Note that µ is linear, ν is bilinear, and that (5.23) is fulfilled for all y and z in A. 
+Remark 5.5. Let B : A2 → A be a bilinear map. The map q : A → A, q(x) = B(x, x),
+is called the trace of B. Recall that q is said to be commuting if [q(y), y] = 0 for all
+y ∈ A. Linearizing this identity we obtain that F (y, z) = B(y, z) + B(z, y) satisfies
+the functional identity of Corollary 5.4. Under the additional assumption that the
+characteristic of F is not 2, the conclusion of the corollary implies that q is of standard
+form, i.e., q(y) = λy 2 + µ(y)y + δ(y, y) (where λ = 21 (ε + ε0 ) and δ(y, z) = 21 ν(y, z)).
+Neglecting some small differences in assumptions, Corollary 5.4 thus generalizes [5,
+Theorem 1] (see also [8, Theorem 5.32]) from prime algebras to tensor products of
+prime algebras with arbitrary unital algebras.
+                    FUNCTIONAL IDENTITIES ON TENSOR PRODUCTS                           23
+
+  Recall that a linear map ϕ from an algebra B onto an algebra A is called a Lie
+homomorphism if
+                             
+                     ϕ [y, z] = [ϕ(y), ϕ(z)] for all y, z ∈ B.
+
+Examples include homomorphisms, the negatives of antihomomorphisms, and their
+direct sums. By the latter we mean that there exists a central idempotent ε in
+A such that x 7→ εϕ(x) is a homomorphism and x 7→ (1 − ε)ϕ(x) is the negative
+of an antihomomorphism. Further, if ϕ is a Lie homomorphism and τ is a linear
+map into the center of A that vanishes on commutators, then ϕ + τ is again a Lie
+homomorphism.
+   Lie isomorphisms between prime rings were described in [5] (see also [8, Corollaries
+6.4 and 6.5] for slightly more general results). The conclusion involves the extended
+centroid, and this is unavoidable (see [8, Example 6.10]). We will now extend this
+description to the tensor products of prime algebras with arbitrary unital algebras.
+We remark that in the prime case there are no nontrivial central idempotents, so
+direct sums do not appear. They obviously cannot be avoided when tensoring with
+an arbitrary algebra, so the next result is necessarily more complicated. The concept
+of the proof, however, is the same. We will actually follow closely the proof of [8,
+Theorem 6.1], and make some necessary adjustments at a few points.
+
+Corollary 5.6. Let A be a prime algebra with deg(A) ≥ 3 and let S be an arbitrary
+unital algebra. Set A = A ⊗ S, A0 = (A + C) ⊗ S, and Z = C ⊗ ZS , where C is the
+extended centroid of A and ZS is the center of S. If ϕ is a Lie isomorphism from
+an arbitrary algebra B onto A, then ϕ = θ + τ where θ : B → A0 is the direct sum
+of a homomorphism and the negative of an antihomomorphism, and τ : B → Z is a
+linear map which vanishes on commutators.
+
+Proof. Our starting point is the identity [ab, c] + [ca, b] + [bc, a] = 0 which obviously
+holds for any elements in an arbitrary algebra. Applying ϕ to this we get
+
+(5.25)              [ϕ(ab), ϕ(c)] + [ϕ(ca), ϕ(b)] + [ϕ(bc), ϕ(a)] = 0
+
+for all a, b, c ∈ B. Write y for ϕ(a), z for ϕ(b), and w for ϕ(c). Then (5.25) reads as
+
+      [ϕ ϕ−1 (y)ϕ−1 (z) , w] + [ϕ ϕ−1 (w)ϕ−1 (y) , z] + [ϕ ϕ−1 (z)ϕ−1 (w) , y] = 0
+                                                                        
+
+
+and so Corollary 5.4 is applicable. Therefore there exist ε, ε0 ∈ Z, a linear map
+µ : A → Z and a bilinear map ν : A2 → Z such that
+
+            ϕ ϕ−1 (y)ϕ−1 (z) = εyz + ε0 zy + µ(y)z + µ(z)y + ν(y, z)
+                             
+
+
+for all y, z ∈ A. That is,
+
+(5.26)        ϕ(ab) = εϕ(a)ϕ(b) + ε0 ϕ(b)ϕ(a) + µ(a)ϕ(b) + µ(b)ϕ(a) + ν(a, b)
+
+for all a, b ∈ B where µ(a) = µ(ϕ(a)) and ν(a, b) = ν(ϕ(a), ϕ(b)).
+24                                    MATEJ BREŠAR
+
+     We continue by computing ϕ(abc) in two ways. First we have
+ϕ((ab)c) =εϕ(ab)ϕ(c) + ε0 ϕ(c)ϕ(ab) + µ(ab)ϕ(c) + µ(c)ϕ(ab) + ν(ab, c)
+           =ε2 ϕ(a)ϕ(b)ϕ(c) + εε0 ϕ(b)ϕ(a)ϕ(c) + εµ(a)ϕ(b)ϕ(c) + εµ(b)ϕ(a)ϕ(c)
+              + εν(a, b)ϕ(c) + εε0 ϕ(c)ϕ(a)ϕ(b) + ε02 ϕ(c)ϕ(b)ϕ(a) + ε0 µ(a)ϕ(c)ϕ(b)
+              + ε0 µ(b)ϕ(c)ϕ(a) + ε0 ν(a, b)ϕ(c) + µ(ab)ϕ(c) + εµ(c)ϕ(a)ϕ(b)
+              + ε0 µ(c)ϕ(b)ϕ(a) + µ(a)µ(c)ϕ(b) + µ(b)µ(c)ϕ(a) + µ(c)ν(a, b) + ν(ab, c).
+On the other hand,
+     ϕ(a(bc)) =εϕ(a)ϕ(bc) + ε0 ϕ(bc)ϕ(a) + µ(a)ϕ(bc) + µ(bc)ϕ(a) + ν(a, bc)
+             =ε2 ϕ(a)ϕ(b)ϕ(c) + εε0 ϕ(a)ϕ(c)ϕ(b) + εµ(b)ϕ(a)ϕ(c) + εµ(c)ϕ(a)ϕ(b)
+                + εν(b, c)ϕ(a) + εε0 ϕ(b)ϕ(c)ϕ(a) + ε02 ϕ(c)ϕ(b)ϕ(a) + ε0 µ(b)ϕ(c)ϕ(a)
+                + ε0 µ(c)ϕ(b)ϕ(a) + ε0 ν(b, c)ϕ(a) + εµ(a)ϕ(b)ϕ(c) + ε0 µ(a)ϕ(c)ϕ(b)
+                + µ(a)µ(b)ϕ(c) + µ(a)µ(c)ϕ(b) + µ(a)ν(b, c) + µ(bc)ϕ(a) + ν(a, bc).
+Comparing these two identities we obtain
+(5.27)            εε0 [ϕ(b), [ϕ(a), ϕ(c)]] + ω(a, b)ϕ(c) − ω(b, c)ϕ(a) ∈ Z
+for some ω : B2 → Z. We can rewrite this as
+(5.28)                   εε0 [z, [y, w]] + ω(y, z)w − ω(z, w)y ∈ Z
+where ω : AP  2 → Z. Our goal now is to show that (5.28) implies εε0 = 0. Let us
+         0
+                                          P
+write εε = t∈T t ⊗ bt and ω(y, z) = t∈T ωt∈T (y, z) ⊗ bt where t , ωt (y, z) ∈ C
+and {bt | t ∈ T } is a basis of S. Taking x ⊗ 1 for y, u ⊗ 1 for z, and v ⊗ 1 for w it
+follows from (5.28) that
+(5.29)                   t [u, [x, v]] + ωt (x, u)v − ωt (u, v)x ∈ C
+for every t ∈ T (here, ωt (x, w) stands for ωt (x ⊗ 1, w ⊗ 1)). Suppose t 6= 0 for some
+t. Fix a noncentral u ∈ A and set u1 = t u. Then u1 ∈   / C. We can write (5.29) as
+                        E1 (x)v + E2 (v)x + vF1 (x) + xF2 (v) = 0,
+where E1 (x) = u1 x + ωt (x, u), E2 (v) = −u1 v − ωt (u, v), F1 (x) = xu1 , F2 (v) = −vu1 .
+Since A is a 3-free subset of Qml (A) [8, Corollary 5.12] it follows that there are
+p ∈ Qml (A) and λ : A → C such that E1 (x) = xp+λ(x). Consequently, u1 x−xp ∈ C.
+However, this is impossible for u1 ∈   / C and A is a 3-free. Thus, each t = 0 and
+hence εε0 = 0.
+  Our next goal is to show that ε0 = ε − 1. By (5.26) we have
+                 ϕ(ab) − ϕ(ba) = (ε − ε0 )[ϕ(a), ϕ(b)] + ν(a, b) − ν(b, a).
+Since ϕ is a Lie homomorphism, this is also equal to [ϕ(a), ϕ(b)]. Consequently,
+                               (1 − ε + ε0 )[ϕ(a), ϕ(b)] ∈ C.
+Similarly as in the previous paragraph we see that this yields 1 − ε + ε0 = 0, as
+desired. Note that this together with εε0 = 0 implies that ε is an idempotent.
+                      FUNCTIONAL IDENTITIES ON TENSOR PRODUCTS                                     25
+
+   Define θ : B → A0 by
+                                  θ(a) = ϕ(a) − (1 − 2ε)µ(a).
+Using (5.26) one easily derives that ρ(a, b) = εθ(ab) − εθ(a)θ(b) lies in Z. Con-
+sequntly, computing, similarly as above, εθ((ab)c) = εθ(a(bc)) in two ways results
+in ρ(a, b)θ(c) − ρ(b, c)θ(a) ∈ Z, which clearly yields ρ(a, b)ϕ(c) − ρ(b, c)ϕ(a) ∈ Z.
+This is similar to (5.27), but simpler. Using the same approach as above one easily
+shows that ρ(a, b) = 0 for all a, b ∈ B. Thus, εθ(ab) = εθ(a)θ(b), i.e., a 7→ εθ(a)
+is a homomorphism. Similarly we see that a 7→ (1 − ε)θ(a) is the negative of an
+antihomomorphism.
+   Finally we define τ : B → Z by τ (a) = (1 − 2ε)µ(a), so that ϕ = θ + τ . Since
+both ϕ and θ are Lie homomorphisms it follows immediately that τ ([a, b]) = 0 for
+all a, b ∈ B.                                                                      
+Remark 5.7. A similar theorem can be obtained for Lie derivations, cf. [8, Theorem
+6.6]. Also, Jordan derivations can be handled under similar assumptions, only 3-
+freeness must be replaced by 4-freeness. Actually, Jordan derivations are much
+easier to deal with than Lie derivations – one can show that they are ordinary
+derivations as an immediate corollary to Theorem 5.1. See [8, p. 177]. Let us finally
+remark that inspired by the (preliminary) results of the present paper, the author
+has simultaneously written a paper on Jordan derivations and some related maps
+on the tensor product between an arbitrary (not necessarily d-free) algebra and a
+commutative algebra [7].
+   Acknowledgement. The author is grateful to the referee for useful comments.
+
+                                          References
+ [1] Y. Bahturin, M. Brešar, Lie gradings on associative algebras, J. Algebra 321 (2009), 264–283.
+ [2] Y. Bahturin, M. Brešar, M. Kochetov, Group gradings on finitary simple Lie algebras, Internat.
+     J. Algebra Comput. 22 (2012), 1250046.
+ [3] K. I. Beidar, On functional identities and commuting additive mappings, Comm. Algebra 26
+     (1998), 1819–1850.
+ [4] K. I. Beidar, M. A. Chebotar, On functional identities and d-free subsets of rings. I, II. Comm.
+     Algebra 28 (2000), 3925–3951, 3953–3972.
+ [5] M. Brešar, Commuting traces of biadditive mappings, commutativity–preserving mappings and
+     Lie mappings, Trans. Amer. Math. Soc. 335 (1993), 525–546.
+ [6] M. Brešar, Introduction to Noncommutative Algebra, Universitext, Springer, 2014.
+ [7] M. Brešar, Jordan {g, h}-derivations on tensor products of algebras, Linear Multilinear Algebra,
+     DOI: 10.1080/03081087.2016.1145184.
+ [8] M. Brešar, M. A. Chebotar, W. S. Martindale 3rd, Functional Identities, Birkhäuser Verlag,
+     2007.
+ [9] D. Eremita, Functional identities in upper triangular matrix rings, Linear Algebra Appl. 493
+     (2016), 580–605.
+[10] A. Elduque, M. Kochetov, Gradings on Simple Lie Algebras, Mathematical Surveys and Mono-
+     graphs, Amer. Math. Soc., 2013.
+
+  Faculty of Mathematics and Physics, University of Ljubljana, and Faculty of Nat-
+ural Sciences and Mathematics, University of Maribor, Slovenia
+  E-mail address: matej.bresar@fmf.uni-lj.si
+

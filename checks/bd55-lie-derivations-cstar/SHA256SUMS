@@ -1,0 +1,5 @@
+3caedd2f55726fd6cec6c076df2e751dcf8e5f5317d78c02028b2b88f82c523b  README.md
+2e50184a226470a71fe0643d94260f0c349cc512b017cab9037f90cb6263a587  research/bd55-lie-derivations-cstar/reproduce.sh
+e3727efc958b098c593bd9b01c1d442046b2c8f771ee0cbbf36165c2082e06ed  research/bd55-lie-derivations-cstar/verify_bd55.py
+7e036c111a220949aa4e8996f038054d5a04a5d5e5287a8f80051fee6f2bf955  results/bd55-lie-derivations-cstar-exact-output.txt
+fae71b86bf0034f08d1ff11fc4e750b507a6c0d15f7b8833a9c640f37ade3163  run_checks.sh

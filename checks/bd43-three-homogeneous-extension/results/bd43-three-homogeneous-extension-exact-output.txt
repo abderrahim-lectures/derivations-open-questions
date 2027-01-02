@@ -1,0 +1,69 @@
+=== 1. Finite-dimensional commutative unital zpd algebras Q^k ===
+Over any field, a finite-dimensional commutative unital zpd algebra is F^k.
+For every symmetric orthogonally additive n-form the (9.5) dimension equals
+the standard dimension k (exact rational linear algebra).
+Q^2 n=2: all_sym_forms=3, OA_dim=2, standard_dim=2, defect=0
+Q^2 n=3: all_sym_forms=4, OA_dim=2, standard_dim=2, defect=0
+Q^2 n=4: all_sym_forms=5, OA_dim=2, standard_dim=2, defect=0
+Q^2 n=5: all_sym_forms=6, OA_dim=2, standard_dim=2, defect=0
+Q^2 n=6: all_sym_forms=7, OA_dim=2, standard_dim=2, defect=0
+Q^3 n=2: all_sym_forms=6, OA_dim=3, standard_dim=3, defect=0
+Q^3 n=3: all_sym_forms=10, OA_dim=3, standard_dim=3, defect=0
+Q^3 n=4: all_sym_forms=15, OA_dim=3, standard_dim=3, defect=0
+Q^3 n=5: all_sym_forms=21, OA_dim=3, standard_dim=3, defect=0
+Q^3 n=6: all_sym_forms=28, OA_dim=3, standard_dim=3, defect=0
+Q^4 n=2: all_sym_forms=10, OA_dim=4, standard_dim=4, defect=0
+Q^4 n=3: all_sym_forms=20, OA_dim=4, standard_dim=4, defect=0
+Q^4 n=4: all_sym_forms=35, OA_dim=4, standard_dim=4, defect=0
+Q^4 n=5: all_sym_forms=56, OA_dim=4, standard_dim=4, defect=0
+Q^4 n=6: all_sym_forms=84, OA_dim=4, standard_dim=4, defect=0
+PASS: Q^k has defect 0 for k=2,3,4 and n=2..6.
+
+=== 2. Non-zpd commutative unital algebras (zpd hypothesis is essential) ===
+Q[t]/(t^2) n=2: all_sym_forms=3, OA_dim=2, standard_dim=2, defect=0
+Q[t]/(t^2) n=3: all_sym_forms=4, OA_dim=3, standard_dim=2, defect=1
+Q[t]/(t^2) n=4: all_sym_forms=5, OA_dim=4, standard_dim=2, defect=2
+Q[t]/(t^2) n=5: all_sym_forms=6, OA_dim=5, standard_dim=2, defect=3
+Q[t]/(t^3) n=2: all_sym_forms=6, OA_dim=4, standard_dim=3, defect=1
+Q[t]/(t^3) n=3: all_sym_forms=10, OA_dim=7, standard_dim=3, defect=4
+Q[t]/(t^3) n=4: all_sym_forms=15, OA_dim=11, standard_dim=3, defect=8
+Q[t]/(t^3) n=5: all_sym_forms=21, OA_dim=16, standard_dim=3, defect=13
+Q[t]/(t^4) n=2: all_sym_forms=10, OA_dim=6, standard_dim=4, defect=2
+Q[t]/(t^4) n=3: all_sym_forms=20, OA_dim=13, standard_dim=4, defect=9
+Q[t]/(t^4) n=4: all_sym_forms=35, OA_dim=24, standard_dim=4, defect=20
+Q[t]/(t^4) n=5: all_sym_forms=56, OA_dim=40, standard_dim=4, defect=36
+
+=== 3. n=3 proof identity (9.7) with (u,v,1): Q(u,v)=L(uv) ===
+Q^2: phi(1,u,v)=phi(1,1,uv) holds on a basis of the (9.6) space (dim 2).
+Q^3: phi(1,u,v)=phi(1,1,uv) holds on a basis of the (9.6) space (dim 3).
+PASS: n=3 anchored identity checked exactly.
+
+=== 4. n=4 defect formula (6) and equation (A), verified exactly ===
+Q^2: (9.6)-space dim=3 (= k + k(k-1)/2 = 3); Eq(A)=True; Eq(6)=True.
+Q^3: (9.6)-space dim=6 (= k + k(k-1)/2 = 6); Eq(A)=True; Eq(6)=True.
+PASS: n=4 reduction identities hold exactly.
+
+=== 5. The n=4 obstruction R and the cross-factorization condition C1 ===
+Q^2: symmetric R variables=3; solutions of R(.,1)=0 and C1: dim=0
+Q^3: symmetric R variables=6; solutions of R(.,1)=0 and C1: dim=0
+Q^4: symmetric R variables=10; solutions of R(.,1)=0 and C1: dim=0
+Q[eps]/(eps^2): symmetric R variables=3; solutions of R(.,1)=0 and C1: dim=1
+  nonzero R on dual numbers (values on (1,1),(1,eps),(eps,eps)): ['0', '0', '1']
+  dual numbers n=4: OA_dim=4, standard_dim=2, defect=2
+PASS: C1+R(.,1)=0 admits a nonzero R on the non-zpd dual numbers, and none on Q^k.
+
+=== 6. Dual-numbers 3-homogeneous counterexample without zpd ===
+Symbolic branch checks: P is 3-homogeneous and orthogonally additive on Q[eps]/(eps^2).
+Non-standard: T((a+b eps)^3)=u a^3+3v a^2 b has a b^2 coefficient 0, P has 1.
+F_5: 65 zero-product ordered pairs checked, failures=0.
+F_7: 133 zero-product ordered pairs checked, failures=0.
+Dual numbers are not zpd: phi(a+b eps,c+d eps)=a d vanishes on zero products, phi(1,eps)=1, phi(eps,1)=0.
+
+=== SUMMARY ===
+Settled in this report:
+  n=2: all commutative unital symmetrically zpd Banach algebras (in particular zpd).
+  n=3: all commutative unital zpd Banach algebras (reproof via (9.7) with (u,v,1)).
+  all n: finite-dimensional C^k; C(K); all commutative unital zpd Banach algebras with property A ([16]).
+  n=4: all commutative unital zpd Banach algebras with OFP (cross-factorization), incl. C(K).
+Remaining wall: n=4 criterion R=0 under C1 for arbitrary commutative unital zpd Banach algebras.
+ALL BD43 CHECKS PASSED

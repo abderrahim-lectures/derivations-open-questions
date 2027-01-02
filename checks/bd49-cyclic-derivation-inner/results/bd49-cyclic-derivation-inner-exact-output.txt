@@ -1,0 +1,234 @@
+==============================================================================
+BD-49 exact verification: continuous cyclic derivations A -> A*
+Question: is every continuous cyclic derivation inner?  Answer: NO.
+==============================================================================
+
+[1] Associativity over Z (all basis quadruples).
+  Z2_zero                    n=2  checked=  16  failures=0
+  Dual_numbers               n=2  checked=  16  failures=0
+  C_times_C                  n=2  checked=  16  failures=0
+  N2_nilpotent               n=2  checked=  16  failures=0
+  C_plus_zero                n=2  checked=  16  failures=0
+  A2_rad_square_zero_dim3    n=3  checked=  81  failures=0
+  T2_upper_triangular        n=3  checked=  81  failures=0
+  C_t_t3                     n=3  checked=  81  failures=0
+  C3                         n=3  checked=  81  failures=0
+  C_times_Dual               n=3  checked=  81  failures=0
+  N3_noncomm_dim3            n=3  checked=  81  failures=0
+  P2_path_mod_len2_dim4      n=4  checked= 256  failures=0
+  A0_zpd_dim4                n=4  checked= 256  failures=0
+  A1_unitization_dim5        n=5  checked= 625  failures=0
+  M2                         n=4  checked= 256  failures=0
+  T3                         n=6  checked=1296  failures=0
+
+[2] Exact dimension table over Q and F_p.
+    columns: field | dim all derivations | dim cyclic derivations | dim inner | gap
+  Z2_zero (n=2)
+    Q          all= 4  cyclic= 1  inner= 0  gap= 1
+    F_2        all= 4  cyclic= 3  inner= 0  gap= 3
+    F_3        all= 4  cyclic= 1  inner= 0  gap= 1
+    F_5        all= 4  cyclic= 1  inner= 0  gap= 1
+    F_7        all= 4  cyclic= 1  inner= 0  gap= 1
+    F_101      all= 4  cyclic= 1  inner= 0  gap= 1
+    F_1000003  all= 4  cyclic= 1  inner= 0  gap= 1
+  Dual_numbers (n=2)
+    Q          all= 1  cyclic= 0  inner= 0  gap= 0
+    F_2        all= 2  cyclic= 1  inner= 0  gap= 1
+    F_3        all= 1  cyclic= 0  inner= 0  gap= 0
+    F_5        all= 1  cyclic= 0  inner= 0  gap= 0
+    F_7        all= 1  cyclic= 0  inner= 0  gap= 0
+    F_101      all= 1  cyclic= 0  inner= 0  gap= 0
+    F_1000003  all= 1  cyclic= 0  inner= 0  gap= 0
+  C_times_C (n=2)
+    Q          all= 0  cyclic= 0  inner= 0  gap= 0
+    F_2        all= 0  cyclic= 0  inner= 0  gap= 0
+    F_3        all= 0  cyclic= 0  inner= 0  gap= 0
+    F_5        all= 0  cyclic= 0  inner= 0  gap= 0
+    F_7        all= 0  cyclic= 0  inner= 0  gap= 0
+    F_101      all= 0  cyclic= 0  inner= 0  gap= 0
+    F_1000003  all= 0  cyclic= 0  inner= 0  gap= 0
+  N2_nilpotent (n=2)
+    Q          all= 2  cyclic= 0  inner= 0  gap= 0
+    F_2        all= 2  cyclic= 1  inner= 0  gap= 1
+    F_3        all= 2  cyclic= 1  inner= 0  gap= 1
+    F_5        all= 2  cyclic= 0  inner= 0  gap= 0
+    F_7        all= 2  cyclic= 0  inner= 0  gap= 0
+    F_101      all= 2  cyclic= 0  inner= 0  gap= 0
+    F_1000003  all= 2  cyclic= 0  inner= 0  gap= 0
+  C_plus_zero (n=2)
+    Q          all= 1  cyclic= 0  inner= 0  gap= 0
+    F_2        all= 1  cyclic= 1  inner= 0  gap= 1
+    F_3        all= 1  cyclic= 0  inner= 0  gap= 0
+    F_5        all= 1  cyclic= 0  inner= 0  gap= 0
+    F_7        all= 1  cyclic= 0  inner= 0  gap= 0
+    F_101      all= 1  cyclic= 0  inner= 0  gap= 0
+    F_1000003  all= 1  cyclic= 0  inner= 0  gap= 0
+  A2_rad_square_zero_dim3 (n=3)
+    Q          all= 3  cyclic= 1  inner= 0  gap= 1
+    F_2        all= 5  cyclic= 3  inner= 0  gap= 3
+    F_3        all= 3  cyclic= 1  inner= 0  gap= 1
+    F_5        all= 3  cyclic= 1  inner= 0  gap= 1
+    F_7        all= 3  cyclic= 1  inner= 0  gap= 1
+    F_101      all= 3  cyclic= 1  inner= 0  gap= 1
+    F_1000003  all= 3  cyclic= 1  inner= 0  gap= 1
+  T2_upper_triangular (n=3)
+    Q          all= 1  cyclic= 1  inner= 1  gap= 0
+    F_2        all= 1  cyclic= 1  inner= 1  gap= 0
+    F_3        all= 1  cyclic= 1  inner= 1  gap= 0
+    F_5        all= 1  cyclic= 1  inner= 1  gap= 0
+    F_7        all= 1  cyclic= 1  inner= 1  gap= 0
+    F_101      all= 1  cyclic= 1  inner= 1  gap= 0
+    F_1000003  all= 1  cyclic= 1  inner= 1  gap= 0
+  C_t_t3 (n=3)
+    Q          all= 2  cyclic= 0  inner= 0  gap= 0
+    F_2        all= 2  cyclic= 1  inner= 0  gap= 1
+    F_3        all= 3  cyclic= 1  inner= 0  gap= 1
+    F_5        all= 2  cyclic= 0  inner= 0  gap= 0
+    F_7        all= 2  cyclic= 0  inner= 0  gap= 0
+    F_101      all= 2  cyclic= 0  inner= 0  gap= 0
+    F_1000003  all= 2  cyclic= 0  inner= 0  gap= 0
+  C3 (n=3)
+    Q          all= 0  cyclic= 0  inner= 0  gap= 0
+    F_2        all= 0  cyclic= 0  inner= 0  gap= 0
+    F_3        all= 0  cyclic= 0  inner= 0  gap= 0
+    F_5        all= 0  cyclic= 0  inner= 0  gap= 0
+    F_7        all= 0  cyclic= 0  inner= 0  gap= 0
+    F_101      all= 0  cyclic= 0  inner= 0  gap= 0
+    F_1000003  all= 0  cyclic= 0  inner= 0  gap= 0
+  C_times_Dual (n=3)
+    Q          all= 1  cyclic= 0  inner= 0  gap= 0
+    F_2        all= 2  cyclic= 1  inner= 0  gap= 1
+    F_3        all= 1  cyclic= 0  inner= 0  gap= 0
+    F_5        all= 1  cyclic= 0  inner= 0  gap= 0
+    F_7        all= 1  cyclic= 0  inner= 0  gap= 0
+    F_101      all= 1  cyclic= 0  inner= 0  gap= 0
+    F_1000003  all= 1  cyclic= 0  inner= 0  gap= 0
+  N3_noncomm_dim3 (n=3)
+    Q          all= 6  cyclic= 3  inner= 1  gap= 2
+    F_2        all= 6  cyclic= 5  inner= 0  gap= 5
+    F_3        all= 6  cyclic= 3  inner= 1  gap= 2
+    F_5        all= 6  cyclic= 3  inner= 1  gap= 2
+    F_7        all= 6  cyclic= 3  inner= 1  gap= 2
+    F_101      all= 6  cyclic= 3  inner= 1  gap= 2
+    F_1000003  all= 6  cyclic= 3  inner= 1  gap= 2
+  P2_path_mod_len2_dim4 (n=4)
+    Q          all= 3  cyclic= 3  inner= 2  gap= 1
+    F_2        all= 3  cyclic= 3  inner= 2  gap= 1
+    F_3        all= 3  cyclic= 3  inner= 2  gap= 1
+    F_5        all= 3  cyclic= 3  inner= 2  gap= 1
+    F_7        all= 3  cyclic= 3  inner= 2  gap= 1
+    F_101      all= 3  cyclic= 3  inner= 2  gap= 1
+    F_1000003  all= 3  cyclic= 3  inner= 2  gap= 1
+  A0_zpd_dim4 (n=4)
+    Q          all=11  cyclic= 5  inner= 1  gap= 4
+    F_2        all=11  cyclic= 8  inner= 0  gap= 8
+    F_3        all=11  cyclic= 5  inner= 1  gap= 4
+    F_5        all=11  cyclic= 5  inner= 1  gap= 4
+    F_7        all=11  cyclic= 5  inner= 1  gap= 4
+    F_101      all=11  cyclic= 5  inner= 1  gap= 4
+    F_1000003  all=11  cyclic= 5  inner= 1  gap= 4
+  A1_unitization_dim5 (n=5)
+    Q          all= 8  cyclic= 5  inner= 1  gap= 4
+    F_2        all=12  cyclic= 8  inner= 0  gap= 8
+    F_3        all= 8  cyclic= 5  inner= 1  gap= 4
+    F_5        all= 8  cyclic= 5  inner= 1  gap= 4
+    F_7        all= 8  cyclic= 5  inner= 1  gap= 4
+    F_101      all= 8  cyclic= 5  inner= 1  gap= 4
+    F_1000003  all= 8  cyclic= 5  inner= 1  gap= 4
+  M2 (n=4)
+    Q          all= 3  cyclic= 3  inner= 3  gap= 0
+    F_2        all= 3  cyclic= 3  inner= 3  gap= 0
+    F_3        all= 3  cyclic= 3  inner= 3  gap= 0
+    F_5        all= 3  cyclic= 3  inner= 3  gap= 0
+    F_7        all= 3  cyclic= 3  inner= 3  gap= 0
+    F_101      all= 3  cyclic= 3  inner= 3  gap= 0
+    F_1000003  all= 3  cyclic= 3  inner= 3  gap= 0
+  T3 (n=6)
+    Q          all= 3  cyclic= 3  inner= 3  gap= 0
+    F_2        all= 3  cyclic= 3  inner= 3  gap= 0
+    F_3        all= 3  cyclic= 3  inner= 3  gap= 0
+    F_5        all= 3  cyclic= 3  inner= 3  gap= 0
+    F_7        all= 3  cyclic= 3  inner= 3  gap= 0
+    F_101      all= 3  cyclic= 3  inner= 3  gap= 0
+    F_1000003  all= 3  cyclic= 3  inner= 3  gap= 0
+
+[3] Explicit non-inner cyclic-derivation witnesses.
+  Z2_zero            Q        PASS (skew_fail=0 der_fail=0 inner=False)
+  Z2_zero            F_2      PASS (skew_fail=0 der_fail=0 inner=False)
+  Z2_zero            F_3      PASS (skew_fail=0 der_fail=0 inner=False)
+  Z2_zero            F_5      PASS (skew_fail=0 der_fail=0 inner=False)
+  Z2_zero            F_7      PASS (skew_fail=0 der_fail=0 inner=False)
+  Z2_zero            F_101    PASS (skew_fail=0 der_fail=0 inner=False)
+  Z2_zero            F_1000003 PASS (skew_fail=0 der_fail=0 inner=False)
+  A2_rad_square_zero Q        PASS (skew_fail=0 der_fail=0 inner=False)
+  A2_rad_square_zero F_2      PASS (skew_fail=0 der_fail=0 inner=False)
+  A2_rad_square_zero F_3      PASS (skew_fail=0 der_fail=0 inner=False)
+  A2_rad_square_zero F_5      PASS (skew_fail=0 der_fail=0 inner=False)
+  A2_rad_square_zero F_7      PASS (skew_fail=0 der_fail=0 inner=False)
+  A2_rad_square_zero F_101    PASS (skew_fail=0 der_fail=0 inner=False)
+  A2_rad_square_zero F_1000003 PASS (skew_fail=0 der_fail=0 inner=False)
+  A0_zpd             Q        PASS (skew_fail=0 der_fail=0 inner=False)
+  A0_zpd             F_2      PASS (skew_fail=0 der_fail=0 inner=False)
+  A0_zpd             F_3      PASS (skew_fail=0 der_fail=0 inner=False)
+  A0_zpd             F_5      PASS (skew_fail=0 der_fail=0 inner=False)
+  A0_zpd             F_7      PASS (skew_fail=0 der_fail=0 inner=False)
+  A0_zpd             F_101    PASS (skew_fail=0 der_fail=0 inner=False)
+  A0_zpd             F_1000003 PASS (skew_fail=0 der_fail=0 inner=False)
+  Dual_numbers       F_2      PASS (skew_fail=0 der_fail=0 inner=False)
+  N2_nilpotent       F_2      PASS (skew_fail=0 der_fail=0 inner=False)
+  N2_nilpotent       F_3      PASS (skew_fail=0 der_fail=0 inner=False)
+  C_t_t3             F_2      PASS (skew_fail=0 der_fail=0 inner=False)
+  C_t_t3             F_3      PASS (skew_fail=0 der_fail=0 inner=False)
+  C_plus_zero        F_2      PASS (skew_fail=0 der_fail=0 inner=False)
+  C_times_Dual       F_2      PASS (skew_fail=0 der_fail=0 inner=False)
+  N3_noncomm         Q        PASS (skew_fail=0 der_fail=0 inner=False)
+  N3_noncomm         F_2      PASS (skew_fail=0 der_fail=0 inner=False)
+  N3_noncomm         F_3      PASS (skew_fail=0 der_fail=0 inner=False)
+  N3_noncomm         F_5      PASS (skew_fail=0 der_fail=0 inner=False)
+  N3_noncomm         F_7      PASS (skew_fail=0 der_fail=0 inner=False)
+  N3_noncomm         F_101    PASS (skew_fail=0 der_fail=0 inner=False)
+  N3_noncomm         F_1000003 PASS (skew_fail=0 der_fail=0 inner=False)
+  P2_path_mod_len2   Q        PASS (skew_fail=0 der_fail=0 inner=False)
+  P2_path_mod_len2   F_2      PASS (skew_fail=0 der_fail=0 inner=False)
+  P2_path_mod_len2   F_3      PASS (skew_fail=0 der_fail=0 inner=False)
+  P2_path_mod_len2   F_5      PASS (skew_fail=0 der_fail=0 inner=False)
+  P2_path_mod_len2   F_7      PASS (skew_fail=0 der_fail=0 inner=False)
+  P2_path_mod_len2   F_101    PASS (skew_fail=0 der_fail=0 inner=False)
+  P2_path_mod_len2   F_1000003 PASS (skew_fail=0 der_fail=0 inner=False)
+
+[3b] P2 is unital and generated by idempotents (hence zpd by Theorem 2.27).
+  4 idempotent generators; generated dimension = 4 (full algebra = 4)
+
+[4] A0 is zpd: exact finite linear certificate.
+  Q      constraints=20 rank=15 nullity=1 equals_tau(xy)=True
+  F_2    constraints=20 rank=15 nullity=1 equals_tau(xy)=True
+  F_3    constraints=20 rank=15 nullity=1 equals_tau(xy)=True
+  F_5    constraints=20 rank=15 nullity=1 equals_tau(xy)=True
+  F_101  constraints=20 rank=15 nullity=1 equals_tau(xy)=True
+
+[4b] N3 is zpd: same finite certificate (basis e1,e2,z).
+  Q      constraints=9 rank=8 nullity=1
+  F_2    constraints=9 rank=8 nullity=1
+  F_3    constraints=9 rank=8 nullity=1
+  F_5    constraints=9 rank=8 nullity=1
+  F_101  constraints=9 rank=8 nullity=1
+
+[5] Family A_m = F[x_1,...,x_m]/(x_1,...,x_m)^2, m=1..5.
+  m=1 (dim 2): Q cyclic=0 (expected 0), inner=0 | F2 cyclic=1 (expected 1), inner=0 | F3 cyclic=0
+  m=2 (dim 3): Q cyclic=1 (expected 1), inner=0 | F2 cyclic=3 (expected 3), inner=0 | F3 cyclic=1
+  m=3 (dim 4): Q cyclic=3 (expected 3), inner=0 | F2 cyclic=6 (expected 6), inner=0 | F3 cyclic=3
+  m=4 (dim 5): Q cyclic=6 (expected 6), inner=0 | F2 cyclic=10 (expected 10), inner=0 | F3 cyclic=6
+  m=5 (dim 6): Q cyclic=10 (expected 10), inner=0 | F2 cyclic=15 (expected 15), inner=0 | F3 cyclic=10
+
+[6] Minimal-dimension boundary cases.
+  zero_1dim_Q            Q: cyclic=0 inner=0
+  field_1dim_Q           Q: cyclic=0 inner=0
+  zero_1dim              F2: cyclic=1 inner=0 (counterexample in char 2)
+  field_1dim             F2: cyclic=0 inner=0
+  zero_1dim              F2: witness phi(e,e)=1 PASS=True
+  Dual_unital_Q          Q: cyclic=0 inner=0
+  CxC_unital_Q           Q: cyclic=0 inner=0
+
+[7] Summary assertions.
+  ALL BD-49 EXACT CHECKER ASSERTIONS PASSED
+  certificate written to results/bd49-cyclic-derivation-inner-certificate.json

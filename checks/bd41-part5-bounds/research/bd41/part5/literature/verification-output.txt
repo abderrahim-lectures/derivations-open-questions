@@ -1,0 +1,58 @@
+PASS: SHA-256 of deseguins-pazzis-2107.04273.pdf matches the archived source
+PASS: SHA-256 of slowik-2019.pdf matches the archived source
+PASS: de Seguins Pazzis PDF has the archived 368703-byte size
+PASS: Słowik PDF has the archived 373671-byte size
+PASS: de Seguins Pazzis states that F is an arbitrary field
+PASS: de Seguins Pazzis Theorem 1.8 quote is present verbatim
+PASS: de Seguins Pazzis abstract warning is present verbatim
+PASS: the column-finite ambient-matrix hypothesis is present
+PASS: strict upper triangularity means ui,j=0 for i>=j
+PASS: the exchange-property summand construction is present
+PASS: Lemma 5.3 (the locally nilpotent exchange-property step) is present
+PASS: Słowik's secondary statement about Hou--Li--Zheng is present verbatim
+PASS: Słowik's own characteristic hypothesis is not confused with Hou--Li--Zheng's
+PASS: Crossref identifies the Hou--Li--Zheng DOI and title
+PASS: Crossref volume/issue/pages are 66(9), 1917--1924
+PASS: Crossref distinguishes online 2017 from print 2018
+PASS: Crossref author names are Xin Hou, Shangzhi Li, Qingqing Zheng
+PASS: OpenAlex reports closed access and no repository full text
+PASS: OpenAlex has no Hou--Li--Zheng full-text content
+PASS: OpenAlex lists only the DOI landing location and no PDF
+PASS: OpenAlex abstract token positions confirm the strictly-upper-triangular wording
+PASS: OpenAlex abstract token positions confirm the at-most-four wording
+PASS: OpenAlex has adjacent 'by' and ')' tokens in both index phrases; no index set is inferred
+PASS: arXiv exact-title query returns zero records
+PASS: HAL query hal-hou-doi-query.json returns zero records
+PASS: HAL query hal-hou-title-query.json returns zero records
+PASS: Semantic Scholar reports CLOSED and supplies no abstract/full text
+PASS: zbMATH API record identifies Zbl 1395.15026 but withholds its summary
+PASS: Crossref identifies the published de Seguins Pazzis article
+PASS: Published de Seguins Pazzis pages are 70(21), 6718--6752
+PASS: Published de Seguins Pazzis online/print dates are 2021/2022
+PASS: HAL published-abstract metadata repeats the non-triangular warning
+PASS: HAL metadata supplies no deposited file
+PASS: OpenAlex links the published article to arXiv:2107.04273
+PASS: exact symbolic identity: leading corner of AB equals product of leading corners
+PASS: exact symbolic identity: a triangular-matrix commutator has zero diagonal
+PASS: mod 2: non-triangular square-zero corner counterexample has S^2=0
+PASS: mod 2: its leading 1x1 corner is not square-zero
+PASS: mod 3: non-triangular square-zero corner counterexample has S^2=0
+PASS: mod 3: its leading 1x1 corner is not square-zero
+PASS: mod 5: non-triangular square-zero corner counterexample has S^2=0
+PASS: mod 5: its leading 1x1 corner is not square-zero
+PASS: mod 2: strictly upper-triangular incidence-projection example has S^2=0
+PASS: mod 2: projection to the poset support has nonzero square E_14
+PASS: mod 3: strictly upper-triangular incidence-projection example has S^2=0
+PASS: mod 3: projection to the poset support has nonzero square E_14
+PASS: mod 5: strictly upper-triangular incidence-projection example has S^2=0
+PASS: mod 5: projection to the poset support has nonzero square E_14
+PASS: mod 2: E12+E23 is the stated commutator
+PASS: mod 2: the lower-bound witness has nonzero square E13
+PASS: mod 2: both summands in the lower-bound witness are square-zero
+PASS: mod 3: E12+E23 is the stated commutator
+PASS: mod 3: the lower-bound witness has nonzero square E13
+PASS: mod 3: both summands in the lower-bound witness are square-zero
+PASS: mod 5: E12+E23 is the stated commutator
+PASS: mod 5: the lower-bound witness has nonzero square E13
+PASS: mod 5: both summands in the lower-bound witness are square-zero
+ALL BD41 PART5 LITERATURE CHECKS PASSED

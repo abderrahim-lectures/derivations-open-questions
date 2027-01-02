@@ -1,0 +1,64 @@
+{
+ "exact_arithmetic": "SymPy polynomials over Q[t,nu]; exhaustive finite lists",
+ "weak_scalar_cycle": {
+  "s": "p-q+u-t*v",
+  "s_squared": "0",
+  "commutator_u_v": "p-q",
+  "recovery": "s-u+t*v=p-q"
+ },
+ "corner_lemma": {
+  "q^2-tq": "(t+nu)w",
+  "q^3-tq^2": "(t+nu)^2 w"
+ },
+ "quadruples_sum_6": {
+  "count": 10,
+  "classification": {
+   "(1, 1, 1, 3)": "II(b=c=1)",
+   "(1, 1, 2, 2)": "II(b=c=1)",
+   "(1, 1, 3, 1)": "II(b=c=1)",
+   "(1, 2, 1, 2)": "b=1 or opposite",
+   "(1, 2, 2, 1)": "b=1 or opposite",
+   "(1, 3, 1, 1)": "I(m=n=1)",
+   "(2, 1, 1, 2)": "c=1 or opposite",
+   "(2, 1, 2, 1)": "c=1 or opposite",
+   "(2, 2, 1, 1)": "I(m=n=1)",
+   "(3, 1, 1, 1)": "I(m=n=1)"
+  }
+ },
+ "quadruples_sum_7": {
+  "count": 20,
+  "classification": {
+   "(1, 1, 1, 4)": "A_scalar_corner_or_opposite",
+   "(1, 1, 2, 3)": "A_scalar_corner_or_opposite",
+   "(1, 1, 3, 2)": "A_scalar_corner_or_opposite",
+   "(1, 1, 4, 1)": "A_scalar_corner_or_opposite",
+   "(1, 2, 1, 3)": "A_scalar_corner_or_opposite",
+   "(1, 2, 2, 2)": "A_scalar_corner_or_opposite",
+   "(1, 2, 3, 1)": "A_scalar_corner_or_opposite",
+   "(1, 3, 1, 2)": "A_scalar_corner_or_opposite",
+   "(1, 3, 2, 1)": "A_scalar_corner_or_opposite",
+   "(1, 4, 1, 1)": "A_scalar_corner_or_opposite",
+   "(2, 1, 1, 3)": "A_scalar_corner_or_opposite",
+   "(2, 1, 2, 2)": "A_scalar_corner_or_opposite",
+   "(2, 1, 3, 1)": "A_scalar_corner_or_opposite",
+   "(2, 2, 1, 2)": "C_dim2_corner",
+   "(2, 2, 2, 1)": "opposite(C_dim2_corner)",
+   "(2, 3, 1, 1)": "B_one_dimensional_off_diagonals",
+   "(3, 1, 1, 2)": "A_scalar_corner_or_opposite",
+   "(3, 1, 2, 1)": "A_scalar_corner_or_opposite",
+   "(3, 2, 1, 1)": "B_one_dimensional_off_diagonals",
+   "(4, 1, 1, 1)": "A_scalar_corner_or_opposite"
+  }
+ },
+ "quadruples_sum_8": {
+  "count": 35,
+  "uncovered_by_lemma": [
+   [
+    2,
+    2,
+    2,
+    2
+   ]
+  ]
+ }
+}

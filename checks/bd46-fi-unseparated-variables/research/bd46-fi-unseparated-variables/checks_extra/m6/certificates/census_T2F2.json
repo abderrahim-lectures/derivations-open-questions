@@ -1,0 +1,113 @@
+{
+  "ring": "T_2(F_2)",
+  "num_elements": 8,
+  "num_additive_maps": 512,
+  "num_units": 2,
+  "units": [
+    5,
+    7
+  ],
+  "automorphism_count": 2,
+  "automorphisms": [
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    [
+      0,
+      3,
+      2,
+      1,
+      6,
+      5,
+      4,
+      7
+    ]
+  ],
+  "unital_mult_indices": [
+    5,
+    68,
+    84,
+    198,
+    214,
+    257,
+    320,
+    387
+  ],
+  "unital_anti_indices": [
+    5,
+    68,
+    198,
+    257,
+    273,
+    320,
+    387,
+    403
+  ],
+  "xy": {
+    "count": 6116,
+    "orbits_under_Aut": 3396
+  },
+  "yx": {
+    "count": 6116,
+    "orbits_under_Aut": 3396
+  },
+  "prod": {
+    "count": 952,
+    "orbits_under_Aut": 572
+  },
+  "unit_endpoint_xy": {
+    "num_unital_multiplicative": 8,
+    "num_unital_antimultiplicative": 8,
+    "predicted": 32,
+    "actual": 32,
+    "equal": true,
+    "predicted_subset_of_solutions": true
+  },
+  "unit_endpoint_yx": {
+    "num_unital_multiplicative": 8,
+    "num_unital_antimultiplicative": 8,
+    "predicted": 32,
+    "actual": 32,
+    "equal": true,
+    "predicted_subset_of_solutions": true
+  },
+  "regular_endpoint_xy": {
+    "predicted": 768,
+    "actual": 768,
+    "equal": true,
+    "predicted_subset_of_solutions": true
+  },
+  "regular_endpoint_yx": {
+    "predicted": 768,
+    "actual": 768,
+    "equal": true,
+    "predicted_subset_of_solutions": true
+  },
+  "Eprod_regular": {
+    "F_unit_predicted": 16,
+    "F_unit_actual": 16,
+    "F_unit_equal": true,
+    "G_one_normal_form_size": 200,
+    "G_one_actual_size": 200,
+    "G_one_normal_form_equal": true,
+    "G_one_by_F": {
+      "0": 64,
+      "1": 12,
+      "2": 32,
+      "3": 12,
+      "4": 32,
+      "5": 8,
+      "6": 32,
+      "7": 8
+    },
+    "G_one_F_zero_expected_all_g_with_g1": 64,
+    "degenerate_f_zero_count": 512
+  }
+}

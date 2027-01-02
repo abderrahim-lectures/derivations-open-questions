@@ -1,0 +1,9 @@
+decomposable Plucker identity: 0
+four-dimensional Plucker factorization: verified
+polar Gram determinant: -1
+certificate on commuting locus: a14^2 = 0
+kernel witness: bracket = 0, phi = 1
+F_2: all 64 ordered commuting pairs satisfy phi = 0
+F_3: all 513 ordered commuting pairs satisfy phi = 0
+F_5: all 6625 ordered commuting pairs satisfy phi = 0
+ALL EXACT CHECKS PASSED

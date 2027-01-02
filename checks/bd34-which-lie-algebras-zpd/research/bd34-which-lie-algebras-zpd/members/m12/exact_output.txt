@@ -1,0 +1,32 @@
+Heisenberg F_2: zpd certificate passed
+Heisenberg F_3: zpd certificate passed
+Two-step (v,w)=(3,2) over F_2: all 64 bracket maps passed
+ALL CHECKER SMOKE TESTS PASSED
+residual {'p': 2, 'residual_commuting_ordered_pairs': 64, 'dim_residual_kernel': 3, 'dim_residual_span': 2, 'residual_kernel_basis': [[0, 0, 1, 1, 0, 0], [0, 0, 0, 0, 1, 0], [0, 0, 0, 0, 0, 1]]}
+residual {'p': 3, 'residual_commuting_ordered_pairs': 513, 'dim_residual_kernel': 3, 'dim_residual_span': 2, 'residual_kernel_basis': [[0, 0, 2, 1, 0, 0], [0, 0, 0, 0, 1, 0], [0, 0, 0, 0, 0, 1]]}
+residual {'p': 5, 'residual_commuting_ordered_pairs': 6625, 'dim_residual_kernel': 3, 'dim_residual_span': 2, 'residual_kernel_basis': [[0, 0, 4, 1, 0, 0], [0, 0, 0, 0, 1, 0], [0, 0, 0, 0, 0, 1]]}
+full {'p': 2, 'dim_M': 7, 'dim_span_K': 6, 'commuting_ordered_pairs': 256}
+full {'p': 3, 'dim_M': 7, 'dim_span_K': 6, 'commuting_ordered_pairs': 4617}
+ALL INDEPENDENT L5 CHECKS PASSED
+residual {'p': 2, 'commuting_pairs': 64, 'dim_kernel': 3, 'dim_span': 2}
+residual {'p': 3, 'commuting_pairs': 513, 'dim_kernel': 3, 'dim_span': 2}
+residual {'p': 5, 'commuting_pairs': 6625, 'dim_kernel': 3, 'dim_span': 2}
+full {'p': 2, 'dim_M': 18, 'dim_span_K': 17, 'commuting_ordered_pairs': 4096}
+ALL L7 CHECKS PASSED
+{
+  "p": 2,
+  "subspaces": 651,
+  "isotropic_span_rank_counts": {
+    "4": 651
+  },
+  "first_failure": null
+}
+{
+  "p": 3,
+  "subspaces": 11011,
+  "isotropic_span_rank_counts": {
+    "4": 11011
+  },
+  "first_failure": null
+}
+ALL BD-34 REPRODUCTION CHECKS PASSED

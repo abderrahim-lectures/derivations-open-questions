@@ -1,0 +1,15 @@
+BD-05 exact checker: prime-ring counterexample at d = 2
+====================================================================
+[1] Symbolic free-algebra expansion of the four-term FI (domain/order)
+    OK: E1*x1 + E2*x2 + x1*F1 + x2*F2 = 0 identically,
+        with T(x_j) = C*x_j + L_j and C,L1,L2 central.
+[2] Domain counterexample: A = Q[t]*1 + I in Q(t)<X,Y>
+    OK: T(A) subset A and FI verified exactly on 2304 ordered sample pairs
+    OK: all 30 nonempty words of length <=4 are noncentral
+    OK: standard-solution obstruction 1/t = r in Q[t] fails (t*r=1 has constant term 0 vs 1)
+[3] Order counterexample: A2 = Z I_2 + 2 M_2(Z[sqrt(2)])
+    OK: ring laws on 8^3 sample triples, f(A2) subset A2,
+        [f(a),b]=[a,f(b)] and FI verified on 24^2 ordered sample pairs
+    OK: sqrt(2) not in Z + 2O; no A2-valued standard solution (parity obstruction)
+====================================================================
+ALL BD-05 CHECKS PASSED

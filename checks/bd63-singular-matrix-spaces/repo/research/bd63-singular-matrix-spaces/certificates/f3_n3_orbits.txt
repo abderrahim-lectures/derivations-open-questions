@@ -1,0 +1,15 @@
+GL2 size 48
+orbits under Stab_G(A0): 4
+size 18 dims {3} indices [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 17, 18, 19, 20, 22, 23]
+size 1 dims {6} indices [12]
+size 4 dims {5} indices [13, 14, 15, 21]
+size 1 dims {6} indices [16]
+orbit stats: chart_count 18 dim 3 rank2 26
+orbit stats: chart_count 1 dim 6 rank2 624
+orbit stats: chart_count 4 dim 5 rank2 192
+orbit stats: chart_count 1 dim 6 rank2 624
+Alt (dim3): chart_count=18, rank2_in_rep=26, |Stab_G(V)|=22464, orbit_size=5616
+C(1,2) (dim5): chart_count=4, rank2_in_rep=192, |Stab_G(V)|=746496, orbit_size=169
+C(0,1) (dim6): chart_count=1, rank2_in_rep=624, |Stab_G(V)|=9704448, orbit_size=13
+C(2,3) (dim6): chart_count=1, rank2_in_rep=624, |Stab_G(V)|=9704448, orbit_size=13
+total maximal singular subspaces over F_3 = 5811

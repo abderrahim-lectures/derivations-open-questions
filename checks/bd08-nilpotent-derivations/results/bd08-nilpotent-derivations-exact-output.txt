@@ -1,0 +1,94 @@
+=== BD-08 reproduction (exact arithmetic only) ===
+--- source, identities, base example, T2 counterexample, M2 censuses ---
+=== BD-08 basic exact checks ===
+PASS source: dense definition (p. 1258) and final open question (p. 1274) present
+PASS identity [[T,B],A] = TBA - BTA - ATB + ABT (symbolic 2x2)
+PASS canonical base A=E11, B=E12: Q(T)^2=0 symbolically for n=2,3 and dg(E11)!=0=gd(E11)
+PASS T_2(Q): non-base pair, both products square-zero, no square-zero shift of E11 or E11+E12
+PASS T_2 pair on M_2(Q): d(g(E21)) = [[-1,0],[1,1]], square = I_2
+PASS M_2(F_2): noncommuting solutions=24, base-type=24, non-base=0
+PASS M_2(F_3): noncommuting solutions=432, base-type=432, non-base=0
+ALL BASIC BD-08 EXACT CHECKS PASSED
+--- rank-one implementing operator theorem (m10) symbolic checks ---
+obstruction 1 E(S): Matrix([[-1, 0, 0], [0, 1, 0], [0, 0, 0]])
+obstruction 1 charpoly: lambda*(lambda - 1)*(lambda + 1)
+obstruction 2 E(S): Matrix([[-1, 0, 0], [0, 1, 0], [0, 0, 0]])
+obstruction 2 charpoly: lambda*(lambda - 1)*(lambda + 1)
+base family E(T)^3: Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])
+base family E(T)^2 + q(p)B: Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])
+noncommutation witness [T,B]u: Matrix([[-1], [0], [0]])
+outer square-zero, independent Bv: E(T)v: Matrix([[-1], [0]])
+outer square-zero, hB != beta h: E(T)v: Matrix([[1], [0]])
+outer idempotent, D^2 obstruction charpoly: (lambda - 1)*(lambda + 1)
+outer block PQ formula: Matrix([[0]])
+outer base noncommutation witness: Matrix([[1, 0], [0, 0]])
+outer base noncommutation witness: Matrix([[1, 0], [0, 0]])
+All exact rank-one checks passed.
+--- diagonalizable outer operator theorem (m8) symbolic checks ---
+O opposite-pair coefficient: PASS
+  -4*b1*b5*(l0 - l1)**2
+S common-source coefficient: PASS
+  b1*b2**2*(l1 - l2)**3
+T common-target coefficient: PASS
+  b10**2*b5*(l1 - l2)**3
+D1 disjoint-target coefficient: PASS
+  b1*b13**2*(l1 - l3)**3
+D2 disjoint-source coefficient: PASS
+  b1*b13**2*(l0 - l2)**3
+P1 path trace coefficient: PASS
+  -2*b1*b7*(l0**2 - 2*l0*l1 + 2*l1**2 - 2*l1*l2 + l2**2)
+P2 path cubic coefficient: PASS
+  b1*b7**2*(l0 - l1)*(l0 - l2)*(l1 - l2)
+Q diagonal/reverse-pair coefficient: PASS
+  2*(b0**2*l0**2 - 2*b0**2*l0*l1 + b0**2*l1**2 - 2*b0*b6*l0**2 + 4*b0*b6*l0*l1 - 2*b0*b6*l1**2 + b10*b2*l1**2 - 2*b10*b2*l1*l2 + b10*b2*l2**2 + b11*b7*l0**2 - 2*b11*b7*l0*l2 + b11*b7*l2**2 + b15*b3*l1**2 - 2*b15*b3*l1*l3 + b15*b3*l3**2 + b16*b8*l0**2 - 2*b16*b8*l0*l3 + b16*b8*l3**2 + b20*b4*l1**2 - 2*b20*b4*l1*l4 + b20*b4*l4**2 + b21*b9*l0**2 - 2*b21*b9*l0*l4 + b21*b9*l4**2 + b6**2*l0**2 - 2*b6**2*l0*l1 + b6**2*l1**2)
+Passed 8 of 8 exact symbolic identities.
+ALL DIAGONAL-A CERTIFICATES PASSED
+--- M_5(C) repaired symbolic proof checks ---
+=== M_5(C): exact trace computations for nilpotent B, B^2 != 0 ===
+type(5) E11+E41 tr^2 = 2*a3**2
+type(5) E31+E42 tr^2 = 2*a2**2
+type(5) E11+E51 tr^2 = 2*(a4**2 + c**2)
+type(5) E13+E51 tr^2 = 2*(a4**2 + c**2 + la**2 - 2*la*nu + nu**2)
+type(5) E51 tr^4 = 2*(a4**4 + c**4)
+type(5): a2=a3=a4=c=0, nu=la; remaining A=la I + a5 B^4 commutes with B
+type(4,1) E11+E35 tr^2 = 2*v1**2
+type(4,1) E11+E45 tr^2 = 2*v2**2
+type(4,1) E11+E41 tr^2 = 2*(c**2 + u2**2)
+type(4,1) E12+E31 tr^2 = 2*(al*u2 - la*u2 + p*v2 + u1**2)
+type(4,1) E11+E31 tr^2 = 2*(al**2 - 2*al*la + al*u2 + la**2 - la*u2 + p*v2 + u1**2)
+type(4,1) E11+E41 tr^4 = 2*(c**4 + u2**4)
+type(4,1): v1=v2=u1=0, al=la, c=u2=0; remaining A commutes with B
+type(3,2) E11+E51 tr^2 = 2*ga**2
+type(3,2) E11+E34 tr^2 = 2*(d**2 + w1b**2)
+type(3,2) E21+E34 tr^2 = 2*(-al*w1b + d**2 + mu*w1b + w1b**2)
+type(3,2) E34+E41 tr^2 = 2*(al**2 - 2*al*mu + d**2 + mu**2 + w1b**2)
+type(3,2) E34+E52 tr^2 = 2*(-al**2 + 2*al*mu + d**2 - e**2 - mu**2 + w1b**2)
+type(3,2) E11+E34 tr^4 = 2*(Wb**4 + d2**4)
+type(3,2) reduced E35+E51 tr^2 = 2*alR**2
+type(3,2) reduced E24+E51 tr^2 = -2*(2*alR**2 - 2*alR*nuR + nuR**2)
+type(3,2) reduced E12+E31 tr^2 = -2*(2*alR*xR - bR**2 - bR*wR - nuR*xR - wR**2)
+type(3,2) reduced E11+E31 tr^3 = -3*bT*wT*(bT + wT)
+type(3,2): al=mu=nu=ga=e=d=w1b=b=w1a=0; remaining A has A^2=AB=BA=0
+type(3,1,1) E11+E34 tr^2 = 2*w2**2
+type(3,1,1) E11+E35 tr^2 = 2*w3**2
+type(3,1,1) E34+E41 tr^2 = 2*(a4**2 - 2*a4*al + a5*b4 + al**2 + w2**2)
+type(3,1,1) E35+E51 tr^2 = 2*(a5*b4 + al**2 - 2*al*b5 + b5**2 + w3**2)
+type(3,1,1) E34+E51 tr^2 = 2*(a4*b4 - 2*al*b4 + b4*b5 + w2**2)
+type(3,1,1) E35+E41 tr^2 = 2*(a4*a5 - 2*a5*al + a5*b5 + w3**2)
+type(3,1,1) E24+E31 tr^2 = -2*(-a1*t + a4*w2 + 2*al*s + al*w2 - b**2 - b*w1 - b1*u + b4*w3 - nu*s - 2*nu*w2 - w1**2)
+type(3,1,1) E11+E31 tr^2 = -2*(-a1*t - al**2 + 2*al*nu + 2*al*s - b**2 - b*w1 - b1*u - nu**2 - nu*s - w1**2)
+type(3,1,1) E31+E33 tr^2 = -2*(-a1*t - al**2 + 2*al*s - b**2 - b*w1 - b1*u - nu*s - w1**2)
+type(3,1,1) reduced E11+E31 tr^3 = -3*(b + w)*(a1*t + b*w + b1*u)
+type(3,1,1) reduced E11+E31 tr^4 = 2*((w^2+wb+b^2+t*a1+u*b1)^2 + 2*w*b*(t*a1+u*b1))
+type(3,1,1): al=nu=w1=b=w2=w3=0; remaining A satisfies AB=BA=0
+ALL REPAIRED M_5(C) SYMBOLIC CHECKS PASSED
+--- compiling exhaustive finite-field checkers ---
+--- exhaustive M_3(F_3) ---
+p=3 similarity classes=39 scalar-shift orbits=15
+M_3(F_3): similarity_classes=39 scalar_shift_orbits=15 noncommuting_solutions(A normalized)=162 base=162 nonbase=0
+--- exhaustive M_3(F_5) ---
+p=5 similarity classes=155 scalar-shift orbits=31
+M_3(F_5): similarity_classes=155 scalar_shift_orbits=31 noncommuting_solutions(A normalized)=2500 base=2500 nonbase=0
+--- exhaustive M_4(F_2) ---
+M_4(F_2): similarity_classes=34 noncommuting_solutions(A per class)=2112 base=2112 nonbase=0
+=== ALL BD-08 REPRODUCTION CHECKS PASSED ===

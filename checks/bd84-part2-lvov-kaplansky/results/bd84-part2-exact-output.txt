@@ -1,0 +1,86 @@
+independent direct-arithmetic classes=84 GL_order=181440
+M12_M3F4_VERIFY_OK field=F4 char=2 d=3 degree=3
+GL_order=181440 conjugacy_classes=84 coefficient_orbits=31
+normalized_hard_forms=256 all_hard_forms=768 direct_witness_evaluations=24108
+Certified hard images: all 768 are M_3(F_4). With S!=0 elementary full (3072), nonzero W sl3 (255), zero (1): full=3840 sl3=255 zero=1.
+PASS mask=05 rank=16 a=0021 b=2184
+PASS mask=27 rank=16 a=0021 b=2184
+PASS mask=46 rank=16 a=0021 b=2184
+PASS mask=48 rank=16 a=0021 b=2184
+PASS mask=15 rank=15 a=0421 b=c218
+PASS mask=58 rank=15 a=0421 b=c218
+PASS mask=45 rank=15 a=4821 b=4298
+PASS mask=51 rank=15 a=4821 b=4298
+PASS mask=23 rank=15 a=1842 b=ca98
+PASS mask=60 rank=15 a=1842 b=ca98
+ORBITS
+rep=03 size=6 direct=[5, 48] members=[3, 5, 12, 18, 40, 48]
+rep=06 size=6 direct=[] members=[6, 9, 17, 24, 34, 36]
+rep=10 size=3 direct=[] members=[10, 20, 33]
+rep=15 size=6 direct=[15, 23, 45, 51, 58, 60] members=[15, 23, 45, 51, 58, 60]
+rep=27 size=6 direct=[27, 46] members=[27, 29, 39, 46, 54, 57]
+rep=30 size=3 direct=[] members=[30, 43, 53]
+rep=63 size=1 direct=[] members=[63]
+verified direct witnesses=10; orbit-covered S=0 forms=18
+elementary S!=0 forms=32; unresolved S=0 forms=[6, 9, 10, 17, 20, 24, 30, 33, 34, 36, 43, 53, 63]
+UNRESOLVED_REPS=[6, 10, 30, 63] (handled structurally: 6, 10, 30, 63)
+PASS: 244 listed A matrices; direct f(A,A,B)=[A,[A,B]] for all 16 basis B
+PASS: exact union has 32768 elements and equals sl_4(F_2)
+DOUBLE_COMMUTATOR_COVER_PASS
+PASS: mask 30 = [[x,z],y]; mask 6 at x=I is zy+yz=[z,y]
+PASS: exact six-word s_3 expansion gives [[ [E,P],bF],[bG,CF]]
+SYMBOLIC_CUBIC_CHECKS_PASS
+PASS: f(H^-1,HD,TH^-1)=(DT+TD)H^-1=[D,T]H^-1 in F_2
+PASS: tr(D_r J)=0 for r=0,1,2,3,4 with the four-cycle J
+PASS: rank distribution on M_4(F_2): [1, 225, 7350, 37800, 20160]
+PASS: for every W in M_4(F_2), explicit invertible P,Q satisfy P W Q = diag(I_r,0)
+MASK10_RANK_NORMAL_FORM_CHECKS_PASS
+PASS selected rank certificate mask=05 rank=16 a=0021 b=2184
+PASS selected rank certificate mask=27 rank=16 a=0021 b=2184
+PASS selected rank certificate mask=15 rank=15 a=0421 b=c218
+COUNTS: zero=1 sl4=15 M4=48; total=64
+CLASSIFICATION_M4F2_PASS
+CLASSIFICATION_BYTES_MATCH
+M3F4_total_forms=4096
+M3F4_nonzero_forms=4095
+M3F4_scalar_classes=1365
+M3F4_S_nonzero_forms=3072
+M3F4_W_nonzero_forms=255
+M3F4_hard_forms=768
+M3F4_hard_normalized=256
+M3F4_matrix_count=262144
+M3F4_naive_pairs=68719476736
+M3F4_conjugacy_classes=84
+M3F4_hard_coefficient_orbits=31
+M3F4_certificate_witnesses=24108
+M4F2_total_forms=64
+M4F2_nonzero_forms=63
+M4F2_S_nonzero_forms=32
+M4F2_W_nonzero_forms=15
+M4F2_full_nonzero_forms=48
+M4F2_S0_orbits_sizes_sum=31
+M4F2_matrix_count=65536
+M4F2_naive_pairs=4294967296
+M4F2_double_cover_matrices=244
+M3F5_matrix_count=1953125
+M3F5_naive_pairs=3814697265625
+M3F5_triples=7450580596923828125
+M3F5_nonzero_forms=15624
+M3F5_scalar_classes=3906
+M3F5_symmetry_orbits=388
+M4F3_matrix_count=43046721
+M4F3_naive_pairs=1853020188851841
+M4F3_triples=79766443076872509863361
+M4F3_nonzero_forms=728
+M4F3_scalar_classes=364
+M4F3_symmetry_orbits=51
+M5F2_matrix_count=33554432
+M5F2_naive_pairs=1125899906842624
+M5F2_triples=37778931862957161709568
+M5F2_nonzero_forms=63
+M5F2_symmetry_orbits=12
+M2F3_deg4_scalar_classes=141214768240
+M3F2_deg4_polynomials=16777216
+M3F2_deg4_orbits=355047
+EXACT_COUNTS_PASS
+ALL BD84 PART2 CHECKS PASSED

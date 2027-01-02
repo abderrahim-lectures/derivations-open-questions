@@ -1,0 +1,37 @@
+A. Explicit Cayley--Hamilton degree-3 FI on M_2 (n=2, d=3)
+  integer basis triples checked: 64 (all give 0)
+  scalar identity S(X1,X2)=(tr(X1X2)-tr(X1)tr(X2))I on basis pairs: 16 (all pass)
+  E1(E12,I) = (0, -1, 0, 0) != 0 (so E1 is a nonzero function)
+  E3(E12,E21) = (1, 0, 0, 1) = I
+  I={1,2,3}, J=empty, max(|I|,|J|)=3; standard solution has all E_i=0
+  exhaustive M_2(F_2): 4096 triples checked, 0 failures
+  exhaustive M_2(F_3): 531441 triples checked, 0 failures
+  M_2(F_5): identity follows from the 64 integer basis triples (the expression is trilinear in X1,X2,X3); E1(E12,I)=(0,4,0,0) != 0
+B. Direct-factor lift of the degree-3 FI to A = M_2(F_2) x F_2
+  all triples in A checked: 32768, failures: 0
+  lifted E1(((E12,0),(I,0))) = (0, 1, 0, 0) x 0 != zero
+  Since J is empty, standard solution on A requires all E_i=0;
+  the lift is a nonstandard solution at degree 3 (max(|I|,|J|)=3).
+C. Condition (a) at d=1 on A=F_2: exhaustive over all functions for m<=3
+  m=1: 4 shapes, all solutions standard (functions per variable: 2)
+  m=2: 9 shapes, all solutions standard (functions per variable: 4)
+  m=3: 16 shapes, all solutions standard (functions per variable: 16)
+  total shapes checked: 29; total solutions: 101
+  C2. Nonunital counterexamples:
+     A=F_2 with zero multiplication: E_1=1 gives E_1*x=0 for all x,
+     while standard solution of I={1},J=empty is E_1=0; nonstandard.
+     A=2Z: E_1(x_2)=x_2, F_2(x_1)=-x_1 (m=2,I={1},J={2}) solves
+     x_2*x_1 - x_2*x_1=0. Standard would need p in 2Z with x_2*p=x_2
+     for all x_2 in 2Z; x_2=2 forces 2p=2 with p=2q, i.e. 4q=2,
+     impossible in Z (4 does not divide 2).
+D. Degree-2 failures (max(|I|,|J|)=2, J=empty)
+  commutative A=F_2: E1(x2)=-x2, E2(x1)=x1; 4 pairs checked, 0 failures; E2(1)=1 != 0
+  commutative A=F_3: E1(x2)=-x2, E2(x1)=x1; 9 pairs checked, 0 failures; E2(1)=1 != 0
+  upper triangular T_2(F_2): E(X)=e12*X satisfies E(x1)x2-E(x2)x1=0 on 64 pairs, 0 failures; E(E11)=(0, 0, 0), E(E22)=(0, 1, 0) (E nonzero)
+  upper triangular T_2(F_3): E(X)=e12*X satisfies E(x1)x2-E(x2)x1=0 on 729 pairs, 0 failures; E(E11)=(0, 0, 0), E(E22)=(0, 1, 0) (E nonzero)
+  noncommutative S=M_2(F_2), T_2(S) inside M_4(F_2): with
+    X=diag(0,E12), Y=diag(0,E21), e=block e12, e[X,Y] has nonzero
+    entries [(0, 2), (1, 3)] ; so E(X)=e*X fails E(X)Y-E(Y)X=0.
+    Theorem 2(ii) is therefore stated only for commutative S;
+    the noncommutative-S case at d=2 is recorded as open.
+ALL BD44 CHECKS PASSED

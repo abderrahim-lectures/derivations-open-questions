@@ -1,0 +1,2 @@
+dim distribution of singular subspaces containing A: Counter({3: 2845, 4: 2571, 2: 301, 5: 246, 6: 2, 1: 1})
+saved 5966

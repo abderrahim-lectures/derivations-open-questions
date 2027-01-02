@@ -1,0 +1,23 @@
+p 2 m 2 N 500 entries 369 rank 2 of 2 nullity_upper 0
+p 2 m 3 N 2000 entries 1478 rank 6 of 6 nullity_upper 0
+p 2 m 4 N 10000 entries 9883 rank 24 of 24 nullity_upper 0
+p 2 m 5 N 30000 entries 48799 rank 120 of 120 nullity_upper 0
+p 2 m 6 N 20000 entries 65300 rank 719 of 720 nullity_upper 1
+p 3 m 2 N 500 entries 369 rank 2 of 2 nullity_upper 0
+p 3 m 3 N 2000 entries 1478 rank 6 of 6 nullity_upper 0
+p 3 m 4 N 10000 entries 9883 rank 24 of 24 nullity_upper 0
+p 3 m 5 N 30000 entries 48799 rank 120 of 120 nullity_upper 0
+p 3 m 6 N 20000 entries 65300 rank 719 of 720 nullity_upper 1
+p 5 m 2 N 500 entries 369 rank 2 of 2 nullity_upper 0
+p 5 m 3 N 2000 entries 1478 rank 6 of 6 nullity_upper 0
+p 5 m 4 N 10000 entries 9883 rank 24 of 24 nullity_upper 0
+p 5 m 5 N 30000 entries 48799 rank 120 of 120 nullity_upper 0
+p 5 m 6 N 20000 entries 65300 rank 719 of 720 nullity_upper 1
+p 2 m 7 N 30000 entries 228568 rank 4992 of 5040 nullity_upper 48
+p 2 degree7_consequences_of_s6_polys 56 rank 42
+p 3 m 7 N 30000 entries 228568 rank 4992 of 5040 nullity_upper 48
+p 3 degree7_consequences_of_s6_polys 56 rank 48
+p 5 m 7 N 30000 entries 228568 rank 4992 of 5040 nullity_upper 48
+p 5 degree7_consequences_of_s6_polys 56 rank 48
+p 7 m 7 N 30000 entries 228568 rank 4992 of 5040 nullity_upper 48
+p 7 degree7_consequences_of_s6_polys 56 rank 48

@@ -1,0 +1,213 @@
+{
+  "description": "Exact non-zpd certificates for W=Der F[t] and W_+=tF[t]d/dt; e_n=t^n d/dt. Omega is sum coefficient*e_m wedge e_n. Values are modulo p. General formulas and complete proofs are in witt_charp_zpd.md.",
+  "certificates": [
+    {
+      "p": 5,
+      "field": "GF(5) (the same formulas work over every field of characteristic 5)",
+      "full_nonzero_ordered_basis_values": [
+        {
+          "m": 0,
+          "n": 6,
+          "value": 1
+        },
+        {
+          "m": 1,
+          "n": 5,
+          "value": 4
+        },
+        {
+          "m": 5,
+          "n": 1,
+          "value": 1
+        },
+        {
+          "m": 6,
+          "n": 0,
+          "value": 4
+        }
+      ],
+      "positive_nonzero_ordered_basis_values": [
+        {
+          "m": 1,
+          "n": 5,
+          "value": 4
+        },
+        {
+          "m": 5,
+          "n": 1,
+          "value": 1
+        }
+      ],
+      "omega_terms": [
+        {
+          "coefficient": 3,
+          "m": 5,
+          "n": 1
+        },
+        {
+          "coefficient": 1,
+          "m": 2,
+          "n": 4
+        }
+      ],
+      "phi_omega": 3,
+      "phi_plus_omega": 3
+    },
+    {
+      "p": 7,
+      "field": "GF(7) (the same formulas work over every field of characteristic 7)",
+      "full_nonzero_ordered_basis_values": [
+        {
+          "m": 0,
+          "n": 8,
+          "value": 1
+        },
+        {
+          "m": 1,
+          "n": 7,
+          "value": 6
+        },
+        {
+          "m": 7,
+          "n": 1,
+          "value": 1
+        },
+        {
+          "m": 8,
+          "n": 0,
+          "value": 6
+        }
+      ],
+      "positive_nonzero_ordered_basis_values": [
+        {
+          "m": 1,
+          "n": 7,
+          "value": 6
+        },
+        {
+          "m": 7,
+          "n": 1,
+          "value": 1
+        }
+      ],
+      "omega_terms": [
+        {
+          "coefficient": 3,
+          "m": 7,
+          "n": 1
+        },
+        {
+          "coefficient": 1,
+          "m": 2,
+          "n": 6
+        }
+      ],
+      "phi_omega": 3,
+      "phi_plus_omega": 3
+    },
+    {
+      "p": 11,
+      "field": "GF(11) (the same formulas work over every field of characteristic 11)",
+      "full_nonzero_ordered_basis_values": [
+        {
+          "m": 0,
+          "n": 12,
+          "value": 1
+        },
+        {
+          "m": 1,
+          "n": 11,
+          "value": 10
+        },
+        {
+          "m": 11,
+          "n": 1,
+          "value": 1
+        },
+        {
+          "m": 12,
+          "n": 0,
+          "value": 10
+        }
+      ],
+      "positive_nonzero_ordered_basis_values": [
+        {
+          "m": 1,
+          "n": 11,
+          "value": 10
+        },
+        {
+          "m": 11,
+          "n": 1,
+          "value": 1
+        }
+      ],
+      "omega_terms": [
+        {
+          "coefficient": 3,
+          "m": 11,
+          "n": 1
+        },
+        {
+          "coefficient": 1,
+          "m": 2,
+          "n": 10
+        }
+      ],
+      "phi_omega": 3,
+      "phi_plus_omega": 3
+    },
+    {
+      "p": 13,
+      "field": "GF(13) (the same formulas work over every field of characteristic 13)",
+      "full_nonzero_ordered_basis_values": [
+        {
+          "m": 0,
+          "n": 14,
+          "value": 1
+        },
+        {
+          "m": 1,
+          "n": 13,
+          "value": 12
+        },
+        {
+          "m": 13,
+          "n": 1,
+          "value": 1
+        },
+        {
+          "m": 14,
+          "n": 0,
+          "value": 12
+        }
+      ],
+      "positive_nonzero_ordered_basis_values": [
+        {
+          "m": 1,
+          "n": 13,
+          "value": 12
+        },
+        {
+          "m": 13,
+          "n": 1,
+          "value": 1
+        }
+      ],
+      "omega_terms": [
+        {
+          "coefficient": 3,
+          "m": 13,
+          "n": 1
+        },
+        {
+          "coefficient": 1,
+          "m": 2,
+          "n": 12
+        }
+      ],
+      "phi_omega": 3,
+      "phi_plus_omega": 3
+    }
+  ]
+}

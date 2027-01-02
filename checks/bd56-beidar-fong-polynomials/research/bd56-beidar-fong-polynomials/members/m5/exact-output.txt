@@ -1,0 +1,15 @@
+F4 proper left-centralizer counterexample: PASS
+  w=2 satisfies w^2=w+1; f(X)=X^4-X vanishes on F_4; phi(x)=x^2.
+  phi(f(x))=0=phi(x)x^3+phi(x) for all x, but phi(w)=w+1 != w.
+M2(F2) nonproper counterexample:
+  ring homomorphisms (including zero): 7
+  ring antihomomorphisms (including zero): 7
+  distinct hom-or-antihom maps: 13
+  alpha(E11)=E12, alpha(other basis)=0: additive, preserves X+2X^2.
+  Exhaustive standard-form search: no lambda*sigma+mu*I representation. PASS
+M2(F2) derivation degree-sharpness check: PASS
+  f=X^3+Y^3, delta=id is an f-derivation; D-1=2=0 in F_2, but m-1=1 != 0.
+  F_2-linear derivations found: 8 ; representations id=d+central: 0
+Multidegree polarization finite-difference check on M2(F2): PASS
+  Delta_(u,v) (X^2Y+YX^2)|_{X=u,v,Y=z} = (uv+vu)z + z(uv+vu).
+ALL EXACT CHECKS PASSED

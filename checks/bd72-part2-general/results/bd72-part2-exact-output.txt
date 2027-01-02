@@ -1,0 +1,252 @@
+
+==============================================================================
+== python3 research/bd72/part2/check_char2_projection.py
+==============================================================================
+BD-72 d4 exact characteristic-2 certificate
+coefficient vectors: all=64, alpha=0=32, nonzero alpha=0=31
+T_2(F_2): dim=3, |M basis|=1, dimDer=2, dimZ=1, dim(Der+all central maps)=5
+  pi multiplicative on 9 basis pairs; MAM=0 on 3 basis triples
+  derivation/central Peirce checks passed; pi(e)=e; e noncentral; pi in Der+ALL central maps=False
+  pi is an f-derivation for all 64 coefficient vectors on all 27 basis triples per vector
+T_3(F_2): dim=6, |M basis|=2, dimDer=5, dimZ=1, dim(Der+all central maps)=11
+  pi multiplicative on 36 basis pairs; MAM=0 on 24 basis triples
+  derivation/central Peirce checks passed; pi(e)=e; e noncentral; pi in Der+ALL central maps=False
+  pi is an f-derivation for all 64 coefficient vectors on all 216 basis triples per vector
+T_4(F_2): dim=10, |M basis|=4, dimDer=9, dimZ=1, dim(Der+all central maps)=19
+  pi multiplicative on 100 basis pairs; MAM=0 on 160 basis triples
+  derivation/central Peirce checks passed; pi(e)=e; e noncentral; pi in Der+ALL central maps=False
+  pi is an f-derivation for all 64 coefficient vectors on all 1000 basis triples per vector
+BlockUpper(3,F_2): dim=5, |M basis|=3, dimDer=12, dimZ=1, dim(Der+all central maps)=17
+  pi multiplicative on 25 basis pairs; MAM=0 on 45 basis triples
+  derivation/central Peirce checks passed; pi(e)=e; e noncentral; pi in Der+ALL central maps=False
+  pi is an f-derivation for all 64 coefficient vectors on all 125 basis triples per vector
+ALL EXACT CHECKS PASSED
+Scope: these are representative finite certificates; the universal
+theorem and its nonstandardness proof are in proof.md.
+
+==============================================================================
+== python3 research/bd72/part2/check_char2_projection_independent.py
+==============================================================================
+T_2(F_2): independent nullspace method passed all 64 coefficient vectors
+T_2(F_2): exhaustive enumeration of 2^5 derivation/central sums excludes pi
+T_2(F_2): all-element method passed 64 forms x 512 element triples
+T_3(F_2): independent nullspace method passed all 64 coefficient vectors
+T_3(F_2): exhaustive enumeration of 2^11 derivation/central sums excludes pi
+ALL INDEPENDENT RECOMPUTATIONS PASSED
+
+==============================================================================
+== python3 research/bd72/part2/check_char2_larger_scan.py
+==============================================================================
+=== T_4(F_2) d=10 center=1 polys=31 time=1.85s ===
+    27: dimV=10 dimStd=13 dimSum=14 Der=9 Gam=4 V<=Std=False
+      e.g. {'123': 1, '132': 1}
+      e.g. {'123': 1, '213': 1}
+     1: dimV=11 dimStd=13 dimSum=15 Der=9 Gam=4 V<=Std=False
+      e.g. {'123': 1, '132': 1, '213': 1, '231': 1, '312': 1, '321': 1}
+     3: dimV=14 dimStd=13 dimSum=14 Der=9 Gam=4 V<=Std=False
+      e.g. {'132': 1, '213': 1, '231': 1, '312': 1}
+      e.g. {'123': 1, '132': 1, '231': 1, '321': 1}
+  T_4(F_2): all 31 forms have V_f not subset Std_f; patterns=3
+=== BlockUpper(4,F_2) d=6 center=1 polys=31 time=0.14s ===
+    24: dimV=21 dimStd=22 dimSum=23 Der=20 Gam=2 V<=Std=False
+      e.g. {'123': 1, '132': 1}
+      e.g. {'123': 1, '213': 1}
+     3: dimV=22 dimStd=22 dimSum=23 Der=20 Gam=2 V<=Std=False
+      e.g. {'132': 1, '231': 1}
+      e.g. {'213': 1, '312': 1}
+     3: dimV=23 dimStd=22 dimSum=23 Der=20 Gam=2 V<=Std=False
+      e.g. {'132': 1, '213': 1, '231': 1, '312': 1}
+      e.g. {'123': 1, '132': 1, '231': 1, '321': 1}
+     1: dimV=27 dimStd=22 dimSum=28 Der=20 Gam=2 V<=Std=False
+      e.g. {'123': 1, '132': 1, '213': 1, '231': 1, '312': 1, '321': 1}
+  BlockUpper(4,F_2): all 31 forms have V_f not subset Std_f; patterns=4
+=== BlockUpper(5,F_2) d=7 center=1 polys=31 time=0.48s ===
+    24: dimV=31 dimStd=32 dimSum=33 Der=30 Gam=2 V<=Std=False
+      e.g. {'123': 1, '132': 1}
+      e.g. {'123': 1, '213': 1}
+     3: dimV=32 dimStd=32 dimSum=33 Der=30 Gam=2 V<=Std=False
+      e.g. {'132': 1, '231': 1}
+      e.g. {'213': 1, '312': 1}
+     3: dimV=33 dimStd=32 dimSum=33 Der=30 Gam=2 V<=Std=False
+      e.g. {'132': 1, '213': 1, '231': 1, '312': 1}
+      e.g. {'123': 1, '132': 1, '231': 1, '321': 1}
+     1: dimV=38 dimStd=32 dimSum=39 Der=30 Gam=2 V<=Std=False
+      e.g. {'123': 1, '132': 1, '213': 1, '231': 1, '312': 1, '321': 1}
+  BlockUpper(5,F_2): all 31 forms have V_f not subset Std_f; patterns=4
+=== BlockUpper(6,F_2) d=8 center=1 polys=31 time=1.01s ===
+    24: dimV=43 dimStd=44 dimSum=45 Der=42 Gam=2 V<=Std=False
+      e.g. {'123': 1, '132': 1}
+      e.g. {'123': 1, '213': 1}
+     3: dimV=44 dimStd=44 dimSum=45 Der=42 Gam=2 V<=Std=False
+      e.g. {'132': 1, '231': 1}
+      e.g. {'213': 1, '312': 1}
+     3: dimV=45 dimStd=44 dimSum=45 Der=42 Gam=2 V<=Std=False
+      e.g. {'132': 1, '213': 1, '231': 1, '312': 1}
+      e.g. {'123': 1, '132': 1, '231': 1, '321': 1}
+     1: dimV=51 dimStd=44 dimSum=52 Der=42 Gam=2 V<=Std=False
+      e.g. {'123': 1, '132': 1, '213': 1, '231': 1, '312': 1, '321': 1}
+  BlockUpper(6,F_2): all 31 forms have V_f not subset Std_f; patterns=4
+=== Star5(F_2) d=9 center=1 polys=31 time=1.52s ===
+    27: dimV=9 dimStd=13 dimSum=14 Der=8 Gam=5 V<=Std=False
+      e.g. {'123': 1, '132': 1}
+      e.g. {'123': 1, '213': 1}
+     3: dimV=17 dimStd=13 dimSum=17 Der=8 Gam=5 V<=Std=False
+      e.g. {'132': 1, '213': 1, '231': 1, '312': 1}
+      e.g. {'123': 1, '132': 1, '231': 1, '321': 1}
+     1: dimV=17 dimStd=13 dimSum=22 Der=8 Gam=5 V<=Std=False
+      e.g. {'123': 1, '132': 1, '213': 1, '231': 1, '312': 1, '321': 1}
+  Star5(F_2): all 31 forms have V_f not subset Std_f; patterns=3
+=== Fork5(F_2) d=10 center=1 polys=31 time=2.65s ===
+    27: dimV=10 dimStd=14 dimSum=15 Der=9 Gam=5 V<=Std=False
+      e.g. {'123': 1, '132': 1}
+      e.g. {'123': 1, '213': 1}
+     1: dimV=15 dimStd=14 dimSum=20 Der=9 Gam=5 V<=Std=False
+      e.g. {'123': 1, '132': 1, '213': 1, '231': 1, '312': 1, '321': 1}
+     3: dimV=17 dimStd=14 dimSum=17 Der=9 Gam=5 V<=Std=False
+      e.g. {'132': 1, '213': 1, '231': 1, '312': 1}
+      e.g. {'123': 1, '132': 1, '231': 1, '321': 1}
+  Fork5(F_2): all 31 forms have V_f not subset Std_f; patterns=3
+ALL LARGER CHARACTERISTIC-2 SCANS PASSED
+
+==============================================================================
+== python3 research/bd72/part2/check_t2_symbolic.py
+==============================================================================
+PASS basis equations: 48 rows; e absent, only b+k occurs, C and all six s-forms match
+PASS nonzero f forces g=i=0: every c_l*g and c_l*i occurs alone
+PASS s-forms: rank 4; their one-dimensional solution is (t,-t,-t,t,t,-t)
+PASS explicit u=Cw1,v=Cw2 formulas in P,Q,T
+PASS Case 2: parametrization {c3: -c1 - c2, c4: c2, c5: -c1 - c2}
+  C2*w1=C2*w2=0; minors -4*c1**2 -4*c2**2 give rank 2 when char!=2
+  char 2: every C2 row is a multiple of (1,1,1,1), hence rank 1 for nonzero f
+PASS Case 3 parametrization: {c3: -c1 - c2 - lambda, c4: c2 + 2*lambda, c5: -c1 - c2 + lambda}
+  C3*(w1-w2)=0, so rank<=3
+  minor rows(0,2,7), cols(0,1,2) = -4*lambda*(c1 + c2)*(c2 + lambda)
+  minor rows(1,3,10), cols(0,1,2) = -4*lambda*(c1 - lambda)**2
+PASS alternating C has rank 1; every nonzero row is +/-(-t,0,0,-t)
+PASS char 2: column 1 = column 4; Case-1 support identities for columns 1 and 4
+PASS Case 3 char 2: columns (1,4) and (2,3) agree; w has six lambda entries on S
+  a has the six coefficient entries on S, so a,w dependent iff f is alternating
+ALL SYMBOLIC T2 CERTIFICATES PASSED
+
+==============================================================================
+== python3 research/bd72/part2/check_t2_finite_prime.py
+==============================================================================
+F_2: 31 projective nonzero forms; direct V_f and Std_f checks PASS
+  24 ('case1', False, 3, 2, 3, False, False, False, 5, 2)
+  3 ('case2', False, 1, 0, 5, False, True, False, 5, 4)
+  3 ('case3', False, 2, 1, 4, False, False, False, 5, 3)
+  1 ('case3', True, 1, 1, 6, False, False, False, 7, 3)
+F_3: 121 projective nonzero forms; direct V_f and Std_f checks PASS
+  36 ('case1', False, 3, 2, 3, False, False, False, 5, 2)
+  72 ('case1', False, 4, 2, 2, True, False, False, 4, 2)
+  4 ('case2', False, 2, 0, 4, True, True, True, 4, 4)
+  8 ('case3', False, 3, 1, 3, True, False, False, 4, 3)
+  1 ('case3', True, 1, 1, 6, False, False, False, 7, 3)
+F_5: 781 projective nonzero forms; direct V_f and Std_f checks PASS
+  150 ('case1', False, 3, 2, 3, False, False, False, 5, 2)
+  600 ('case1', False, 4, 2, 2, True, False, False, 4, 2)
+  6 ('case2', False, 2, 0, 4, True, True, True, 4, 4)
+  24 ('case3', False, 3, 1, 3, True, False, False, 4, 3)
+  1 ('case3', True, 1, 1, 6, False, False, False, 7, 3)
+F_7: 2801 projective nonzero forms; direct V_f and Std_f checks PASS
+  392 ('case1', False, 3, 2, 3, False, False, False, 5, 2)
+  2352 ('case1', False, 4, 2, 2, True, False, False, 4, 2)
+  8 ('case2', False, 2, 0, 4, True, True, True, 4, 4)
+  48 ('case3', False, 3, 1, 3, True, False, False, 4, 3)
+  1 ('case3', True, 1, 1, 6, False, False, False, 7, 3)
+ALL EXHAUSTIVE PRIME-FIELD T2 CLASSIFICATION CHECKS PASSED
+
+==============================================================================
+== python3 research/bd72/part2/check_t2_char2_fields.py
+==============================================================================
+GF(2^1): forms=31
+  count=   24 case,alt,rankC,rankW,dimV,contain=('case1', False, 3, 2, 3, False) example=(0, 0, 0, 0, 1, 1)
+  count=    3 case,alt,rankC,rankW,dimV,contain=('case2', False, 1, 0, 5, False) example=(0, 1, 1, 1, 1, 0)
+  count=    3 case,alt,rankC,rankW,dimV,contain=('case3', False, 2, 1, 4, False) example=(0, 0, 1, 0, 1, 0)
+  count=    1 case,alt,rankC,rankW,dimV,contain=('case3', True, 1, 1, 6, False) example=(1, 1, 1, 1, 1, 1)
+GF(2^2): forms=341
+  count=  320 case,alt,rankC,rankW,dimV,contain=('case1', False, 3, 2, 3, False) example=(0, 0, 0, 0, 1, 1)
+  count=    5 case,alt,rankC,rankW,dimV,contain=('case2', False, 1, 0, 5, False) example=(0, 1, 1, 1, 1, 0)
+  count=   15 case,alt,rankC,rankW,dimV,contain=('case3', False, 2, 1, 4, False) example=(0, 0, 1, 0, 1, 0)
+  count=    1 case,alt,rankC,rankW,dimV,contain=('case3', True, 1, 1, 6, False) example=(1, 1, 1, 1, 1, 1)
+GF(2^3): forms=4681
+  count= 4608 case,alt,rankC,rankW,dimV,contain=('case1', False, 3, 2, 3, False) example=(0, 0, 0, 0, 1, 1)
+  count=    9 case,alt,rankC,rankW,dimV,contain=('case2', False, 1, 0, 5, False) example=(0, 1, 1, 1, 1, 0)
+  count=   63 case,alt,rankC,rankW,dimV,contain=('case3', False, 2, 1, 4, False) example=(0, 0, 1, 0, 1, 0)
+  count=    1 case,alt,rankC,rankW,dimV,contain=('case3', True, 1, 1, 6, False) example=(1, 1, 1, 1, 1, 1)
+
+==============================================================================
+== python3 research/bd72/part2/check_t2_prime_counts.py
+==============================================================================
+Exact projective T_2(F_p) classification criterion for p=2,3,5,7,11,13
+p=2: forms=31, V_f subset Std_f never (all fail: 0 contained)
+p=3: forms=121, contained=84, case2=4, case3_nonalt=8, alt=1, case1_rank4=72, case1_bad=36
+p=5: forms=781, contained=630, case2=6, case3_nonalt=24, alt=1, case1_rank4=600, case1_bad=150
+p=7: forms=2801, contained=2408, case2=8, case3_nonalt=48, alt=1, case1_rank4=2352, case1_bad=392
+p=11: forms=16105, contained=14652, case2=12, case3_nonalt=120, alt=1, case1_rank4=14520, case1_bad=1452
+p=13: forms=30941, contained=28574, case2=14, case3_nonalt=168, alt=1, case1_rank4=28392, case1_bad=2366
+ALL T2 PRIME-FIELD CRITERION CHECKS PASSED
+
+==============================================================================
+== python3 research/bd72/part2/check_block_upper_symbolic.py
+==============================================================================
+symbolic identities: OK (Q|X=Y=Z, Q|alternating, char2 q0 in ker C)
+F_2: nonzero_vectors=31, kerC_subset_W=0, mismatches=0
+F_3: nonzero_vectors=242, kerC_subset_W=168, mismatches=0
+F_5: nonzero_vectors=3124, kerC_subset_W=2520, mismatches=0
+F_7: nonzero_vectors=16806, kerC_subset_W=14448, mismatches=0
+V=K^2 over F_3, f=z[x,y]: explicit nonstandard f-derivation verified
+ALL EXACT CHECKS PASSED
+
+==============================================================================
+== python3 research/bd72/part2/check_block_upper_direct.py
+==============================================================================
+Direct block-upper F_3 scans: 121 projective degree-3 forms
+  block_upper(m=1,F_3): dim=3, dimDer=2
+    count=36: V<=Std=False, dimV=3, dimStd=4, dimInt=2, dimSum=5
+    count=1: V<=Std=False, dimV=6, dimStd=4, dimInt=3, dimSum=7
+    count=72: V<=Std=True, dimV=2, dimStd=4, dimInt=2, dimSum=4
+    count=8: V<=Std=True, dimV=3, dimStd=4, dimInt=3, dimSum=4
+    count=4: V<=Std=True, dimV=4, dimStd=4, dimInt=4, dimSum=4
+  block_upper(m=2,F_3): dim=4, dimDer=6
+    count=36: V<=Std=False, dimV=7, dimStd=8, dimInt=6, dimSum=9
+    count=1: V<=Std=False, dimV=11, dimStd=8, dimInt=7, dimSum=12
+    count=72: V<=Std=True, dimV=6, dimStd=8, dimInt=6, dimSum=8
+    count=8: V<=Std=True, dimV=7, dimStd=8, dimInt=7, dimSum=8
+    count=4: V<=Std=True, dimV=8, dimStd=8, dimInt=8, dimSum=8
+  block_upper(m=3,F_3): dim=5, dimDer=12
+    count=36: V<=Std=False, dimV=13, dimStd=14, dimInt=12, dimSum=15
+    count=1: V<=Std=False, dimV=18, dimStd=14, dimInt=13, dimSum=19
+    count=72: V<=Std=True, dimV=12, dimStd=14, dimInt=12, dimSum=14
+    count=8: V<=Std=True, dimV=13, dimStd=14, dimInt=13, dimSum=14
+    count=4: V<=Std=True, dimV=14, dimStd=14, dimInt=14, dimSum=14
+ALL BLOCK-UPPER DIRECT F_3 SCANS PASSED
+
+==============================================================================
+== python3 research/bd72/part2/check_kernel_classification.py
+==============================================================================
+PASS U,V formulas; rows (3,4,6,7,9,10) of C(A,A,H,H)^T are exactly the six equations (3.1)
+PASS X=Y=Z parametrization; rows (3.3),(3.4) factor through P1,R1; common zero is alternating point
+PASS alternating vector: C*(0,1,0,0)^T=0 and rank C=1
+ALL KERNEL CLASSIFICATION IDENTITIES PASSED
+
+==============================================================================
+== python3 research/bd72/part2/check_tn_classification.py
+==============================================================================
+symbolic 18-equation substitution table: PASS
+alternating witness T_2: 27 basis triples; outside Der+all central maps: PASS
+alternating witness T_3: 216 basis triples; outside Der+all central maps: PASS
+alternating witness T_4: 1000 basis triples; outside Der+all central maps: PASS
+alternating witness T_5: 3375 basis triples; outside Der+all central maps: PASS
+cached solver vs original solver, all 121 T_3(F_3) forms: PASS
+T_3(F_3): 121 projective forms; derivation-only=116, Case-2 equality=4, alternating failure=1; elapsed=0.8s: PASS
+T_3(F_5): 781 projective forms; derivation-only=774, Case-2 equality=6, alternating failure=1; elapsed=4.9s: PASS
+T_3(F_7): 2801 projective forms; derivation-only=2792, Case-2 equality=8, alternating failure=1; elapsed=17.4s: PASS
+T_4(F_3): 121 projective forms; derivation-only=116, Case-2 equality=4, alternating failure=1; elapsed=11.5s: PASS
+T_4(F_5): 781 projective forms; derivation-only=774, Case-2 equality=6, alternating failure=1; elapsed=22.1s: PASS
+ALL m9 EXACT CHECKS PASSED in 90.5s
+
+==============================================================================
+== sage research/bd72/part2/check_q_minors.sage
+==============================================================================
+research/bd72/part2/reproduce.sh: line 13: sage: command not found

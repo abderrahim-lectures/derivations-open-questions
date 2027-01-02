@@ -1,0 +1,106 @@
+=== BD-42 exact counterexample verification ===
+A: associativity checked on all 8 basis triples (A^3 = 0).
+A: only basis pair with nonzero product is (a,a) -> b.
+A: zpd certificate: phi(x,y) = lam*u*s = tau(xy), tau(b)=lam, tau(a)=0.
+A: for n=2..10, orthogonally additive n-homogeneous polynomials are
+   exactly P(u a + v b) = c*u^n (checked by exact linear algebra).
+A: P_n(u,v)=u^n is orthogonally additive for n=2..10 (both branches u=0, s=0).
+A: x^2 = u^2 b and x^n = 0 for every n >= 3.
+A: for n >= 3, P_n(a)=1 while T(x^n)=0 identically, so P_n != T(x^n).
+A: for n=2, P_2(u,v)=c*u^2=T(x^2) with T(b)=c; every n=2 form is standard.
+N_3: associativity checked on all 27 basis triples (N_3^3 = 0).
+N_3: zpd certificate: phi(x,y)=lam*a*e=tau(xy), tau(w)=lam.
+N_3: all basis pairs except (u,v) have zero product.
+N_3: symmetric polar form has diagonal P_n(u,v,w)=u^{n-1}v (checked n=2..8).
+N_3: P_n(x+y)-P_n(x)-P_n(y)=0 whenever a*e=0 and d*b=0 (checked n=2..8).
+N_3: x^2=a b w, x^n=0 for n >= 3, while P_n(u+v)=1: not T(x^n).
+N_3: at n=2, P_2(u,v,w)=u v is standard: T(x^2)=T(ab w).
+Unitization: if X=(lam,x) has lam != 0, X is invertible when A^3=0;
+  Phi((lam,x),(mu,y)) = lam * coeff_a(y) vanishes on XY=0 but
+  Phi(1,a)=1 != 0 = Phi(a,1), so Phi != tau(XY): unitization is not zpd.
+ALL COUNTEREXAMPLE CHECKS PASSED
+=== Associativity and finite-dimensional zpd dimension tests ===
+A (a^2=b, other products 0): associative=True rank(mu)=1 dim(ker mu)=3 dim(span basis zero tensors)=3 certified_zpd_by_dimension=True
+B (e^2=e, z annihilator): associative=True rank(mu)=1 dim(ker mu)=3 dim(span basis zero tensors)=3 certified_zpd_by_dimension=True
+L2 (e^2=e, ef=f): associative=True rank(mu)=2 dim(ker mu)=2 dim(span basis zero tensors)=2 certified_zpd_by_dimension=True
+R2 (e^2=e, fe=f): associative=True rank(mu)=2 dim(ker mu)=2 dim(span basis zero tensors)=2 certified_zpd_by_dimension=True
+F x F: associative=True rank(mu)=2 dim(ker mu)=2 dim(span basis zero tensors)=2 certified_zpd_by_dimension=True
+zero 2-dim algebra: associative=True rank(mu)=0 dim(ker mu)=4 dim(span basis zero tensors)=4 certified_zpd_by_dimension=True
+dual numbers: associative=True rank(mu)=2 dim(ker mu)=2 dim(span basis zero tensors)=1 certified_zpd_by_dimension=False
+C over R: associative=True rank(mu)=2 dim(ker mu)=2 dim(span basis zero tensors)=0 certified_zpd_by_dimension=False
+
+=== Counterexample A: products ===
+xy = (0, s*u)  yx = (0, s*u)
+Basis-zero constraints give bilinear form phi(x,y) = c00*s*u
+zpd identity phi(x,y) = tau(xy) verified symbolically (tau(b)=lambda, tau(a)=0).
+A^3=0 verified symbolically: phi(xy,z)=phi(x,yz)=0 (property B).
+No left/right approximate identity: e*a=a*e=(0,e1) never equals a=(1,0).
+
+=== Orthogonal additivity and standard forms on A ===
+n=2: (u+s)^n - u^n - s^n is divisible by u*s (remainder 0) => OA on A.
+n=3: (u+s)^n - u^n - s^n is divisible by u*s (remainder 0) => OA on A.
+n=4: (u+s)^n - u^n - s^n is divisible by u*s (remainder 0) => OA on A.
+n=5: (u+s)^n - u^n - s^n is divisible by u*s (remainder 0) => OA on A.
+n=6: (u+s)^n - u^n - s^n is divisible by u*s (remainder 0) => OA on A.
+n=7: (u+s)^n - u^n - s^n is divisible by u*s (remainder 0) => OA on A.
+n=8: (u+s)^n - u^n - s^n is divisible by u*s (remainder 0) => OA on A.
+n=9: (u+s)^n - u^n - s^n is divisible by u*s (remainder 0) => OA on A.
+n=10: (u+s)^n - u^n - s^n is divisible by u*s (remainder 0) => OA on A.
+n=2: OA coefficients nullspace is exactly span of u^n.
+n=3: OA coefficients nullspace is exactly span of u^n.
+n=4: OA coefficients nullspace is exactly span of u^n.
+n=5: OA coefficients nullspace is exactly span of u^n.
+n=6: OA coefficients nullspace is exactly span of u^n.
+
+=== Powers x^n and standard forms ===
+n=2: x^2 = (0, u**2) => P_2=u^2 = T(x^2) with T(b)=1 (standard).
+n=3: x^n = 0 for all x.
+n=4: x^n = 0 for all x.
+n=5: x^n = 0 for all x.
+n=6: x^n = 0 for all x.
+n=7: x^n = 0 for all x.
+n=8: x^n = 0 for all x.
+P_n(a)=1 for every n; for n>=3 x^n=0, so no T satisfies P_n(x)=T(x^n).
+Polar form prod u_j is symmetric trilinear and has diagonal u^3.
+
+=== Non-zpd witnesses ===
+Dual numbers: (a*d)^2 reduces to 0 modulo <ac, ad+bc>; phi(1,eps)=1 vanishes on all zero products.
+Dual numbers: phi(1,eps)=1, phi(eps,1)=0 contradicts tau(xy).
+C over R: norm identity (ac-bd)^2+(ad+bc)^2=(a^2+b^2)(c^2+d^2);
+  over R zero product forces x=0 or y=0, hence phi(x,y)=a*d=0.
+C over R: phi(1,i)=1, phi(i,1)=0 contradicts tau(xy).
+
+ALL EXACT CHECKS PASSED
+xy = a*c + varepsilon*(a*d + b*c)
+C1 x=0 : product coordinates = (0, 0)
+C2 y=0 : product coordinates = (0, 0)
+C3 both in F*eps : product coordinates = (0, 0)
+C1 x=0 : beta = 0
+C2 y=0 : beta = 0
+C3 both in F*eps : beta = 0
+beta(1,eps) = 1
+beta(eps,1) = 0
+Thus beta cannot be tau(xy): both values would have to equal tau(eps).
+Formal OA defect before imposing xy=0: 6*a*b*d + 3*a*d**2 + 3*b**2*c + 6*b*c*d
+C1 x=0 : OA defect = 0
+C2 y=0 : OA defect = 0
+C3 both in F*eps : OA defect = 0
+x^3 = a**3 + 3*a**2*b*varepsilon
+P(x) = 3*a*b**2
+general T(x^3) = a**3*lambda + 3*a**2*b*mu
+P(x)-T(x^3) = -a**3*lambda - 3*a**2*b*mu + 3*a*b**2
+The a*b^2 coefficient is 3 in P and 0 in every T(x^3).
+ALL EXACT CHECKS PASSED
+T_2 over Q, n=2: orthogonally additive dimension 3, standard dimension 3, intersection 3, all standard: True
+T_2 over Q, n=3: orthogonally additive dimension 3, standard dimension 3, intersection 3, all standard: True
+T_2 over Q, n=4: orthogonally additive dimension 3, standard dimension 3, intersection 3, all standard: True
+T_2 over Q, n=5: orthogonally additive dimension 3, standard dimension 3, intersection 3, all standard: True
+T_2 over Q, n=6: orthogonally additive dimension 3, standard dimension 3, intersection 3, all standard: True
+T_2 over Q, n=7: orthogonally additive dimension 3, standard dimension 3, intersection 3, all standard: True
+T_2 over Q, n=8: orthogonally additive dimension 3, standard dimension 3, intersection 3, all standard: True
+ALL T2 POSITIVE CHECKS PASSED
+T_3(Q), n=4: k=1 rank 105 (x with nonzero orthogonal subspace: 7625)
+T_3(Q), n=4: final rank 120 of 126, nullity 6, standard subspace dimension 6
+ALL T3 N4 CHECKS PASSED
+ALL BD42 CHECKS PASSED
+WALL=178.29 EXIT=0

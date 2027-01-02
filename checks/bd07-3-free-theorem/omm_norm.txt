@@ -1,0 +1,9 @@
+truncated free algebra: word length <= 3 , dim T = 14 , dim H = 29
+degree-3 identity checked on all basis pairs: 841
+nonstandard degree-3 functional identity check PASSED
+M_3(F_3): total elements = 19683
+scalar-square elements = 341  non-scalar-square elements = 19342
+scalar elements = 3  non-scalar elements = 19680
+quadratic forms vanishing on non-scalar-square elements: rank = 45 / 45  nullity = 0
+cubic forms vanishing on non-scalar elements: rank = 165 / 165  nullity = 0
+M3_CRITICAL_FI_CHECK_PASSED

@@ -1,0 +1,232 @@
+== 1. Truncated polynomial algebras F[x]/(x^n) ==
+Theorem prediction: reflexive iff n<=2 or (n=3 and char F=2).
+  F_2[x]/(x^1)                           n=1 dimDer= 0 dimRef= 0 REFLEXIVE (expected REFLEXIVE)
+PASS: truncated F_2[x]/(x^1) matches theorem
+  F_2[x]/(x^2)                           n=2 dimDer= 2 dimRef= 2 REFLEXIVE (expected REFLEXIVE)
+PASS: truncated F_2[x]/(x^2) matches theorem
+PASS: T(p)=a_1*x is a derivation for F_2[x]/(x^2)
+  F_2[x]/(x^3)                           n=3 dimDer= 2 dimRef= 2 REFLEXIVE (expected REFLEXIVE)
+PASS: truncated F_2[x]/(x^3) matches theorem
+PASS: T(p)=a_1*x is a derivation for F_2[x]/(x^3)
+  F_2[x]/(x^4)                           n=4 dimDer= 4 dimRef= 6 NOT-REFLEXIVE (expected NOT-REFLEXIVE)
+PASS: truncated F_2[x]/(x^4) matches theorem
+PASS: T(p)=a_1*x is local non-derivation for F_2[x]/(x^4)
+  F_2[x]/(x^5)                           n=5 dimDer= 4 dimRef= 6 NOT-REFLEXIVE (expected NOT-REFLEXIVE)
+PASS: truncated F_2[x]/(x^5) matches theorem
+PASS: T(p)=a_1*x is local non-derivation for F_2[x]/(x^5)
+  F_2[x]/(x^6)                           n=6 dimDer= 6 dimRef=12 NOT-REFLEXIVE (expected NOT-REFLEXIVE)
+PASS: truncated F_2[x]/(x^6) matches theorem
+PASS: T(p)=a_1*x is local non-derivation for F_2[x]/(x^6)
+  F_3[x]/(x^1)                           n=1 dimDer= 0 dimRef= 0 REFLEXIVE (expected REFLEXIVE)
+PASS: truncated F_3[x]/(x^1) matches theorem
+  F_3[x]/(x^2)                           n=2 dimDer= 1 dimRef= 1 REFLEXIVE (expected REFLEXIVE)
+PASS: truncated F_3[x]/(x^2) matches theorem
+PASS: T(p)=a_1*x is a derivation for F_3[x]/(x^2)
+  F_3[x]/(x^3)                           n=3 dimDer= 3 dimRef= 5 NOT-REFLEXIVE (expected NOT-REFLEXIVE)
+PASS: truncated F_3[x]/(x^3) matches theorem
+PASS: T(p)=a_1*x is local non-derivation for F_3[x]/(x^3)
+  F_3[x]/(x^4)                           n=4 dimDer= 3 dimRef= 5 NOT-REFLEXIVE (expected NOT-REFLEXIVE)
+PASS: truncated F_3[x]/(x^4) matches theorem
+PASS: T(p)=a_1*x is local non-derivation for F_3[x]/(x^4)
+  F_3[x]/(x^5)                           n=5 dimDer= 4 dimRef= 8 NOT-REFLEXIVE (expected NOT-REFLEXIVE)
+PASS: truncated F_3[x]/(x^5) matches theorem
+PASS: T(p)=a_1*x is local non-derivation for F_3[x]/(x^5)
+  F_3[x]/(x^6)                           n=6 dimDer= 6 dimRef=16 NOT-REFLEXIVE (expected NOT-REFLEXIVE)
+PASS: truncated F_3[x]/(x^6) matches theorem
+PASS: T(p)=a_1*x is local non-derivation for F_3[x]/(x^6)
+  F_5[x]/(x^1)                           n=1 dimDer= 0 dimRef= 0 REFLEXIVE (expected REFLEXIVE)
+PASS: truncated F_5[x]/(x^1) matches theorem
+  F_5[x]/(x^2)                           n=2 dimDer= 1 dimRef= 1 REFLEXIVE (expected REFLEXIVE)
+PASS: truncated F_5[x]/(x^2) matches theorem
+PASS: T(p)=a_1*x is a derivation for F_5[x]/(x^2)
+  F_5[x]/(x^3)                           n=3 dimDer= 2 dimRef= 3 NOT-REFLEXIVE (expected NOT-REFLEXIVE)
+PASS: truncated F_5[x]/(x^3) matches theorem
+PASS: T(p)=a_1*x is local non-derivation for F_5[x]/(x^3)
+  F_5[x]/(x^4)                           n=4 dimDer= 3 dimRef= 6 NOT-REFLEXIVE (expected NOT-REFLEXIVE)
+PASS: truncated F_5[x]/(x^4) matches theorem
+PASS: T(p)=a_1*x is local non-derivation for F_5[x]/(x^4)
+  F_5[x]/(x^5)                           n=5 dimDer= 5 dimRef=14 NOT-REFLEXIVE (expected NOT-REFLEXIVE)
+PASS: truncated F_5[x]/(x^5) matches theorem
+PASS: T(p)=a_1*x is local non-derivation for F_5[x]/(x^5)
+  F_5[x]/(x^6)                           n=6 dimDer= 5 dimRef=14 NOT-REFLEXIVE (expected NOT-REFLEXIVE)
+PASS: truncated F_5[x]/(x^6) matches theorem
+PASS: T(p)=a_1*x is local non-derivation for F_5[x]/(x^6)
+  Q[x]/(x^1)                             n=1 dimDer= 0 dimRef= 0 REFLEXIVE (Q grid upper enclosure; equality certifies)
+PASS: Q[x]/(x^1) certified reflexive by enclosure equality
+  Q[x]/(x^2)                             n=2 dimDer= 1 dimRef= 1 REFLEXIVE (Q grid upper enclosure; equality certifies)
+PASS: Q[x]/(x^2) certified reflexive by enclosure equality
+  Q[x]/(x^3)                             n=3 dimDer= 2 dimRef= 3 NOT-REFLEXIVE (Q grid upper enclosure; equality certifies)
+PASS: Q[x]/(x^3) upper enclosure exceeds Der (consistent with non-reflexivity)
+PASS: Q[x]/(x^3) explicit T is not a derivation
+  Q[x]/(x^4)                             n=4 dimDer= 3 dimRef= 6 NOT-REFLEXIVE (Q grid upper enclosure; equality certifies)
+PASS: Q[x]/(x^4) upper enclosure exceeds Der (consistent with non-reflexivity)
+PASS: Q[x]/(x^4) explicit T is not a derivation
+
+== 2. The 4-dimensional algebra F[x,y]/(x^2,y^2) ==
+Claim: Der is NOT reflexive over every field; in char != 2 dims (4,5), char 2 dims (8,11).
+  F_2[x,y]/(x^2,y^2)                     n=4 dimDer= 8 dimRef=11 NOT-REFLEXIVE 
+PASS: expected (dimDer,dimRef)=(8,11) over F_2
+PASS: not reflexive over F_2
+PASS: T(w)=w is local non-derivation over F_2
+  F_3[x,y]/(x^2,y^2)                     n=4 dimDer= 4 dimRef= 5 NOT-REFLEXIVE 
+PASS: expected (dimDer,dimRef)=(4,5) over F_3
+PASS: not reflexive over F_3
+PASS: T(w)=w is local non-derivation over F_3
+  F_5[x,y]/(x^2,y^2)                     n=4 dimDer= 4 dimRef= 5 NOT-REFLEXIVE 
+PASS: expected (dimDer,dimRef)=(4,5) over F_5
+PASS: not reflexive over F_5
+PASS: T(w)=w is local non-derivation over F_5
+  Q[x,y]/(x^2,y^2)                       n=4 dimDer= 4 dimRef= 5 NOT-REFLEXIVE (Q grid upper enclosure)
+PASS: Q upper dimensions 4 and 5
+PASS: Q explicit T(w)=w is not a derivation
+
+== 3. Classification of unital algebras of dimension <= 3 ==
+Claim: all reflexive except F[x]/(x^3) in char != 2, and purely inseparable cubic fields in char 3.
+  F_2[x]/(x^1)                           n=1 dimDer= 0 dimRef= 0 REFLEXIVE [dim1 field]
+PASS: dim1 field over F_2: expected REFLEXIVE
+  (F_2[x]/(x^1)) x (F_2[x]/(x^1))        n=2 dimDer= 0 dimRef= 0 REFLEXIVE [dim2 F x F]
+PASS: dim2 F x F over F_2: expected REFLEXIVE
+  F_2[x]/(x^2)                           n=2 dimDer= 2 dimRef= 2 REFLEXIVE [dim2 dual numbers]
+PASS: dim2 dual numbers over F_2: expected REFLEXIVE
+  F_2^2=F_2[t]/([1, 1, 1])               n=2 dimDer= 0 dimRef= 0 REFLEXIVE [dim2 quadratic field]
+PASS: dim2 quadratic field over F_2: expected REFLEXIVE
+  F_2^3=F_2[t]/([1, 1, 0, 1])            n=3 dimDer= 0 dimRef= 0 REFLEXIVE [dim3 cubic field]
+PASS: dim3 cubic field over F_2: expected REFLEXIVE
+  (F_2[x]/(x^1)) x (F_2[x]/(x^2))        n=3 dimDer= 2 dimRef= 2 REFLEXIVE [dim3 F x dual]
+PASS: dim3 F x dual over F_2: expected REFLEXIVE
+  (F_2[x]/(x^1)) x (F_2^2=F_2[t]/([1, 1, 1])) n=3 dimDer= 0 dimRef= 0 REFLEXIVE [dim3 F x quad field]
+PASS: dim3 F x quad field over F_2: expected REFLEXIVE
+  F_2 + R^2_0 (R^2=0)                    n=3 dimDer= 4 dimRef= 4 REFLEXIVE [dim3 F[x,y]/(x,y)^2]
+PASS: dim3 F[x,y]/(x,y)^2 over F_2: expected REFLEXIVE
+  T_2(F_2)                               n=3 dimDer= 2 dimRef= 2 REFLEXIVE [dim3 T_2]
+PASS: dim3 T_2 over F_2: expected REFLEXIVE
+  F_2[x]/(x^3)                           n=3 dimDer= 2 dimRef= 2 REFLEXIVE [dim3 F[x]/(x^3)]
+PASS: dim3 F[x]/(x^3) over F_2: expected REFLEXIVE
+  F_3[x]/(x^1)                           n=1 dimDer= 0 dimRef= 0 REFLEXIVE [dim1 field]
+PASS: dim1 field over F_3: expected REFLEXIVE
+  (F_3[x]/(x^1)) x (F_3[x]/(x^1))        n=2 dimDer= 0 dimRef= 0 REFLEXIVE [dim2 F x F]
+PASS: dim2 F x F over F_3: expected REFLEXIVE
+  F_3[x]/(x^2)                           n=2 dimDer= 1 dimRef= 1 REFLEXIVE [dim2 dual numbers]
+PASS: dim2 dual numbers over F_3: expected REFLEXIVE
+  F_3^2=F_3[t]/([1, 0, 1])               n=2 dimDer= 0 dimRef= 0 REFLEXIVE [dim2 quadratic field]
+PASS: dim2 quadratic field over F_3: expected REFLEXIVE
+  F_3^3=F_3[t]/([1, 2, 0, 1])            n=3 dimDer= 0 dimRef= 0 REFLEXIVE [dim3 cubic field]
+PASS: dim3 cubic field over F_3: expected REFLEXIVE
+  (F_3[x]/(x^1)) x (F_3[x]/(x^2))        n=3 dimDer= 1 dimRef= 1 REFLEXIVE [dim3 F x dual]
+PASS: dim3 F x dual over F_3: expected REFLEXIVE
+  (F_3[x]/(x^1)) x (F_3^2=F_3[t]/([1, 0, 1])) n=3 dimDer= 0 dimRef= 0 REFLEXIVE [dim3 F x quad field]
+PASS: dim3 F x quad field over F_3: expected REFLEXIVE
+  F_3 + R^2_0 (R^2=0)                    n=3 dimDer= 4 dimRef= 4 REFLEXIVE [dim3 F[x,y]/(x,y)^2]
+PASS: dim3 F[x,y]/(x,y)^2 over F_3: expected REFLEXIVE
+  T_2(F_3)                               n=3 dimDer= 2 dimRef= 2 REFLEXIVE [dim3 T_2]
+PASS: dim3 T_2 over F_3: expected REFLEXIVE
+  F_3[x]/(x^3)                           n=3 dimDer= 3 dimRef= 5 NOT-REFLEXIVE [dim3 F[x]/(x^3)]
+PASS: dim3 F[x]/(x^3) over F_3: expected NOT-REFLEXIVE
+  F_5[x]/(x^1)                           n=1 dimDer= 0 dimRef= 0 REFLEXIVE [dim1 field]
+PASS: dim1 field over F_5: expected REFLEXIVE
+  (F_5[x]/(x^1)) x (F_5[x]/(x^1))        n=2 dimDer= 0 dimRef= 0 REFLEXIVE [dim2 F x F]
+PASS: dim2 F x F over F_5: expected REFLEXIVE
+  F_5[x]/(x^2)                           n=2 dimDer= 1 dimRef= 1 REFLEXIVE [dim2 dual numbers]
+PASS: dim2 dual numbers over F_5: expected REFLEXIVE
+  F_5^2=F_5[t]/([3, 0, 1])               n=2 dimDer= 0 dimRef= 0 REFLEXIVE [dim2 quadratic field]
+PASS: dim2 quadratic field over F_5: expected REFLEXIVE
+  (F_5[x]/(x^1)) x (F_5[x]/(x^2))        n=3 dimDer= 1 dimRef= 1 REFLEXIVE [dim3 F x dual]
+PASS: dim3 F x dual over F_5: expected REFLEXIVE
+  (F_5[x]/(x^1)) x (F_5^2=F_5[t]/([3, 0, 1])) n=3 dimDer= 0 dimRef= 0 REFLEXIVE [dim3 F x quad field]
+PASS: dim3 F x quad field over F_5: expected REFLEXIVE
+  F_5 + R^2_0 (R^2=0)                    n=3 dimDer= 4 dimRef= 4 REFLEXIVE [dim3 F[x,y]/(x,y)^2]
+PASS: dim3 F[x,y]/(x,y)^2 over F_5: expected REFLEXIVE
+  T_2(F_5)                               n=3 dimDer= 2 dimRef= 2 REFLEXIVE [dim3 T_2]
+PASS: dim3 T_2 over F_5: expected REFLEXIVE
+  F_5[x]/(x^3)                           n=3 dimDer= 2 dimRef= 3 NOT-REFLEXIVE [dim3 F[x]/(x^3)]
+PASS: dim3 F[x]/(x^3) over F_5: expected NOT-REFLEXIVE
+ -- characteristic 3 purely inseparable cubic field F_3(u)[b]/(b^3-u) --
+PASS: char 3: dim_{F_3(u)} Der(F_3(u)[b]/(b^3-u)) = 3
+PASS: char 3 cubic: T(b^2)=1, T(b)=0 is not a derivation
+PASS: char 3 cubic: evaluation at b is surjective and matches T
+PASS: char 3 cubic: evaluation at b^2 is surjective and matches T
+PASS: char 3 cubic: evaluation at b+b^2 is surjective and matches T
+  Q[x]/(x^1)                             n=1 dimDer= 0 dimRef= 0 REFLEXIVE [Q: dim1 Q]
+PASS: Q dim1 Q: enclosure equality certifies reflexivity
+  (Q[x]/(x^1)) x (Q[x]/(x^1))            n=2 dimDer= 0 dimRef= 0 REFLEXIVE [Q: dim2 Q x Q]
+PASS: Q dim2 Q x Q: enclosure equality certifies reflexivity
+  Q[x]/(x^2)                             n=2 dimDer= 1 dimRef= 1 REFLEXIVE [Q: dim2 dual numbers]
+PASS: Q dim2 dual numbers: enclosure equality certifies reflexivity
+  (Q[x]/(x^1)) x (Q[x]/(x^2))            n=3 dimDer= 1 dimRef= 1 REFLEXIVE [Q: dim3 Q x dual]
+PASS: Q dim3 Q x dual: enclosure equality certifies reflexivity
+  Q + R^2_0 (R^2=0)                      n=3 dimDer= 4 dimRef= 4 REFLEXIVE [Q: dim3 Q[x,y]/(x,y)^2]
+PASS: Q dim3 Q[x,y]/(x,y)^2: enclosure equality certifies reflexivity
+  T_2(Q)                                 n=3 dimDer= 2 dimRef= 2 REFLEXIVE [Q: dim3 T_2]
+PASS: Q dim3 T_2: enclosure equality certifies reflexivity
+  Q[x]/(x^3)                             n=3 dimDer= 2 dimRef= 3 NOT-REFLEXIVE [Q: dim3 Q[x]/(x^3)]
+PASS: Q dim3 Q[x]/(x^3): enclosure exceeds Der
+PASS: Q F[x]/(x^3) explicit T non-derivation
+
+== 4. Positive families and group-algebra examples ==
+ -- field F_2 --
+  M_2(F_2)                               n=4 dimDer= 3 dimRef= 3 REFLEXIVE [M_2(F)]
+PASS: M_2(F) over F_2: expected REFLEXIVE
+  T_3(F_2)                               n=6 dimDer= 5 dimRef= 5 REFLEXIVE [T_3(F)]
+PASS: T_3(F) over F_2: expected REFLEXIVE
+  F_2 + R^3_0 (R^2=0)                    n=4 dimDer= 9 dimRef= 9 REFLEXIVE [rad-square-zero F+R^3 (dim4)]
+PASS: rad-square-zero F+R^3 (dim4) over F_2: expected REFLEXIVE
+  Kronecker                              n=4 dimDer= 6 dimRef= 6 REFLEXIVE [Kronecker path algebra (rad sq zero)]
+PASS: Kronecker path algebra (rad sq zero) over F_2: expected REFLEXIVE
+  F[C_2]                                 n=2 dimDer= 2 dimRef= 2 REFLEXIVE [F[C_2]]
+PASS: F[C_2] over F_2: expected REFLEXIVE
+  F[C_3]                                 n=3 dimDer= 0 dimRef= 0 REFLEXIVE [F[C_3]]
+PASS: F[C_3] over F_2: expected REFLEXIVE
+  F[C_4]                                 n=4 dimDer= 4 dimRef= 6 NOT-REFLEXIVE [F[C_4]]
+PASS: F[C_4] over F_2: expected NOT-REFLEXIVE
+  F[V_4]                                 n=4 dimDer= 8 dimRef=11 NOT-REFLEXIVE [F[V_4]]
+PASS: F[V_4] over F_2: expected NOT-REFLEXIVE
+  F_2[S_3]                               n=6 dimDer= 5 dimRef= 5 REFLEXIVE [F_2[S_3]]
+PASS: F_2[S_3] over F_2: expected REFLEXIVE
+  I(diamond,F_2)                         n=9 dimDer= 8 dimRef= 8 REFLEXIVE [incidence diamond (dim9)]
+PASS: incidence diamond (dim9) over F_2: expected REFLEXIVE
+ -- field F_3 --
+  M_2(F_3)                               n=4 dimDer= 3 dimRef= 3 REFLEXIVE [M_2(F)]
+PASS: M_2(F) over F_3: expected REFLEXIVE
+  T_3(F_3)                               n=6 dimDer= 5 dimRef= 5 REFLEXIVE [T_3(F)]
+PASS: T_3(F) over F_3: expected REFLEXIVE
+  F_3 + R^3_0 (R^2=0)                    n=4 dimDer= 9 dimRef= 9 REFLEXIVE [rad-square-zero F+R^3 (dim4)]
+PASS: rad-square-zero F+R^3 (dim4) over F_3: expected REFLEXIVE
+  Kronecker                              n=4 dimDer= 6 dimRef= 6 REFLEXIVE [Kronecker path algebra (rad sq zero)]
+PASS: Kronecker path algebra (rad sq zero) over F_3: expected REFLEXIVE
+  F[C_2]                                 n=2 dimDer= 0 dimRef= 0 REFLEXIVE [F[C_2]]
+PASS: F[C_2] over F_3: expected REFLEXIVE
+  F[C_3]                                 n=3 dimDer= 3 dimRef= 5 NOT-REFLEXIVE [F[C_3]]
+PASS: F[C_3] over F_3: expected NOT-REFLEXIVE
+  F[C_4]                                 n=4 dimDer= 0 dimRef= 0 REFLEXIVE [F[C_4]]
+PASS: F[C_4] over F_3: expected REFLEXIVE
+  F[V_4]                                 n=4 dimDer= 0 dimRef= 0 REFLEXIVE [F[V_4]]
+PASS: F[V_4] over F_3: expected REFLEXIVE
+ -- field F_5 --
+  M_2(F_5)                               n=4 dimDer= 3 dimRef= 3 REFLEXIVE [M_2(F)]
+PASS: M_2(F) over F_5: expected REFLEXIVE
+  T_3(F_5)                               n=6 dimDer= 5 dimRef= 5 REFLEXIVE [T_3(F)]
+PASS: T_3(F) over F_5: expected REFLEXIVE
+  F_5 + R^3_0 (R^2=0)                    n=4 dimDer= 9 dimRef= 9 REFLEXIVE [rad-square-zero F+R^3 (dim4)]
+PASS: rad-square-zero F+R^3 (dim4) over F_5: expected REFLEXIVE
+  Kronecker                              n=4 dimDer= 6 dimRef= 6 REFLEXIVE [Kronecker path algebra (rad sq zero)]
+PASS: Kronecker path algebra (rad sq zero) over F_5: expected REFLEXIVE
+  F[C_2]                                 n=2 dimDer= 0 dimRef= 0 REFLEXIVE [F[C_2]]
+PASS: F[C_2] over F_5: expected REFLEXIVE
+  F[C_3]                                 n=3 dimDer= 0 dimRef= 0 REFLEXIVE [F[C_3]]
+PASS: F[C_3] over F_5: expected REFLEXIVE
+  F[C_4]                                 n=4 dimDer= 0 dimRef= 0 REFLEXIVE [F[C_4]]
+PASS: F[C_4] over F_5: expected REFLEXIVE
+  F[V_4]                                 n=4 dimDer= 0 dimRef= 0 REFLEXIVE [F[V_4]]
+PASS: F[V_4] over F_5: expected REFLEXIVE
+
+== 5. Symbolic certificates over Q (truncated polynomials and F[x,y]/(x^2,y^2)) ==
+PASS: symbolic Q: d_q(p)=a_1 x for all p in Q(a0..a2)[x]/(x^3)
+PASS: symbolic Q: d_q(p)=a_1 x for all p in Q(a0..a3)[x]/(x^4)
+PASS: symbolic Q: d_q(p)=a_1 x for all p in Q(a0..a4)[x]/(x^5)
+PASS: symbolic Q: (mu,nu)!=(0,0) witness parameters exist (char != 2)
+PASS: symbolic Q: mu=nu=0 witness d(z)=rho*w (char != 2)
+PASS: Q[x]/(x^3): T(1)=T(x)=0,T(x^2)=x^2 is not a derivation
+PASS: Q[x,y]/(x^2,y^2): T(w)=w is not a derivation
+
+Total elapsed: 14.72s
+=== ALL BD-74 EXACT CHECKS PASSED ===

@@ -1,0 +1,8 @@
++ set -euo pipefail
+++ dirname reproduce.sh
++ cd .
++ out=../../results/bd63-singular-matrix-spaces-exact-output.txt
++ tmp=../../results/bd63-singular-matrix-spaces-exact-output.txt.tmp
++ trap 'rm -f "$tmp"' EXIT
+Command exited with non-zero status 2
+WALL=54.34

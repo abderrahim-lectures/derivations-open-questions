@@ -1,0 +1,116 @@
+=== BD-57 explicit example checks (exact arithmetic) ===
+F2^1 abelian     F=F2  n=1 M= 1 K= 1 C= 0 C+= 1 Z= 0 B= 0 K'= 0 H2= 0 int= 0 sum= 0 delta= 0 zpd=1 cc=1 B<=K'=1 K'<=B=1 C+K=M=1
+F2^2 abelian     F=F2  n=2 M= 4 K= 4 C= 1 C+= 3 Z= 1 B= 0 K'= 1 H2= 1 int= 0 sum= 1 delta= 0 zpd=1 cc=0 B<=K'=1 K'<=B=0 C+K=M=1
+F3^2 abelian     F=F3  n=2 M= 4 K= 4 C= 3 C+= 3 Z= 1 B= 0 K'= 1 H2= 1 int= 0 sum= 1 delta= 0 zpd=1 cc=0 B<=K'=1 K'<=B=0 C+K=M=1
+Q^2 abelian      F=Q   n=2 M= 4 K= 4 C= 3 C+= 3 Z= 1 B= 0 K'= 1 H2= 1 int= 0 sum= 1 delta= 0 zpd=1 cc=0 B<=K'=1 K'<=B=0 C+K=M=1
+h3               F=Q   n=3 M= 8 K= 8 C= 6 C+= 6 Z= 2 B= 0 K'= 2 H2= 2 int= 0 sum= 2 delta= 0 zpd=1 cc=0 B<=K'=1 K'<=B=0 C+K=M=1
+h3               F=F2  n=3 M= 8 K= 8 C= 4 C+= 6 Z= 2 B= 0 K'= 2 H2= 2 int= 0 sum= 2 delta= 0 zpd=1 cc=0 B<=K'=1 K'<=B=0 C+K=M=1
+h3               F=F3  n=3 M= 8 K= 8 C= 6 C+= 6 Z= 2 B= 0 K'= 2 H2= 2 int= 0 sum= 2 delta= 0 zpd=1 cc=0 B<=K'=1 K'<=B=0 C+K=M=1
+h5               F=F2  n=5 M=24 K=24 C=15 C+=19 Z= 9 B= 4 K'= 9 H2= 5 int= 4 sum= 9 delta= 0 zpd=1 cc=0 B<=K'=1 K'<=B=0 C+K=M=1
+filiform4        F=F2  n=4 M=14 K=14 C= 9 C+=12 Z= 4 B= 2 K'= 4 H2= 2 int= 2 sum= 4 delta= 0 zpd=1 cc=0 B<=K'=1 K'<=B=0 C+K=M=1
+filiform4        F=F3  n=4 M=14 K=14 C=12 C+=12 Z= 4 B= 2 K'= 4 H2= 2 int= 2 sum= 4 delta= 0 zpd=1 cc=0 B<=K'=1 K'<=B=0 C+K=M=1
+sl2              F=Q   n=3 M= 6 K= 6 C= 6 C+= 6 Z= 0 B= 0 K'= 0 H2= 0 int= 0 sum= 0 delta= 0 zpd=1 cc=1 B<=K'=1 K'<=B=1 C+K=M=1
+age(1)=b(2)      F=Q   n=4 M=13 K=12 C=12 C+=12 Z= 3 B= 2 K'= 2 H2= 1 int= 1 sum= 3 delta= 0 zpd=0 cc=0 B<=K'=0 K'<=B=0 C+K=M=1
+age(1)=b(2)      F=F2  n=4 M=14 K=14 C= 9 C+=12 Z= 4 B= 2 K'= 4 H2= 2 int= 2 sum= 4 delta= 0 zpd=1 cc=0 B<=K'=1 K'<=B=0 C+K=M=1
+age(1)=b(2)      F=F3  n=4 M=13 K=12 C=11 C+=11 Z= 3 B= 1 K'= 2 H2= 2 int= 0 sum= 3 delta= 0 zpd=0 cc=0 B<=K'=0 K'<=B=0 C+K=M=1
+L5               F=F2  n=5 M=22 K=21 C=16 C+=19 Z= 7 B= 4 K'= 6 H2= 3 int= 4 sum= 6 delta= 1 zpd=0 cc=0 B<=K'=1 K'<=B=0 C+K=M=0
+L5               F=F3  n=5 M=22 K=21 C=19 C+=19 Z= 7 B= 4 K'= 6 H2= 3 int= 4 sum= 6 delta= 1 zpd=0 cc=0 B<=K'=1 K'<=B=0 C+K=M=0
+L5               F=Q   n=5 M=22 K=21 C=19 C+=19 Z= 7 B= 4 K'= 6 H2= 3 int= 4 sum= 6 delta= 1 zpd=0 cc=0 B<=K'=1 K'<=B=0 C+K=M=0
+Q                F=F2  n=4 M=13 K=12 C=10 C+=13 Z= 3 B= 3 K'= 2 H2= 0 int= 2 sum= 3 delta= 0 zpd=0 cc=1 B<=K'=0 K'<=B=1 C+K=M=1
+E6               F=F2  n=6 M=32 K=32 C=25 C+=28 Z=11 B= 7 K'=11 H2= 4 int= 7 sum=11 delta= 0 zpd=1 cc=0 B<=K'=1 K'<=B=0 C+K=M=1
+E6               F=F3  n=6 M=32 K=32 C=28 C+=28 Z=11 B= 7 K'=11 H2= 4 int= 7 sum=11 delta= 0 zpd=1 cc=0 B<=K'=1 K'<=B=0 C+K=M=1
+N3(1)            F=F3  n=4 M=13 K=12 C=13 C+=13 Z= 3 B= 3 K'= 2 H2= 0 int= 2 sum= 3 delta= 0 zpd=0 cc=1 B<=K'=0 K'<=B=1 C+K=M=1
+N2               F=F3  n=4 M=13 K=12 C=11 C+=11 Z= 3 B= 1 K'= 2 H2= 2 int= 0 sum= 3 delta= 0 zpd=0 cc=0 B<=K'=0 K'<=B=0 C+K=M=1
+free2step3       F=F2  n=6 M=33 K=33 C=22 C+=25 Z=12 B= 4 K'=12 H2= 8 int= 4 sum=12 delta= 0 zpd=1 cc=0 B<=K'=1 K'<=B=0 C+K=M=1
+
+=== explicit counterexamples and certificates ===
+F2^1 (abelian)   F=F2  n=1 M= 1 K= 1 C= 0 C+= 1 Z= 0 B= 0 K'= 0 H2= 0 int= 0 sum= 0 delta= 0 zpd=1 cc=1 B<=K'=1 K'<=B=1 C+K=M=1
+  Remark 2.4 characteristic-2 counterexample: F_2 one-dimensional abelian has H^2=0 and span C_L=0 != M_L=F_2(e tensor e).
+L5               F=Q   n=5 M=22 K=21 C=19 C+=19 Z= 7 B= 4 K'= 6 H2= 3 int= 4 sum= 6 delta= 1 zpd=0 cc=0 B<=K'=1 K'<=B=0 C+K=M=0
+  L5 cocycle certificate over Q: phi_5 is a cocycle, vanishes on K'_L, phi_5(e1^e4-e2^e3)=1 with e1^e4-e2^e3 in Z_2; delta=1.
+L5               F=F2  n=5 M=22 K=21 C=16 C+=19 Z= 7 B= 4 K'= 6 H2= 3 int= 4 sum= 6 delta= 1 zpd=0 cc=0 B<=K'=1 K'<=B=0 C+K=M=0
+  L5 cocycle certificate over F2: phi_5 is a cocycle, vanishes on K'_L, phi_5(e1^e4-e2^e3)=1 with e1^e4-e2^e3 in Z_2; delta=1.
+L5               F=F3  n=5 M=22 K=21 C=19 C+=19 Z= 7 B= 4 K'= 6 H2= 3 int= 4 sum= 6 delta= 1 zpd=0 cc=0 B<=K'=1 K'<=B=0 C+K=M=0
+  L5 cocycle certificate over F3: phi_5 is a cocycle, vanishes on K'_L, phi_5(e1^e4-e2^e3)=1 with e1^e4-e2^e3 in Z_2; delta=1.
+Q (F2)           F=F2  n=4 M=13 K=12 C=10 C+=13 Z= 3 B= 3 K'= 2 H2= 0 int= 2 sum= 3 delta= 0 zpd=0 cc=1 B<=K'=0 K'<=B=1 C+K=M=1
+  Q over F_2: the alternating form phi_Q(h,v)=1 vanishes on K'_L and is nonzero on h^v+e^u in Z_2; H^2(Q,F_2)=0, so Q is centrally closed but not zpd.
+  phi_Q fails the 2-cocycle identity on (h,e,u), as forced by H^2(Q,F_2)=0.
+E6               F=F2  n=6 M=32 K=32 C=25 C+=28 Z=11 B= 7 K'=11 H2= 4 int= 7 sum=11 delta= 0 zpd=1 cc=0 B<=K'=1 K'<=B=0 C+K=M=1
+E6               F=F3  n=6 M=32 K=32 C=28 C+=28 Z=11 B= 7 K'=11 H2= 4 int= 7 sum=11 delta= 0 zpd=1 cc=0 B<=K'=1 K'<=B=0 C+K=M=1
+  E6 is zpd over F_2 and F_3 with non-zpd quotient L5 and H^2 dimension 4.
+age(1)=b(2)      F=Q   n=4 M=13 K=12 C=12 C+=12 Z= 3 B= 2 K'= 2 H2= 1 int= 1 sum= 3 delta= 0 zpd=0 cc=0 B<=K'=0 K'<=B=0 C+K=M=1
+age(1)=b(2)      F=F2  n=4 M=14 K=14 C= 9 C+=12 Z= 4 B= 2 K'= 4 H2= 2 int= 2 sum= 4 delta= 0 zpd=1 cc=0 B<=K'=1 K'<=B=0 C+K=M=1
+age(1)=b(2)      F=F3  n=4 M=13 K=12 C=11 C+=11 Z= 3 B= 1 K'= 2 H2= 2 int= 0 sum= 3 delta= 0 zpd=0 cc=0 B<=K'=0 K'<=B=0 C+K=M=1
+N3(1) F3         F=F3  n=4 M=13 K=12 C=13 C+=13 Z= 3 B= 3 K'= 2 H2= 0 int= 2 sum= 3 delta= 0 zpd=0 cc=1 B<=K'=0 K'<=B=1 C+K=M=1
+  N3(1) over F_3 is centrally closed, not zpd, with K' < B_2 = Z_2 (char != 2).
+N2 F3            F=F3  n=4 M=13 K=12 C=11 C+=11 Z= 3 B= 1 K'= 2 H2= 2 int= 0 sum= 3 delta= 0 zpd=0 cc=0 B<=K'=0 K'<=B=0 C+K=M=1
+  age(1) over F_3 has B_2 cap K'=0, age(1) over Q has dim(B_2 cap K')=1; both have B_2+K'=Z_2.
+
+=== direct sums and unbounded delta ===
+h3+h3            F=F2  n=6 M=34 K=34 C=22 C+=26 Z=13 B= 5 K'=13 H2= 8 int= 5 sum=13 delta= 0 zpd=1 cc=0 B<=K'=1 K'<=B=0 C+K=M=1
+L5+h3            F=F2  n=8 M=60 K=59 C=46 C+=51 Z=24 B=15 K'=23 H2= 9 int=15 sum=23 delta= 1 zpd=0 cc=0 B<=K'=1 K'<=B=0 C+K=M=0
+L5+L5            F=F2  n=10 M=94 K=92 C=78 C+=84 Z=39 B=29 K'=37 H2=10 int=29 sum=37 delta= 2 zpd=0 cc=0 B<=K'=1 K'<=B=0 C+K=M=0
+  L5+L5 over F_2: exact delta = 2, with B_2 < K' < Z_2 strict.
+  General theorem: delta(L1 direct_sum L2) = delta(L1)+delta(L2); hence delta(L5^k)=k for every k >= 0 and every field.
+
+=== ALL BD-57 EXAMPLE CHECKS PASSED ===
+two-step algebra m=2,r=1 over F_2: dim=9, dim[L,L]=5, dimZ2=31, dimB2=14, dimK'=30, dim(B2+K')=30, codim=1
+=== BD-57 TWO-STEP CODIMENSION CHECK PASSED ===
+=== BD-57 F_2 4-dimensional census audit ===
+census SHA-256: 7493bffead1a81e4374edbb84a7fe1e2f8aadcafea0ce2c9132d5100531fc9aa
+23 GL_4(F_2)-orbits, orbit sizes sum to 34336 = number of Jacobi tables
+code   names         M  K  C C+  Z  B K' int sum H2 delta zpd cc B<=K' K'<=B pattern
+     0 L1            16 16  6 10  6  0  6  0  6  6  0  1  0  1  0 B=0<K'=Z
+     1 L4            15 15  8 12  5  2  5  2  5  3  0  1  0  1  0 B<K'=Z
+     4 L2,gl2        15 15  8 11  5  1  5  1  5  4  0  1  0  1  0 B<K'=Z
+    36 -             14 14  9 12  4  2  4  2  4  2  0  1  0  1  0 B<K'=Z
+    38 -             14 14  9 13  4  3  4  3  4  1  0  1  0  1  0 B<K'=Z
+    40 L3            14 14  9 12  4  2  4  2  4  2  0  1  0  1  0 B<K'=Z
+    42 L7            14 14  9 12  4  2  4  2  4  2  0  1  0  1  0 B<K'=Z
+    66 L5            14 14  8 12  4  2  4  2  4  2  0  1  0  1  0 B<K'=Z
+   584 L8            13 13  8 11  3  1  3  1  3  2  0  1  0  1  0 B<K'=Z
+   586 -             13 13  9 13  3  3  3  3  3  0  0  1  1  1  1 B=K'=Z
+   588 L9            13 13  9 12  3  2  3  2  3  1  0  1  0  1  0 B<K'=Z
+   620 -             13 13  9 13  3  3  3  3  3  0  0  1  1  1  1 B=K'=Z
+   622 -             13 13  9 13  3  3  3  3  3  0  0  1  1  1  1 B=K'=Z
+  2114 L6            13 13  6 10  3  0  3  0  3  3  0  1  0  1  0 B=0<K'=Z
+  4132 W1_char2      13 13 10 13  3  3  3  3  3  0  0  1  1  1  1 B=K'=Z
+  4136 N4            13 13 10 13  3  3  3  3  3  0  0  1  1  1  1 B=K'=Z
+  8216 N2            13 13 10 13  3  3  3  3  3  0  0  1  1  1  1 B=K'=Z
+  8448 N1            14 14  9 13  4  3  4  3  4  1  0  1  0  1  0 B<K'=Z
+  8720 -             14 14  9 12  4  2  4  2  4  2  0  1  0  1  0 B<K'=Z
+  8724 W2_char2      13 12 10 13  3  3  2  2  3  0  0  0  1  0  1 K'<B=Z
+  8728 N5_char2      13 12 10 13  3  3  2  2  3  0  0  0  1  0  1 K'<B=Z
+ 34854 N3            13 12 10 13  3  3  2  2  3  0  0  0  1  0  1 K'<B=Z
+ 74512 -             14 14  9 13  4  3  4  3  4  1  0  1  0  1  0 B<K'=Z
+summary: zpd=20, centrally_closed=9, both=6, delta>0 classes=0
+all 23 orbits are Lie algebras; census fields match; all delta=0; non-zpd classes are exactly the 3 centrally closed K'<B=Z classes.
+=== ALL BD-57 F2 DIM-4 CENSUS CHECKS PASSED ===
+=== BD-57 exhaustive labeled-table checks in dimension <= 3 ===
+F_2, dim 1: total tables=1, Lie tables=1, zpd=1, delta>0=0
+    (Z=0, B=0, K'=0, B cap K'=0, H2=0, zpd=1, cc=1): 1 tables
+F_2, dim 2: total tables=4, Lie tables=4, zpd=4, delta>0=0
+    (Z=0, B=0, K'=0, B cap K'=0, H2=0, zpd=1, cc=1): 3 tables
+    (Z=1, B=0, K'=1, B cap K'=0, H2=1, zpd=1, cc=0): 1 tables
+F_2, dim 3: total tables=512, Lie tables=120, zpd=120, delta>0=0
+    (Z=0, B=0, K'=0, B cap K'=0, H2=0, zpd=1, cc=1): 28 tables
+    (Z=1, B=0, K'=1, B cap K'=0, H2=1, zpd=1, cc=0): 28 tables
+    (Z=1, B=1, K'=1, B cap K'=1, H2=0, zpd=1, cc=1): 14 tables
+    (Z=2, B=0, K'=2, B cap K'=0, H2=2, zpd=1, cc=0): 7 tables
+    (Z=2, B=1, K'=2, B cap K'=1, H2=1, zpd=1, cc=0): 42 tables
+    (Z=3, B=0, K'=3, B cap K'=0, H2=3, zpd=1, cc=0): 1 tables
+F_3, dim 1: total tables=1, Lie tables=1, zpd=1, delta>0=0
+    (Z=0, B=0, K'=0, B cap K'=0, H2=0, zpd=1, cc=1): 1 tables
+F_3, dim 2: total tables=9, Lie tables=9, zpd=9, delta>0=0
+    (Z=0, B=0, K'=0, B cap K'=0, H2=0, zpd=1, cc=1): 8 tables
+    (Z=1, B=0, K'=1, B cap K'=0, H2=1, zpd=1, cc=0): 1 tables
+F_3, dim 3: total tables=19683, Lie tables=1431, zpd=1431, delta>0=0
+    (Z=0, B=0, K'=0, B cap K'=0, H2=0, zpd=1, cc=1): 468 tables
+    (Z=1, B=0, K'=1, B cap K'=0, H2=1, zpd=1, cc=0): 234 tables
+    (Z=1, B=1, K'=1, B cap K'=1, H2=0, zpd=1, cc=1): 390 tables
+    (Z=2, B=0, K'=2, B cap K'=0, H2=2, zpd=1, cc=0): 26 tables
+    (Z=2, B=1, K'=2, B cap K'=1, H2=1, zpd=1, cc=0): 312 tables
+    (Z=3, B=0, K'=3, B cap K'=0, H2=3, zpd=1, cc=0): 1 tables
+All labeled Lie tables of dimension <= 3 over F_2 and F_3 are zpd (B_2 subset K' = Z_2) and have delta=0.
+=== ALL BD-57 SMALL-FIELD CHECKS PASSED ===
+=== ALL BD-57 CHECKS PASSED ===

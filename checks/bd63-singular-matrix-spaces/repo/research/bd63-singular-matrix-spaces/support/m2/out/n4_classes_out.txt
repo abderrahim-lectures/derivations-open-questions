@@ -1,0 +1,87 @@
+=== C01: dim 12
+  det polynomial identically zero: YES
+  rank-3 witness coeffs: [1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0]
+  tangent certificate: 4 rank-3 elements, row rank 4, nullity 12 = dim V
+  dim 12 vec rank 12
+  basis nonzero entries: [[(0, 1, 1)], [(0, 2, 1)], [(0, 3, 1)], [(1, 1, 1)], [(1, 2, 1)], [(1, 3, 1)], [(2, 1, 1)], [(2, 2, 1)], [(2, 3, 1)], [(3, 1, 1)], [(3, 2, 1)], [(3, 3, 1)]]
+=== C12: dim 10
+  det polynomial identically zero: YES
+  rank-3 witness coeffs: [1, 0, 0, 0, 1, 0, 0, 1, 0, 0]
+  tangent certificate: 6 rank-3 elements, row rank 6, nullity 10 = dim V
+  dim 10 vec rank 10
+  basis nonzero entries: [[(0, 0, 1)], [(0, 1, 1)], [(0, 2, 1)], [(0, 3, 1)], [(1, 2, 1)], [(1, 3, 1)], [(2, 2, 1)], [(2, 3, 1)], [(3, 2, 1)], [(3, 3, 1)]]
+=== C23: dim 10
+  det polynomial identically zero: YES
+  rank-3 witness coeffs: [1, 0, 0, 0, 0, 1, 0, 0, 1, 0]
+  tangent certificate: 6 rank-3 elements, row rank 6, nullity 10 = dim V
+  dim 10 vec rank 10
+  basis nonzero entries: [[(0, 0, 1)], [(0, 1, 1)], [(0, 2, 1)], [(0, 3, 1)], [(1, 0, 1)], [(1, 1, 1)], [(1, 2, 1)], [(1, 3, 1)], [(2, 3, 1)], [(3, 3, 1)]]
+=== C34: dim 12
+  det polynomial identically zero: YES
+  rank-3 witness coeffs: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0]
+  tangent certificate: 4 rank-3 elements, row rank 4, nullity 12 = dim V
+  dim 12 vec rank 12
+  basis nonzero entries: [[(0, 0, 1)], [(0, 1, 1)], [(0, 2, 1)], [(0, 3, 1)], [(1, 0, 1)], [(1, 1, 1)], [(1, 2, 1)], [(1, 3, 1)], [(2, 0, 1)], [(2, 1, 1)], [(2, 2, 1)], [(2, 3, 1)]]
+=== P12: dim 4
+  det polynomial identically zero: YES
+  rank-3 witness coeffs: [1, 0, 1, 0]
+  tangent certificate: 12 rank-3 elements, row rank 12, nullity 4 = dim V
+  dim 4 vec rank 4
+  basis nonzero entries: [[(2, 0, -1), (3, 1, -1)], [(2, 2, -1), (3, 3, -1)], [(0, 0, 1), (1, 2, 1)], [(0, 1, 1), (1, 3, 1)]]
+=== P13: dim 4
+  det polynomial identically zero: YES
+  rank-3 witness coeffs: [0, 1, 0, 0]
+  tangent certificate: 12 rank-3 elements, row rank 12, nullity 4 = dim V
+  dim 4 vec rank 4
+  basis nonzero entries: [[(1, 0, 1), (3, 1, 1)], [(0, 0, -1), (2, 2, 1), (3, 3, 1)], [(1, 2, -1), (3, 0, 1)], [(0, 1, -1), (1, 3, -1), (2, 0, -1)]]
+=== P12T: dim 4
+  det polynomial identically zero: YES
+  rank-3 witness coeffs: [1, 0, 1, 0]
+  tangent certificate: 12 rank-3 elements, row rank 12, nullity 4 = dim V
+  dim 4 vec rank 4
+  basis nonzero entries: [[(0, 2, -1), (1, 3, -1)], [(2, 2, -1), (3, 3, -1)], [(0, 0, 1), (2, 1, 1)], [(1, 0, 1), (3, 1, 1)]]
+=== P13T: dim 4
+  det polynomial identically zero: YES
+  rank-3 witness coeffs: [0, 1, 0, 0]
+  tangent certificate: 12 rank-3 elements, row rank 12, nullity 4 = dim V
+  dim 4 vec rank 4
+  basis nonzero entries: [[(0, 1, 1), (1, 3, 1)], [(0, 0, -1), (2, 2, 1), (3, 3, 1)], [(0, 3, 1), (2, 1, -1)], [(0, 2, -1), (1, 0, -1), (3, 1, -1)]]
+=== T: dim 7
+  det polynomial identically zero: YES
+  rank-3 witness coeffs: [0, 0, 0, 1, 0, 0, 0]
+  tangent certificate: 9 rank-3 elements, row rank 9, nullity 7 = dim V
+  dim 7 vec rank 7
+  basis nonzero entries: [[(3, 0, -1)], [(2, 1, -1), (3, 2, -1)], [(1, 1, 1), (3, 3, -1)], [(0, 0, 1), (1, 2, 1), (2, 3, 1)], [(1, 2, 1), (2, 3, 1)], [(1, 0, 1)], [(2, 0, 1)]]
+=== TT: dim 7
+  det polynomial identically zero: YES
+  rank-3 witness coeffs: [0, 0, 0, 1, 0, 0, 0]
+  tangent certificate: 9 rank-3 elements, row rank 9, nullity 7 = dim V
+  dim 7 vec rank 7
+  basis nonzero entries: [[(0, 3, -1)], [(1, 2, -1), (2, 3, -1)], [(1, 1, 1), (3, 3, -1)], [(0, 0, 1), (2, 1, 1), (3, 2, 1)], [(2, 1, 1), (3, 2, 1)], [(0, 1, 1)], [(0, 2, 1)]]
+
+=== Hilbert kernels/cokernels (exact rational ranks, degree n) ===
+C01 kernel [1, 12] coker [45, 276]
+C12 kernel [0, 1] coker [36, 181]
+C23 kernel [0, 0] coker [36, 180]
+C34 kernel [0, 0] coker [44, 264]
+P12 kernel [0, 0, 1, 4, 10] coker [12, 24, 41, 64, 94]
+P13 kernel [0, 0, 1, 4, 10] coker [12, 24, 41, 64, 94]
+P12T kernel [0, 1, 4, 10, 20] coker [12, 25, 44, 70, 104]
+P13T kernel [0, 1, 4, 10, 20] coker [12, 25, 44, 70, 104]
+T kernel [0, 1, 7] coker [24, 85, 231]
+TT kernel [0, 0, 1] coker [24, 84, 225]
+
+=== kernel minimal-generator invariants (V and V^T) ===
+C01 kernel min deg/dim (0, 1) VT min deg/dim None basis dim 1 VT basis dim None
+C12 kernel min deg/dim (1, 1) VT min deg/dim (2, 1) basis dim 2 VT basis dim 3
+C23 kernel min deg/dim (2, 1) VT min deg/dim (1, 1) basis dim 3 VT basis dim 2
+C34 kernel min deg/dim None VT min deg/dim (0, 1) basis dim None VT basis dim 1
+P12 kernel min deg/dim (2, 1) VT min deg/dim (1, 1) basis dim 4 VT basis dim 4
+P13 kernel min deg/dim (2, 1) VT min deg/dim (1, 1) basis dim 4 VT basis dim 4
+P12T kernel min deg/dim (1, 1) VT min deg/dim (2, 1) basis dim 4 VT basis dim 4
+P13T kernel min deg/dim (1, 1) VT min deg/dim (2, 1) basis dim 4 VT basis dim 4
+T kernel min deg/dim (1, 1) VT min deg/dim (2, 1) basis dim 3 VT basis dim 4
+TT kernel min deg/dim (2, 1) VT min deg/dim (1, 1) basis dim 4 VT basis dim 3
+signature groups with collisions: []
+D is contained in T (dim 7); hence D is NOT maximal singular
+DT is contained in TT (dim 7); hence DT is NOT maximal singular

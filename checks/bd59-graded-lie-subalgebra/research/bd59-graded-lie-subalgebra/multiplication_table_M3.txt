@@ -1,0 +1,14 @@
+Full multiplication table of A=M_3(Q) in the matrix-unit basis.
+Rows are left factors, columns are right factors; 0 denotes the zero matrix.
+Equivalently, E_ij E_kl = delta_{jk} E_il.
+
+	*	E11	E12	E13	E21	E22	E23	E31	E32	E33
+E11	E11	E12	E13	0	0	0	0	0	0
+E12	0	0	0	E11	E12	E13	0	0	0
+E13	0	0	0	0	0	0	E11	E12	E13
+E21	E21	E22	E23	0	0	0	0	0	0
+E22	0	0	0	E21	E22	E23	0	0	0
+E23	0	0	0	0	0	0	E21	E22	E23
+E31	E31	E32	E33	0	0	0	0	0	0
+E32	0	0	0	E31	E32	E33	0	0	0
+E33	0	0	0	0	0	0	E31	E32	E33

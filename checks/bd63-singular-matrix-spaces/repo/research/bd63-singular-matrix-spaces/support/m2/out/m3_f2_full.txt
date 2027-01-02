@@ -1,0 +1,5 @@
+maximal_count=1848
+dim 3: 168
+dim 4: 1176
+dim 5: 490
+dim 6: 14

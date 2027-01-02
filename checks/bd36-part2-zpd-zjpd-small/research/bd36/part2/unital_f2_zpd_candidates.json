@@ -1,0 +1,29 @@
+{
+ "4": {
+  "bad_assoc": 0,
+  "distinct_exact_tables": 11,
+  "raw_candidates": 12,
+  "stats": {
+   "1,1": 11
+  },
+  "zpd_not_zJpd": 0
+ },
+ "5": {
+  "bad_assoc": 0,
+  "distinct_exact_tables": 41,
+  "raw_candidates": 42,
+  "stats": {
+   "1,1": 41
+  },
+  "zpd_not_zJpd": 0
+ },
+ "6": {
+  "bad_assoc": 0,
+  "distinct_exact_tables": 186,
+  "raw_candidates": 187,
+  "stats": {
+   "1,1": 186
+  },
+  "zpd_not_zJpd": 0
+ }
+}

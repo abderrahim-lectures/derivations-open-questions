@@ -1,0 +1,384 @@
+{
+  "alternating_tables": 16777216,
+  "classes": [
+    {
+      "dim_M_prime": 6,
+      "dim_center": 4,
+      "dim_derived": 0,
+      "dim_span_K_prime": 6,
+      "names": [
+        "L1"
+      ],
+      "nilpotency_class": 1,
+      "orbit_rep_code": 0,
+      "orbit_size": 1,
+      "solvable": true,
+      "zpd": true
+    },
+    {
+      "dim_M_prime": 5,
+      "dim_center": 2,
+      "dim_derived": 1,
+      "dim_span_K_prime": 5,
+      "names": [
+        "L4"
+      ],
+      "nilpotency_class": null,
+      "orbit_rep_code": 1,
+      "orbit_size": 420,
+      "solvable": true,
+      "zpd": true
+    },
+    {
+      "dim_M_prime": 5,
+      "dim_center": 2,
+      "dim_derived": 1,
+      "dim_span_K_prime": 5,
+      "names": [
+        "L2",
+        "gl2"
+      ],
+      "nilpotency_class": 2,
+      "orbit_rep_code": 4,
+      "orbit_size": 105,
+      "solvable": true,
+      "zpd": true
+    },
+    {
+      "dim_M_prime": 4,
+      "dim_center": 1,
+      "dim_derived": 2,
+      "dim_span_K_prime": 4,
+      "names": [],
+      "nilpotency_class": null,
+      "orbit_rep_code": 36,
+      "orbit_size": 1260,
+      "solvable": true,
+      "zpd": true
+    },
+    {
+      "dim_M_prime": 4,
+      "dim_center": 1,
+      "dim_derived": 2,
+      "dim_span_K_prime": 4,
+      "names": [],
+      "nilpotency_class": null,
+      "orbit_rep_code": 38,
+      "orbit_size": 840,
+      "solvable": true,
+      "zpd": true
+    },
+    {
+      "dim_M_prime": 4,
+      "dim_center": 1,
+      "dim_derived": 2,
+      "dim_span_K_prime": 4,
+      "names": [
+        "L3"
+      ],
+      "nilpotency_class": 3,
+      "orbit_rep_code": 40,
+      "orbit_size": 630,
+      "solvable": true,
+      "zpd": true
+    },
+    {
+      "dim_M_prime": 4,
+      "dim_center": 1,
+      "dim_derived": 2,
+      "dim_span_K_prime": 4,
+      "names": [
+        "L7"
+      ],
+      "nilpotency_class": null,
+      "orbit_rep_code": 42,
+      "orbit_size": 1260,
+      "solvable": true,
+      "zpd": true
+    },
+    {
+      "dim_M_prime": 4,
+      "dim_center": 1,
+      "dim_derived": 2,
+      "dim_span_K_prime": 4,
+      "names": [
+        "L5"
+      ],
+      "nilpotency_class": null,
+      "orbit_rep_code": 66,
+      "orbit_size": 420,
+      "solvable": true,
+      "zpd": true
+    },
+    {
+      "dim_M_prime": 3,
+      "dim_center": 0,
+      "dim_derived": 3,
+      "dim_span_K_prime": 3,
+      "names": [
+        "L8"
+      ],
+      "nilpotency_class": null,
+      "orbit_rep_code": 584,
+      "orbit_size": 315,
+      "solvable": true,
+      "zpd": true
+    },
+    {
+      "dim_M_prime": 3,
+      "dim_center": 0,
+      "dim_derived": 3,
+      "dim_span_K_prime": 3,
+      "names": [],
+      "nilpotency_class": null,
+      "orbit_rep_code": 586,
+      "orbit_size": 840,
+      "solvable": true,
+      "zpd": true
+    },
+    {
+      "dim_M_prime": 3,
+      "dim_center": 0,
+      "dim_derived": 3,
+      "dim_span_K_prime": 3,
+      "names": [
+        "L9"
+      ],
+      "nilpotency_class": null,
+      "orbit_rep_code": 588,
+      "orbit_size": 630,
+      "solvable": true,
+      "zpd": true
+    },
+    {
+      "dim_M_prime": 3,
+      "dim_center": 0,
+      "dim_derived": 3,
+      "dim_span_K_prime": 3,
+      "names": [],
+      "nilpotency_class": null,
+      "orbit_rep_code": 620,
+      "orbit_size": 360,
+      "solvable": true,
+      "zpd": true
+    },
+    {
+      "dim_M_prime": 3,
+      "dim_center": 0,
+      "dim_derived": 3,
+      "dim_span_K_prime": 3,
+      "names": [],
+      "nilpotency_class": null,
+      "orbit_rep_code": 622,
+      "orbit_size": 360,
+      "solvable": true,
+      "zpd": true
+    },
+    {
+      "dim_M_prime": 3,
+      "dim_center": 0,
+      "dim_derived": 3,
+      "dim_span_K_prime": 3,
+      "names": [
+        "L6"
+      ],
+      "nilpotency_class": null,
+      "orbit_rep_code": 2114,
+      "orbit_size": 15,
+      "solvable": true,
+      "zpd": true
+    },
+    {
+      "dim_M_prime": 3,
+      "dim_center": 1,
+      "dim_derived": 3,
+      "dim_span_K_prime": 3,
+      "names": [
+        "W1_char2"
+      ],
+      "nilpotency_class": null,
+      "orbit_rep_code": 4132,
+      "orbit_size": 3360,
+      "solvable": false,
+      "zpd": true
+    },
+    {
+      "dim_M_prime": 3,
+      "dim_center": 1,
+      "dim_derived": 3,
+      "dim_span_K_prime": 3,
+      "names": [
+        "N4"
+      ],
+      "nilpotency_class": null,
+      "orbit_rep_code": 4136,
+      "orbit_size": 1260,
+      "solvable": true,
+      "zpd": true
+    },
+    {
+      "dim_M_prime": 3,
+      "dim_center": 1,
+      "dim_derived": 3,
+      "dim_span_K_prime": 3,
+      "names": [
+        "N2"
+      ],
+      "nilpotency_class": null,
+      "orbit_rep_code": 8216,
+      "orbit_size": 420,
+      "solvable": true,
+      "zpd": true
+    },
+    {
+      "dim_M_prime": 4,
+      "dim_center": 0,
+      "dim_derived": 2,
+      "dim_span_K_prime": 4,
+      "names": [
+        "N1"
+      ],
+      "nilpotency_class": null,
+      "orbit_rep_code": 8448,
+      "orbit_size": 2520,
+      "solvable": true,
+      "zpd": true
+    },
+    {
+      "dim_M_prime": 4,
+      "dim_center": 0,
+      "dim_derived": 2,
+      "dim_span_K_prime": 4,
+      "names": [],
+      "nilpotency_class": null,
+      "orbit_rep_code": 8720,
+      "orbit_size": 2520,
+      "solvable": true,
+      "zpd": true
+    },
+    {
+      "certificate": {
+        "commuting_ordered_pairs_checked": 64,
+        "omega": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "phi": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "phi_omega": 1
+      },
+      "dim_M_prime": 3,
+      "dim_center": 0,
+      "dim_derived": 3,
+      "dim_span_K_prime": 2,
+      "names": [
+        "W2_char2"
+      ],
+      "nilpotency_class": null,
+      "orbit_rep_code": 8724,
+      "orbit_size": 10080,
+      "solvable": false,
+      "zpd": false
+    },
+    {
+      "certificate": {
+        "commuting_ordered_pairs_checked": 64,
+        "omega": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "phi": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "phi_omega": 1
+      },
+      "dim_M_prime": 3,
+      "dim_center": 0,
+      "dim_derived": 3,
+      "dim_span_K_prime": 2,
+      "names": [
+        "N5_char2"
+      ],
+      "nilpotency_class": null,
+      "orbit_rep_code": 8728,
+      "orbit_size": 5040,
+      "solvable": true,
+      "zpd": false
+    },
+    {
+      "certificate": {
+        "commuting_ordered_pairs_checked": 64,
+        "omega": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "phi": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "phi_omega": 1
+      },
+      "dim_M_prime": 3,
+      "dim_center": 0,
+      "dim_derived": 3,
+      "dim_span_K_prime": 2,
+      "names": [
+        "N3"
+      ],
+      "nilpotency_class": null,
+      "orbit_rep_code": 34854,
+      "orbit_size": 840,
+      "solvable": true,
+      "zpd": false
+    },
+    {
+      "dim_M_prime": 4,
+      "dim_center": 0,
+      "dim_derived": 2,
+      "dim_span_K_prime": 4,
+      "names": [],
+      "nilpotency_class": null,
+      "orbit_rep_code": 74512,
+      "orbit_size": 840,
+      "solvable": true,
+      "zpd": true
+    }
+  ],
+  "dimension": 4,
+  "field": 2,
+  "gl4_order": 20160,
+  "isomorphism_classes": 23,
+  "jacobi_survivors": 34336,
+  "nilpotent_classes": 3,
+  "non_zpd_classes": 3,
+  "solvable_classes": 21,
+  "sum_orbit_sizes": 34336,
+  "zpd_classes": 20
+}

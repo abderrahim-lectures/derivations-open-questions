@@ -1,0 +1,51 @@
+E1 {'name': 'E1', 'rank7': 5, 'rank_pqr': 3, 'T_independent': True, 'common_kernel_dim': 0, 'semiprimitive': True, 'semiprim_msg': None, 'rank_dist_S': ((1, 4), (2, 24), (3, 596))}
+E2 {'name': 'E2', 'rank7': 5, 'rank_pqr': 3, 'T_independent': True, 'common_kernel_dim': 0, 'semiprimitive': True, 'semiprim_msg': None, 'rank_dist_S': ((1, 4), (2, 8), (3, 612))}
+INEQUIVALENT_BY_RANKDIST
+[
+  {
+    "name": "E1",
+    "rank7": 5,
+    "rank_pqr": 3,
+    "T_independent": true,
+    "common_kernel_dim": 0,
+    "semiprimitive": true,
+    "semiprim_msg": null,
+    "rank_dist_S": [
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        24
+      ],
+      [
+        3,
+        596
+      ]
+    ]
+  },
+  {
+    "name": "E2",
+    "rank7": 5,
+    "rank_pqr": 3,
+    "T_independent": true,
+    "common_kernel_dim": 0,
+    "semiprimitive": true,
+    "semiprim_msg": null,
+    "rank_dist_S": [
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        8
+      ],
+      [
+        3,
+        612
+      ]
+    ]
+  }
+]

@@ -1,0 +1,465 @@
+
+==============================================================================
+BD-47 exact verification: symmetric n-linear forms and P(x)=tau(x^n)
+==============================================================================
+A = C^2 = Q^2, basis e1=(1,0), e2=(0,1), coordinatewise multiplication.
+omega(a,b) = a1*b2 + a2*b1 (symmetric bilinear, rational coefficients).
+phi(x1,x2,x3,x4) = omega(x1*x2, x3*x4) + omega(x1*x3, x2*x4) + omega(x2*x3, x1*x4).
+Symmetry: sum over the three pairings of {1,2,3,4}; clear.
+Condition (9.6): if x1*x4 = x2*x4 = x3*x4 = 0, then each summand has
+  a factor equal to a zero product (x3*x4, x2*x4, x1*x4 respectively), so phi=0.
+Diagonal: P(x) = phi(x,x,x,x) = 3*omega(x^2,x^2);
+  omega((x1^2,x2^2),(x1^2,x2^2)) = 2*x1^2*x2^2, hence P(x) = 6*x1^2*x2^2.
+If P(x)=tau(x^4) with tau linear on Q^2, tau(y)=c1*y1+c2*y2, then
+  x=(1,0) gives c1 = P(1,0) = 0;
+  x=(0,1) gives c2 = P(0,1) = 0;
+  x=(1,1) gives c1+c2 = P(1,1) = 6, contradiction (6 != 0 in Q and C).
+Exact Q check: P(1,0)=0, P(0,1)=0, P(1,1)=6;
+  while (1,0)^4=(1,0), (0,1)^4=(0,1), (1,1)^4=(1,1), so tau(x^4)=c1*x1+c2*x2 gives
+  tau(1,0)=c1=0, tau(0,1)=c2=0, tau(1,1)=c1+c2=0, contradicting P(1,1)=6.
+Check of the expansion coefficient: phi(e1,e1,e2,e2) = omega(e1,e2) = 1.
+  In the symmetric basis, P(x)=6*phi(e1,e1,e2,e2)*x1^2*x2^2 = 6*x1^2*x2^2.
+  A form tau(x^4) has only x1^4 and x2^4 monomials on Q^2; 6*x1^2*x2^2 is not in their span.
+Conclusion: condition (9.6) of Theorem 9.11 does NOT imply (9.2), even for n=4,
+on the 2-dimensional commutative unital zpd Banach algebra C^2.
+
+==============================================================================
+Finite-field (9.6) witness on F_5^2, n=4
+==============================================================================
+Exact finite-field certificate on A = F_5^2 (coordinatewise).
+multi-indices: [(0, 0, 0, 0), (0, 0, 0, 1), (0, 0, 1, 1), (0, 1, 1, 1), (1, 1, 1, 1)]
+dim of forms satisfying (9.3) with k=3 ((9.6)): 3
+number of condition rows: 250
+witness coefficients c_{0011}=1 (all others 0); checks against all 250 condition rows: PASS
+P is nonzero and NOT in the column space of x -> x^4: PASS
+  x=(1, 0): P(x)=0, x^4=(1, 0)
+  x=(0, 1): P(x)=0, x^4=(0, 1)
+  x=(1, 1): P(x)=1, x^4=(1, 1)
+  x=(2, 1): P(x)=4, x^4=(1, 1)
+  x=(1, 2): P(x)=4, x^4=(1, 1)
+Since x^4 values span only { (a,0),(0,b) }, a linear tau(x^4) is c1*x1+c2*x2;
+  the values above are inconsistent with any (c1,c2): PASS
+F5 witness c_{0011}=1 gives P(x)=6*x1^2*x2^2 = x1^2*x2^2 mod 5.
+
+==============================================================================
+Exact finite tables on F_p^r
+==============================================================================
+
+All columns: D=dim Sym^n(A^*), dim_valid=dim{phi: P_phi=tau(x^n)},
+dimC=dim forms satisfying the condition, fail=dim image of condition space modulo valid space.
+fail=0 means the condition implies (9.2) on that algebra.
+
+--- Orthosymmetry / full (9.5) / product-zero / (9.6) / fixed k=2 on F_p^r ---
+F_2^2, n=2: D=3, dim_valid=3 | orthosymmetric: dimC=2, fail=0 | c9.6: dimC=2, fail=0 | c9.5_all: dimC=2, fail=0 | product_zero: dimC=2, fail=0
+F_2^2, n=3: D=4, dim_valid=3 | orthosymmetric: dimC=2, fail=0 | c9.6: dimC=2, fail=0 | c9.3_k2: dimC=2, fail=0 | c9.5_all: dimC=2, fail=0 | product_zero: dimC=2, fail=0
+F_2^2, n=4: D=5, dim_valid=5 | orthosymmetric: dimC=2, fail=0 | c9.6: dimC=3, fail=0 | c9.3_k2: dimC=4, fail=0 | c9.5_all: dimC=2, fail=0 | product_zero: dimC=2, fail=0
+F_2^2, n=5: D=6, dim_valid=5 | orthosymmetric: dimC=2, fail=0 | c9.6: dimC=4, fail=0 | c9.3_k2: dimC=4, fail=1 | c9.5_all: dimC=2, fail=0 | product_zero: dimC=2, fail=0
+F_2^3, n=2: D=6, dim_valid=6 | orthosymmetric: dimC=3, fail=0 | c9.6: dimC=3, fail=0 | c9.5_all: dimC=3, fail=0 | product_zero: dimC=3, fail=0
+F_2^3, n=3: D=10, dim_valid=7 | orthosymmetric: dimC=3, fail=0 | c9.6: dimC=3, fail=0 | c9.3_k2: dimC=3, fail=0 | c9.5_all: dimC=3, fail=0 | product_zero: dimC=3, fail=0
+F_2^3, n=4: D=15, dim_valid=15 | orthosymmetric: dimC=3, fail=0 | c9.6: dimC=6, fail=0 | c9.3_k2: dimC=9, fail=0 | c9.5_all: dimC=3, fail=0 | product_zero: dimC=3, fail=0
+F_2^3, n=5: D=21, dim_valid=18 | orthosymmetric: dimC=3, fail=0 | c9.6: dimC=9, fail=0 | c9.3_k2: dimC=9, fail=3 | c9.5_all: dimC=3, fail=0 | product_zero: dimC=3, fail=0
+F_3^2, n=2: D=3, dim_valid=2 | orthosymmetric: dimC=2, fail=0 | c9.6: dimC=2, fail=0 | c9.5_all: dimC=2, fail=0 | product_zero: dimC=2, fail=0
+F_3^2, n=3: D=4, dim_valid=4 | orthosymmetric: dimC=2, fail=0 | c9.6: dimC=2, fail=0 | c9.3_k2: dimC=2, fail=0 | c9.5_all: dimC=2, fail=0 | product_zero: dimC=2, fail=0
+F_3^2, n=4: D=5, dim_valid=4 | orthosymmetric: dimC=2, fail=0 | c9.6: dimC=3, fail=0 | c9.3_k2: dimC=4, fail=1 | c9.5_all: dimC=2, fail=0 | product_zero: dimC=2, fail=0
+F_3^2, n=5: D=6, dim_valid=4 | orthosymmetric: dimC=2, fail=0 | c9.6: dimC=4, fail=2 | c9.3_k2: dimC=4, fail=2 | c9.5_all: dimC=2, fail=0 | product_zero: dimC=2, fail=0
+F_3^3, n=2: D=6, dim_valid=3 | orthosymmetric: dimC=3, fail=0 | c9.6: dimC=3, fail=0 | c9.5_all: dimC=3, fail=0 | product_zero: dimC=3, fail=0
+F_3^3, n=3: D=10, dim_valid=10 | orthosymmetric: dimC=3, fail=0 | c9.6: dimC=3, fail=0 | c9.3_k2: dimC=3, fail=0 | c9.5_all: dimC=3, fail=0 | product_zero: dimC=3, fail=0
+F_3^3, n=4: D=15, dim_valid=12 | orthosymmetric: dimC=3, fail=0 | c9.6: dimC=6, fail=0 | c9.3_k2: dimC=9, fail=3 | c9.5_all: dimC=3, fail=0 | product_zero: dimC=3, fail=0
+F_3^3, n=5: D=21, dim_valid=14 | orthosymmetric: dimC=3, fail=0 | c9.6: dimC=9, fail=6 | c9.3_k2: dimC=9, fail=6 | c9.5_all: dimC=3, fail=0 | product_zero: dimC=3, fail=0
+F_5^2, n=2: D=3, dim_valid=2 | orthosymmetric: dimC=2, fail=0 | c9.6: dimC=2, fail=0 | c9.5_all: dimC=2, fail=0 | product_zero: dimC=2, fail=0
+F_5^2, n=3: D=4, dim_valid=2 | orthosymmetric: dimC=2, fail=0 | c9.6: dimC=2, fail=0 | c9.3_k2: dimC=2, fail=0 | c9.5_all: dimC=2, fail=0 | product_zero: dimC=2, fail=0
+F_5^2, n=4: D=5, dim_valid=2 | orthosymmetric: dimC=2, fail=0 | c9.6: dimC=3, fail=1 | c9.3_k2: dimC=4, fail=2 | c9.5_all: dimC=2, fail=0 | product_zero: dimC=2, fail=0
+F_5^2, n=5: D=6, dim_valid=6 | orthosymmetric: dimC=2, fail=0 | c9.6: dimC=4, fail=0 | c9.3_k2: dimC=4, fail=0 | c9.5_all: dimC=2, fail=0 | product_zero: dimC=2, fail=0
+F_5^3, n=2: D=6, dim_valid=3 | orthosymmetric: dimC=3, fail=0 | c9.6: dimC=3, fail=0 | c9.5_all: dimC=3, fail=0 | product_zero: dimC=3, fail=0
+F_5^3, n=3: D=10, dim_valid=3 | orthosymmetric: dimC=3, fail=0 | c9.6: dimC=3, fail=0 | c9.3_k2: dimC=3, fail=0 | c9.5_all: dimC=3, fail=0 | product_zero: dimC=3, fail=0
+F_5^3, n=4: D=15, dim_valid=3 | orthosymmetric: dimC=3, fail=0 | c9.6: dimC=6, fail=3 | c9.3_k2: dimC=9, fail=6 | c9.5_all: dimC=3, fail=0 | product_zero: dimC=3, fail=0
+F_5^3, n=5: D=21, dim_valid=21 | orthosymmetric: dimC=3, fail=0 | c9.6: dimC=9, fail=0 | c9.3_k2: dimC=9, fail=0 | c9.5_all: dimC=3, fail=0 | product_zero: dimC=3, fail=0
+
+==============================================================================
+Finite-characteristic diagonal-map phenomena
+==============================================================================
+
+--- Finite-characteristic diagonal kernel examples ---
+A=F_2^2, n=2; multi-indices [(0, 0), (0, 1), (1, 1)]
+phi_alt(x,y)=x1*y2+x2*y1 has c_{01}=1; diagonal P: [0, 0, 0, 0]  (all zero)
+P is zero, hence P(x)=0=tau(x^2) with tau=0; but phi_alt is not a product functional tau(xy).
+Product functionals on F_2^2 have coefficients only on (0,0) and (1,1); c_{01}=1 is outside.
+For comparison on F_2^2 n=2: D=3, dim_valid=3, codim=0; all symmetric bilinear diagonals are form (9.2).
+
+A=F_2^2, n=3; multi-indices [(0, 0, 0), (0, 0, 1), (0, 1, 1), (1, 1, 1)]
+witness c_{001}=1: P values: [0, 0, 0, 1]
+P is not tau(x^3) because x^3=(x1,x2) spans only linear functions; check PASS
+
+A=F_3^2, n=4; multi-indices [(0, 0, 0, 0), (0, 0, 0, 1), (0, 0, 1, 1), (0, 1, 1, 1), (1, 1, 1, 1)]
+witness c_{0001}=1: P nonzero and not in span of coordinate functions of x^4: PASS
+  x=(1, 1): P(x)=1, x^4=(1,1)=(1, 1)
+  x=(1, 2): P(x)=2, x^4=(1,1)=(1, 1)
+  x=(2, 1): P(x)=2, x^4=(1,1)=(1, 1)
+F_2^2 n=4: D=5, dim_valid=5, codim=0 (all symmetric diagonals are form (9.2))
+F_3^2 n=3: D=4, dim_valid=4, codim=0 (all symmetric diagonals are form (9.2))
+
+==============================================================================
+Sharpness of the zpd hypothesis for orthosymmetry
+==============================================================================
+
+--- Orthosymmetry needs zpd: commutative unital non-zpd F_3[t]/(t^3), n=2 ---
+basis 1=e0, t=e1, t^2=e2; 1*ei=ei, t*t=t^2, all other products 0.
+multi-indices: [(0, 0), (0, 1), (0, 2), (1, 1), (1, 2), (2, 2)]
+dim forms vanishing on zero products: 4 fail dimension vs tau(x^2): 1
+witness: (0, 0, 1, 0, 0, 0)
+Witness c_{02}=1: phi(1,t^2)=1, phi(t,t)=0, orthosymmetric.
+If phi(x,y)=tau(xy), then 0=phi(t,t)=tau(t^2)=phi(1,t^2)=1, contradiction.
+So orthosymmetry without zpd does not imply (9.2), already for n=2.
+(For reference, product-zero condition on this algebra, n=3: dimC= 4 fail= 0 )
+
+==============================================================================
+Orthosymmetry is not necessary for (9.2)
+==============================================================================
+
+--- Orthosymmetry is not necessary for (9.2): M_2(F_5), n=4 ---
+sym trace 4-form on M_2(F_5): diagonal equals tr(x^4) on all 625 matrices: True
+phi(E11,E22,E12,E21) = 1  (nonzero)
+E11*E22 = (0, 0, 0, 0)  E22*E11 = (0, 0, 0, 0)  (both zero)
+Thus phi is symmetric 4-linear, P(x)=tr(x^4) is of form (9.2), but phi is NOT orthosymmetric.
+
+ALL BD-47 EXACT CHECKS PASSED
+(arithmetic: integers, Fractions, and exact finite fields F_2,F_3,F_5; no floats, no randomness)
+
+===== Orthogonality / (9.7) exhaustive checks (F_5, F_3) =====
+PASS: phi22 and phi31 are symmetric on the idempotent basis (mod 3 and 5)
+PASS F_5: phi22=book pairing formula on all 390625 tuples
+PASS F_5: (9.6) on all 16641 admissible tuples; (9.7) on all 390625 tuples
+PASS F_5: fixed-k=2 fails at (e,e,f,f), with value 1
+F_5 diagonal values: P(e)= 0 P(f)= 0 P(e+f)= 1
+PASS F_5: none of the 25 linear functionals tau represents P; first witness: ((0, 0), ((1, 1), 1, 0))
+PASS F_3: phi22 diagonal is identically zero (hence tau=0 works)
+PASS F_3: phi31 satisfies fixed-k=2 on all 289 admissible tuples
+PASS F_3: phi31 fails (9.6) at (e,e,e,f), with value 1
+F_3 diagonal values: P31(e)= 0 P31(f)= 0 P31(e+f)= 1
+PASS F_3: none of the 9 linear functionals tau represents P31; first witness: ((0, 0), ((1, 1), 1, 0))
+
+===== Obstruction-module checks in characteristic 0 =====
+K^1, n=3, (9.5): N=1, dim ker m_n=0, dim W=0, dim(ker+W)=0, dim(ker∩W)=0, dim obstruction=0, ker⊆W? True
+K^2, n=3, (9.5): N=4, dim ker m_n=2, dim W=2, dim(ker+W)=2, dim(ker∩W)=2, dim obstruction=0, ker⊆W? True
+K^3, n=3, (9.5): N=10, dim ker m_n=7, dim W=7, dim(ker+W)=7, dim(ker∩W)=7, dim obstruction=0, ker⊆W? True
+K^4, n=3, (9.5): N=20, dim ker m_n=16, dim W=16, dim(ker+W)=16, dim(ker∩W)=16, dim obstruction=0, ker⊆W? True
+K^5, n=3, (9.5): N=35, dim ker m_n=30, dim W=30, dim(ker+W)=30, dim(ker∩W)=30, dim obstruction=0, ker⊆W? True
+K^1, n=4, (9.5): N=1, dim ker m_n=0, dim W=0, dim(ker+W)=0, dim(ker∩W)=0, dim obstruction=0, ker⊆W? True
+K^1, n=4, C_1: N=1, dim ker m_n=0, dim W=0, dim(ker+W)=0, dim(ker∩W)=0, dim obstruction=0, ker⊆W? True
+K^1, n=4, C_2: N=1, dim ker m_n=0, dim W=0, dim(ker+W)=0, dim(ker∩W)=0, dim obstruction=0, ker⊆W? True
+K^1, n=4, C_3: N=1, dim ker m_n=0, dim W=0, dim(ker+W)=0, dim(ker∩W)=0, dim obstruction=0, ker⊆W? True
+K^2, n=4, (9.5): N=5, dim ker m_n=3, dim W=3, dim(ker+W)=3, dim(ker∩W)=3, dim obstruction=0, ker⊆W? True
+K^2, n=4, C_1: N=5, dim ker m_n=3, dim W=2, dim(ker+W)=3, dim(ker∩W)=2, dim obstruction=1, ker⊆W? False
+K^2, n=4, C_2: N=5, dim ker m_n=3, dim W=1, dim(ker+W)=3, dim(ker∩W)=1, dim obstruction=2, ker⊆W? False
+K^2, n=4, C_3: N=5, dim ker m_n=3, dim W=2, dim(ker+W)=3, dim(ker∩W)=2, dim obstruction=1, ker⊆W? False
+K^3, n=4, (9.5): N=15, dim ker m_n=12, dim W=12, dim(ker+W)=12, dim(ker∩W)=12, dim obstruction=0, ker⊆W? True
+K^3, n=4, C_1: N=15, dim ker m_n=12, dim W=9, dim(ker+W)=12, dim(ker∩W)=9, dim obstruction=3, ker⊆W? False
+K^3, n=4, C_2: N=15, dim ker m_n=12, dim W=6, dim(ker+W)=12, dim(ker∩W)=6, dim obstruction=6, ker⊆W? False
+K^3, n=4, C_3: N=15, dim ker m_n=12, dim W=9, dim(ker+W)=12, dim(ker∩W)=9, dim obstruction=3, ker⊆W? False
+K^4, n=4, (9.5): N=35, dim ker m_n=31, dim W=31, dim(ker+W)=31, dim(ker∩W)=31, dim obstruction=0, ker⊆W? True
+K^4, n=4, C_1: N=35, dim ker m_n=31, dim W=25, dim(ker+W)=31, dim(ker∩W)=25, dim obstruction=6, ker⊆W? False
+K^4, n=4, C_2: N=35, dim ker m_n=31, dim W=19, dim(ker+W)=31, dim(ker∩W)=19, dim obstruction=12, ker⊆W? False
+K^4, n=4, C_3: N=35, dim ker m_n=31, dim W=25, dim(ker+W)=31, dim(ker∩W)=25, dim obstruction=6, ker⊆W? False
+K^5, n=4, (9.5): N=70, dim ker m_n=65, dim W=65, dim(ker+W)=65, dim(ker∩W)=65, dim obstruction=0, ker⊆W? True
+K^5, n=4, C_1: N=70, dim ker m_n=65, dim W=55, dim(ker+W)=65, dim(ker∩W)=55, dim obstruction=10, ker⊆W? False
+K^5, n=4, C_2: N=70, dim ker m_n=65, dim W=45, dim(ker+W)=65, dim(ker∩W)=45, dim obstruction=20, ker⊆W? False
+K^5, n=4, C_3: N=70, dim ker m_n=65, dim W=55, dim(ker+W)=65, dim(ker∩W)=55, dim obstruction=10, ker⊆W? False
+======================================================================
+Q[t]/(t^1), n=3, (9.5): N=1, dim ker m_n=0, dim W=0, dim(ker+W)=0, dim(ker∩W)=0, dim obstruction=0, ker⊆W? True
+Q[t]/(t^2), n=3, (9.5): N=4, dim ker m_n=2, dim W=1, dim(ker+W)=2, dim(ker∩W)=1, dim obstruction=1, ker⊆W? False
+Q[t]/(t^3), n=3, (9.5): N=10, dim ker m_n=7, dim W=3, dim(ker+W)=7, dim(ker∩W)=3, dim obstruction=4, ker⊆W? False
+Q[t]/(t^4), n=3, (9.5): N=20, dim ker m_n=16, dim W=7, dim(ker+W)=16, dim(ker∩W)=7, dim obstruction=9, ker⊆W? False
+Q[t]/(t^5), n=3, (9.5): N=35, dim ker m_n=30, dim W=13, dim(ker+W)=30, dim(ker∩W)=13, dim obstruction=17, ker⊆W? False
+Q[t]/(t^6), n=3, (9.5): N=56, dim ker m_n=50, dim W=22, dim(ker+W)=50, dim(ker∩W)=22, dim obstruction=28, ker⊆W? False
+Q[t]/(t^1), n=4, (9.5): N=1, dim ker m_n=0, dim W=0, dim(ker+W)=0, dim(ker∩W)=0, dim obstruction=0, ker⊆W? True
+Q[t]/(t^1), n=4, C_1: N=1, dim ker m_n=0, dim W=0, dim(ker+W)=0, dim(ker∩W)=0, dim obstruction=0, ker⊆W? True
+Q[t]/(t^1), n=4, C_2: N=1, dim ker m_n=0, dim W=0, dim(ker+W)=0, dim(ker∩W)=0, dim obstruction=0, ker⊆W? True
+Q[t]/(t^1), n=4, C_3: N=1, dim ker m_n=0, dim W=0, dim(ker+W)=0, dim(ker∩W)=0, dim obstruction=0, ker⊆W? True
+Q[t]/(t^2), n=4, (9.5): N=5, dim ker m_n=3, dim W=1, dim(ker+W)=3, dim(ker∩W)=1, dim obstruction=2, ker⊆W? False
+Q[t]/(t^2), n=4, C_1: N=5, dim ker m_n=3, dim W=1, dim(ker+W)=3, dim(ker∩W)=1, dim obstruction=2, ker⊆W? False
+Q[t]/(t^2), n=4, C_2: N=5, dim ker m_n=3, dim W=1, dim(ker+W)=3, dim(ker∩W)=1, dim obstruction=2, ker⊆W? False
+Q[t]/(t^2), n=4, C_3: N=5, dim ker m_n=3, dim W=1, dim(ker+W)=3, dim(ker∩W)=1, dim obstruction=2, ker⊆W? False
+Q[t]/(t^3), n=4, (9.5): N=15, dim ker m_n=12, dim W=4, dim(ker+W)=12, dim(ker∩W)=4, dim obstruction=8, ker⊆W? False
+Q[t]/(t^3), n=4, C_1: N=15, dim ker m_n=12, dim W=4, dim(ker+W)=12, dim(ker∩W)=4, dim obstruction=8, ker⊆W? False
+Q[t]/(t^3), n=4, C_2: N=15, dim ker m_n=12, dim W=3, dim(ker+W)=12, dim(ker∩W)=3, dim obstruction=9, ker⊆W? False
+Q[t]/(t^3), n=4, C_3: N=15, dim ker m_n=12, dim W=4, dim(ker+W)=12, dim(ker∩W)=4, dim obstruction=8, ker⊆W? False
+Q[t]/(t^4), n=4, (9.5): N=35, dim ker m_n=31, dim W=11, dim(ker+W)=31, dim(ker∩W)=11, dim obstruction=20, ker⊆W? False
+Q[t]/(t^4), n=4, C_1: N=35, dim ker m_n=31, dim W=11, dim(ker+W)=31, dim(ker∩W)=11, dim obstruction=20, ker⊆W? False
+Q[t]/(t^4), n=4, C_2: N=35, dim ker m_n=31, dim W=8, dim(ker+W)=31, dim(ker∩W)=8, dim obstruction=23, ker⊆W? False
+Q[t]/(t^4), n=4, C_3: N=35, dim ker m_n=31, dim W=11, dim(ker+W)=31, dim(ker∩W)=11, dim obstruction=20, ker⊆W? False
+Q[t]/(t^5), n=4, (9.5): N=70, dim ker m_n=65, dim W=24, dim(ker+W)=65, dim(ker∩W)=24, dim obstruction=41, ker⊆W? False
+Q[t]/(t^5), n=4, C_1: N=70, dim ker m_n=65, dim W=24, dim(ker+W)=65, dim(ker∩W)=24, dim obstruction=41, ker⊆W? False
+Q[t]/(t^5), n=4, C_2: N=70, dim ker m_n=65, dim W=16, dim(ker+W)=65, dim(ker∩W)=16, dim obstruction=49, ker⊆W? False
+Q[t]/(t^5), n=4, C_3: N=70, dim ker m_n=65, dim W=24, dim(ker+W)=65, dim(ker∩W)=24, dim obstruction=41, ker⊆W? False
+Q[t]/(t^6), n=4, (9.5): N=126, dim ker m_n=120, dim W=46, dim(ker+W)=120, dim(ker∩W)=46, dim obstruction=74, ker⊆W? False
+Q[t]/(t^6), n=4, C_1: N=126, dim ker m_n=120, dim W=46, dim(ker+W)=120, dim(ker∩W)=46, dim obstruction=74, ker⊆W? False
+Q[t]/(t^6), n=4, C_2: N=126, dim ker m_n=120, dim W=30, dim(ker+W)=120, dim(ker∩W)=30, dim obstruction=90, ker⊆W? False
+Q[t]/(t^6), n=4, C_3: N=126, dim ker m_n=120, dim W=46, dim(ker+W)=120, dim(ker∩W)=46, dim obstruction=74, ker⊆W? False
+### Fixed-k and all-k data for K^m, n=3,4
+K^1, n=3, C_1: N=1, dim ker m_n=0, dim W=0, dim(ker+W)=0, dim(ker∩W)=0, dim obstruction=0, ker⊆W? True
+K^1, n=3, C_2: N=1, dim ker m_n=0, dim W=0, dim(ker+W)=0, dim(ker∩W)=0, dim obstruction=0, ker⊆W? True
+K^2, n=3, C_1: N=4, dim ker m_n=2, dim W=2, dim(ker+W)=2, dim(ker∩W)=2, dim obstruction=0, ker⊆W? True
+K^2, n=3, C_2: N=4, dim ker m_n=2, dim W=2, dim(ker+W)=2, dim(ker∩W)=2, dim obstruction=0, ker⊆W? True
+K^3, n=3, C_1: N=10, dim ker m_n=7, dim W=7, dim(ker+W)=7, dim(ker∩W)=7, dim obstruction=0, ker⊆W? True
+K^3, n=3, C_2: N=10, dim ker m_n=7, dim W=7, dim(ker+W)=7, dim(ker∩W)=7, dim obstruction=0, ker⊆W? True
+K^1, n=4, C1+C2: N=1, dim ker m_n=0, dim W=0, dim(ker+W)=0, dim(ker∩W)=0, dim obstruction=0, ker⊆W? True
+K^2, n=4, C1+C2: N=5, dim ker m_n=3, dim W=3, dim(ker+W)=3, dim(ker∩W)=3, dim obstruction=0, ker⊆W? True
+K^3, n=4, C1+C2: N=15, dim ker m_n=12, dim W=12, dim(ker+W)=12, dim(ker∩W)=12, dim obstruction=0, ker⊆W? True
+K^4, n=4, C1+C2: N=35, dim ker m_n=31, dim W=31, dim(ker+W)=31, dim(ker∩W)=31, dim obstruction=0, ker⊆W? True
+K^5, n=4, C1+C2: N=70, dim ker m_n=65, dim W=65, dim(ker+W)=65, dim(ker∩W)=65, dim obstruction=0, ker⊆W? True
+
+### Explicit obstruction on dual numbers Q[e]/(e^2)
+Q[e]/(e^2), n=3, (9.5): N=4, dim ker m_n=2, dim W=1, dim(ker+W)=2, dim(ker∩W)=1, dim obstruction=1, ker⊆W? False
+  basis index of (0,1,...,1): 2 W has nonzero at this index? False
+  coefficient functional on e_(0,1,...,1) vanishes on W: True
+  diagonal monomial coefficient n!/(1!(n-1)!) = 3
+Q[e]/(e^2), n=4, (9.5): N=5, dim ker m_n=3, dim W=1, dim(ker+W)=3, dim(ker∩W)=1, dim obstruction=2, ker⊆W? False
+  basis index of (0,1,...,1): 3 W has nonzero at this index? False
+  coefficient functional on e_(0,1,...,1) vanishes on W: True
+  diagonal monomial coefficient n!/(1!(n-1)!) = 4
+Q[e]/(e^2), n=5, (9.5): N=6, dim ker m_n=4, dim W=1, dim(ker+W)=4, dim(ker∩W)=1, dim obstruction=3, ker⊆W? False
+  basis index of (0,1,...,1): 4 W has nonzero at this index? False
+  coefficient functional on e_(0,1,...,1) vanishes on W: True
+  diagonal monomial coefficient n!/(1!(n-1)!) = 5
+
+### Square-zero algebras K + m, m^2=0: dimension formula
+r=1 (dim A=2), n=2: N=3, dim W=1, rank m_n=2, obstruction=0
+r=1 (dim A=2), n=3: N=4, dim W=1, rank m_n=2, obstruction=1
+r=1 (dim A=2), n=4: N=5, dim W=1, rank m_n=2, obstruction=2
+r=2 (dim A=3), n=2: N=6, dim W=3, rank m_n=3, obstruction=0
+r=2 (dim A=3), n=3: N=10, dim W=4, rank m_n=3, obstruction=3
+r=2 (dim A=3), n=4: N=15, dim W=5, rank m_n=3, obstruction=7
+r=3 (dim A=4), n=2: N=10, dim W=6, rank m_n=4, obstruction=0
+r=3 (dim A=4), n=3: N=20, dim W=10, rank m_n=4, obstruction=6
+r=3 (dim A=4), n=4: N=35, dim W=15, rank m_n=4, obstruction=16
+
+### Truncated Q[t]/(t^m), n=4, C1+C2 vs C1 vs C2 vs all; table from obstruction.out
+
+### Hilbert series of K[t] and explicit syzygy
+n=3: p_n(D) for D=0..10: [1, 1, 2, 3, 4, 5, 7, 8, 10, 12, 14]
+n=3: dim ker m_n in degree D (=p_n(D)-1): [0, 0, 1, 2, 3, 4, 6, 7, 9, 11, 13]
+n=3: polynomial kernel generator in degree 2: e_0^(n-2)*e_2 - e_0^(n-3)*e_1^2
+n=4: p_n(D) for D=0..10: [1, 1, 2, 3, 5, 6, 9, 11, 15, 18, 23]
+n=4: dim ker m_n in degree D (=p_n(D)-1): [0, 0, 1, 2, 4, 5, 8, 10, 14, 17, 22]
+n=4: polynomial kernel generator in degree 2: e_0^(n-2)*e_2 - e_0^(n-3)*e_1^2
+
+### Exact polynomial identity certificate for P(f)=f'(0)^4 on Q[t]
+Equations: tau_0=0, 4 tau_1=0, 6 tau_2=0, 4 tau_3=0, tau_4=1;
+4 tau_5=0, 6 tau_6=0, 4 tau_7=0, tau_8=0.
+Then tau((1+t^2)^4) = tau_0 + 4 tau_2 + 6 tau_4 + 4 tau_6 + tau_8 = 6 != 0 = (d/dt(1+t^2))^4|_{t=0}.
+
+### Exact rank check for the functional phi(f1,..,f4)=prod f_i'(0)
+We already proved no tau exists for f=1+t^2 contradiction; no numerical input.
+
+===== Finite-characteristic diagonal checks =====
+=== Diagonal ranks: exact evaluation over F_p ===
+p n d | N | infinite-char-p formal rank/kern | F_p function rank/kern
+2 2 1 | 1 | 1/0 | 1/0
+2 2 2 | 3 | 2/1 | 2/1
+2 2 3 | 6 | 3/3 | 3/3
+2 2 4 | 10 | 4/6 | 4/6
+2 4 1 | 1 | 1/0 | 1/0
+2 4 2 | 5 | 2/3 | 2/3
+2 4 3 | 15 | 3/12 | 3/12
+3 3 1 | 1 | 1/0 | 1/0
+3 3 2 | 4 | 2/2 | 2/2
+3 3 3 | 10 | 3/7 | 3/7
+3 9 2 | 10 | 2/8 | 2/8
+2 3 2 | 4 | 4/0 | 3/1
+2 3 3 | 10 | 9/1 | 6/4
+3 4 2 | 5 | 4/1 | 3/2
+3 4 3 | 15 | 9/6 | 6/9
+=== dual, p=2, n=2 ===
+N=3, rank(x^n)=1, total forms=8
+distinct diagonals=4, factorizable diagonals=2
+forms with factorizable diagonal=4, nonfactorizable=4
+=== product, p=2, n=2 ===
+N=3, rank(x^n)=2, total forms=8
+distinct diagonals=4, factorizable diagonals=4
+forms with factorizable diagonal=8, nonfactorizable=0
+dual-number counterexample p=2, n=2: P(epsilon)=1 but epsilon^2=0; coefficient index=(0, 2)
+=== dual, p=2, n=4 ===
+N=5, rank(x^n)=1, total forms=32
+distinct diagonals=4, factorizable diagonals=2
+forms with factorizable diagonal=16, nonfactorizable=16
+=== product, p=2, n=4 ===
+N=5, rank(x^n)=2, total forms=32
+distinct diagonals=4, factorizable diagonals=4
+forms with factorizable diagonal=32, nonfactorizable=0
+dual-number counterexample p=2, n=4: P(epsilon)=1 but epsilon^4=0; coefficient index=(0, 4)
+=== dual, p=3, n=3 ===
+N=4, rank(x^n)=1, total forms=81
+distinct diagonals=9, factorizable diagonals=3
+forms with factorizable diagonal=27, nonfactorizable=54
+=== product, p=3, n=3 ===
+N=4, rank(x^n)=2, total forms=81
+distinct diagonals=9, factorizable diagonals=9
+forms with factorizable diagonal=81, nonfactorizable=0
+dual-number counterexample p=3, n=3: P(epsilon)=1 but epsilon^3=0; coefficient index=(0, 3)
+=== P factors through x^n, but phi does not factor through the product ===
+p=2,n=2: phi(x,y)=(x1+x2)(y1+y2), P(x)=x1^2+x2^2; exhaustive tau check failed as required
+p=3,n=3: P(x)=x1^3+x2^3; phi(e1,e1,e2)=1 while e1*e1*e2=0; exhaustive tau check failed as required
+=== Extra kernel over finite fields (not formal polynomial kernel) ===
+p=2,n=3,d=2: a_(2,1)=a_(1,2)=1 gives zero function on F_2^2, although both multinomial coefficients are odd
+p=3,n=4,d=2: a_(3,1)=1,a_(1,3)=2 gives zero function on F_3^2, although both multinomial coefficients are nonzero mod 3
+ALL EXACT CHECKS PASSED
+F_2[e]/(e^2)           p=2 n=2 d=2 N= 3 rankF=1 | forms 4/8 factorable; nonfactorable=4; diagonals 2/4 factorable
+F_2[e]/(e^3)           p=2 n=2 d=3 N= 6 rankF=2 | forms 32/64 factorable; nonfactorable=32; diagonals 4/8 factorable
+F_2^2                  p=2 n=2 d=2 N= 3 rankF=2 | forms 8/8 factorable; nonfactorable=0; diagonals 4/4 factorable
+F_2^3                  p=2 n=2 d=3 N= 6 rankF=3 | forms 64/64 factorable; nonfactorable=0; diagonals 8/8 factorable
+F_4 (a^2=a+1)          p=2 n=2 d=2 N= 3 rankF=2 | forms 8/8 factorable; nonfactorable=0; diagonals 4/4 factorable
+F_2[e]/(e^2)           p=2 n=4 d=2 N= 5 rankF=1 | forms 16/32 factorable; nonfactorable=16; diagonals 2/4 factorable
+F_2[e]/(e^3)           p=2 n=4 d=3 N=15 rankF=1 | forms 8192/32768 factorable; nonfactorable=24576; diagonals 2/8 factorable
+F_2^2                  p=2 n=4 d=2 N= 5 rankF=2 | forms 32/32 factorable; nonfactorable=0; diagonals 4/4 factorable
+F_2^3                  p=2 n=4 d=3 N=15 rankF=3 | forms 32768/32768 factorable; nonfactorable=0; diagonals 8/8 factorable
+F_4 (a^2=a+1)          p=2 n=4 d=2 N= 5 rankF=2 | forms 32/32 factorable; nonfactorable=0; diagonals 4/4 factorable
+F_3[e]/(e^2)           p=3 n=3 d=2 N= 4 rankF=1 | forms 27/81 factorable; nonfactorable=54; diagonals 3/9 factorable
+F_3[e]/(e^3)           p=3 n=3 d=3 N=10 rankF=1 | forms 6561/59049 factorable; nonfactorable=52488; diagonals 3/27 factorable
+F_3^2                  p=3 n=3 d=2 N= 4 rankF=2 | forms 81/81 factorable; nonfactorable=0; diagonals 9/9 factorable
+F_3^3                  p=3 n=3 d=3 N=10 rankF=3 | forms 59049/59049 factorable; nonfactorable=0; diagonals 27/27 factorable
+F_9 (a^2=2)            p=3 n=3 d=2 N= 4 rankF=2 | forms 81/81 factorable; nonfactorable=0; diagonals 9/9 factorable
+ALL CENSUS AND KERNEL-CRITERION CHECKS PASSED
+
+===== C(K) / Q^2 / C^2 exact certificates =====
+Exact census on A = F_p^r, symmetric n-linear forms
+columns: p r n | M=dim_all | dim_orth | dim_(9.5) | dim_(9.6) | dim_W(P=tau(x^n)) | dim_((9.6) & W) | (9.6)=>W ?
+------------------------------------------------------------------------------------------------------------------------
+ 2  2  3 |   4 |   2 |   2 |   2 |    3 |    2 | YES
+ 2  2  4 |   5 |   2 |   2 |   3 |    5 |    3 | YES
+ 2  2  5 |   6 |   2 |   2 |   4 |    5 |    4 | YES
+ 2  2  6 |   7 |   2 |   2 |   5 |    6 |    4 | NO
+ 2  2  7 |   8 |   2 |   2 |   6 |    7 |    5 | NO
+ 2  2  8 |   9 |   2 |   2 |   7 |    9 |    7 | YES
+ 2  3  3 |  10 |   3 |   3 |   3 |    7 |    3 | YES
+ 2  3  4 |  15 |   3 |   3 |   6 |   15 |    6 | YES
+ 2  3  5 |  21 |   3 |   3 |   9 |   18 |    9 | YES
+ 2  3  6 |  28 |   3 |   3 |  13 |   25 |   10 | NO
+ 2  3  7 |  36 |   3 |   3 |  18 |   32 |   15 | NO
+ 2  3  8 |  45 |   3 |   3 |  24 |   45 |   24 | YES
+ 3  2  3 |   4 |   2 |   2 |   2 |    4 |    2 | YES
+ 3  2  4 |   5 |   2 |   2 |   3 |    4 |    3 | YES
+ 3  2  5 |   6 |   2 |   2 |   4 |    4 |    2 | NO
+ 3  2  6 |   7 |   2 |   2 |   5 |    6 |    4 | NO
+ 3  2  7 |   8 |   2 |   2 |   6 |    6 |    4 | NO
+ 3  2  8 |   9 |   2 |   2 |   7 |    7 |    5 | NO
+ 3  3  3 |  10 |   3 |   3 |   3 |   10 |    3 | YES
+ 3  3  4 |  15 |   3 |   3 |   6 |   12 |    6 | YES
+ 3  3  5 |  21 |   3 |   3 |   9 |   14 |    3 | NO
+ 3  3  6 |  28 |   3 |   3 |  13 |   25 |   10 | NO
+ 3  3  7 |  36 |   3 |   3 |  18 |   29 |   12 | NO
+ 3  3  8 |  45 |   3 |   3 |  24 |   36 |   15 | NO
+ 5  2  3 |   4 |   2 |   2 |   2 |    2 |    2 | YES
+ 5  2  4 |   5 |   2 |   2 |   3 |    2 |    2 | NO
+ 5  2  5 |   6 |   2 |   2 |   4 |    6 |    4 | YES
+ 5  2  6 |   7 |   2 |   2 |   5 |    6 |    5 | YES
+ 5  2  7 |   8 |   2 |   2 |   6 |    6 |    4 | NO
+ 5  2  8 |   9 |   2 |   2 |   7 |    6 |    4 | NO
+ 5  3  3 |  10 |   3 |   3 |   3 |    3 |    3 | YES
+ 5  3  4 |  15 |   3 |   3 |   6 |    3 |    3 | NO
+ 5  3  5 |  21 |   3 |   3 |   9 |   21 |    9 | YES
+ 5  3  6 |  28 |   3 |   3 |  13 |   25 |   13 | YES
+ 5  3  7 |  36 |   3 |   3 |  18 |   29 |   12 | NO
+ 5  3  8 |  45 |   3 |   3 |  24 |   33 |   15 | NO
+ 7  2  3 |   4 |   2 |   2 |   2 |    2 |    2 | YES
+ 7  2  4 |   5 |   2 |   2 |   3 |    2 |    2 | NO
+ 7  2  5 |   6 |   2 |   2 |   4 |    2 |    2 | NO
+ 7  2  6 |   7 |   2 |   2 |   5 |    2 |    2 | NO
+ 7  2  7 |   8 |   2 |   2 |   6 |    8 |    6 | YES
+ 7  2  8 |   9 |   2 |   2 |   7 |    8 |    7 | YES
+
+Degree-4 detail over F_p^2 (multisets (4,0),(3,1),(2,2),(1,3),(0,4)):
+  p=2: dim_(9.6)=3, dim_W=5, dim_((9.6)&W)=3, (9.6)=>(9.2) on F_p^2: YES, multinomial 4!/(2!2!) mod p = 0
+  p=3: dim_(9.6)=3, dim_W=4, dim_((9.6)&W)=3, (9.6)=>(9.2) on F_p^2: YES, multinomial 4!/(2!2!) mod p = 0
+  p=5: dim_(9.6)=3, dim_W=2, dim_((9.6)&W)=2, (9.6)=>(9.2) on F_p^2: NO, multinomial 4!/(2!2!) mod p = 1
+  p=7: dim_(9.6)=3, dim_W=2, dim_((9.6)&W)=2, (9.6)=>(9.2) on F_p^2: NO, multinomial 4!/(2!2!) mod p = 6
+phi on basis tuples (indices in {0,1}^4):
+(0, 0, 0, 0) 0
+(0, 0, 0, 1) 0
+(0, 0, 1, 0) 0
+(0, 0, 1, 1) 1
+(0, 1, 0, 0) 0
+(0, 1, 0, 1) 1
+(0, 1, 1, 0) 1
+(0, 1, 1, 1) 0
+(1, 0, 0, 0) 0
+(1, 0, 0, 1) 1
+(1, 0, 1, 0) 1
+(1, 0, 1, 1) 0
+(1, 1, 0, 0) 1
+(1, 1, 0, 1) 0
+(1, 1, 1, 0) 0
+(1, 1, 1, 1) 0
+(a) symmetry on basis tuples: OK
+(b) (9.6) on basis tuples: 2 constraints checked, all values 0: OK
+(c) diagonal P(u,v) = 6*u**2*v**2  = 3*omega(x^2,x^2): OK
+basis multiset coefficients c_m:
+  c_(4, 0) = 0
+  c_(3, 1) = 0
+  c_(2, 2) = 1
+  c_(1, 3) = 0
+  c_(0, 4) = 0
+(d) P(1,0)=0, P(0,1)=0, P(1,1)=6
+If P = tau(x^4) with tau(e1)=alpha, tau(e2)=beta, then alpha=P(1,0)=0, beta=P(0,1)=0,
+but P(1,1)=6 != alpha+beta=0: contradiction. Counterexample certified.
+P(g) = 0
+P(h) = 0
+P(f) = 1/27525120
+f(1-t)-f(t) simplified = 0
+on interval (0,1/4): g*h=0 and f^4=g^4+h^4: OK
+on interval (1/4,3/4): g*h=0 and f^4=g^4+h^4: OK
+on interval (3/4,1): g*h=0 and f^4=g^4+h^4: OK
+closed form 6*int_0^{1/4}(t(1/4-t))^4 dt = 1/27525120
+P(f) exact = 1/27525120 > 0;  P(g)=P(h)=0. Counterexample certified.
+$ python3 finite_census.py
+
+$ python3 q2_certificate.py
+
+$ python3 c01_certificate.py
+
+ALL EXACT VERIFICATIONS PASSED
+
+===== Minimal F_5^2 counterexample certificate =====
+{
+  "algebra": "K^2 with coordinatewise multiplication; K arbitrary for (9.6),(9.7), and K=C or F_5 for nonrepresentation",
+  "omega": "omega((a,b),(c,d))=a*d+b*c",
+  "phi_nonzero_structure": "phi(u,u,v,v)=1 and symmetry; all other unordered idempotent-basis values are zero",
+  "phi_uuvv": 1,
+  "97_convention": "slots I are replaced by 1 and the arguments from those slots are multiplied into the last slot",
+  "symmetry_bad_cases": [],
+  "96_F5_configurations_checked": 16641,
+  "96_F5_violations": 0,
+  "diagonal_evaluations_over_integers": {
+    "P(u)": 0,
+    "P(v)": 0,
+    "P(u+v)": 6,
+    "u^4": [
+      1,
+      0
+    ],
+    "v^4": [
+      0,
+      1
+    ],
+    "(u+v)^4": [
+      1,
+      1
+    ]
+  },
+  "no_tau": "P(u)=P(v)=0 force tau(u)=tau(v)=0 since u^4=u,v^4=v; then tau((u+v)^4)=0, but P(u+v)=6",
+  "95_fails": "For the k=2 block (u,u | v,v), all four cross products are zero but phi=1"
+}
+97 nonzero basis checks: []
+
+===== M_2(K) condition (9.6) classification and char 2/3 certificates =====
+ALL M2 CERTIFICATES PASSED
+constraint matrix: 80 x 35; both residuals zero over QQ
+minor determinants: [962280, 192456, -87480]
+gcd: 17496 = 2^3 * 3^7; determinants = 55g, 11g, -5g
+modular ranks: {5: 33, 7: 33, 11: 33, 13: 33}
+diagonal identities: exhaustive over all 625 matrices in M2(F5)
+obstruction: P(I)=6a+2b, P(E11)=P(E22)=b; I^4=E11^4+E22^4 forces 6a=0
+char 3: (9.6) tuples checked: 23376 ; tau solutions: []
+char 3 relation: X^4+Y^4=0 but P(X)+P(Y)=2 for X=(0,1;1,0), Y=(0,1;1,1)
+char 2: orthosymmetric ordered pairs checked: 40 ; diagonal equals tr(X^2), but phi2(E11,E11)=1 while E11 circle E11=0
+
+ALL BD-47 REPRODUCTION CHECKS COMPLETED

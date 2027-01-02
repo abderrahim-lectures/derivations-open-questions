@@ -1,0 +1,56 @@
+Free semigroup S_2 exact certificate
+u1^2 = 0, u2^2 = 0, u1*u2 + u2*u1 = 0: verified over Q
+every length-3 product u_i*u_j*u_k is zero: verified
+Phi(a o b)=0 for all a,b in the semigroup algebra: verified
+D is a continuous Jordan derivation into the dual, not a derivation
+at (x1*x2,x1): left = 1, right = -1
+NOTE: u1,u2 are nilpotent, hence not invertible; the construction
+cannot be applied to group generators.
+
+S3: |G|=6, dim A^(1)=3, dim A^(2)=3, dim A^(3)=3, dim I(A^(3))=4 = |G|-|G_ab| (6-2)
+D4: |G|=8, dim A^(1)=3, dim A^(2)=3, dim A^(3)=3, dim I(A^(3))=4 = |G|-|G_ab| (8-4)
+Q8: |G|=8, dim A^(1)=3, dim A^(2)=3, dim A^(3)=3, dim I(A^(3))=4 = |G|-|G_ab| (8-4)
+C2xC2: |G|=4, dim A^(1)=0, dim A^(2)=0, dim A^(3)=0, dim I(A^(3))=0 = |G|-|G_ab| (4-4)
+
+M2(C): dim=4, Jordan dim=3, derivation dim=3, proper quotient dim=0
+T2(C): dim=3, Jordan dim=1, derivation dim=1, proper quotient dim=0
+T3(C): dim=6, Jordan dim=3, derivation dim=3, proper quotient dim=0
+3d anticommutative nilpotent: dim=3, Jordan dim=9, derivation dim=6, proper quotient dim=3
+  proper certificate column 2 : [0, 0, 1, 0, 0, 0, 0, 0, 0]
+  first nonzero derivation equation index/value: 3 1
+unitization of 3d anticommutative nilpotent: dim=4, Jordan dim=6, derivation dim=5, proper quotient dim=1
+  proper certificate column 3 : [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0]
+  first nonzero derivation equation index/value: 24 1
+C[x]/(x^3): dim=3, Jordan dim=2, derivation dim=2, proper quotient dim=0
+
+unitization of anticommutative nilpotent: recurrence verified for 6 scalar-character Jordan solutions
+unitization with independent ab and ba: recurrence verified for 7 scalar-character Jordan solutions
+
+S3: dim U=5, rank squares=5, rank U^2=5, rank total=5
+D4: dim U=7, rank squares=7, rank U^2=7, rank total=7
+Q8: dim U=7, rank squares=7, rank U^2=7, rank total=7
+C2xC2: dim U=3, rank squares=3, rank U^2=3, rank total=3
+
+Basis: [(0, ()), (1, (0,)), (2, (1,)), (3, (2,)), (4, (0, 1)), (5, (0, 2)), (6, (1, 2))]
+Associativity: all 343 basis triples verified
+Cyclic Jordan law: all 343 linearized identities verified
+Nonzero derivation defects: {((0,), (1,), (2,)): 1, ((0,), (2,), (1,)): -1, ((1,), (0,), (2,)): -1, ((1,), (2,), (0,)): 1, ((2,), (0,), (1,)): 1, ((2,), (1,), (0,)): -1}
+In particular, defect(x0,x1;x2) = 1
+Zero-product obstruction: x2*x01=x01*x2=0, but phi(x2,x01)=-1
+Point derivation at augmentation: verified; model is not weakly amenable
+Jordan: rank=28, solution dimension=21
+cyclic Jordan: rank=34, solution dimension=15
+derivation: rank=35, solution dimension=14
+cyclic derivation: rank=38, solution dimension=11
+ALL EXACT CHECKS PASSED
+
+basic words [(1,), (2,), (-1,), (-2,), (1, 2), (2, 1), (1, -2), (-2, 1), (1, 1), (2, 2)]
+candidate c(a,b): 100
+equations 640
+nullity 58
+nullity (after conjugacy, inversion and homogeneity identities): 58
+bases with nonzero sampled defect: 0
+EXPLORATORY RESULT: every sampled quasimorphism-coboundary solution has zero sampled defect.
+This is a finite symbolic no-go check for one ansatz, not a theorem about all bounded phi.
+
+ALL BD37 REPRODUCTION CHECKS PASSED

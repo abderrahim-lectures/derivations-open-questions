@@ -1,0 +1,249 @@
+=== M3(F_2): full exhaustive enumeration (C program) ===
+maximal_count=1848
+dim 3: 168
+dim 4: 1176
+dim 5: 490
+dim 6: 14
+
+=== M3(F_2): independent verification of the list ===
+spaces parsed: 1848
+all 1848 spaces: valid RREF, singular, maximal, distinct: OK
+dimension counts: {3: 168, 4: 1176, 5: 490, 6: 14}
+
+=== M3(F_2): GL_3(F_2)^2 orbit classification ===
+GL3(F2) order 168
+parsed 1848 Counter({4: 1176, 5: 490, 3: 168, 6: 14})
+generated group size 6
+added gen, size 168
+num orbits 6
+orbit size  1176 dim 4 ranks {0: 1, 2: 15} ker 0 im 3 piv 0123 rows ['100000011', '010001010', '001001111', '000100010']
+orbit size   168 dim 3 ranks {0: 1, 2: 7} ker 0 im 3 piv 023 rows ['110010110', '001010011', '000111110']
+orbit size   441 dim 5 ranks {0: 1, 1: 5, 2: 26} ker 0 im 3 piv 01247 rows ['100100001', '010000001', '001001000', '000010001', '000000010']
+orbit size    49 dim 5 ranks {0: 1, 1: 13, 2: 18} ker 0 im 3 piv 13457 rows ['010000000', '000100000', '000010000', '000001000', '000000010']
+orbit size     7 dim 6 ranks {0: 1, 1: 21, 2: 42} ker 0 im 2 piv 012345 rows ['100000100', '010000010', '001000001', '000100000', '000010000', '000001000']
+orbit size     7 dim 6 ranks {0: 1, 1: 21, 2: 42} ker 1 im 3 piv 013467 rows ['100000000', '011000000', '000100000', '000011000', '000000100', '000000011']
+total spaces counted: 1848 vs list 1848
+
+=== M3(F_3): chart enumeration of singular subspaces containing A0 ===
+dim distribution of singular subspaces containing A: Counter({3: 2845, 4: 2571, 2: 301, 5: 246, 6: 2, 1: 1})
+saved 5966
+q=3: singular subspaces containing A: 5966 time 4.45s dims counts [0, 1, 301, 2845, 2571, 246, 2, 0, 0]
+
+=== M3(F_3): maximal subspaces containing A0 ===
+maximal singular subspaces containing A: 24 dims: Counter({3: 18, 5: 4, 6: 2}) time 0.75296950340271
+--- max 0: dim 3, pivots (0, 1)
+    [[1, 0, 0], [0, 0, 1], [1, 0, 0]]
+    [[0, 1, 2], [0, 0, 0], [0, 1, 0]]
+   A=diag(1,1,0)
+--- max 1: dim 3, pivots (0, 1)
+    [[1, 0, 0], [0, 0, 1], [2, 0, 0]]
+    [[0, 1, 2], [0, 0, 0], [0, 2, 0]]
+   A=diag(1,1,0)
+--- max 2: dim 3, pivots (0, 1)
+    [[1, 0, 0], [0, 0, 2], [1, 0, 0]]
+    [[0, 1, 1], [0, 0, 0], [0, 1, 0]]
+   A=diag(1,1,0)
+--- max 3: dim 3, pivots (0, 1)
+    [[1, 0, 0], [0, 0, 2], [2, 0, 0]]
+    [[0, 1, 1], [0, 0, 0], [0, 2, 0]]
+   A=diag(1,1,0)
+--- max 4: dim 3, pivots (0, 1)
+    [[1, 0, 0], [1, 0, 1], [1, 0, 0]]
+    [[0, 1, 2], [1, 0, 1], [1, 1, 0]]
+   A=diag(1,1,0)
+--- max 5: dim 3, pivots (0, 1)
+    [[1, 0, 0], [1, 0, 1], [2, 0, 0]]
+    [[0, 1, 2], [1, 0, 1], [2, 2, 0]]
+   A=diag(1,1,0)
+--- max 6: dim 3, pivots (0, 1)
+    [[1, 0, 0], [1, 0, 2], [1, 0, 0]]
+    [[0, 1, 1], [1, 0, 2], [1, 1, 0]]
+   A=diag(1,1,0)
+--- max 7: dim 3, pivots (0, 1)
+    [[1, 0, 0], [1, 0, 2], [2, 0, 0]]
+    [[0, 1, 1], [1, 0, 2], [2, 2, 0]]
+   A=diag(1,1,0)
+--- max 8: dim 3, pivots (0, 1)
+    [[1, 0, 0], [2, 0, 1], [1, 0, 0]]
+    [[0, 1, 2], [1, 0, 2], [2, 1, 0]]
+   A=diag(1,1,0)
+--- max 9: dim 3, pivots (0, 1)
+    [[1, 0, 0], [2, 0, 1], [2, 0, 0]]
+    [[0, 1, 2], [1, 0, 2], [1, 2, 0]]
+   A=diag(1,1,0)
+--- max 10: dim 3, pivots (0, 1)
+    [[1, 0, 0], [2, 0, 2], [1, 0, 0]]
+    [[0, 1, 1], [1, 0, 1], [2, 1, 0]]
+   A=diag(1,1,0)
+--- max 11: dim 3, pivots (0, 1)
+    [[1, 0, 0], [2, 0, 2], [2, 0, 0]]
+    [[0, 1, 1], [1, 0, 1], [1, 2, 0]]
+   A=diag(1,1,0)
+--- max 12: dim 6, pivots (0, 1, 2, 3, 4)
+    [[1, 0, 0], [0, 0, 0], [0, 0, 0]]
+    [[0, 1, 0], [0, 0, 0], [0, 0, 0]]
+    [[0, 0, 1], [0, 0, 0], [0, 0, 0]]
+    [[0, 0, 0], [1, 0, 0], [0, 0, 0]]
+    [[0, 0, 0], [0, 0, 1], [0, 0, 0]]
+   A=diag(1,1,0)
+--- max 13: dim 5, pivots (0, 1, 2, 5)
+    [[1, 0, 0], [1, 0, 0], [0, 0, 0]]
+    [[0, 1, 0], [1, 0, 0], [0, 0, 0]]
+    [[0, 0, 1], [0, 0, 1], [0, 0, 0]]
+    [[0, 0, 0], [0, 0, 0], [1, 2, 0]]
+   A=diag(1,1,0)
+--- max 14: dim 5, pivots (0, 1, 2, 5)
+    [[1, 0, 0], [2, 0, 0], [0, 0, 0]]
+    [[0, 1, 0], [1, 0, 0], [0, 0, 0]]
+    [[0, 0, 1], [0, 0, 2], [0, 0, 0]]
+    [[0, 0, 0], [0, 0, 0], [1, 1, 0]]
+   A=diag(1,1,0)
+--- max 15: dim 5, pivots (0, 1, 2, 6)
+    [[1, 0, 0], [0, 0, 0], [0, 0, 0]]
+    [[0, 1, 0], [0, 0, 0], [0, 0, 0]]
+    [[0, 0, 1], [0, 0, 0], [0, 0, 0]]
+    [[0, 0, 0], [0, 0, 0], [0, 1, 0]]
+   A=diag(1,1,0)
+--- max 16: dim 6, pivots (0, 1, 3, 5, 6)
+    [[1, 0, 0], [0, 0, 0], [0, 0, 0]]
+    [[0, 1, 0], [0, 0, 0], [0, 0, 0]]
+    [[0, 0, 0], [1, 0, 0], [0, 0, 0]]
+    [[0, 0, 0], [0, 0, 0], [1, 0, 0]]
+    [[0, 0, 0], [0, 0, 0], [0, 1, 0]]
+   A=diag(1,1,0)
+--- max 17: dim 3, pivots (0, 3)
+    [[1, 0, 1], [0, 0, 0], [0, 1, 0]]
+    [[0, 0, 0], [1, 0, 1], [2, 0, 0]]
+   A=diag(1,1,0)
+--- max 18: dim 3, pivots (0, 3)
+    [[1, 0, 1], [0, 0, 0], [0, 2, 0]]
+    [[0, 0, 0], [1, 0, 1], [1, 0, 0]]
+   A=diag(1,1,0)
+--- max 19: dim 3, pivots (0, 3)
+    [[1, 0, 2], [0, 0, 0], [0, 1, 0]]
+    [[0, 0, 0], [1, 0, 2], [2, 0, 0]]
+   A=diag(1,1,0)
+--- max 20: dim 3, pivots (0, 3)
+    [[1, 0, 2], [0, 0, 0], [0, 2, 0]]
+    [[0, 0, 0], [1, 0, 2], [1, 0, 0]]
+   A=diag(1,1,0)
+--- max 21: dim 5, pivots (0, 3, 4, 5)
+    [[1, 0, 0], [0, 0, 0], [0, 0, 0]]
+    [[0, 0, 0], [1, 0, 0], [0, 0, 0]]
+    [[0, 0, 0], [0, 0, 1], [0, 0, 0]]
+    [[0, 0, 0], [0, 0, 0], [1, 0, 0]]
+   A=diag(1,1,0)
+--- max 22: dim 3, pivots (2, 4)
+    [[0, 0, 1], [0, 0, 0], [0, 1, 0]]
+    [[0, 0, 0], [0, 0, 1], [2, 0, 0]]
+   A=diag(1,1,0)
+--- max 23: dim 3, pivots (2, 4)
+    [[0, 0, 1], [0, 0, 0], [0, 2, 0]]
+    [[0, 0, 0], [0, 0, 1], [1, 0, 0]]
+   A=diag(1,1,0)
+
+=== M3(F_3): stabilizer orbits and exact total counts ===
+GL2 size 48
+orbits under Stab_G(A0): 4
+size 18 dims {3} indices [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 17, 18, 19, 20, 22, 23]
+size 1 dims {6} indices [12]
+size 4 dims {5} indices [13, 14, 15, 21]
+size 1 dims {6} indices [16]
+orbit stats: chart_count 18 dim 3 rank2 26
+orbit stats: chart_count 1 dim 6 rank2 624
+orbit stats: chart_count 4 dim 5 rank2 192
+orbit stats: chart_count 1 dim 6 rank2 624
+Alt (dim3): chart_count=18, rank2_in_rep=26, |Stab_G(V)|=22464, orbit_size=5616
+C(1,2) (dim5): chart_count=4, rank2_in_rep=192, |Stab_G(V)|=746496, orbit_size=169
+C(0,1) (dim6): chart_count=1, rank2_in_rep=624, |Stab_G(V)|=9704448, orbit_size=13
+C(2,3) (dim6): chart_count=1, rank2_in_rep=624, |Stab_G(V)|=9704448, orbit_size=13
+total maximal singular subspaces over F_3 = 5811
+
+=== M4 over algebraically closed (characteristic 0 certificates): 10 classes ===
+=== C01: dim 12
+  det polynomial identically zero: YES
+  rank-3 witness coeffs: [1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0]
+  tangent certificate: 4 rank-3 elements, row rank 4, nullity 12 = dim V
+  dim 12 vec rank 12
+  basis nonzero entries: [[(0, 1, 1)], [(0, 2, 1)], [(0, 3, 1)], [(1, 1, 1)], [(1, 2, 1)], [(1, 3, 1)], [(2, 1, 1)], [(2, 2, 1)], [(2, 3, 1)], [(3, 1, 1)], [(3, 2, 1)], [(3, 3, 1)]]
+=== C12: dim 10
+  det polynomial identically zero: YES
+  rank-3 witness coeffs: [1, 0, 0, 0, 1, 0, 0, 1, 0, 0]
+  tangent certificate: 6 rank-3 elements, row rank 6, nullity 10 = dim V
+  dim 10 vec rank 10
+  basis nonzero entries: [[(0, 0, 1)], [(0, 1, 1)], [(0, 2, 1)], [(0, 3, 1)], [(1, 2, 1)], [(1, 3, 1)], [(2, 2, 1)], [(2, 3, 1)], [(3, 2, 1)], [(3, 3, 1)]]
+=== C23: dim 10
+  det polynomial identically zero: YES
+  rank-3 witness coeffs: [1, 0, 0, 0, 0, 1, 0, 0, 1, 0]
+  tangent certificate: 6 rank-3 elements, row rank 6, nullity 10 = dim V
+  dim 10 vec rank 10
+  basis nonzero entries: [[(0, 0, 1)], [(0, 1, 1)], [(0, 2, 1)], [(0, 3, 1)], [(1, 0, 1)], [(1, 1, 1)], [(1, 2, 1)], [(1, 3, 1)], [(2, 3, 1)], [(3, 3, 1)]]
+=== C34: dim 12
+  det polynomial identically zero: YES
+  rank-3 witness coeffs: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0]
+  tangent certificate: 4 rank-3 elements, row rank 4, nullity 12 = dim V
+  dim 12 vec rank 12
+  basis nonzero entries: [[(0, 0, 1)], [(0, 1, 1)], [(0, 2, 1)], [(0, 3, 1)], [(1, 0, 1)], [(1, 1, 1)], [(1, 2, 1)], [(1, 3, 1)], [(2, 0, 1)], [(2, 1, 1)], [(2, 2, 1)], [(2, 3, 1)]]
+=== P12: dim 4
+  det polynomial identically zero: YES
+  rank-3 witness coeffs: [1, 0, 1, 0]
+  tangent certificate: 12 rank-3 elements, row rank 12, nullity 4 = dim V
+  dim 4 vec rank 4
+  basis nonzero entries: [[(2, 0, -1), (3, 1, -1)], [(2, 2, -1), (3, 3, -1)], [(0, 0, 1), (1, 2, 1)], [(0, 1, 1), (1, 3, 1)]]
+=== P13: dim 4
+  det polynomial identically zero: YES
+  rank-3 witness coeffs: [0, 1, 0, 0]
+  tangent certificate: 12 rank-3 elements, row rank 12, nullity 4 = dim V
+  dim 4 vec rank 4
+  basis nonzero entries: [[(1, 0, 1), (3, 1, 1)], [(0, 0, -1), (2, 2, 1), (3, 3, 1)], [(1, 2, -1), (3, 0, 1)], [(0, 1, -1), (1, 3, -1), (2, 0, -1)]]
+=== P12T: dim 4
+  det polynomial identically zero: YES
+  rank-3 witness coeffs: [1, 0, 1, 0]
+  tangent certificate: 12 rank-3 elements, row rank 12, nullity 4 = dim V
+  dim 4 vec rank 4
+  basis nonzero entries: [[(0, 2, -1), (1, 3, -1)], [(2, 2, -1), (3, 3, -1)], [(0, 0, 1), (2, 1, 1)], [(1, 0, 1), (3, 1, 1)]]
+=== P13T: dim 4
+  det polynomial identically zero: YES
+  rank-3 witness coeffs: [0, 1, 0, 0]
+  tangent certificate: 12 rank-3 elements, row rank 12, nullity 4 = dim V
+  dim 4 vec rank 4
+  basis nonzero entries: [[(0, 1, 1), (1, 3, 1)], [(0, 0, -1), (2, 2, 1), (3, 3, 1)], [(0, 3, 1), (2, 1, -1)], [(0, 2, -1), (1, 0, -1), (3, 1, -1)]]
+=== T: dim 7
+  det polynomial identically zero: YES
+  rank-3 witness coeffs: [0, 0, 0, 1, 0, 0, 0]
+  tangent certificate: 9 rank-3 elements, row rank 9, nullity 7 = dim V
+  dim 7 vec rank 7
+  basis nonzero entries: [[(3, 0, -1)], [(2, 1, -1), (3, 2, -1)], [(1, 1, 1), (3, 3, -1)], [(0, 0, 1), (1, 2, 1), (2, 3, 1)], [(1, 2, 1), (2, 3, 1)], [(1, 0, 1)], [(2, 0, 1)]]
+=== TT: dim 7
+  det polynomial identically zero: YES
+  rank-3 witness coeffs: [0, 0, 0, 1, 0, 0, 0]
+  tangent certificate: 9 rank-3 elements, row rank 9, nullity 7 = dim V
+  dim 7 vec rank 7
+  basis nonzero entries: [[(0, 3, -1)], [(1, 2, -1), (2, 3, -1)], [(1, 1, 1), (3, 3, -1)], [(0, 0, 1), (2, 1, 1), (3, 2, 1)], [(2, 1, 1), (3, 2, 1)], [(0, 1, 1)], [(0, 2, 1)]]
+
+=== Hilbert kernels/cokernels (exact rational ranks, degree n) ===
+C01 kernel [1, 12] coker [45, 276]
+C12 kernel [0, 1] coker [36, 181]
+C23 kernel [0, 0] coker [36, 180]
+C34 kernel [0, 0] coker [44, 264]
+P12 kernel [0, 0, 1, 4, 10] coker [12, 24, 41, 64, 94]
+P13 kernel [0, 0, 1, 4, 10] coker [12, 24, 41, 64, 94]
+P12T kernel [0, 1, 4, 10, 20] coker [12, 25, 44, 70, 104]
+P13T kernel [0, 1, 4, 10, 20] coker [12, 25, 44, 70, 104]
+T kernel [0, 1, 7] coker [24, 85, 231]
+TT kernel [0, 0, 1] coker [24, 84, 225]
+
+=== kernel minimal-generator invariants (V and V^T) ===
+C01 kernel min deg/dim (0, 1) VT min deg/dim None basis dim 1 VT basis dim None
+C12 kernel min deg/dim (1, 1) VT min deg/dim (2, 1) basis dim 2 VT basis dim 3
+C23 kernel min deg/dim (2, 1) VT min deg/dim (1, 1) basis dim 3 VT basis dim 2
+C34 kernel min deg/dim None VT min deg/dim (0, 1) basis dim None VT basis dim 1
+P12 kernel min deg/dim (2, 1) VT min deg/dim (1, 1) basis dim 4 VT basis dim 4
+P13 kernel min deg/dim (2, 1) VT min deg/dim (1, 1) basis dim 4 VT basis dim 4
+P12T kernel min deg/dim (1, 1) VT min deg/dim (2, 1) basis dim 4 VT basis dim 4
+P13T kernel min deg/dim (1, 1) VT min deg/dim (2, 1) basis dim 4 VT basis dim 4
+T kernel min deg/dim (1, 1) VT min deg/dim (2, 1) basis dim 3 VT basis dim 4
+TT kernel min deg/dim (2, 1) VT min deg/dim (1, 1) basis dim 4 VT basis dim 3
+signature groups with collisions: []
+D is contained in T (dim 7); hence D is NOT maximal singular
+DT is contained in TT (dim 7); hence DT is NOT maximal singular

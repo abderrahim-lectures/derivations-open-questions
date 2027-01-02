@@ -1,0 +1,19 @@
+rank=50 tested=81 regular=50
+rank=92 tested=145 regular=93
+rank=50 tested=100 regular=50
+rank=100 tested=183 regular=100
+rank=150 tested=296 regular=150
+rank=200 tested=461 regular=200
+rank=250 tested=564 regular=250
+rank=300 tested=654 regular=300
+rank=350 tested=748 regular=351
+rank=400 tested=872 regular=406
+rank=450 tested=975 regular=458
+rank=500 tested=1144 regular=524
+rank=550 tested=1242 regular=576
+rank=600 tested=1355 regular=631
+rank=650 tested=1463 regular=684
+rank=700 tested=1536 regular=734
+rank=750 tested=1601 regular=789
+rank=776 tested=1646 regular=815
+WALL_M7=6.78

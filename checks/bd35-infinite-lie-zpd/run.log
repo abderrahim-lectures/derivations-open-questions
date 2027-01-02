@@ -1,0 +1,256 @@
+=== BD-35 finite building blocks (coordinator) ===
+=== triangular and strictly upper triangular blocks ===
+name | dim | dim L' | dim M' | dim spanK' | zpd
+t_2(F_2) | 3 | 1 | 2 | 2 | zpd
+n_2(F_2) | 1 | 0 | 0 | 0 | zpd
+t_3(F_2) | 6 | 3 | 12 | 12 | zpd
+n_3(F_2) | 3 | 1 | 2 | 2 | zpd
+t_4(F_2) | 10 | 6 | 39 | 39 | zpd
+n_4(F_2) | 6 | 3 | 12 | 12 | zpd
+t_2(F_3) | 3 | 1 | 2 | 2 | zpd
+n_2(F_3) | 1 | 0 | 0 | 0 | zpd
+t_3(F_3) | 6 | 3 | 12 | 12 | zpd
+n_3(F_3) | 3 | 1 | 2 | 2 | zpd
+all zpd in triangular and strictly upper triangular blocks: True
+=== small full-matrix and traceless blocks ===
+name | dim | dim L' | dim M' | dim spanK' | zpd
+gl_2(F_2) | 4 | 3 | 3 | 3 | zpd
+sl_2(F_2) | 3 | 1 | 2 | 2 | zpd
+gl_3(F_2) | 9 | 8 | 28 | 28 | zpd
+sl_3(F_2) | 8 | 8 | 20 | 20 | zpd
+gl_2(F_3) | 4 | 3 | 3 | 3 | zpd
+sl_2(F_3) | 3 | 3 | 0 | 0 | zpd
+all zpd in small full-matrix and traceless blocks: True
+=== row-suffix blocks (finite truncations of L_inf(q)) ===
+name | dim | dim L' | dim M' | dim spanK' | zpd
+L(q=[1, 2, 3],n=3)(F_2) | 6 | 3 | 12 | 12 | zpd
+L(q=[2, 2, 4],n=3)(F_2) | 4 | 3 | 3 | 3 | zpd
+L(q=[2, 3, 4],n=3)(F_2) | 3 | 1 | 2 | 2 | zpd
+L(q=[1, 1, 3],n=3)(F_2) | 7 | 5 | 16 | 16 | zpd
+L(q=[1, 2, 3],n=3)(F_3) | 6 | 3 | 12 | 12 | zpd
+L(q=[2, 2, 4],n=3)(F_3) | 4 | 3 | 3 | 3 | zpd
+L(q=[2, 3, 4],n=3)(F_3) | 3 | 1 | 2 | 2 | zpd
+all zpd in row-suffix blocks (finite truncations of L_inf(q)): True
+ALL FINITE BUILDING-BLOCK CHECKS PASSED: True
+=== BD-35 central reduction / finite core checks (coordinator) ===
+=== central-reduction lemma checks ===
+algebra | dim | dimZ | dimU | dimK | rankD | dimL' | grid zpd | beta zpd | agree
+heis5(F_2) | 5 | 2 | 3 | 1 | 1 | 2 | True | True | True
+L5(F_2) | 5 | 1 | 4 | 3 | 2 | 3 | False | False | True
+twostep7(F_2) | 7 | 3 | 4 | 3 | 2 | 3 | False | False | True
+age1(F_2) | 4 | 0 | 4 | 4 | 4 | 2 | True | True | True
+fil7(F_2) | 7 | 1 | 6 | 10 | 10 | 5 | True | True | True
+heis5(F_3) | 5 | 2 | 3 | 1 | 1 | 2 | True | True | True
+L5(F_3) | 5 | 1 | 4 | 3 | 2 | 3 | False | False | True
+twostep7(F_3) | 7 | 3 | 4 | 3 | 2 | 3 | False | False | True
+age1(F_3) | 4 | 0 | 4 | 3 | 2 | 3 | False | False | True
+fil7(F_3) | 7 | 1 | 6 | 10 | 10 | 5 | True | True | True
+heis5(F_5) | 5 | 2 | 3 | 1 | 1 | 2 | True | True | True
+L5(F_5) | 5 | 1 | 4 | 3 | 2 | 3 | False | False | True
+=== small central extensions: dim U <= 3 are zpd ===
+F_2: all 8 central extensions with dim U=3, dim Z=1 are zpd: True
+F_3: all 27 central extensions with dim U=3, dim Z=1 are zpd: True
+=== direct sum with abelian summand preserves zpd (finite instances) ===
+F_2: L5 + A_1 zpd=False (expected False)
+F_2: L5 + A_2 zpd=False (expected False)
+F_2: age1 + A_1 zpd=True (expected True)
+F_2: heis3 + A_1 zpd=True (expected True)
+F_3: L5 + A_1 zpd=False (expected False)
+F_3: L5 + A_2 zpd=False (expected False)
+F_3: age1 + A_1 zpd=False (expected False)
+F_3: heis3 + A_1 zpd=True (expected True)
+CENTRAL REDUCTION ALL AGREE: True; extensions zpd: True; direct sums: True
+=== BD-35 m10 positive-characteristic Witt ===
+p=5: JSON certificate, kernel wedge, and basis formulas OK
+p=7: JSON certificate, kernel wedge, and basis formulas OK
+p=11: JSON certificate, kernel wedge, and basis formulas OK
+p=13: JSON certificate, kernel wedge, and basis formulas OK
+p=5, degree<=3: 390625 ordered pairs, 3745 commuting; 745 positive commuting; OK
+p=7, degree<=2: 117649 ordered pairs, 2737 commuting; 385 positive commuting; OK
+p=11, degree<=1: 14641 ordered pairs, 1441 commuting; 121 positive commuting; OK
+p=5: 16 rational K-dependent commuting pairs OK
+p=7: 16 rational K-dependent commuting pairs OK
+p=11: 16 rational K-dependent commuting pairs OK
+p=2 W: distinct-component bracket images OK: [(0, 1, [(1,), (0,)])]
+p=2 W_+: distinct-component bracket images OK: [(0, 1, [(1,), (0,)])]
+p=3 W: distinct-component bracket images OK: [(0, 1, [(1,), (0,), (0,)]), (0, 2, [(0,), (2,), (0,)]), (1, 2, [(0,), (0,), (1,)])]
+p=3 W_+: distinct-component bracket images OK: [(0, 1, [(1,), (0,), (0,)]), (0, 2, [(0,), (0, 2), (0,)]), (1, 2, [(0,), (0,), (1,)])]
+ALL EXACT CHECKS PASSED
+=== BD-35 m11 field-dependent 5-dimensional Lie algebra ===
+Lie/alternating/Jacobi and bracket formula: passed over F2, F4, F8, F16
+structure: derived dim 3 lower central dims [3, 2, 2, 2, 2, 2] center dim 1 (solvable, non-nilpotent)
+F2 negative certificate: ordered pairs 1024 commuting 208 dim M' 7 dim span K' 5 phi(omega)=1
+F4 root-forcing scan: projective points 341 kernel basis pairs 841 nonzero phi pairs 232 ; every nonzero case gave r^2+r+1=0
+F8 negative scan: projective points 4681 kernel basis pairs 9437 nonzero phi pairs 0
+F4 positive certificate: root encoding 2, dim M'=7, independent commuting wedges=7
+F16 positive certificate: root encoding 6, dim M'=7, independent commuting wedges=7
+ALL EXACT CHECKS PASSED
+=== BD-35 m4 semidirect criterion and G_m/G_infinity ===
+integer Jacobi, omega in M', phi(omega)=-1, nonnilpotence, D abelian [OK]
+complete commuting-pair check over F_2 for m=[2, 3, 4] [OK]
+complete commuting-pair check over F_3 for m=[2, 3] [OK]
+complete commuting-pair check over F_5 for m=[2] [OK]
+minimal module over Q: dim M_V=2, dim span K_V=1 -> non-zad [OK]
+ALL CHECKS PASSED (exact integer/Q/F_p arithmetic; no randomness)
+=== BD-35 m5 non-unital current counterexample ===
+ALL CHECKS PASSED
+dim A = 10  dim(A^2) = 6
+rank(mu: Sym^2 U -> W) = 6  dim ker = 4
+rank(span equal-product differences) = 3
+T terms = [(0, 0), (0, 2), (1, 1), (1, 2), (1, 3), (2, 2)]  sum u_i u_j = 0, sum B(u_i,u_j) = 1
+Only nonzero B-values on U-basis pairs: (u0,u2),(u2,u0),(u0,u3),(u3,u0).
+=== BD-35 m2 standard parabolic subalgebras (exact C++ grid) ===
+== sl 2 1
+sl p=2 comp=1 N=0 dimL'=0 dimM'=0 dimSpanK=0 zpd=YES
+== sl 2 2
+sl p=2 comp=2 N=3 dimL'=1 dimM'=2 dimSpanK=2 zpd=YES
+== sl 2 1 1
+sl p=2 comp=1,1 N=2 dimL'=0 dimM'=1 dimSpanK=1 zpd=YES
+== sl 2 3
+sl p=2 comp=3 N=8 dimL'=8 dimM'=20 dimSpanK=20 zpd=YES
+== sl 2 2 1
+sl p=2 comp=2,1 N=6 dimL'=5 dimM'=10 dimSpanK=10 zpd=YES
+== sl 2 1 1 1
+sl p=2 comp=1,1,1 N=5 dimL'=3 dimM'=7 dimSpanK=7 zpd=YES
+== sl 2 2 1 1
+sl p=2 comp=2,1,1 N=10 dimL'=8 dimM'=37 dimSpanK=37 zpd=YES
+== sl 2 1 2 1
+sl p=2 comp=1,2,1 N=10 dimL'=8 dimM'=37 dimSpanK=37 zpd=YES
+== sl 2 2 2
+sl p=2 comp=2,2 N=11 dimL'=10 dimM'=45 dimSpanK=45 zpd=YES
+== sl 2 3 1
+sl p=2 comp=3,1 N=12 dimL'=11 dimM'=55 dimSpanK=55 zpd=YES
+== sl 2 1 1 1 1
+sl p=2 comp=1,1,1,1 N=9 dimL'=6 dimM'=30 dimSpanK=30 zpd=YES
+== sl 2 1 1 1 1 1
+sl p=2 comp=1,1,1,1,1 N=14 dimL'=10 dimM'=81 dimSpanK=81 zpd=YES
+== sl 3 2
+sl p=3 comp=2 N=3 dimL'=3 dimM'=0 dimSpanK=0 zpd=YES
+== sl 3 1 1
+sl p=3 comp=1,1 N=2 dimL'=1 dimM'=0 dimSpanK=0 zpd=YES
+== sl 3 3
+sl p=3 comp=3 N=8 dimL'=8 dimM'=20 dimSpanK=20 zpd=YES
+== sl 3 2 1
+sl p=3 comp=2,1 N=6 dimL'=5 dimM'=10 dimSpanK=10 zpd=YES
+== sl 3 1 2
+sl p=3 comp=1,2 N=6 dimL'=5 dimM'=10 dimSpanK=10 zpd=YES
+== sl 3 1 1 1
+sl p=3 comp=1,1,1 N=5 dimL'=3 dimM'=7 dimSpanK=6 zpd=NO
+WITNESS phi on basis wedges:
+  phi(e0,e2)=1
+OMEGA in M':
+  2 * e0^e2
+  1 * e1^e3
+value=2
+== sl 3 2 1 1
+sl p=3 comp=2,1,1 N=10 dimL'=8 dimM'=37 dimSpanK=37 zpd=YES
+== sl 3 2 2
+sl p=3 comp=2,2 N=11 dimL'=10 dimM'=45 dimSpanK=45 zpd=YES
+== sl 3 3 1
+sl p=3 comp=3,1 N=12 dimL'=11 dimM'=55 dimSpanK=55 zpd=YES
+== sl 3 1 1 1 1
+sl p=3 comp=1,1,1,1 N=9 dimL'=6 dimM'=30 dimSpanK=30 zpd=YES
+== sl 5 2 1
+sl p=5 comp=2,1 N=6 dimL'=5 dimM'=10 dimSpanK=10 zpd=YES
+== sl 5 1 1 1
+sl p=5 comp=1,1,1 N=5 dimL'=3 dimM'=7 dimSpanK=7 zpd=YES
+== sl 5 3
+sl p=5 comp=3 N=8 dimL'=8 dimM'=20 dimSpanK=20 zpd=YES
+== gl 2 1
+gl p=2 comp=1 N=1 dimL'=0 dimM'=0 dimSpanK=0 zpd=YES
+== gl 2 2
+gl p=2 comp=2 N=4 dimL'=3 dimM'=3 dimSpanK=3 zpd=YES
+== gl 2 1 1
+gl p=2 comp=1,1 N=3 dimL'=1 dimM'=2 dimSpanK=2 zpd=YES
+== gl 2 3
+gl p=2 comp=3 N=9 dimL'=8 dimM'=28 dimSpanK=28 zpd=YES
+== gl 2 2 1
+gl p=2 comp=2,1 N=7 dimL'=5 dimM'=16 dimSpanK=16 zpd=YES
+== gl 2 1 1 1
+gl p=2 comp=1,1,1 N=6 dimL'=3 dimM'=12 dimSpanK=12 zpd=YES
+== gl 2 2 1 1
+gl p=2 comp=2,1,1 N=11 dimL'=8 dimM'=47 dimSpanK=47 zpd=YES
+== gl 2 2 2
+gl p=2 comp=2,2 N=12 dimL'=10 dimM'=56 dimSpanK=56 zpd=YES
+== gl 2 3 1
+gl p=2 comp=3,1 N=13 dimL'=11 dimM'=67 dimSpanK=67 zpd=YES
+== gl 2 1 1 1 1
+gl p=2 comp=1,1,1,1 N=10 dimL'=6 dimM'=39 dimSpanK=39 zpd=YES
+== gl 3 2
+gl p=3 comp=2 N=4 dimL'=3 dimM'=3 dimSpanK=3 zpd=YES
+== gl 3 1 1
+gl p=3 comp=1,1 N=3 dimL'=1 dimM'=2 dimSpanK=2 zpd=YES
+== gl 3 3
+gl p=3 comp=3 N=9 dimL'=8 dimM'=28 dimSpanK=28 zpd=YES
+== gl 3 2 1
+gl p=3 comp=2,1 N=7 dimL'=5 dimM'=16 dimSpanK=16 zpd=YES
+== gl 3 1 1 1
+gl p=3 comp=1,1,1 N=6 dimL'=3 dimM'=12 dimSpanK=12 zpd=YES
+== gl 3 2 1 1
+gl p=3 comp=2,1,1 N=11 dimL'=8 dimM'=47 dimSpanK=47 zpd=YES
+== gl 3 2 2
+gl p=3 comp=2,2 N=12 dimL'=10 dimM'=56 dimSpanK=56 zpd=YES
+== gl 5 2 1
+gl p=5 comp=2,1 N=7 dimL'=5 dimM'=16 dimSpanK=16 zpd=YES
+== gl 5 1 1 1
+gl p=5 comp=1,1,1 N=6 dimL'=3 dimM'=12 dimSpanK=12 zpd=YES
+=== BD-35 m3 codimension-4 Plucker reduction and L_K certificates ===
+Exact certificates for L_K (all non-zpd):
+   K field  dimL  dimW  dimZ  dimM  dimS defect  dimK spanD
+  K1     Q     9     5     5    31    30      1     1     0
+  K2     Q     8     4     4    24    23      1     2     1
+  K3     Q     7     3     3    18    17      1     3     2
+  K1   F_2     9     5     5    31    30      1     1     0
+  K2   F_2     8     4     4    24    23      1     2     1
+  K3   F_2     7     3     3    18    17      1     3     2
+  K1   F_3     9     5     5    31    30      1     1     0
+  K2   F_3     8     4     4    24    23      1     2     1
+  K3   F_3     7     3     3    18    17      1     3     2
+ K2p     Q     8     4     4    24    22      2     2     0
+ K3p     Q     7     3     3    18    15      3     3     0
+
+All exact certificate checks passed.
+=== BD-35 m8 codimension-two bivector theorem / derived rank <=2 ===
+decomposable Plucker identity: 0
+four-dimensional Plucker factorization: verified
+polar Gram determinant: -1
+certificate on commuting locus: a14^2 = 0
+kernel witness: bracket = 0, phi = 1
+F_2: all 64 ordered commuting pairs satisfy phi = 0
+F_3: all 513 ordered commuting pairs satisfy phi = 0
+F_5: all 6625 ordered commuting pairs satisfy phi = 0
+ALL EXACT CHECKS PASSED
+=== BD-35 m6 indecomposable 6-dimensional nilpotent ===
+F_2: commuting ordered pairs checked = 640
+F_3: commuting ordered pairs checked = 18225
+basis brackets: {'[e1,e2]': [3], '[e1,e3]': [4], '[e1,e4]': [5], '[e2,e3]': [5], '[e1,e5]': [6], '[e2,e4]': [6]}
+lower central dimensions: [6, 4, 3, 2, 1, 0]
+center basis (Q): [['0', '0', '0', '0', '0', '1']]
+omega = -e1^e4 + e2^e3; bracket(omega) = [0, 0, 0, 0, 0, 0]
+c(e1,e4)=1, c(omega)=-1, c vanishes on every commuting pair by Plucker: OK
+ALL EXACT CHECKS PASSED
+=== BD-35 m1 directed-union finite building blocks ===
+gl_2(F_2): zpd=True stats={'dim_M': 3, 'dim_spanK': 3, 'dim_L': 4, 'dim_Lambda2': 6, 'dim_bracket_image': 3}
+gl_2(F_3): zpd=True stats={'dim_M': 3, 'dim_spanK': 3, 'dim_L': 4, 'dim_Lambda2': 6, 'dim_bracket_image': 3}
+sl_2(F_2): zpd=True stats={'dim_M': 2, 'dim_spanK': 2, 'dim_L': 3, 'dim_Lambda2': 3, 'dim_bracket_image': 1}
+sl_2(F_3): zpd=True stats={'dim_M': 0, 'dim_spanK': 0, 'dim_L': 3, 'dim_Lambda2': 3, 'dim_bracket_image': 3}
+t_3(F_2): zpd=True stats={'dim_M': 12, 'dim_spanK': 12, 'dim_L': 6, 'dim_Lambda2': 15, 'dim_bracket_image': 3}
+L_3(q=(1,3,4)) over F_2: zpd=True stats={'dim_M': 4, 'dim_spanK': 4, 'dim_L': 4, 'dim_Lambda2': 6, 'dim_bracket_image': 2}
+b_3^0(F_3): zpd=False stats={'dim_M': 7, 'dim_spanK': 6, 'dim_L': 5, 'dim_Lambda2': 10, 'dim_bracket_image': 3}
+b_3^0(F_3) explicit certificate verified on 4617 commuting ordered pairs; phi(omega)=2
+=== ALL DIRECTED-UNION BUILDING-BLOCK CHECKS PASSED ===
+=== BD-35 m12 filtered-colimit exact checks ===
+gl2_F2 dim= 4 zpd= True {'dim_M': 3, 'dim_spanK': 3, 'dim_L': 4, 'dim_Lambda2': 6, 'dim_bracket_image': 3}
+gl2_F3 dim= 4 zpd= True {'dim_M': 3, 'dim_spanK': 3, 'dim_L': 4, 'dim_Lambda2': 6, 'dim_bracket_image': 3}
+t3_F2 dim= 6 zpd= True {'dim_M': 12, 'dim_spanK': 12, 'dim_L': 6, 'dim_Lambda2': 15, 'dim_bracket_image': 3}
+n3_Q dim= 3 zpd= True {'dim_M': 2, 'dim_spanK': 2, 'dim_L': 3, 'dim_Lambda2': 3, 'dim_bracket_image': 1}
+sl2_F3 dim= 3 zpd= True {'dim_M': 0, 'dim_spanK': 0, 'dim_L': 3, 'dim_Lambda2': 3, 'dim_bracket_image': 3}
+sl3_F2 dim= 8 zpd= True {'dim_M': 20, 'dim_spanK': 20, 'dim_L': 8, 'dim_Lambda2': 28, 'dim_bracket_image': 8}
+b0_3_F3 dim= 5 zpd= False {'dim_M': 7, 'dim_spanK': 6, 'dim_L': 5, 'dim_Lambda2': 10, 'dim_bracket_image': 3}
+  exhaustive commuting pairs checked: 59049
+  certificate c: [0, 0, 2, 0, 0, 1, 0, 0, 0, 0]
+  certificate omega: [0, 0, 1, 0, 0, 0, 0, 0, 1, 0] value: 2
+b0_4_F2 dim= 9 zpd= True {'dim_M': 30, 'dim_spanK': 30, 'dim_L': 9, 'dim_Lambda2': 36, 'dim_bracket_image': 6}
+b0_4_F3 dim= 9 zpd= True {'dim_M': 30, 'dim_spanK': 30, 'dim_L': 9, 'dim_Lambda2': 36, 'dim_bracket_image': 6}
+ALL EXACT SANITY CHECKS PASSED
+ALL BD-35 CHECKS PASSED

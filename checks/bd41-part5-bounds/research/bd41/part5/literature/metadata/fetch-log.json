@@ -1,0 +1,86 @@
+[
+  {
+    "file": "crossref-hou.json",
+    "url": "https://api.crossref.org/works/10.1080%2F03081087.2017.1376615",
+    "final_url": "https://api.crossref.org/works/10.1080%2F03081087.2017.1376615",
+    "status": 200,
+    "bytes": 4999
+  },
+  {
+    "file": "openalex-hou.json",
+    "url": "https://api.openalex.org/works/W2754991522?select=id,doi,title,abstract_inverted_index,open_access,locations,has_fulltext,has_content,biblio,publication_date",
+    "final_url": "https://api.openalex.org/works/W2754991522?select=id,doi,title,abstract_inverted_index,open_access,locations,has_fulltext,has_content,biblio,publication_date",
+    "status": 200,
+    "bytes": 2107
+  },
+  {
+    "file": "semantic-scholar-hou.json",
+    "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1080/03081087.2017.1376615?fields=title,authors,abstract,openAccessPdf,externalIds,url,year,venue",
+    "final_url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1080/03081087.2017.1376615?fields=title,authors,abstract,openAccessPdf,externalIds,url,year,venue",
+    "status": 200,
+    "bytes": 1049
+  },
+  {
+    "file": "orcid-hou-works.json",
+    "url": "https://pub.orcid.org/v3.0/0000-0002-3991-2344/works",
+    "final_url": "https://pub.orcid.org/v3.0/0000-0002-3991-2344/works",
+    "status": 200,
+    "bytes": 19050
+  },
+  {
+    "file": "arxiv-hou-title-query.xml",
+    "url": "https://export.arxiv.org/api/query?search_query=ti%3A%22On+the+decompositions+of+infinite+upper+triangular+matrices+over+rings%22&max_results=10",
+    "final_url": "https://export.arxiv.org/api/query?search_query=ti%3A%22On+the+decompositions+of+infinite+upper+triangular+matrices+over+rings%22&max_results=10",
+    "status": 200,
+    "bytes": 828
+  },
+  {
+    "file": "hal-hou-doi-query.json",
+    "url": "https://api.archives-ouvertes.fr/search/?q=%2210.1080%2F03081087.2017.1376615%22&fl=title_s%2CauthFullName_s%2CdoiId_s%2Curi_s%2CfileMain_s%2Cfiles_s%2Cabstract_s&wt=json",
+    "final_url": "https://api.archives-ouvertes.fr/search/?q=%2210.1080%2F03081087.2017.1376615%22&fl=title_s%2CauthFullName_s%2CdoiId_s%2Curi_s%2CfileMain_s%2Cfiles_s%2Cabstract_s&wt=json",
+    "status": 200,
+    "bytes": 116
+  },
+  {
+    "file": "hal-hou-title-query.json",
+    "url": "https://api.archives-ouvertes.fr/search/?q=title_t%3A%22On+the+decompositions+of+infinite+upper+triangular+matrices+over+rings%22&fl=title_s%2CauthFullName_s%2CdoiId_s%2Curi_s%2CfileMain_s%2Cfiles_s%2Cabstract_s&wt=json",
+    "final_url": "https://api.archives-ouvertes.fr/search/?q=title_t%3A%22On+the+decompositions+of+infinite+upper+triangular+matrices+over+rings%22&fl=title_s%2CauthFullName_s%2CdoiId_s%2Curi_s%2CfileMain_s%2Cfiles_s%2Cabstract_s&wt=json",
+    "status": 200,
+    "bytes": 116
+  },
+  {
+    "file": "openalex-hou-citations.json",
+    "url": "https://api.openalex.org/works?filter=cites:W2754991522&select=id,doi,title,publication_year,open_access,primary_location",
+    "final_url": "https://api.openalex.org/works?filter=cites:W2754991522&select=id,doi,title,publication_year,open_access,primary_location",
+    "status": 200,
+    "bytes": 5255
+  },
+  {
+    "file": "crossref-dsp.json",
+    "url": "https://api.crossref.org/works/10.1080%2F03081087.2021.1968332",
+    "final_url": "https://api.crossref.org/works/10.1080%2F03081087.2021.1968332",
+    "status": 200,
+    "bytes": 5459
+  },
+  {
+    "file": "openalex-dsp.json",
+    "url": "https://api.openalex.org/works/W3197490989?select=id,doi,title,abstract_inverted_index,open_access,locations,biblio,ids",
+    "final_url": "https://api.openalex.org/works/W3197490989?select=id,doi,title,abstract_inverted_index,open_access,locations,biblio,ids",
+    "status": 200,
+    "bytes": 4738
+  },
+  {
+    "file": "hal-dsp.json",
+    "url": "https://api.archives-ouvertes.fr/search/?q=halId_s%3Ahal-03993036&fl=title_s%2CauthFullName_s%2CdoiId_s%2CarxivId_s%2Curi_s%2CfileMain_s%2Cfiles_s%2Cabstract_s%2CproducedDateY_i%2CpublicationDate_s&wt=json",
+    "final_url": "https://api.archives-ouvertes.fr/search/?q=halId_s%3Ahal-03993036&fl=title_s%2CauthFullName_s%2CdoiId_s%2CarxivId_s%2Curi_s%2CfileMain_s%2Cfiles_s%2Cabstract_s%2CproducedDateY_i%2CpublicationDate_s&wt=json",
+    "status": 200,
+    "bytes": 1492
+  },
+  {
+    "file": "arxiv-dsp-abs.html",
+    "url": "https://arxiv.org/abs/2107.04273",
+    "final_url": "https://arxiv.org/abs/2107.04273",
+    "status": 200,
+    "bytes": 39797
+  }
+]

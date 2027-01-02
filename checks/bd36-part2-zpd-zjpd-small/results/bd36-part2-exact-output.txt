@@ -1,0 +1,141 @@
+=== BD-36 part 2 exact output (all arithmetic exact over F_2,F_3,F_5) ===
+DATE 2027-01-01
+DIM2_SUMMARY q=2 labeled_assoc=28 isom_classes=8 orbit_sum=28 stats={('Y', 'Y'): 6, ('N', 'Y'): 2}
+DIM2 q=2 {"code": 0, "commutative": true, "index": 1, "orbit": 1, "zJpd": true, "zJpd_U": 4, "zJpd_gap": 0, "zJpd_ker": 4, "zpd": true, "zpd_U": 4, "zpd_gap": 0, "zpd_ker": 4}
+DIM2 q=2 {"code": 1, "commutative": true, "index": 2, "orbit": 6, "zJpd": true, "zJpd_U": 4, "zJpd_gap": 0, "zJpd_ker": 4, "zpd": true, "zpd_U": 3, "zpd_gap": 0, "zpd_ker": 3}
+DIM2 q=2 {"code": 2, "commutative": true, "index": 3, "orbit": 3, "zJpd": true, "zJpd_U": 4, "zJpd_gap": 0, "zJpd_ker": 4, "zpd": true, "zpd_U": 3, "zpd_gap": 0, "zpd_ker": 3}
+DIM2 q=2 {"code": 9, "commutative": false, "index": 4, "orbit": 3, "zJpd": true, "zJpd_U": 3, "zJpd_gap": 0, "zJpd_ker": 3, "zpd": true, "zpd_U": 2, "zpd_gap": 0, "zpd_ker": 2}
+DIM2 q=2 {"code": 33, "commutative": false, "index": 5, "orbit": 3, "zJpd": true, "zJpd_U": 3, "zJpd_gap": 0, "zJpd_ker": 3, "zpd": true, "zpd_U": 2, "zpd_gap": 0, "zpd_ker": 2}
+DIM2 q=2 {"code": 41, "commutative": true, "index": 6, "orbit": 6, "zJpd": true, "zJpd_U": 4, "zJpd_gap": 0, "zJpd_ker": 4, "zpd": false, "zpd_U": 1, "zpd_gap": 1, "zpd_ker": 2}
+DIM2 q=2 {"code": 126, "commutative": true, "index": 7, "orbit": 3, "zJpd": true, "zJpd_U": 4, "zJpd_gap": 0, "zJpd_ker": 4, "zpd": false, "zpd_U": 0, "zpd_gap": 2, "zpd_ker": 2}
+DIM2 q=2 {"code": 129, "commutative": true, "index": 8, "orbit": 3, "zJpd": true, "zJpd_U": 4, "zJpd_gap": 0, "zJpd_ker": 4, "zpd": true, "zpd_U": 2, "zpd_gap": 0, "zpd_ker": 2}
+CHECK dim2_f2_orbit_census PASS 28 labeled associative tables; 8 GL(2,2) orbits; 6 both, 2 zLpd-only, 0 zpd-only
+DIM3 q=2 idx= 1 code=0 orbit=   1 comm=1 has1=0 A2=0 zpd=Y U=9/ker=9 gap=0 zJpd=Y U=9/ker=9 gap=0
+DIM3 q=2 idx= 2 code=1 orbit=  28 comm=1 has1=0 A2=1 zpd=Y U=8/ker=8 gap=0 zJpd=Y U=9/ker=9 gap=0
+DIM3 q=2 idx= 3 code=2 orbit=  21 comm=1 has1=0 A2=1 zpd=Y U=8/ker=8 gap=0 zJpd=Y U=9/ker=9 gap=0
+DIM3 q=2 idx= 4 code=17 orbit=  84 comm=0 has1=0 A2=2 zpd=Y U=7/ker=7 gap=0 zJpd=Y U=8/ker=8 gap=0
+DIM3 q=2 idx= 5 code=32 orbit=  42 comm=0 has1=0 A2=1 zpd=Y U=8/ker=8 gap=0 zJpd=Y U=8/ker=8 gap=0
+DIM3 q=2 idx= 6 code=273 orbit=   7 comm=0 has1=0 A2=3 zpd=Y U=6/ker=6 gap=0 zJpd=Y U=7/ker=7 gap=0
+DIM3 q=2 idx= 7 code=1025 orbit=  84 comm=0 has1=0 A2=2 zpd=Y U=7/ker=7 gap=0 zJpd=Y U=8/ker=8 gap=0
+DIM3 q=2 idx= 8 code=1041 orbit= 168 comm=1 has1=0 A2=2 zpd=N U=6/ker=7 gap=1 zJpd=Y U=9/ker=9 gap=0
+DIM3 q=2 idx= 9 code=1281 orbit=  42 comm=0 has1=0 A2=3 zpd=Y U=6/ker=6 gap=0 zJpd=Y U=7/ker=7 gap=0
+DIM3 q=2 idx=10 code=1297 orbit=  84 comm=0 has1=0 A2=3 zpd=N U=5/ker=6 gap=1 zJpd=Y U=8/ker=8 gap=0
+DIM3 q=2 idx=11 code=2080 orbit=   7 comm=1 has1=0 A2=1 zpd=Y U=8/ker=8 gap=0 zJpd=Y U=9/ker=9 gap=0
+DIM3 q=2 idx=12 code=2082 orbit=  42 comm=1 has1=0 A2=2 zpd=N U=6/ker=7 gap=1 zJpd=Y U=9/ker=9 gap=0
+DIM3 q=2 idx=13 code=2084 orbit=  21 comm=1 has1=0 A2=1 zpd=Y U=8/ker=8 gap=0 zJpd=Y U=9/ker=9 gap=0
+DIM3 q=2 idx=14 code=5658 orbit=  84 comm=1 has1=0 A2=2 zpd=N U=5/ker=7 gap=2 zJpd=Y U=9/ker=9 gap=0
+DIM3 q=2 idx=15 code=6701 orbit=  84 comm=1 has1=0 A2=2 zpd=Y U=7/ker=7 gap=0 zJpd=Y U=9/ker=9 gap=0
+DIM3 q=2 idx=16 code=8193 orbit=  84 comm=1 has1=0 A2=2 zpd=Y U=7/ker=7 gap=0 zJpd=Y U=9/ker=9 gap=0
+DIM3 q=2 idx=17 code=8449 orbit=  84 comm=0 has1=0 A2=3 zpd=Y U=6/ker=6 gap=0 zJpd=Y U=8/ker=8 gap=0
+DIM3 q=2 idx=18 code=16420 orbit=  14 comm=0 has1=0 A2=1 zpd=Y U=8/ker=8 gap=0 zJpd=Y U=8/ker=8 gap=0
+DIM3 q=2 idx=19 code=1049601 orbit=   7 comm=0 has1=0 A2=3 zpd=Y U=6/ker=6 gap=0 zJpd=Y U=7/ker=7 gap=0
+DIM3 q=2 idx=20 code=1049617 orbit=  84 comm=0 has1=0 A2=3 zpd=N U=5/ker=6 gap=1 zJpd=Y U=8/ker=8 gap=0
+DIM3 q=2 idx=21 code=1049873 orbit=  28 comm=1 has1=1 A2=3 zpd=N U=4/ker=6 gap=2 zJpd=Y U=9/ker=9 gap=0
+DIM3 q=2 idx=22 code=1056769 orbit=  84 comm=0 has1=0 A2=3 zpd=Y U=6/ker=6 gap=0 zJpd=Y U=8/ker=8 gap=0
+DIM3 q=2 idx=23 code=1057025 orbit= 168 comm=1 has1=1 A2=3 zpd=N U=5/ker=6 gap=1 zJpd=Y U=9/ker=9 gap=0
+DIM3 q=2 idx=24 code=1066257 orbit=  84 comm=1 has1=1 A2=3 zpd=N U=3/ker=6 gap=3 zJpd=Y U=9/ker=9 gap=0
+DIM3 q=2 idx=25 code=1187841 orbit=  84 comm=0 has1=1 A2=3 zpd=Y U=6/ker=6 gap=0 zJpd=Y U=8/ker=8 gap=0
+DIM3 q=2 idx=26 code=18096452 orbit=  84 comm=1 has1=1 A2=3 zpd=N U=4/ker=6 gap=2 zJpd=Y U=9/ker=9 gap=0
+DIM3 q=2 idx=27 code=24759210 orbit=  56 comm=1 has1=1 A2=3 zpd=N U=0/ker=6 gap=6 zJpd=Y U=9/ker=9 gap=0
+DIM3 q=2 idx=28 code=67117057 orbit=  28 comm=1 has1=1 A2=3 zpd=Y U=6/ker=6 gap=0 zJpd=Y U=9/ker=9 gap=0
+DIM3_SUMMARY q=2 labeled_assoc=1688 isom_classes=28 orbit_sum=1688 stats={('Y', 'Y'): 18, ('N', 'Y'): 10}
+CHECK dim3_f2_orbit_census PASS 1688 labeled associative tables; 28 GL(3,2) orbits; 18 both, 10 zLpd-only, 0 zpd-only, 0 neither
+DIM3 q=3 idx= 1 code=0 orbit=   1 comm=1 has1=0 A2=0 zpd=Y U=9/ker=9 gap=0 zJpd=Y U=9/ker=9 gap=0
+DIM3 q=3 idx= 2 code=1 orbit= 234 comm=1 has1=0 A2=1 zpd=Y U=8/ker=8 gap=0 zJpd=Y U=8/ker=8 gap=0
+DIM3 q=3 idx= 3 code=3 orbit= 104 comm=1 has1=0 A2=1 zpd=Y U=8/ker=8 gap=0 zJpd=Y U=8/ker=8 gap=0
+DIM3 q=3 idx= 4 code=82 orbit= 936 comm=0 has1=0 A2=2 zpd=Y U=7/ker=7 gap=0 zJpd=N U=6/ker=7 gap=1
+DIM3 q=3 idx= 5 code=243 orbit= 312 comm=0 has1=0 A2=1 zpd=Y U=8/ker=8 gap=0 zJpd=Y U=8/ker=8 gap=0
+DIM3 q=3 idx= 6 code=6643 orbit=  26 comm=0 has1=0 A2=3 zpd=Y U=6/ker=6 gap=0 zJpd=N U=4/ker=6 gap=2
+DIM3 q=3 idx= 7 code=59050 orbit= 936 comm=0 has1=0 A2=2 zpd=Y U=7/ker=7 gap=0 zJpd=N U=6/ker=7 gap=1
+DIM3 q=3 idx= 8 code=59131 orbit=2808 comm=1 has1=0 A2=2 zpd=N U=6/ker=7 gap=1 zJpd=N U=6/ker=7 gap=1
+DIM3 q=3 idx= 9 code=65611 orbit= 312 comm=0 has1=0 A2=3 zpd=Y U=6/ker=6 gap=0 zJpd=N U=4/ker=6 gap=2
+DIM3 q=3 idx=10 code=65692 orbit= 936 comm=0 has1=0 A2=3 zpd=N U=5/ker=6 gap=1 zJpd=N U=4/ker=6 gap=2
+DIM3 q=3 idx=11 code=177390 orbit= 156 comm=1 has1=0 A2=1 zpd=Y U=8/ker=8 gap=0 zJpd=Y U=8/ker=8 gap=0
+DIM3 q=3 idx=12 code=177393 orbit= 624 comm=1 has1=0 A2=2 zpd=N U=6/ker=7 gap=1 zJpd=N U=6/ker=7 gap=1
+DIM3 q=3 idx=13 code=177633 orbit=  26 comm=0 has1=0 A2=1 zpd=Y U=8/ker=8 gap=0 zJpd=Y U=9/ker=9 gap=0
+DIM3 q=3 idx=14 code=177642 orbit= 208 comm=0 has1=0 A2=1 zpd=Y U=8/ker=8 gap=0 zJpd=Y U=8/ker=8 gap=0
+DIM3 q=3 idx=15 code=590572 orbit=2808 comm=1 has1=0 A2=2 zpd=Y U=7/ker=7 gap=0 zJpd=Y U=7/ker=7 gap=0
+DIM3 q=3 idx=16 code=610286 orbit=2808 comm=1 has1=0 A2=2 zpd=N U=5/ker=7 gap=2 zJpd=N U=5/ker=7 gap=2
+DIM3 q=3 idx=17 code=728551 orbit=1872 comm=1 has1=0 A2=2 zpd=Y U=7/ker=7 gap=0 zJpd=Y U=7/ker=7 gap=0
+DIM3 q=3 idx=18 code=1600885 orbit=1872 comm=0 has1=0 A2=3 zpd=Y U=6/ker=6 gap=0 zJpd=N U=5/ker=6 gap=1
+DIM3 q=3 idx=19 code=4782978 orbit=  78 comm=1 has1=0 A2=1 zpd=Y U=8/ker=8 gap=0 zJpd=Y U=8/ker=8 gap=0
+DIM3 q=3 idx=20 code=4783230 orbit= 156 comm=0 has1=0 A2=1 zpd=Y U=8/ker=8 gap=0 zJpd=Y U=8/ker=8 gap=0
+DIM3 q=3 idx=21 code=3486843451 orbit=  26 comm=0 has1=0 A2=3 zpd=Y U=6/ker=6 gap=0 zJpd=N U=4/ker=6 gap=2
+DIM3 q=3 idx=22 code=3486843532 orbit= 936 comm=0 has1=0 A2=3 zpd=N U=5/ker=6 gap=1 zJpd=N U=4/ker=6 gap=2
+DIM3 q=3 idx=23 code=3486850093 orbit= 234 comm=1 has1=1 A2=3 zpd=N U=4/ker=6 gap=2 zJpd=N U=4/ker=6 gap=2
+DIM3 q=3 idx=24 code=3488378725 orbit=1872 comm=0 has1=0 A2=3 zpd=Y U=6/ker=6 gap=0 zJpd=N U=5/ker=6 gap=1
+DIM3 q=3 idx=25 code=3488385286 orbit=5616 comm=1 has1=1 A2=3 zpd=N U=5/ker=6 gap=1 zJpd=N U=5/ker=6 gap=1
+DIM3 q=3 idx=26 code=3491633062 orbit=1872 comm=1 has1=1 A2=3 zpd=N U=3/ker=6 gap=3 zJpd=N U=3/ker=6 gap=3
+DIM3 q=3 idx=27 code=3617518888 orbit=1872 comm=0 has1=1 A2=3 zpd=Y U=6/ker=6 gap=0 zJpd=Y U=6/ker=6 gap=0
+DIM3 q=3 idx=28 code=285917921767 orbit=1872 comm=1 has1=1 A2=3 zpd=Y U=6/ker=6 gap=0 zJpd=Y U=6/ker=6 gap=0
+DIM3 q=3 idx=29 code=286305342995 orbit=5616 comm=1 has1=1 A2=3 zpd=N U=4/ker=6 gap=2 zJpd=N U=4/ker=6 gap=2
+DIM3 q=3 idx=30 code=328986749399 orbit=3744 comm=1 has1=1 A2=3 zpd=N U=0/ker=6 gap=6 zJpd=N U=0/ker=6 gap=6
+DIM3_SUMMARY q=3 labeled_assoc=40873 isom_classes=30 orbit_sum=40873 stats={('Y', 'Y'): 13, ('Y', 'N'): 7, ('N', 'N'): 10}
+CHECK dim3_f3_orbit_census PASS 40873 labeled associative tables; 30 GL(3,3) orbits; 13 both, 7 zpd-only, 10 neither, 0 zJpd-only
+DIM3 q=5 idx= 1 As1       A2=3 zpd=Y U=6/ker=6 gap=0 zJpd=Y U=6/ker=6 gap=0
+DIM3 q=5 idx= 2 As2       A2=3 zpd=Y U=6/ker=6 gap=0 zJpd=N U=5/ker=6 gap=1
+DIM3 q=5 idx= 3 As3       A2=3 zpd=Y U=6/ker=6 gap=0 zJpd=N U=5/ker=6 gap=1
+DIM3 q=5 idx= 4 As4       A2=3 zpd=Y U=6/ker=6 gap=0 zJpd=N U=4/ker=6 gap=2
+DIM3 q=5 idx= 5 As5       A2=3 zpd=Y U=6/ker=6 gap=0 zJpd=N U=4/ker=6 gap=2
+DIM3 q=5 idx= 6 As6       A2=2 zpd=Y U=7/ker=7 gap=0 zJpd=N U=6/ker=7 gap=1
+DIM3 q=5 idx= 7 As7       A2=2 zpd=Y U=7/ker=7 gap=0 zJpd=N U=6/ker=7 gap=1
+DIM3 q=5 idx= 8 As8       A2=3 zpd=N U=5/ker=6 gap=1 zJpd=N U=4/ker=6 gap=2
+DIM3 q=5 idx= 9 As9       A2=3 zpd=N U=5/ker=6 gap=1 zJpd=N U=4/ker=6 gap=2
+DIM3 q=5 idx=10 As12      A2=3 zpd=N U=3/ker=6 gap=3 zJpd=N U=3/ker=6 gap=3
+DIM3 q=5 idx=11 As13      A2=3 zpd=N U=4/ker=6 gap=2 zJpd=N U=4/ker=6 gap=2
+DIM3 q=5 idx=12 As15      A2=1 zpd=Y U=8/ker=8 gap=0 zJpd=Y U=8/ker=8 gap=0
+DIM3 q=5 idx=13 As16      A2=3 zpd=Y U=6/ker=6 gap=0 zJpd=N U=4/ker=6 gap=2
+DIM3 q=5 idx=14 As17      A2=2 zpd=Y U=7/ker=7 gap=0 zJpd=Y U=7/ker=7 gap=0
+DIM3 q=5 idx=15 As10(0)   A2=2 zpd=N U=6/ker=7 gap=1 zJpd=N U=6/ker=7 gap=1
+DIM3 q=5 idx=16 As10(1)   A2=2 zpd=Y U=7/ker=7 gap=0 zJpd=Y U=7/ker=7 gap=0
+DIM3 q=5 idx=17 As10(2)   A2=2 zpd=N U=5/ker=7 gap=2 zJpd=N U=5/ker=7 gap=2
+DIM3 q=5 idx=18 As11(1)   A2=3 zpd=Y U=6/ker=6 gap=0 zJpd=Y U=6/ker=6 gap=0
+DIM3 q=5 idx=19 As11(2)   A2=3 zpd=N U=4/ker=6 gap=2 zJpd=N U=4/ker=6 gap=2
+DIM3 q=5 idx=20 As14(1)   A2=3 zpd=Y U=6/ker=6 gap=0 zJpd=Y U=6/ker=6 gap=0
+DIM3 q=5 idx=21 As14(2)   A2=3 zpd=N U=4/ker=6 gap=2 zJpd=N U=4/ker=6 gap=2
+DIM3 q=5 idx=22 As22(0)   A2=1 zpd=Y U=8/ker=8 gap=0 zJpd=Y U=8/ker=8 gap=0
+DIM3 q=5 idx=23 As22(2)   A2=1 zpd=Y U=8/ker=8 gap=0 zJpd=Y U=8/ker=8 gap=0
+DIM3 q=5 idx=24 As19      A2=1 zpd=Y U=8/ker=8 gap=0 zJpd=Y U=8/ker=8 gap=0
+DIM3 q=5 idx=25 As20      A2=1 zpd=Y U=8/ker=8 gap=0 zJpd=Y U=9/ker=9 gap=0
+DIM3 q=5 idx=26 As21      A2=2 zpd=N U=6/ker=7 gap=1 zJpd=N U=6/ker=7 gap=1
+DIM3 q=5 idx=27 As23(0)   A2=1 zpd=Y U=8/ker=8 gap=0 zJpd=Y U=8/ker=8 gap=0
+DIM3 q=5 idx=28 As23(1)   A2=1 zpd=Y U=8/ker=8 gap=0 zJpd=Y U=8/ker=8 gap=0
+DIM3 q=5 idx=29 As23(2)   A2=1 zpd=Y U=8/ker=8 gap=0 zJpd=Y U=8/ker=8 gap=0
+DIM3 q=5 idx=30 As23(3)   A2=1 zpd=Y U=8/ker=8 gap=0 zJpd=Y U=8/ker=8 gap=0
+DIM3 q=5 idx=31 As23(4)   A2=1 zpd=Y U=8/ker=8 gap=0 zJpd=Y U=8/ker=8 gap=0
+F5_ISO_CERT As22(1) ~= As19 by matrix columns (0,1,3),(1,0,0),(0,2,4), det=2
+DIM3_SUMMARY q=5 classes=31 source_gl_orbits=31 stats={('Y', 'Y'): 15, ('Y', 'N'): 7, ('N', 'N'): 9} no_zJpd_not_zpd=true
+CHECK dim3_f5_census PASS 31 source classes over F_5; 15 both, 7 zpd-only, 9 neither, 0 zJpd-only; As22(1)~As19 certified det=2
+UNITAL_F2 n=4 raw_candidates=12 distinct_exact_tables=11 bad_assoc=0 stats(zpd,zJpd)={(1, 1): 11} forward=0
+UNITAL_F2 n=5 raw_candidates=42 distinct_exact_tables=41 bad_assoc=0 stats(zpd,zJpd)={(1, 1): 41} forward=0
+UNITAL_F2 n=6 raw_candidates=187 distinct_exact_tables=186 bad_assoc=0 stats(zpd,zJpd)={(1, 1): 186} forward=0
+UNITAL_F2_SUMMARY all zpd candidates in dimensions 4,5,6 are zJpd; lower bound >=7
+CHECK unital_f2_dims456_lower_bound PASS all zpd candidates (raw 12/42/187, distinct tables 11/41/186) are zJpd; no zpd-not-zJpd in dim<=6, minimal >=7
+DIM13 field=F_2 dim=13 associative_basis_triples=2197 unit=ok
+DIM13 explicit_idempotents=8 generated_dim=13 (idempotent-generated => zpd)
+DIM13 full_zpd={'rank': 13, 'dim_ker': 156, 'dim_U': 156, 'ok': True, 'gap': 0}
+DIM13 full_zJpd={'rank': 11, 'dim_ker': 158, 'dim_U': 157, 'ok': False, 'gap': 1}
+DIM13 witness phi(x0,y2)=1 T=x0^y2+x1^y0+x2^y1 admissible_zero_pair_generators_checked=63283 beta(T)=0 phi(T)=1
+DIM13_SUMMARY unital F2 dim13 zpd-not-zJpd=zLpd certified; improves dim220
+CHECK dim13_counterexample PASS unital F_2 dim 13 is zpd (U/ker 156/156) and not zJpd=zLpd (U/ker 157/158); explicit admissible witness beta(T)=0, phi(T)=1
+UNITIZATION_CORRECTION I_dim=12 I_zpd={'rank': 12, 'ker': 132, 'U': 131, 'ok': False, 'gap': 1} I_hash_zpd={'rank': 13, 'ker': 156, 'U': 156, 'ok': True, 'gap': 0} table_39_entries_match=true idempotent_generated_dim12=true_not_zpd
+CHECK unitization_correction PASS dim12 idempotent-generated I is not zpd (U/ker 131/132) while I# is zpd (156/156)
+rank counts: 0:1 1:49 2:294 3:168
+z=0 tested=1 expected=1 failures=0 min_low=9 max_gap=0
+z=1 tested=511 expected=511 failures=0 min_low=8 max_gap=0
+z=2 tested=43435 expected=43435 failures=0 min_low=7 max_gap=0
+z=3 tested=788035 expected=788035 failures=0 min_low=6 max_gap=0
+z=4 tested=3309747 expected=3309747 failures=0 min_low=5 max_gap=0
+z=5 tested=3309747 expected=3309747 failures=5733 min_low=3 max_gap=1 first_H=1,2,132,136,16, first_lowdim=3 first_K=0,32,64,96,140,172,204,236,256,288,320,352,396,428,460,492,
+z=6 tested=788035 expected=788035 failures=56934 min_low=0 max_gap=3 first_H=1,2,132,136,16,32, first_lowdim=2 first_K=0,64,140,204,256,320,396,460,
+z=7 tested=43435 expected=43435 failures=11340 min_low=0 max_gap=2 first_H=1,2,132,136,16,32,64, first_lowdim=1 first_K=0,140,256,396,
+z=8 tested=511 expected=511 failures=168 min_low=0 max_gap=1 first_H=1,258,4,264,16,32,64,128, first_lowdim=0 first_K=0,266,
+z=9 tested=1 expected=1 failures=0 min_low=0 max_gap=0
+CHECK rank3_kernel_census PASS codim 0..4 zero failures; codim 5 has 5733/3309747 failures; first failure H=1,2,132,136,16 is the dim-13 example; no dim<=12 in this mechanism
+BOUNDARY F_2 dim1: 2 classes, both zpd/zLpd
+BOUNDARY F_2 dim2: 8 classes, 6 both, 2 zLpd-not-zpd
+BOUNDARY F_2 dim3: 28 classes, 18 both, 10 zLpd-not-zpd, 0 zpd-not-zLpd, 0 neither
+BOUNDARY F_2 unital dim2,3,4,5,6: all zJpd; zpd-not-zLpd absent
+BOUNDARY F_2 smallest certified zpd-not-zLpd (unital): dim 13; dims 7..12 open wall
+CHECK char2_boundary_table PASS dim-2 and dim-3 complete exact F_2 censuses; unital dim<=6 no zpd-not-zLpd; dim13 certified
+ALL BD36 PART2 CHECKS PASSED

@@ -1,0 +1,7 @@
+# BD-24 check summary
+
+**Status:** Open research direction; concrete subproblems proved and certified. Ledger gate: `NOT YET: the goal #1 is open`. Entries #2, #3, #4 [case], #5 are proved; checks: #2 self, #3 self+compute, #4 compute, #5 compute. The full self-contained report is `results/bd24-superalgebras-fi.md`; exact output is `results/bd24-superalgebras-fi-exact-output.txt`; reproduction command `bash research/bd24-superalgebras-fi/reproduce.sh`.
+
+**Proved here:** (i) center/supercenter reduction for unital graded-prime superalgebras, with characteristic-2 and odd-center examples; (ii) classification of the two-sided identities E(x)yF(z) in Z_s(A) and E(x)yF(z)=0, with boundary counterexamples Q(n), dual numbers, F_2[t], and trivial grading; (iii) exact linear k-supercommuting tables on M_{1,1} over characteristic-zero fields and F_2,F_3,F_5; (iv) complete linear supercommuting classification on prime Clifford fields F[t]/(t^2-d), char F != 2.
+
+**Skipped or limited:** Wang (2013) full text was inaccessible (publisher human check); its theorem statements are used only via the signed zbMATH review and Yuan--Chen (2016), and the 3-superfree deduction for the Clifford field is labelled review-relative. No Lean formalization was attempted. **Open:** general d-superfree classification, arbitrary maps on graded-prime algebras, sharpness of 2d+1 and 4d+5, larger matrix superalgebras, and the full characteristic-2 graded theory.

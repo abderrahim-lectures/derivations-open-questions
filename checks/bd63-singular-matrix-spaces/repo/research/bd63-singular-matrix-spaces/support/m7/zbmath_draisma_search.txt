@@ -1,0 +1,6 @@
+1 documents match ti:"spaces of non-invertible matrices":
+1. Zbl 1112.15019 | 2006 | Draisma, Jan
+   Small maximal spaces of non-invertible matrices
+   Bull. Lond. Math. Soc. 38, No. 5, 764-776 (2006).
+   MSC 15A30 17B10 20G05 15A03 | review by Rodica Covaci (Cluj-Napoca) | doi:10.1112/S0024609306018741 | https://zbmath.org/5122360
+(results 1-1 of 1)

@@ -1,0 +1,87 @@
+BD-63 m4 descent/forms exact checker: start
+========================================================================
+PART 1: ten maximal singular 4x4 classes over Z
+name dim rankBasis detPolyZero tangentDim T(V)=V genericRank ckd cid
+(T(V)=V certifies maximality over every field with |F|>=5; see writeup for F_2)
+C0   12 12 True 12 True 3 1 4 witness=[5, -1, -3, 1, -2, -1, 0, -3, -3, 3, 1, 5]
+C1   10 10 True 10 True 3 0 4 witness=[5, -1, -3, 1, -2, -1, 0, -3, -3, 3]
+C2   10 10 True 10 True 3 0 4 witness=[5, -1, -3, 1, -2, -1, 0, -3, -3, 3]
+C3   12 12 True 12 True 3 0 3 witness=[5, -1, -3, 1, -2, -1, 0, -3, -3, 3, 1, 5]
+M12   4  4 True  4 True 3 0 4 witness=[1, 1, 1, 1]
+M13   4  4 True  4 True 3 0 4 witness=[0, 1, 0, 0]
+M12T  4  4 True  4 True 3 0 4 witness=[1, 1, 1, 1]
+M13T  4  4 True  4 True 3 0 4 witness=[0, 1, 0, 0]
+M7    7  7 True  7 True 3 0 4 witness=[1, 1, 1, 1, 1, 1, 1]
+M7T   7  7 True  7 True 3 0 4 witness=[1, 1, 1, 1, 1, 1, 1]
+
+Additional exact invariants (witness values; exact formulas proved in the writeup):
+m(V) := max_{w != 0} dim{T in V : T w = 0}; computed by evaluating rank of
+M_w = [B_1 w | ... | B_d w] on w in {-1,0,1}^4 \ {0}.
+  C0   m(V)=12  witness w=[-1, 0, 0, 0] rank(M_w)=0
+  C1   m(V)= 9  witness w=[-1, -1, 0, 0] rank(M_w)=1
+  C2   m(V)= 8  witness w=[-1, -1, -1, 0] rank(M_w)=2
+  C3   m(V)= 9  witness w=[-1, -1, -1, -1] rank(M_w)=3
+  M12  m(V)= 2  witness w=[-1, -1, -1, -1] rank(M_w)=2
+  M13  m(V)= 2  witness w=[-1, -1, 1, -1] rank(M_w)=2
+  M12T m(V)= 2  witness w=[-1, -1, 0, 0] rank(M_w)=2
+  M13T m(V)= 2  witness w=[-1, 0, -1, 0] rank(M_w)=2
+  M7   m(V)= 5  witness w=[-1, -1, -1, 0] rank(M_w)=2
+  M7T  m(V)= 6  witness w=[0, 0, 0, -1] rank(M_w)=1
+  M7  : every B preserves the hyperplane span(e1,e2,e3) (B[3,0..2]=0).
+  M7T : every B preserves the line span(e4) (B[0..2,3]=0).
+  M7 and M7T have different m(V): 5 vs 6 (exact formulas in writeup).
+
+Kernel-map and left-kernel-map (cokernel) invariants of the four 4-dim classes:
+M12  kernel-image: quadric surface rank=4 det=1/16 sig=(2, 2) sqclass=1 | cokernel-image: linear isomorphism of P^3
+M13  kernel-image: quadric surface rank=3 det=0 sig=(2, 1) sqclass=0 | cokernel-image: linear isomorphism of P^3
+M12T kernel-image: linear isomorphism of P^3 | cokernel-image: quadric surface rank=4 det=1/16 sig=(2, 2) sqclass=1
+M13T kernel-image: linear isomorphism of P^3 | cokernel-image: quadric surface rank=3 det=0 sig=(2, 1) sqclass=0
+
+Transpose-duality among M12/M12T and M13/M13T: kernel-image of V^T equals cokernel-image of V.
+M12  kernel quadric == cokernel quadric of M12T (up to sign): OK
+M13  kernel quadric == cokernel quadric of M13T (up to sign): OK
+
+========================================================================
+PART 1b: exact descent certificate: V_d = P_d V_1 Q_d over Q(sqrt(d))
+Rational involution h0: P0*A(a,b,c,d)*Q0 = (-1)*A(c,d,a,b)  [verified]
+P0=[[0, 0, -1, 0], [0, 0, 0, -1], [-1, 0, 0, 0], [0, -1, 0, 0]]
+Q0=[[1, 0, 0, 0], [0, 0, 1, 0], [0, 1, 0, 0], [0, 0, 0, 1]]
+d= 2: P_d=[[1/2 + sqrt(2)/2, 0, -1/2 + sqrt(2)/2, 0], [0, 1/2 + sqrt(2)/2, 0, -1/2 + sqrt(2)/2], [-1/2 + sqrt(2)/2, 0, 1/2 + sqrt(2)/2, 0], [0, -1/2 + sqrt(2)/2, 0, 1/2 + sqrt(2)/2]] Q_d=[[1, 0, 0, 0], [0, 1/2 + sqrt(2)/2, 1/2 - sqrt(2)/2, 0], [0, 1/2 - sqrt(2)/2, 1/2 + sqrt(2)/2, 0], [0, 0, 0, 1]] ; P_d V_1 Q_d == V_d : True
+d= 3: P_d=[[1/2 + sqrt(3)/2, 0, -1/2 + sqrt(3)/2, 0], [0, 1/2 + sqrt(3)/2, 0, -1/2 + sqrt(3)/2], [-1/2 + sqrt(3)/2, 0, 1/2 + sqrt(3)/2, 0], [0, -1/2 + sqrt(3)/2, 0, 1/2 + sqrt(3)/2]] Q_d=[[1, 0, 0, 0], [0, 1/2 + sqrt(3)/2, 1/2 - sqrt(3)/2, 0], [0, 1/2 - sqrt(3)/2, 1/2 + sqrt(3)/2, 0], [0, 0, 0, 1]] ; P_d V_1 Q_d == V_d : True
+d=-1: P_d=[[1/2 + I/2, 0, -1/2 + I/2, 0], [0, 1/2 + I/2, 0, -1/2 + I/2], [-1/2 + I/2, 0, 1/2 + I/2, 0], [0, -1/2 + I/2, 0, 1/2 + I/2]] Q_d=[[1, 0, 0, 0], [0, 1/2 + I/2, 1/2 - I/2, 0], [0, 1/2 - I/2, 1/2 + I/2, 0], [0, 0, 0, 1]] ; P_d V_1 Q_d == V_d : True
+V_1 = M12 (discriminant square class 1); V_2, V_3, V_{-1} are twists
+V_1     dim=4 rankBasis=4 detPolyZero=True tangentDim=4 maximal=True
+        q matrix = [[0, 0, 0, -1/2], [0, 0, 1/2, 0], [0, 1/2, 0, 0], [-1/2, 0, 0, 0]]
+        det(q)=1/16 rank=4 signature=(2, 2) diagCongruence=[-1, 1/4, 1, -1/4]
+        discriminant square class in Q*/Q*^2 = 1
+V_2     dim=4 rankBasis=4 detPolyZero=True tangentDim=4 maximal=True
+        q matrix = [[0, 0, 0, 2], [0, 1, -3, 0], [0, -3, 1, 0], [2, 0, 0, 0]]
+        det(q)=32 rank=4 signature=(2, 2) diagCongruence=[1, -8, 4, -1]
+        discriminant square class in Q*/Q*^2 = 2
+V_3     dim=4 rankBasis=4 detPolyZero=True tangentDim=4 maximal=True
+        q matrix = [[0, 0, 0, 1], [0, 1, -2, 0], [0, -2, 1, 0], [1, 0, 0, 0]]
+        det(q)=3 rank=4 signature=(2, 2) diagCongruence=[1, -3, 2, -1/2]
+        discriminant square class in Q*/Q*^2 = 3
+V_-1    dim=4 rankBasis=4 detPolyZero=True tangentDim=4 maximal=True
+        q matrix = [[0, 0, 0, -1], [0, 1, 0, 0], [0, 0, 1, 0], [-1, 0, 0, 0]]
+        det(q)=-1 rank=4 signature=(3, 1) diagCongruence=[1, 1, -2, 1/2]
+        discriminant square class in Q*/Q*^2 = -1
+
+PART 3: inequivalence certificates
+For the geometric class M12 over Q, the square class of det(q_V) in Q*/Q*^2
+is an invariant of GL_4(Q)xGL_4(Q)-equivalence: under A->PAQ the kernel map
+is transformed by a linear Q^{-1}, changing det(q) by det(Q^{-1})^2 (a square),
+and multiplying q by a scalar c changes det by c^4 (a square).
+  square classes: V_1:1, V_2:2, V_3:3, V_-1:-1
+  => V_1,V_2,V_3,V_-1 are pairwise GL_4(Q)xGL_4(Q)-inequivalent.
+Over R the sign of det(q_V) is also invariant (a square is >0):
+  V_1: det=1/16 signature=(2, 2) sign=+
+  V_2: det=32 signature=(2, 2) sign=+
+  V_3: det=3 signature=(2, 2) sign=+
+  V_-1: det=-1 signature=(3, 1) sign=-
+  => over R, V_1 and V_-1 are inequivalent (signatures (2,2) vs (3,1)).
+
+Transposition preserves GL_4(F)xGL_4(F)-equivalence (P A Q -> Q^T A^T P^T),
+so the transposed twists V_d^T give the same splitting for the class M12^T.
+========================================================================
+ALL EXACT CHECKS PASSED

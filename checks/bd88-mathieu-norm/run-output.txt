@@ -1,0 +1,84 @@
+BD-88 exact rational certificate checker
+Arithmetic: fractions.Fraction over Q; no floating point and no randomness.
+
+[PASS] M2 square: E12^2 = 0
+[PASS] M2 square a=b=E12: T(X) = -2 E12 X E12: T(E_ij) equals the stated formula on all 4 matrix units
+[PASS] M2 square: [E12, E11-E22] = -2 E12 (norm witness, ||E11-E22||=1)
+[PASS] M2 square: T(E21) = -2 E12 (norm witness)
+[PASS] M2 square: ||E11-E22||=1 (square is I)
+[PASS] M2 square: ||E12||=1 since E12^2=0 and ||E12||=1 (matrix unit)
+[PASS] M2 square: ||ad_a||=||ad_b||=2, ||T||=2, ratio = 1/2
+
+[PASS] M3 orthogonal: E12 E13 = 0
+[PASS] M3 orthogonal: E13 E12 = 0
+[PASS] M3 orthogonal a=E12,b=E13: T(X) = -x21 E13 - x31 E12: T(E_ij) equals the stated formula on all 9 matrix units
+[PASS] M3 orthogonal: [E12, E11-E22] = -2 E12 (||ad_a||=2 witness)
+[PASS] M3 orthogonal: [E13, E11-E33] = -2 E13 (||ad_b||=2 witness)
+[PASS] M3 orthogonal: T(E31) = -E12 (||T||=1 witness)
+[PASS] M3 orthogonal: ||ad_a||=||ad_b||=2, ||T||=1, ratio = 1/4
+
+[PASS] M4 orthogonal: E12 E34 = 0
+[PASS] M4 orthogonal: E34 E12 = 0
+[PASS] M4 orthogonal a=E12,b=E34: T(X) = -x23 E14 - x41 E32: T(E_ij) equals the stated formula on all 16 matrix units
+[PASS] M4 orthogonal: [E12, E11-E22] = -2 E12 (||ad_a||=2 witness)
+[PASS] M4 orthogonal: [E34, E33-E44] = -2 E34 (||ad_b||=2 witness)
+[PASS] M4 orthogonal: T(E23) = -E14 (norm 1 witness)
+[PASS] M4 orthogonal: T(E41) = -E32 (second norm 1 witness)
+[PASS] M4 orthogonal: ||ad_a||=||ad_b||=2, ||T||=1, ratio = 1/4
+[PASS] M4 orthogonal: ||T|| = 1 = ||a|| ||b|| (sharp Mathieu bound, orthogonal case)
+
+[PASS] M4 diagonal: T(E_ij) = (a_i-a_j)(b_i-b_j) E_ij: T(E_ij) equals the stated formula on all 16 matrix units
+  Exact anomalous multiplier matrix C_ij = (a_i-a_j)(b_i-b_j):
+    [0, 0, -1/4, 1/4]
+    [0, 0, 1/4, -1/4]
+    [-1/4, 1/4, 0, 0]
+    [1/4, -1/4, 0, 0]
+[PASS] M4 diagonal: max |C_ij| = 1/4 = 1/4
+[PASS] M4 diagonal: C = [[0,B],[B,0]] with B = -(1/4)[[1,-1],[-1,1]]
+[PASS] M4 diagonal: T(E13) = -1/4 E13 (||T||=1/4 witness)
+[PASS] M4 diagonal: a - (1/2)I = diag(-1/2,1/2,0,0), norm 1/2
+[PASS] M4 diagonal: b - (1/2)I = diag(0,0,-1/2,1/2), norm 1/2
+[PASS] M4 diagonal: [a, E12] = -E12 (||ad_a||=1 witness)
+[PASS] M4 diagonal: [b, E34] = -E34 (||ad_b||=1 witness)
+[PASS] M4 diagonal commuting self-adjoint: ||ad_a||=||ad_b||=1, ||T||=1/4, ratio = 1/4
+[PASS] M4 diagonal: 2x2 Schur lemma M o U unitary on rational test unitaries (general proof in report)
+
+[PASS] M3 embedded: E12 E13 = 0
+[PASS] M3 embedded: E13 E12 = 0
+[PASS] M3 embedded a=E12,b=E13: T(X) = -x21 E13 - x31 E12: T(E_ij) equals the stated formula on all 9 matrix units
+[PASS] M3 embedded: [E12, E11-E22] = -2 E12
+[PASS] M3 embedded: [E13, E11-E33] = -2 E13
+[PASS] M3 embedded: T(E31) = -E12
+[PASS] M3 embedded: ||ad_a||=||ad_b||=2, ||T||=1, ratio = 1/4
+
+[PASS] M4 embedded: E12 E13 = 0
+[PASS] M4 embedded: E13 E12 = 0
+[PASS] M4 embedded a=E12,b=E13: T(X) = -x21 E13 - x31 E12: T(E_ij) equals the stated formula on all 16 matrix units
+[PASS] M4 embedded: [E12, E11-E22] = -2 E12
+[PASS] M4 embedded: [E13, E11-E33] = -2 E13
+[PASS] M4 embedded: T(E31) = -E12
+[PASS] M4 embedded: ||ad_a||=||ad_b||=2, ||T||=1, ratio = 1/4
+
+[PASS] M5 embedded: E12 E13 = 0
+[PASS] M5 embedded: E13 E12 = 0
+[PASS] M5 embedded a=E12,b=E13: T(X) = -x21 E13 - x31 E12: T(E_ij) equals the stated formula on all 25 matrix units
+[PASS] M5 embedded: [E12, E11-E22] = -2 E12
+[PASS] M5 embedded: [E13, E11-E33] = -2 E13
+[PASS] M5 embedded: T(E31) = -E12
+[PASS] M5 embedded: ||ad_a||=||ad_b||=2, ||T||=1, ratio = 1/4
+
+[PASS] Literal Mathieu failure: [100 I + E12, X] = [E12, X] on all M2 matrix units
+[PASS] Literal Mathieu failure: ||100 I + E12|| >= 100 from A e1 = 100 e1
+[PASS] Literal Mathieu failure: ||ad_A ad_B|| = ||ad_E12^2|| = 2 (witness E21)
+[PASS] Literal Mathieu failure: ||ad_A ad_B||=2 < 100 <= ||A|| ||B||; unnormalized reading is false
+
+SUMMARY TABLE (exact rational values)
+family                              n  ||ad_a||  ||ad_b||  ||T||  ratio
+M2 square a=b=E12                   2         2         2       2    1/2
+M3 orthogonal E12,E13               3         2         2       1    1/4
+M4 orthogonal E12,E34               4         2         2       1    1/4
+M4 commuting diagonal               4         1         1     1/4    1/4
+M4 embedded M3 example              4         2         2       1    1/4
+M5 embedded M3 example              5         2         2       1    1/4
+
+ALL BD-88 EXACT CHECKS PASSED

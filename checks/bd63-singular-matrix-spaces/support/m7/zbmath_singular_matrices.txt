@@ -1,0 +1,202 @@
+83 documents match ti:"singular matrices" py:1980-2026:
+1. Zbl 1567.15001 | 2024 | zbMATH Open Web Interface contents unavailable due to conflicting licenses.
+   zbMATH Open Web Interface contents unavailable due to conflicting licenses.
+   zbMATH Open Web Interface contents unavailable due to conflicting licenses.
+   MSC 15A09 15A06 51M04 | no review or summary | doi:10.1017/mag.2024.3 | https://zbmath.org/8073793
+2. Zbl 1296.15007 | 2014 | zbMATH Open Web Interface contents unavailable due to conflicting licenses.; zbMATH Open Web Interface contents unavailable due to conflicting licenses.; zbMATH Open Web Interface contents unavailable due to conflicting licenses.
+   zbMATH Open Web Interface contents unavailable due to conflicting licenses.
+   zbMATH Open Web Interface contents unavailable due to conflicting licenses.
+   MSC 15A23 | review not in the API (licence) | doi:10.1080/03081087.2012.754439 | https://zbmath.org/6285193
+3. Zbl 0766.15012 | 1992 | Sourour, A. R.; Tang, Kunikyo
+   Factorization of singular matrices
+   Proc. Am. Math. Soc. 116, No. 3, 629-634 (1992).
+   MSC 15A23 15A18 | review by E.Ellers (Toronto) | doi:10.2307/2159428 | https://zbmath.org/149110
+4. Zbl 1196.15029 | 2010 | de Seguins Pazzis, Clément
+   The singular linear preservers of non-singular matrices
+   Linear Algebra Appl. 433, No. 2, 483-490 (2010).
+   MSC 15A86 15A30 16S50 17A35 | review by Alexander Guterman (Moskva) | doi:10.1016/j.laa.2010.03.021 | https://zbmath.org/5719630
+5. Zbl 1113.15006 | 2007 | Beltrán, C.; Pardo, L. M.
+   Estimates on the distribution of the condition number of singular matrices
+   Found. Comput. Math. 7, No. 1, 87-134 (2007).
+   MSC 15A12 14N05 53C65 | review by Mihail Voicu (Iaşi) | doi:10.1007/s10208-005-0176-2 | https://zbmath.org/5133127
+6. Zbl 0589.15005 | 1986 | Chan, Tony F.; Resasco, Diana C.
+   On the condition of nearly singular matrices under rank-1 perturbations
+   Linear Algebra Appl. 76, 223-232 (1986).
+   MSC 15A12 15A18 | editorial not in the API (licence) | doi:10.1016/0024-3795(86)90224-7 | https://zbmath.org/3946354
+7. Zbl 1232.15022 | 2010 | de Seguins Pazzis, Clément
+   The affine preservers of non-singular matrices
+   Arch. Math. 95, No. 4, 333-342 (2010).
+   MSC 15A86 15A63 11E57 | summary not in the API (licence) | doi:10.1007/s00013-010-0173-6 | https://zbmath.org/5814266
+8. Zbl 1075.20515 | 1993 | Nambooripad, K. S. S.
+   Some problems on the semigroup of singular matrices.
+   Shum, K.P. (ed.) et al., Ordered structures and algebra of computer languages. Proceedings of the Southeast Asian Mathematical Society conference, Chinese University of Hong Kong, Hong Kong, June 26-…
+   MSC 20M20 20M05 15A04 | editorial not in the API (licence) | https://zbmath.org/2196226
+9. Zbl 1475.32017 | 2018 | Damon, James
+   Schubert decomposition for Milnor fibers of the varieties of singular matrices
+   J. Singul. 18, 358-396 (2018).
+   MSC 32S25 55R80 57T15 14M12 20G05 | review by Jan Stevens (Göteborg) | doi:10.5427/jsing.2018.18s | https://zbmath.org/6982813
+10. Zbl 0678.15022 | 1989 | Rohn, Jiří
+   On singular matrices contained in an interval matrix
+   Ekon.-Mat. Obz. 25, No. 3, 320-322 (1989).
+   MSC 15B57 65G30 15A18 | review by J.Rohn | https://zbmath.org/4110859
+11. Zbl 1332.15031 | 2016 | Alahmadi, Adel; Jain, S. K.; Leroy, André
+   Quasi-permutation singular matrices are products of idempotents
+   Linear Algebra Appl. 496, 487-495 (2016).
+   MSC 15A23 15B33 15B48 | summary not in the API (licence) | doi:10.1016/j.laa.2016.01.046 | https://zbmath.org/6549182
+12. Zbl 0785.11050 | 1993 | Katznelson, Y. R.
+   Singular matrices and a uniform bound for congruence groups of \(SL_ n(\mathbb{Z})\)
+   Duke Math. J. 69, No. 1, 121-136 (1993).
+   MSC 11P21 14G05 11G35 11F06 | review by J.Elstrodt (Münster) | doi:10.1215/S0012-7094-93-06906-2 | https://zbmath.org/179232
+13. Zbl 0592.15007 | 1985 | zbMATH Open Web Interface contents unavailable due to conflicting licenses.
+   zbMATH Open Web Interface contents unavailable due to conflicting licenses.
+   zbMATH Open Web Interface contents unavailable due to conflicting licenses.
+   MSC 15A30 | review by J.Zemánek | doi:10.1080/03081088508817690 | https://zbmath.org/3950734
+14. Zbl 1545.15002 | 2023 | Bueno, M. I.; Furtado, Susana
+   Singular matrices whose Moore-Penrose inverse is tridiagonal
+   Appl. Math. Comput. 459, Article ID 128154, 14 p. (2023).
+   MSC 15A09 15B05 | summary not in the API (licence) | doi:10.1016/j.amc.2023.128154 | https://zbmath.org/7748278
+15. Zbl 1044.65022 | 2003 | Bai, Zhong-Zhi; Wang, Li; Yuan, Jin-Yun
+   Weak-convergence theory of quasi-nonnegative splittings for singular matrices.
+   Appl. Numer. Math. 47, No. 2, 75-89 (2003).
+   MSC 65F10 65F50 | review by Krassimir Georgiev (Sofia) | doi:10.1016/S0168-9274(03)00057-6 | https://zbmath.org/2002038
+16. Zbl 1018.65041 | 2002 | Marek, Ivo; Szyld, Daniel B.
+   Comparison of convergence of general stationary iterative methods for singular matrices
+   SIAM J. Matrix Anal. Appl. 24, No. 1, 68-77 (2002).
+   MSC 65F10 15B48 15B51 65C40 | review by Constantin Popa (Erlangen) | doi:10.1137/S0895479800375989 | https://zbmath.org/1848578
+17. Zbl 1485.15037 | 2022 | Călugăreanu, Grigore
+   Singular matrices that are products of two idempotents or products of two nilpotents
+   Spec. Matrices 10, 47-55 (2022).
+   MSC 15B33 15A23 | review by Laura Cossu (Padova) | doi:10.1515/spma-2021-0146 | https://zbmath.org/7451221
+18. Zbl 1294.16030 | 2014 | Liu, Cheng-Kai
+   Centralizing maps on invertible or singular matrices over division rings.
+   Linear Algebra Appl. 440, 318-324 (2014).
+   MSC 16W20 16R60 16S50 15A27 15A86 | review by Ajda Fošner (Koper) | doi:10.1016/j.laa.2013.10.016 | https://zbmath.org/6277478
+19. Zbl 1464.65271 | 2021 | Karageorghis, Andreas
+   Singular matrices arising in the MFS from certain boundary and pseudo-boundary symmetries
+   Eng. Anal. Bound. Elem. 125, 135-156 (2021).
+   MSC 65N80 65N35 65N38 | summary not in the API (licence) | doi:10.1016/j.enganabound.2021.01.005 | https://zbmath.org/7332595
+20. Zbl 0963.65036 | 2000 | Marek, Ivo; Szyld, Daniel B.
+   Comparison theorems for the convergence factor of iterative methods for singular matrices
+   Linear Algebra Appl. 316, No. 1-3, 67-87 (2000).
+   MSC 65F10 | review by Horst Hollatz (Magdeburg) | doi:10.1016/S0024-3795(99)00275-X | https://zbmath.org/1532993
+21. Zbl 1524.05107 | 2023 | Honold, Thomas; Schauz, Uwe
+   Transformation invariance in the combinatorial Nullstellensatz and nowhere-zero points of non-singular matrices
+   Discrete Math. 346, No. 11, Article ID 113187, 10 p. (2023).
+   MSC 05C15 11B75 | review by Ioan Tomescu (Bucureşti) | doi:10.1016/j.disc.2022.113187 | https://zbmath.org/7771209
+22. Zbl 1410.15060 | 2018 | Rotaru, Paul
+   Geometric construction of strictly positive singular matrices
+   Quadrature 109, 19-22 (2018).
+   MSC 15B48 51N20 | summary | https://zbmath.org/7041739
+23. Zbl 1314.15004 | 2013 | de Seguins Pazzis, Clément
+   Large affine spaces of non-singular matrices
+   Trans. Am. Math. Soc. 365, No. 5, 2569-2596 (2013).
+   MSC 15A03 15A30 | review by Mihail Voicu (Iaşi) | doi:10.1090/S0002-9947-2012-05705-9 | https://zbmath.org/6185159
+24. Zbl 1454.39006 | 2020 | Atakishiyeva, Mesuma K.; Atakishiyev, Natig M.
+   On deflated singular matrices associated with the 5D discrete number operator
+   Int. J. Difference Equ. 15, No. 1, 59-75 (2020).
+   MSC 39A10 39A12 42A38 | summary | https://zbmath.org/7312902
+25. Zbl 1352.65093 | 2015 | Gonzalez-Rodriguez, Pedro; Moscoso, Miguel; Kindelan, Manuel
+   Laurent expansion of the inverse of perturbed, singular matrices
+   J. Comput. Phys. 299, 307-319 (2015).
+   MSC 65F05 15A09 | summary not in the API (licence) | doi:10.1016/j.jcp.2015.07.006 | https://zbmath.org/6666709
+26. Zbl 0584.62116 | 1985 | zbMATH Open Web Interface contents unavailable due to conflicting licenses.
+   zbMATH Open Web Interface contents unavailable due to conflicting licenses.
+   zbMATH Open Web Interface contents unavailable due to conflicting licenses.
+   MSC 62K05 | review by H.Iyer | doi:10.1080/02331888508801868 | https://zbmath.org/3936275
+27. Zbl 1238.45006 | 2009 | Goltser, Ya.; Domoshnitsky, A.
+   Singular perturbed integro-differential Volterra equation and Drazin's inverse singular matrices
+   Nonlinear Anal., Theory Methods Appl., Ser. A, Theory Methods 71, No. 12, e-Suppl., e1765-e1770 (2009).
+   MSC 45J05 34A35 34K05 | summary not in the API (licence) | doi:10.1016/j.na.2009.02.048 | https://zbmath.org/6040112
+28. Zbl 1111.15302 | 2005 | Krivoruchko, A. I.
+   On singular matrices generated by linear forms.
+   Tavricheskij Vestn. Inform. Mat. 2005, No. 2, 25-44 (2005).
+   MSC 15A21 15A63 | summary | https://zbmath.org/5158946
+29. Zbl 0947.65035 | 2000 | Song, Yongzhong
+   Semiconvergence of nonnegative splittings for singular matrices
+   Numer. Math. 85, No. 1, 109-127 (2000).
+   MSC 65F10 65C40 60J22 | review by Iulian Coroian (Baia Mare) | doi:10.1007/s002110050479 | https://zbmath.org/1435970
+30. Zbl 1540.15017 | 2024 | Lu, Linzhang
+   Constructing solutions of the Yang-Baxter-like matrix equation for singular matrices
+   J. Comput. Appl. Math. 436, Article ID 115403, 8 p. (2024).
+   MSC 15A24 15A20 16T25 | summary not in the API (licence) | doi:10.1016/j.cam.2023.115403 | https://zbmath.org/7738653
+31. Zbl 1151.15306 | 2006 | Wei, Yimin; Li, Xiezhang; Bu, Fanbin; Zhang, Fuzhen
+   Relative perturbation bounds for the eigenvalues of diagonalizable and singular matrices -- application of perturbation theory for simple invariant subspaces
+   Linear Algebra Appl. 419, No. 2-3, 765-771 (2006).
+   MSC 15A42 15A09 | summary not in the API (licence) | doi:10.1016/j.laa.2006.06.015 | https://zbmath.org/5126043
+32. Zbl 1007.05039 | 2002 | Gelbord, Boaz; Meshulam, Roy
+   Spaces of singular matrices and matroid parity
+   Eur. J. Comb. 23, No. 4, 389-397 (2002).
+   MSC 05B35 15A99 | review by James F.Lawrence (Fairfax) | doi:10.1006/eujc.2002.0573 | https://zbmath.org/1800368
+33. Zbl 0731.15004 | 1990 | Konstantinov, M. M.; Khristov, N. D.; Petkov, P. Khr.
+   On best generalized conditioning of non-singular matrices from a cone
+   Mathematics and education in mathematics, Proc. 19th Spring Conf., Sunny Beach/Bulg. 1990, 105-108 (1990).
+   MSC 15A12 | review by L.Elsner (Bielefeld) | https://zbmath.org/4208278
+34. Zbl 1463.65157 | 2018 | Yong, Longquan
+   Proofs of some non-singular matrices in optimization theory and algorithm
+   Math. Pract. Theory 48, No. 21, 302-306 (2018).
+   MSC 65K10 | summary | https://zbmath.org/7109284
+35. Zbl 1441.20037 | 2017 | Potapov, Igor; Semukhin, Pavel
+   Membership problem in \(\operatorname{GL}(2,\mathbb{Z})\) extended by singular matrices
+   Larsen, Kim G. (ed.) et al., 42nd international symposium on mathematical foundations of computer science, MFCS 2017, August 21--25, 2017, Aalborg, Denmark. Wadern: Schloss Dagstuhl -- Leibniz Zentru…
+   MSC 20M05 20M20 15A30 15B36 20G40 20M35 68Q45 | summary | doi:10.4230/LIPIcs.MFCS.2017.44 | https://zbmath.org/7204378
+36. Zbl 1541.15004 | 2024 | Priya, K. Kranthi; Sivakumar, K. C.
+   Singular matrices possessing the triangle property
+   Spec. Matrices 12, Article ID 20230112, 6 p. (2024).
+   MSC 15A09 | summary not in the API (licence) | doi:10.1515/spma-2023-0112 | https://zbmath.org/7858382
+37. Zbl 0443.65018 | 1980 | Varga, Gy.
+   Nonzero eigenvalues of singular matrices, Jordan normal form of matrices
+   Numerical methods, Keszthely 1977, Colloq. Math. Soc. Janos Bolyai 22, 619-624 (1980).
+   MSC 65F15 15A18 15A21 | no review or summary | https://zbmath.org/3692521
+38. Zbl 1246.15035 | 2012 | Vinh, Le Anh
+   Singular matrices with restricted rows in vector spaces over finite fields
+   Discrete Math. 312, No. 2, 413-418 (2012).
+   MSC 15B52 05C80 | summary not in the API (licence) | doi:10.1016/j.disc.2011.10.002 | https://zbmath.org/5996510
+39. zbMATH id 7300062 | 2020 | Diekert, Volker; Potapov, Igor; Semukhin, Pavel
+   Decidability of membership problems for flat rational subsets of \(\mathrm{GL}(2, \mathbb{Q})\) and singular matrices
+   Mantzaflaris, Angelos (ed.), Proceedings of the 45th international symposium on symbolic and algebraic computation, ISSAC '20, Kalamata, Greece, July 20--23, 2020. New York, NY: Association for Compu…
+   MSC 20F10 20M35 68Q45 | summary not in the API (licence) | doi:10.1145/3373207.3404038 | https://zbmath.org/7300062
+40. Zbl 1073.65040 | 2005 | Beltrán, Carlos; Pardo, Luis Miguel
+   Upper bounds on the distribution of the condition number of singular matrices
+   C. R., Math., Acad. Sci. Paris 340, No. 12, 915-919 (2005).
+   MSC 65F35 15A12 | summary not in the API (licence) | doi:10.1016/j.crma.2005.05.012 | https://zbmath.org/2189545
+41. Zbl 1169.62040 | 2009 | Díaz-García, José A.; Gutiérrez-Jáimez, Ramón
+   Jacobians of certain transformations of singular matrices
+   Appl. Math. 36, No. 2, 241-249 (2009).
+   MSC 62H05 62H10 15B52 15A09 | summary | doi:10.4064/am36-2-10 | https://zbmath.org/5559202
+42. arXiv:2509.17799 | 2026 | Carl P. Dettmann; Chenmiao Zhang
+   Stabilizability and lower spectral radius for linear switched systems with singular matrices
+   Preprint, arXiv:2509.17799 [math.DS] (2026)
+   no MSC | summary | https://zbmath.org/902836761
+43. zbMATH id 7957552 | 2024 | Diekert, Volker; Potapov, Igor; Semukhin, Pavel
+   Decidability of membership problems for flat rational subsets of \(\mathrm{GL}(2,\mathbb{Q})\) and singular matrices
+   SIAM J. Comput. 53, No. 6, 1663-1708 (2024)
+   MSC 20F10 20M35 68Q45 | summary not in the API (licence) | doi:10.1137/22M1512612 | https://zbmath.org/7957552
+44. arXiv:1401.4853 | 2014 | Antonio Lerario
+   Intrinsic volumes of set of singular matrices
+   Preprint, arXiv:1401.4853 [math.DG] (2014)
+   no MSC | summary not in the API (licence) | https://zbmath.org/900175642
+45. Zbl 0515.65032 | 1983 | Kublanovskaya, V. N.; Kon'kova, T. Ya.
+   Solution of the eigenvalue problem for a regular pencil \(\lambda A_0-A_1\) with singular matrices
+   J. Sov. Math. 23, 1950-1965 (1983).
+   MSC 65F15 65-04 | no review or summary | doi:10.1007/BF01093277 | https://zbmath.org/3814864
+46. Zbl 0806.68024 | 1994 | Li, Wei; Pingali, Keshav
+   A singular loop transformation framework based on non-singular matrices
+   Int. J. Parallel Program. 22, No. 2, 183-205 (1994).
+   MSC 68N20 15B36 | summary not in the API (licence) | doi:10.1007/BF02577874 | https://zbmath.org/597827
+47. Zbl 1214.68360 | 2007 | Kullmann, Oliver
+   Polynomial time SAT decision for complementation-invariant clause-sets, and sign-non-singular matrices
+   Marques-Silva, João (ed.) et al., Theory and applications of satisfiability testing -- SAT 2007. 10th international conference, Lisbon, Portugal, May 28--31, 2007. Proceedings. Berlin: Springer (ISBN…
+   MSC 68T20 05C65 68Q25 | summary not in the API (licence) | doi:10.1007/978-3-540-72788-0_30 | https://zbmath.org/5527218
+48. Zbl 1573.15006 | 2025 | Encinas, A. M.; Kranthi Priya, K.; Sivakumar, K. C.
+   Tridiagonal generalized inverses of singular matrices possessing the triangle property
+   Linear Algebra Appl. 727, 268-307 (2025).
+   MSC 15A09 15A15 | summary not in the API (licence) | doi:10.1016/j.laa.2025.08.011 | https://zbmath.org/8098200
+49. zbMATH id 8198493 | 2026 | Aggarwal, Gaurav; Ghosh, Anish
+   On the packing dimension of weighted singular matrices on fractals
+   Adv. Math. 493, Article ID 110931, 38 p. (2026)
+   MSC 11J13 11J83 37A17 | review by Lingmin Liao (Wuhan) | doi:10.1016/j.aim.2026.110931 | https://zbmath.org/8198493
+50. Zbl 0782.65109 | 1992 | Ronto, N. I.
+   Numerical analytic method for the case singular matrices in boundary conditions
+   Ukr. Math. J. 44, No. 5, 606-614 (1992); translation from Ukr. Mat. Zh. 44, No. 5, 673-681 (1992).
+   MSC 65L10 34A45 34B15 | review | doi:10.1007/BF01056699 | https://zbmath.org/146529
+(results 1-50 of 83; next: --page 2)

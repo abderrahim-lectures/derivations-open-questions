@@ -1,0 +1,31 @@
+F x F -> M_2(F_3): all 3^8=6561 maps enumerated
+  E = Z = (a o b = 0) for every map; solutions = 417
+  non-Jordan = 378; c noncentral = 380; c=0 = 9
+F_3^3 -> T_2(F_3): all 27^3=19683 maps enumerated
+  E <=> pairwise commuting-orthogonal images; solutions = 315
+F_3^3 -> F_3^1: surjective maps=26, E-solutions=6, standard forms=6
+F_3^3 -> F_3^2: surjective maps=624, E-solutions=24, standard forms=24
+F_3^3 -> F_3^3: surjective maps=11232, E-solutions=48, standard forms=48
+T_2(F_3) -> T_2(F_3): all=219, surjective=24, all surjective weighted=True
+T_2(F_5) -> T_2(F_5): all=1645, surjective=160, all surjective weighted=True
+T_2(F_7) -> T_2(F_7): all=6055, surjective=504, all surjective weighted=True
+M_2(F_3) -> M_2(F_3): all=1617, surjective=96, hom=48, anti=48, non-surjective image in sl_2=True
+M_2(F_5) -> M_2(F_5): all=33985, surjective=960, hom=480, anti=480, non-surjective image in sl_2=True
+M_2(F_7) -> M_2(F_7): all=251041, surjective=4032, hom=2016, anti=2016, non-surjective image in sl_2=True
+F x F -> M_2(F_3) counterexample: E holds, c invertible noncentral, no alpha-multiplier/central-affine factorization
+F x F -> M_2(F_5) counterexample: E holds, c invertible noncentral, no alpha-multiplier/central-affine factorization
+F x F -> M_2(F_7) counterexample: E holds, c invertible noncentral, no alpha-multiplier/central-affine factorization
+F x F -> dual numbers F_3[eps]/eps^2: E and Z hold, c=2eps not invertible, not a weighted Jordan homomorphism
+Nonunital target over F_3: associative, Jordan product identically 0, surjective T with c noncentral square-zero, dim(cB+Bc)=1 < dim B=3
+Grassmann G_2 over F_3: Example 3.12 T satisfies E/Z, bijective, c=1+u noncentral, not weighted; zero-product bilinear forms dim 8 > product-functionals dim 4 (so G_2 not zpd)
+Invertible noncentral c walls over F_3: T_2 and M_2 examples satisfy (E), c is a unit, c^-1T is not Jordan, images have rank 3
+Zero weight over F_3: A=F x F, T(x,y)=(x-y)E12 has c=0, nonzero totally isotropic image, not cPhi
+F x F -> dual numbers F_5[eps]/eps^2: E and Z hold, c=2eps not invertible, not a weighted Jordan homomorphism
+Nonunital target over F_5: associative, Jordan product identically 0, surjective T with c noncentral square-zero, dim(cB+Bc)=1 < dim B=3
+Grassmann G_2 over F_5: Example 3.12 T satisfies E/Z, bijective, c=1+u noncentral, not weighted
+Invertible noncentral c walls over F_5: T_2 and M_2 examples satisfy (E), c is a unit, c^-1T is not Jordan, images have rank 3
+Zero weight over F_5: A=F x F, T(x,y)=(x-y)E12 has c=0, nonzero totally isotropic image, not cPhi
+Char 2 cert 1: A=F_2^2, B=M_2(F_2), T(a,b)=aE11+bE12: (E) holds, (Z) fails at e1,e2
+Char 2 cert 2: diagonal projection on M_2(F_2) satisfies (Z), T(1)=1, not Jordan at E12 o E21 = I
+Char 2 cert 3: surjective M_2(F_2) affine map T(x)=x+lambda(x)I, lambda=x11+x12+x22: satisfies (Z), T(1)=1, not Jordan
+ALL BD51 EXACT CHECKS PASSED

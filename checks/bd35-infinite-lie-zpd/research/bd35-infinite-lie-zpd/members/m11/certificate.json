@@ -1,0 +1,48 @@
+{
+  "name": "BD35-m11-field-dependent-five-dimensional-Lie-algebra",
+  "characteristic": 2,
+  "dimension": 5,
+  "basis": ["e0", "e1", "e2", "e3", "e4"],
+  "nonzero_brackets": [
+    {"pair": [0, 2], "value": [1, 0, 0, 0, 0]},
+    {"pair": [0, 3], "value": [1, 1, 0, 0, 0]},
+    {"pair": [1, 2], "value": [0, 1, 0, 0, 0]},
+    {"pair": [1, 3], "value": [1, 0, 0, 0, 0]},
+    {"pair": [2, 3], "value": [0, 0, 0, 0, 1]}
+  ],
+  "wedge_order": [[0, 1], [0, 2], [0, 3], [0, 4], [1, 2], [1, 3], [1, 4], [2, 3], [2, 4], [3, 4]],
+  "negative_certificate": {
+    "phi": [0, 1, 0, 0, 0, 0, 0, 0, 0, 0],
+    "omega": [0, 1, 1, 0, 1, 0, 0, 0, 0, 0],
+    "phi_omega": 1,
+    "valid_on_every_characteristic_2_field_without_a_root_of": "r^2+r+1",
+    "F2_ordered_pairs_exhaustively_checked": 1024,
+    "F2_commuting_ordered_pairs": 208
+  },
+  "positive_certificate": {
+    "condition": "r in K and r^2+r+1=0",
+    "gf4_encoding": {"0": 0, "1": 1, "r": 2, "r+1": 3},
+    "gf4_modulus_integer": 7,
+    "u_pair_gf4": {
+      "x": [0, 0, 1, 2, 0],
+      "y": [3, 1, 0, 0, 0],
+      "wedge": [0, 3, 1, 0, 1, 2, 0, 0, 0, 0]
+    },
+    "v_pair_gf4": {
+      "x": [0, 0, 1, 3, 0],
+      "y": [2, 1, 0, 0, 0],
+      "wedge": [0, 2, 1, 0, 1, 3, 0, 0, 0, 0]
+    },
+    "coordinate_commuting_wedges": [[0, 1], [0, 4], [1, 4], [2, 4], [3, 4]],
+    "eta": "u+v = w02+w13",
+    "omega_from_positive_pairs": "u+r*(u+v) = w02+w03+w12",
+    "dim_bracket_kernel": 7,
+    "rank_of_seven_positive_wedges": 7
+  },
+  "exact_spot_checks": {
+    "F2": {"projective_points": 31, "root": false, "phi_nonzero_commuting_pairs": 0},
+    "F4": {"projective_points": 341, "commuting_kernel_basis_pairs": 841, "root": true, "phi_nonzero_commuting_pairs": 232, "positive_rank": 7},
+    "F8": {"projective_points": 4681, "commuting_kernel_basis_pairs": 9437, "root": false, "phi_nonzero_commuting_pairs": 0},
+    "F16": {"root": true, "positive_rank": 7}
+  }
+}

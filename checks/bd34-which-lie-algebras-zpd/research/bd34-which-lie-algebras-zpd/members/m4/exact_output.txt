@@ -1,0 +1,10 @@
+=== Exact checks for member m4 nilpotent BD-34 findings ===
+L5 over Q: skew=True, Jacobi=True, dimZ=1, dimDerived=3, dimK_U=3
+L7 over Q: skew=True, Jacobi=True, dimZ=3, dimDerived=3, dimK_U=3
+L5 over F_2: skew=True, Jacobi=True, dimZ=1, dimDerived=3, dimK_U=3, commuting_pairs=64, dimSpanK_U=2 -> non-zpd
+L5 over F_3: skew=True, Jacobi=True, dimZ=1, dimDerived=3, dimK_U=3, commuting_pairs=513, dimSpanK_U=2 -> non-zpd
+L5 over F_5: skew=True, Jacobi=True, dimZ=1, dimDerived=3, dimK_U=3, commuting_pairs=6625, dimSpanK_U=2 -> non-zpd
+L7 (2-step) over F_2: skew=True, Jacobi=True, dimZ=3, dimDerived=3, dimK_U=3, commuting_pairs=64, dimSpanK_U=2 -> non-zpd
+L7 (2-step) over F_3: skew=True, Jacobi=True, dimZ=3, dimDerived=3, dimK_U=3, commuting_pairs=513, dimSpanK_U=2 -> non-zpd
+L7 (2-step) over F_5: skew=True, Jacobi=True, dimZ=3, dimDerived=3, dimK_U=3, commuting_pairs=6625, dimSpanK_U=2 -> non-zpd
+ALL CHECKS PASSED

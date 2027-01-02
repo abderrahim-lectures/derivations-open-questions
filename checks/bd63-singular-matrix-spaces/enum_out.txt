@@ -1,0 +1,6 @@
+singular subspaces by dim: 0:1 1:343 2:26558 3:417256 4:1411200 5:1404928 6:458752 7:0 8:0 9:0
+maximal by dim and geometric(1)/non(0):
+dim 3: total 168 non_geo 0 geo 168
+dim 4: total 1176 non_geo 1176 geo 0
+dim 5: total 490 non_geo 441 geo 49
+dim 6: total 14 non_geo 0 geo 14

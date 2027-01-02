@@ -1,0 +1,3 @@
+PASS: mask 30 = [[x,z],y]; mask 6 at x=I is zy+yz=[z,y]
+PASS: exact six-word s_3 expansion gives [[ [E,P],bF],[bG,CF]]
+SYMBOLIC_CUBIC_CHECKS_PASS

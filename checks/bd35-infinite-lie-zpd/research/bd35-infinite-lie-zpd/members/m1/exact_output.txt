@@ -1,0 +1,9 @@
+gl_2(F_2): zpd=True stats={'dim_M': 3, 'dim_spanK': 3, 'dim_L': 4, 'dim_Lambda2': 6, 'dim_bracket_image': 3}
+gl_2(F_3): zpd=True stats={'dim_M': 3, 'dim_spanK': 3, 'dim_L': 4, 'dim_Lambda2': 6, 'dim_bracket_image': 3}
+sl_2(F_2): zpd=True stats={'dim_M': 2, 'dim_spanK': 2, 'dim_L': 3, 'dim_Lambda2': 3, 'dim_bracket_image': 1}
+sl_2(F_3): zpd=True stats={'dim_M': 0, 'dim_spanK': 0, 'dim_L': 3, 'dim_Lambda2': 3, 'dim_bracket_image': 3}
+t_3(F_2): zpd=True stats={'dim_M': 12, 'dim_spanK': 12, 'dim_L': 6, 'dim_Lambda2': 15, 'dim_bracket_image': 3}
+L_3(q=(1,3,4)) over F_2: zpd=True stats={'dim_M': 4, 'dim_spanK': 4, 'dim_L': 4, 'dim_Lambda2': 6, 'dim_bracket_image': 2}
+b_3^0(F_3): zpd=False stats={'dim_M': 7, 'dim_spanK': 6, 'dim_L': 5, 'dim_Lambda2': 10, 'dim_bracket_image': 3}
+b_3^0(F_3) explicit certificate verified on 4617 commuting ordered pairs; phi(omega)=2
+=== ALL DIRECTED-UNION BUILDING-BLOCK CHECKS PASSED ===

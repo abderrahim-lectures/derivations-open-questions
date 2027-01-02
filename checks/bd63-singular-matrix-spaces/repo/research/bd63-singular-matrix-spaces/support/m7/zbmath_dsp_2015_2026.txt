@@ -1,0 +1,226 @@
+56 documents match ai:de-seguins-pazzis.clement py:2015-2026:
+1. Zbl 1321.15008 | 2015 | de Seguins Pazzis, Clément; Šemrl, Peter
+   Hua's fundamental theorem of geometry of rectangular matrices over EAS division rings
+   J. Algebra 439, 159-187 (2015).
+   MSC 15A03 15A04 15A30 16K20 15A86 | review not in the API (licence) | doi:10.1016/j.jalgebra.2015.04.040 | https://zbmath.org/6470608
+2. Zbl 1360.15019 | 2017 | zbMATH Open Web Interface contents unavailable due to conflicting licenses.
+   zbMATH Open Web Interface contents unavailable due to conflicting licenses.
+   zbMATH Open Web Interface contents unavailable due to conflicting licenses.
+   MSC 15A24 15B33 | summary | doi:10.1080/03081087.2016.1202187 | https://zbmath.org/6707936
+3. Zbl 1398.83007 | 2018 | de Seguins Pazzis, Clément; Šemrl, Peter
+   Continuous space-time transformations
+   Adv. Geom. 18, No. 3, 385-393 (2018).
+   MSC 83A05 15A86 54E40 | summary not in the API (licence) | doi:10.1515/advgeom-2017-0056 | https://zbmath.org/6914289
+4. Zbl 1327.15038 | 2015 | de Seguins Pazzis, Clément
+   The classification of large spaces of matrices with bounded rank
+   Isr. J. Math. 208, 219-259 (2015).
+   MSC 15A30 15A03 | review by Andreas Arvanitoyeorgos (Patras) | doi:10.1007/s11856-015-1198-0 | https://zbmath.org/6509128
+5. Zbl 1497.15013 | 2022 | de Seguins Pazzis, Clément
+   The sum and the product of two quadratic matrices: regular cases
+   Adv. Appl. Clifford Algebr. 32, No. 5, Paper No. 54, 43 p. (2022).
+   MSC 15A21 15B33 15A29 11R52 | review by John D. Dixon (Ottawa) | doi:10.1007/s00006-022-01241-z | https://zbmath.org/7582668
+6. Zbl 1330.15004 | 2015 | de Seguins Pazzis, Clément
+   Range-compatible homomorphisms on matrix spaces
+   Linear Algebra Appl. 484, 237-289 (2015).
+   MSC 15A04 15A30 46L07 15A86 | summary not in the API (licence) | doi:10.1016/j.laa.2015.06.024 | https://zbmath.org/6475062
+7. Zbl 1338.15041 | 2016 | de Seguins Pazzis, Clément
+   Affine spaces of symmetric or alternating matrices with bounded rank
+   Linear Algebra Appl. 504, 503-558 (2016).
+   MSC 15A30 15A03 | summary not in the API (licence) | doi:10.1016/j.laa.2016.04.026 | https://zbmath.org/6583118
+8. Zbl 1399.15003 | 2017 | de Seguins Pazzis, Clément
+   Sums of three quadratic endomorphisms of an infinite-dimensional vector space
+   Acta Sci. Math. 83, No. 1-2, 83-111 (2017).
+   MSC 15A04 15A03 16S50 | review by Vladimir P. Kostov (Nice) | doi:10.14232/actasm-016-319-1 | https://zbmath.org/6837900
+9. Zbl 1442.15022 | 2019 | de Seguins Pazzis, Clément
+   Products of involutions in the stable general linear group
+   J. Algebra 530, 235-289 (2019).
+   MSC 15A23 15B33 | summary not in the API (licence) | doi:10.1016/j.jalgebra.2019.04.009 | https://zbmath.org/7060820
+10. Zbl 1500.15024 | 2022 | de Seguins Pazzis, Clément
+   The sum of two quadratic matrices: exceptional cases
+   Linear Algebra Appl. 653, 357-394 (2022).
+   MSC 15B33 15A21 15A18 11R32 12E10 | review by John D. Dixon (Ottawa) | doi:10.1016/j.laa.2022.08.020 | https://zbmath.org/7593898
+11. Zbl 1528.15011 | 2024 | de Seguins Pazzis, Clément
+   Products of two involutions in orthogonal and symplectic groups
+   Geom. Dedicata 218, No. 1, Paper No. 2, 18 p. (2024).
+   MSC 15A21 15A63 15A23 15A72 15B10 22E10 | review by Tin Yau Tam (Reno) | doi:10.1007/s10711-023-00845-4 | https://zbmath.org/7760998
+12. Zbl 1558.15019 | 2025 | zbMATH Open Web Interface contents unavailable due to conflicting licenses.
+   zbMATH Open Web Interface contents unavailable due to conflicting licenses.
+   zbMATH Open Web Interface contents unavailable due to conflicting licenses.
+   MSC 15A30 15A03 15B33 | review by Chen Sheng (Harbin) | doi:10.1080/03081087.2024.2356827 | https://zbmath.org/7981518
+13. Zbl 1509.15006 | 2023 | de Seguins Pazzis, Clément
+   The product of two invertible quadratic matrices: exceptional cases
+   Linear Algebra Appl. 662, 67-109 (2023).
+   MSC 15A21 15A24 15B33 | summary not in the API (licence) | doi:10.1016/j.laa.2022.12.027 | https://zbmath.org/7658415
+14. Zbl 1415.15018 | 2019 | de Seguins Pazzis, Clément
+   The structured Gerstenhaber problem. I.
+   Linear Algebra Appl. 567, 263-298 (2019).
+   MSC 15A30 15A63 15A03 | review by Erich W. Ellers (Toronto) | doi:10.1016/j.laa.2018.08.015 | https://zbmath.org/7060484
+15. Zbl 1329.47075 | 2015 | de Seguins Pazzis, Clément
+   Local linear dependence seen through duality. I
+   J. Pure Appl. Algebra 219, No. 6, 2144-2188 (2015).
+   MSC 47L05 15A03 15A30 17A35 11E04 | review not in the API (licence) | doi:10.1016/j.jpaa.2014.07.029 | https://zbmath.org/6398754
+16. Zbl 1417.15039 | 2019 | de Seguins Pazzis, Clément
+   On the linear preservers of Schur matrix functionals
+   Linear Algebra Appl. 567, 63-117 (2019).
+   MSC 15A86 20B30 15A15 | review by Natalia Bebiano (Coimbra) | doi:10.1016/j.laa.2018.12.031 | https://zbmath.org/7060477
+17. Zbl 1542.15029 | 2024 | de Seguins Pazzis, Clément
+   Sums of two square-zero selfadjoint or skew-selfadjoint endomorphisms
+   Linear Algebra Appl. 693, 140-213 (2024).
+   MSC 15A63 15A21 | review by John D. Dixon (Ottawa) | doi:10.1016/j.laa.2023.06.020 | https://zbmath.org/7846410
+18. zbMATH id 8146986 | 2025 | de Seguins Pazzis, Clément
+   Spaces of triangularizable matrices
+   Acta Sci. Math. 91, No. 3-4, 369-399 (2025)
+   MSC 15A30 15A20 | review by Raffaele Vitolo (Lecce) | doi:10.1007/s44146-025-00190-w | https://zbmath.org/8146986
+19. Zbl 1355.15022 | 2016 | zbMATH Open Web Interface contents unavailable due to conflicting licenses.
+   zbMATH Open Web Interface contents unavailable due to conflicting licenses.
+   zbMATH Open Web Interface contents unavailable due to conflicting licenses.
+   MSC 15B33 15A03 15A30 15A18 | review by Hans Havlicek (Wien) | doi:10.1080/03081087.2015.1083526 | https://zbmath.org/6605427
+20. Zbl 1390.15003 | 2018 | de Seguins Pazzis, Clément
+   Range-compatible homomorphisms over the field with two elements
+   Electron. J. Linear Algebra 34, 71-114 (2018).
+   MSC 15A03 15A04 15A30 | summary | https://zbmath.org/6890174
+21. Zbl 1542.15017 | 2024 | de Seguins Pazzis, Clément
+   Products of involutions in symplectic groups over general fields. I
+   Linear Algebra Appl. 694, 441-477 (2024).
+   MSC 15A23 15A21 51N30 | summary not in the API (licence) | doi:10.1016/j.laa.2024.04.022 | https://zbmath.org/7850927
+22. Zbl 1564.15012 | 2025 | de Seguins Pazzis, Clément
+   On affine spaces of rectangular matrices with constant rank
+   Linear Algebra Appl. 704, 58-76 (2025).
+   MSC 15A30 15A03 | review by Bojan Kuzma (Ljubljana) | doi:10.1016/j.laa.2024.10.006 | https://zbmath.org/7946911
+23. Zbl 1338.15007 | 2016 | de Seguins Pazzis, Clément
+   Large spaces of bounded rank matrices revisited
+   Linear Algebra Appl. 504, 124-189 (2016).
+   MSC 15A03 15A30 | summary not in the API (licence) | doi:10.1016/j.laa.2016.03.051 | https://zbmath.org/6583101
+24. Zbl 1415.15024 | 2019 | de Seguins Pazzis, Clément
+   The structured Gerstenhaber problem. II.
+   Linear Algebra Appl. 569, 113-145 (2019).
+   MSC 15A63 15A30 15A03 | review by Erich W. Ellers (Toronto) | doi:10.1016/j.laa.2018.11.033 | https://zbmath.org/7060505
+25. Zbl 1547.15008 | 2024 | de Seguins Pazzis, Clément
+   Products of unipotent elements of index 2 in orthogonal and symplectic groups
+   Linear Algebra Appl. 698, 406-447 (2024).
+   MSC 15A23 15A63 15A21 15A72 | review by John D. Dixon (Ottawa) | doi:10.1016/j.laa.2024.05.026 | https://zbmath.org/7901469
+26. Zbl 1528.15002 | 2022 | zbMATH Open Web Interface contents unavailable due to conflicting licenses.
+   zbMATH Open Web Interface contents unavailable due to conflicting licenses.
+   zbMATH Open Web Interface contents unavailable due to conflicting licenses.
+   MSC 15A03 15A23 | summary not in the API (licence) | doi:10.1080/03081087.2021.1968332 | https://zbmath.org/7678709
+27. Zbl 1442.15039 | 2020 | de Seguins Pazzis, Clément
+   The structured Gerstenhaber problem. III.
+   Linear Algebra Appl. 601, 134-169 (2020).
+   MSC 15A63 15A30 15A03 | review by Erich W. Ellers (Toronto) | doi:10.1016/j.laa.2020.04.021 | https://zbmath.org/7207298
+28. Zbl 1442.15002 | 2018 | De Seguins Pazzis, Clément
+   Sums of quadratic endomorphisms of an infinite-dimensional vector space
+   Proc. Edinb. Math. Soc., II. Ser. 61, No. 2, 437-447 (2018).
+   MSC 15A03 15A04 15A24 08A35 16W20 | summary not in the API (licence) | doi:10.1017/S0013091517000323 | https://zbmath.org/7091614
+29. zbMATH id 8229707 | 2026 | de Seguins Pazzis, Clément
+   Sums of two nilpotent quaternionic matrices
+   Linear Algebra Appl. 747, 209-233 (2026)
+   MSC 15B33 15A30 15A18 16K20 15A21 15A20 16S50 | review by Adam Chapman (Tel Hai) | doi:10.1016/j.laa.2026.06.006 | https://zbmath.org/8229707
+30. Zbl 1457.15014 | 2021 | de Seguins Pazzis, Clément
+   Products of involutions of an infinite-dimensional vector space
+   Can. J. Math. 73, No. 1, 195-220 (2021).
+   MSC 15A23 08A35 | review by Erich W. Ellers (Toronto) | doi:10.4153/S0008414X19000579 | https://zbmath.org/7300452
+31. Zbl 1586.15012 | 2026 | de Seguins Pazzis, Clément
+   Spaces of triangularizable matrices. II: Finite fields with odd characteristic
+   Linear Algebra Appl. 736, 266-283 (2026).
+   MSC 15A30 15B33 15A03 15A18 | review by Roksana Słowik (Gliwice) | doi:10.1016/j.laa.2026.02.001 | https://zbmath.org/8168809
+32. Zbl 1571.15031 | 2025 | de Seguins Pazzis, Clément
+   A connection between Schur and Dieudonné's theorems on spaces of bounded rank matrices
+   Linear Algebra Appl. 720, 393-403 (2025).
+   MSC 15B33 15A30 15A03 15A09 | review by Ludovick Bouthat (Québec) | doi:10.1016/j.laa.2025.05.001 | https://zbmath.org/8051570
+33. Zbl 1570.15017 | 2025 | de Seguins Pazzis, Clément
+   Products of involutions in symplectic groups over general fields. II: Finite fields
+   Finite Fields Appl. 107, Article ID 102641, 51 p. (2025).
+   MSC 15A23 15A21 15B33 12E20 | review by Dhiren Kumar Basnet (Napaam) | doi:10.1016/j.ffa.2025.102641 | https://zbmath.org/8057991
+34. Zbl 1533.15015 | 2024 | de Seguins Pazzis, Clément
+   The quadratic sum problem for symplectic pairs
+   Linear Algebra Appl. 683, 151-179 (2024).
+   MSC 15A63 15A21 | summary not in the API (licence) | doi:10.1016/j.laa.2023.12.004 | https://zbmath.org/7787819
+35. arXiv:2612.39899 | 2026 | Clément de Seguins Pazzis
+   Spaces of diagonalisable endomorphisms of a symplectic space
+   Preprint, arXiv:2612.39899 [math.RA] (2026)
+   MSC 15A30 11E39 | summary not in the API (licence) | https://zbmath.org/903316495
+36. arXiv:2605.05849 | 2026 | Clément de Seguins Pazzis
+   Spaces of matrices with few eigenvalues (II)
+   Preprint, arXiv:2605.05849 [math.RA] (2026)
+   MSC 15A30 15A18 | summary not in the API (licence) | https://zbmath.org/903033525
+37. arXiv:2609.20363 | 2026 | Clément de Seguins Pazzis
+   Range-compatible homomorphisms on Hermitian matrices
+   Preprint, arXiv:2609.20363 [math.RA] (2026)
+   MSC 15A57 15A30 | summary not in the API (licence) | https://zbmath.org/903172544
+38. arXiv:2501.15859 | 2026 | Clément de Seguins Pazzis
+   The Free Hamilton Algebra
+   Preprint, arXiv:2501.15859 [math.RA] (2026)
+   MSC 16S10 11E88 16W22 | summary not in the API (licence) | https://zbmath.org/902653203
+39. arXiv:2607.14648 | 2026 | Clément de Seguins Pazzis
+   Large affine spaces of symplectic forms
+   Preprint, arXiv:2607.14648 [math.RA] (2026)
+   MSC 15A30 11E39 15A03 | summary not in the API (licence) | https://zbmath.org/903105969
+40. arXiv:2508.06934 | 2026 | Clément de Seguins Pazzis
+   Affine subspaces of units in simple algebras
+   Preprint, arXiv:2508.06934 [math.RA] (2026)
+   MSC 15A30 16K20 | summary not in the API (licence) | https://zbmath.org/902804067
+41. arXiv:2608.28863 | 2026 | Clément de Seguins Pazzis
+   Spaces of triangularizable matrices (III): Perfect non-quadratically closed fields with characteristic 2
+   Preprint, arXiv:2608.28863 [math.RA] (2026)
+   MSC 15A30 15A03 15A18 | summary not in the API (licence) | https://zbmath.org/903149871
+42. Zbl 1540.20093 | 2024 | zbMATH Open Web Interface contents unavailable due to conflicting licenses.
+   zbMATH Open Web Interface contents unavailable due to conflicting licenses.
+   zbMATH Open Web Interface contents unavailable due to conflicting licenses.
+   MSC 20G20 15A23 16W10 | review by Kıvanç Ersoy (Berlin) | doi:10.1080/00927872.2023.2244599 | https://zbmath.org/7808406
+43. Zbl 1338.15006 | 2016 | de Seguins Pazzis, Clément
+   Range-compatible homomorphisms on spaces of symmetric or alternating matrices
+   Linear Algebra Appl. 503, 135-163 (2016).
+   MSC 15A03 15A30 | summary not in the API (licence) | doi:10.1016/j.laa.2016.03.047 | https://zbmath.org/6577480
+44. Zbl 1575.15010 | 2025 | zbMATH Open Web Interface contents unavailable due to conflicting licenses.
+   zbMATH Open Web Interface contents unavailable due to conflicting licenses.
+   zbMATH Open Web Interface contents unavailable due to conflicting licenses.
+   MSC 15A30 15A18 | summary not in the API (licence) | doi:10.1080/03081087.2025.2539334 | https://zbmath.org/8108666
+45. Zbl 1353.15003 | 2016 | zbMATH Open Web Interface contents unavailable due to conflicting licenses.
+   zbMATH Open Web Interface contents unavailable due to conflicting licenses.
+   zbMATH Open Web Interface contents unavailable due to conflicting licenses.
+   MSC 15A03 15A30 15A04 | review by Bojan Kuzma (Ljubljana) | doi:10.1080/03081087.2015.1071316 | https://zbmath.org/6580022
+46. arXiv:2504.06695 | 2025 | Clément de Seguins Pazzis
+   A Convex-Analytical Proof of the Fundamental Theorem of Algebra
+   Preprint, arXiv:2504.06695 [math.FA] (2025)
+   MSC 15A18 15B48 47L07 | summary not in the API (licence) | https://zbmath.org/902709169
+47. Zbl 1435.15008 | 2020 | de Seguins Pazzis, Clément
+   The space of all \(p\)-th roots of a nilpotent complex matrix is path-connected
+   Linear Algebra Appl. 596, 106-116 (2020).
+   MSC 15A18 54D05 | summary not in the API (licence) | doi:10.1016/j.laa.2020.02.028 | https://zbmath.org/7184451
+48. Zbl 1536.16010 | 2023 | de Seguins Pazzis, Clément
+   Locally finite cycles of linear mappings in countable dimension
+   Linear Algebra Appl. 669, 57-101 (2023).
+   MSC 16G20 15A21 | review by Pedro Fernando Fernández Espinosa (Manizales) | doi:10.1016/j.laa.2023.03.013 | https://zbmath.org/7686028
+49. Zbl 1367.17005 | 2015 | de Seguins Pazzis, Clément
+   LDB division algebras
+   J. Algebra 423, 259-288 (2015).
+   MSC 17A35 11E88 15A66 | summary not in the API (licence) | doi:10.1016/j.jalgebra.2014.09.038 | https://zbmath.org/6377574
+50. Zbl 1362.15010 | 2016 | de Seguins Pazzis, Clément
+   Lines of full rank matrices in large subspaces
+   Oper. Matrices 10, No. 4, 985-996 (2016).
+   MSC 15A30 15A03 | review by Mihail Voicu (Iaşi) | doi:10.7153/oam-10-55 | https://zbmath.org/6674080
+51. Zbl 1329.15011 | 2016 | de Seguins Pazzis, Clément
+   The Flanders theorem over division rings
+   Linear Algebra Appl. 493, 313-322 (2016).
+   MSC 15A03 15A30 | summary not in the API (licence) | doi:10.1016/j.laa.2015.11.022 | https://zbmath.org/6536632
+52. Zbl 1404.15015 | 2018 | de Seguins Pazzis, Clément
+   From trivial spectrum subspaces to spaces of diagonalisable real matrices
+   Math. Proc. R. Ir. Acad. 118A, No. 1, 5-8 (2018).
+   MSC 15A30 15A03 | review by Wu Jing (Fayetteville) | doi:10.3318/PRIA.2018.118.02 | https://zbmath.org/6938302
+53. arXiv:1801.09085 | 2018 | Clément de Seguins Pazzis
+   On the finite topology of a vector space and the domination problem for families of norms
+   Preprint, arXiv:1801.09085 [math.GN] (2018)
+   MSC 46A03 03E17 | summary not in the API (licence) | https://zbmath.org/900339251
+54. arXiv:1703.01109 | 2017 | Clément de Seguins Pazzis
+   The sum and the product of two quadratic matrices
+   Preprint, arXiv:1703.01109 [math.RA] (2017)
+   MSC 15A24 15B33 | summary not in the API (licence) | https://zbmath.org/900308725
+55. Zbl 1344.15004 | 2016 | de Seguins Pazzis, Clément
+   Large spaces of symmetric or alternating matrices with bounded rank
+   Linear Algebra Appl. 508, 146-189 (2016).
+   MSC 15A03 15A30 | summary not in the API (licence) | doi:10.1016/j.laa.2016.07.005 | https://zbmath.org/6623343
+56. zbMATH id 7846401 | 2024 | Gillis, Nicolas; Quinlan, Rachel; de Seguins Pazzis, Clément; Šmigoc, Helena (eds.)
+   Preface to the proceedings of the 24th ILAS conference, Galway, Ireland, June 2022
+   Linear Algebra Appl. 693, 1-3 (2024)
+   MSC 00Bxx 15-06 | no review or summary | doi:10.1016/j.laa.2024.01.024 | https://zbmath.org/7846401
+(results 1-56 of 56)

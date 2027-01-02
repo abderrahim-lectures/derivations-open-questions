@@ -1,0 +1,65 @@
+BD-25 symbolic certificate for M_2(F), char(F) != 2
+Step 1: additive reduction checked in check_bd25.py (m12 lemma).
+Step 2-3: similarity to companion/nilpotent and 40x16 homogeneous quadratic system.
+
+Companion a=[[0,kappa],[1,0]], kappa != 0:
+  G1 determinant: 64*kappa**7*t**2*(t - 1)**4*(2*t - 1)**2
+  G2 determinant: 64*kappa**5*t**2*(t - 1)**4
+  t=0 determinant: -32*kappa**7
+  t=1 determinant: 16*kappa**6
+  all four identities verified exactly over Z[kappa,t]
+
+Nilpotent a=E_12:
+  generic t determinant: -64*t**2*(t - 1)**4
+  t=0 determinant: -16
+  t=1 determinant: 32
+  all three identities verified exactly over Z[t]
+
+Conclusion over any field F, char(F) != 2, and every non-scalar a in M_2(F):
+  central F-linear maps x -> phi(x) I form a 4-dimensional solution space.
+  t=0: rank >= 11 by the minors -32*kappa^7 (kappa != 0) or -16 (nilpotent),
+       so nullity <= 5; span{d} + central maps has dimension 5 and lies in
+       the kernel; hence the F-linear kernel is exactly span{d} + central maps.
+  t=1: rank >= 11 by 16*kappa^6 (kappa != 0) or 32 (nilpotent); the
+       5-dimensional space span{id} + central maps lies in the kernel; equality.
+  t not in {0,1}: rank >= 12 by G1/G2 (kappa != 0; at t=1/2 use G2,
+       which equals kappa^5 at t=1/2) or by -64*t^2*(t-1)^4 (nilpotent);
+       nullity <= 4; the 4-dimensional central space is in the kernel; equality.
+BD-25 M2 SYMBOLIC CERTIFICATE PASSED
+BD-25 exact finite checks (pure Python, integer arithmetic)
+OK: homogeneous quadratic evaluation reduction (11 points) equals exhaustive evaluation on M_2(F_3), all t
+OK: M_2 F_3: pencil dimensions and exact solution spaces for a=[0, 1, 0, 0]
+OK: M_2 F_3: pencil dimensions and exact solution spaces for a=[1, 0, 0, 0]
+OK: M_2 F_3: pencil dimensions and exact solution spaces for a=[0, 2, 1, 0]
+OK: M_2 F_5: pencil dimensions and exact solution spaces for a=[0, 1, 0, 0]
+OK: M_2 F_5: pencil dimensions and exact solution spaces for a=[1, 0, 0, 0]
+OK: M_2 F_5: pencil dimensions and exact solution spaces for a=[0, 2, 1, 0]
+OK: M_2 F_7: pencil dimensions and exact solution spaces for a=[0, 1, 0, 0]
+OK: M_2 F_7: pencil dimensions and exact solution spaces for a=[1, 0, 0, 0]
+OK: M_2 F_7: pencil dimensions and exact solution spaces for a=[0, 2, 1, 0]
+OK: M_3 F_3: pencil dimensions and exact solution spaces for a=[0, 1, 0, 0, 0, 0, 0, 0, 0]
+OK: M_3 F_3: pencil dimensions and exact solution spaces for a=[0, 1, 0, 0, 0, 1, 0, 0, 0]
+OK: M_3 F_3: pencil dimensions and exact solution spaces for a=[0, 0, 0, 0, 1, 0, 0, 0, 1]
+OK: M_3 F_3: pencil dimensions and exact solution spaces for a=[0, 0, 0, 0, 1, 0, 0, 0, 2]
+OK: M_3 F_3: pencil dimensions and exact solution spaces for a=[0, 1, 0, 0, 0, 0, 0, 0, 1]
+OK: M_3 F_5: pencil dimensions and exact solution spaces for a=[0, 1, 0, 0, 0, 0, 0, 0, 0]
+OK: M_3 F_5: pencil dimensions and exact solution spaces for a=[0, 1, 0, 0, 0, 1, 0, 0, 0]
+OK: M_3 F_5: pencil dimensions and exact solution spaces for a=[0, 0, 0, 0, 1, 0, 0, 0, 1]
+OK: M_3 F_5: pencil dimensions and exact solution spaces for a=[0, 0, 0, 0, 1, 0, 0, 0, 2]
+OK: M_3 F_5: pencil dimensions and exact solution spaces for a=[0, 1, 0, 0, 0, 0, 0, 0, 1]
+OK: M_3 F_7: pencil dimensions and exact solution spaces for a=[0, 1, 0, 0, 0, 0, 0, 0, 0]
+OK: M_3 F_7: pencil dimensions and exact solution spaces for a=[0, 1, 0, 0, 0, 1, 0, 0, 0]
+OK: M_3 F_7: pencil dimensions and exact solution spaces for a=[0, 0, 0, 0, 1, 0, 0, 0, 1]
+OK: M_3 F_7: pencil dimensions and exact solution spaces for a=[0, 0, 0, 0, 1, 0, 0, 0, 2]
+OK: M_3 F_7: pencil dimensions and exact solution spaces for a=[0, 1, 0, 0, 0, 0, 0, 0, 1]
+OK: M_2(F_9) all additive maps (F_3-linear, 64 unknowns, 36 exact points, 288 rows): dims 18 at t=0,1 and 16 for all other t in F_9
+OK: characteristic 2 witness: M_2(F_2), d=ad_E12, f(x)=x_11 E12 satisfies both hypotheses and fails both conclusions
+OK: coupled identity U1 on M_2(F_3,F_5,F_7): exact solution space = universal 2N+3 = 11 family
+OK: U1 witness: f(E11)=E11, f(E12)=E12, f(E21)=E21, f(E22)=-E11; g(E11)=-E12, g(E21)=-E11, g(E22)=E12
+OK: U1 witness is neither an uncoupled t=0 solution nor a commuting map
+OK: coupled identity U1 on M_3(F_3): exact solution space equals the 2N+3 = 21 family
+OK: modulo-ker counterexample: f=d^2 on M_2(F_3) has [f(x),d(x)] in ker d but f is not lambda d + central
+OK: generalized-derivation family g_c=d+c*id: solution dimension N+1 for all c on M_2(F_3,F_5,F_7) and M_3(F_3)
+
+ALL BD-25 FINITE CHECKS PASSED (33 grouped checks)
+BD-25 REPRODUCTION COMPLETE

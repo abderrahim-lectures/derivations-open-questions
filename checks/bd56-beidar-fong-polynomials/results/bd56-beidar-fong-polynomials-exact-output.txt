@@ -1,0 +1,209 @@
+==============================================================
+BD-56 EXACT REPRODUCTION: coordinator checkers
+==============================================================
+--- 1. Symbolic polarization / derivative / first-slot checks ---
+== Symbolic polarization, derivative and left-centralizer checks ==
+  f=a a - b b                      p=0 steps=1 deg(f)=2 deg(h)=2 h=1*ay1 + 1*y1a
+  f=a a - b b                      p=2 steps=1 deg(f)=2 deg(h)=2 h=1*ay1 + 1*y1a
+  f=a a - b b                      p=3 steps=1 deg(f)=2 deg(h)=2 h=1*ay1 + 1*y1a
+  f=a a - b b                      p=5 steps=1 deg(f)=2 deg(h)=2 h=1*ay1 + 1*y1a
+  f=a a - b b                      p=7 steps=1 deg(f)=2 deg(h)=2 h=1*ay1 + 1*y1a
+  f=a a b - a b a                  p=0 steps=1 deg(f)=3 deg(h)=3 h=-1*aby1 + 1*ay1b + 1*y1ab + -1*y1ba
+  f=a a b - a b a                  p=2 steps=1 deg(f)=3 deg(h)=3 h=1*aby1 + 1*ay1b + 1*y1ab + 1*y1ba
+  f=a a b - a b a                  p=3 steps=1 deg(f)=3 deg(h)=3 h=2*aby1 + 1*ay1b + 1*y1ab + 2*y1ba
+  f=a a b - a b a                  p=5 steps=1 deg(f)=3 deg(h)=3 h=4*aby1 + 1*ay1b + 1*y1ab + 4*y1ba
+  f=a a b - a b a                  p=7 steps=1 deg(f)=3 deg(h)=3 h=6*aby1 + 1*ay1b + 1*y1ab + 6*y1ba
+  f=a a + a a b                    p=0 steps=1 deg(f)=3 deg(h)=2 h=1*ay1 + 1*y1a
+  f=a a + a a b                    p=2 steps=1 deg(f)=3 deg(h)=2 h=1*ay1 + 1*y1a
+  f=a a + a a b                    p=3 steps=1 deg(f)=3 deg(h)=2 h=1*ay1 + 1*y1a
+  f=a a + a a b                    p=5 steps=1 deg(f)=3 deg(h)=2 h=1*ay1 + 1*y1a
+  f=a a + a a b                    p=7 steps=1 deg(f)=3 deg(h)=2 h=1*ay1 + 1*y1a
+  f=a a + 2 a a b c c c            p=0 steps=3 deg(f)=6 deg(h)=6 h=2*ay1bcy2y3 + 2*ay1bcy3y2 + 2*ay1by2cy3 + 2*ay1by2y3c + 2*ay1by3cy2 + 2*ay1by3y2c + 2*y1abcy2y3 + 2*y1abcy3y2 + 2*y1aby2cy3 + 2*y1aby2y3c + 2*y1aby3cy2 + 2*y1aby3y2c
+  f=a a + 2 a a b c c c            p=2 steps=1 deg(f)=2 deg(h)=2 h=1*ay1 + 1*y1a
+  f=a a + 2 a a b c c c            p=3 steps=3 deg(f)=6 deg(h)=6 h=2*ay1bcy2y3 + 2*ay1bcy3y2 + 2*ay1by2cy3 + 2*ay1by2y3c + 2*ay1by3cy2 + 2*ay1by3y2c + 2*y1abcy2y3 + 2*y1abcy3y2 + 2*y1aby2cy3 + 2*y1aby2y3c + 2*y1aby3cy2 + 2*y1aby3y2c
+  f=a a + 2 a a b c c c            p=5 steps=3 deg(f)=6 deg(h)=6 h=2*ay1bcy2y3 + 2*ay1bcy3y2 + 2*ay1by2cy3 + 2*ay1by2y3c + 2*ay1by3cy2 + 2*ay1by3y2c + 2*y1abcy2y3 + 2*y1abcy3y2 + 2*y1aby2cy3 + 2*y1aby2y3c + 2*y1aby3cy2 + 2*y1aby3y2c
+  f=a a + 2 a a b c c c            p=7 steps=3 deg(f)=6 deg(h)=6 h=2*ay1bcy2y3 + 2*ay1bcy3y2 + 2*ay1by2cy3 + 2*ay1by2y3c + 2*ay1by3cy2 + 2*ay1by3y2c + 2*y1abcy2y3 + 2*y1abcy3y2 + 2*y1aby2cy3 + 2*y1aby2y3c + 2*y1aby3cy2 + 2*y1aby3y2c
+  f=a a b - b b a + 3 a b c        p=0 steps=1 deg(f)=3 deg(h)=3 h=1*ay1b + 1*y1ab
+  f=a a b - b b a + 3 a b c        p=2 steps=1 deg(f)=3 deg(h)=3 h=1*ay1b + 1*y1ab
+  f=a a b - b b a + 3 a b c        p=3 steps=1 deg(f)=3 deg(h)=3 h=1*ay1b + 1*y1ab
+  f=a a b - b b a + 3 a b c        p=5 steps=1 deg(f)=3 deg(h)=3 h=1*ay1b + 1*y1ab
+  f=a a b - b b a + 3 a b c        p=7 steps=1 deg(f)=3 deg(h)=3 h=1*ay1b + 1*y1ab
+  f=a^3 + a^2                      p=0 steps=2 deg(f)=3 deg(h)=3 h=1*ay1y2 + 1*ay2y1 + 1*y1ay2 + 1*y1y2a + 1*y2ay1 + 1*y2y1a
+  f=a^3 + a^2                      p=2 steps=2 deg(f)=3 deg(h)=3 h=1*ay1y2 + 1*ay2y1 + 1*y1ay2 + 1*y1y2a + 1*y2ay1 + 1*y2y1a
+  f=a^3 + a^2                      p=3 steps=2 deg(f)=3 deg(h)=3 h=1*ay1y2 + 1*ay2y1 + 1*y1ay2 + 1*y1y2a + 1*y2ay1 + 1*y2y1a
+  f=a^3 + a^2                      p=5 steps=2 deg(f)=3 deg(h)=3 h=1*ay1y2 + 1*ay2y1 + 1*y1ay2 + 1*y1y2a + 1*y2ay1 + 1*y2y1a
+  f=a^3 + a^2                      p=7 steps=2 deg(f)=3 deg(h)=3 h=1*ay1y2 + 1*ay2y1 + 1*y1ay2 + 1*y1y2a + 1*y2ay1 + 1*y2y1a
+  f=a^3 - b^2 c^2                  p=0 steps=2 deg(f)=4 deg(h)=3 h=1*ay1y2 + 1*ay2y1 + 1*y1ay2 + 1*y1y2a + 1*y2ay1 + 1*y2y1a
+  f=a^3 - b^2 c^2                  p=2 steps=2 deg(f)=4 deg(h)=3 h=1*ay1y2 + 1*ay2y1 + 1*y1ay2 + 1*y1y2a + 1*y2ay1 + 1*y2y1a
+  f=a^3 - b^2 c^2                  p=3 steps=2 deg(f)=4 deg(h)=3 h=1*ay1y2 + 1*ay2y1 + 1*y1ay2 + 1*y1y2a + 1*y2ay1 + 1*y2y1a
+  f=a^3 - b^2 c^2                  p=5 steps=2 deg(f)=4 deg(h)=3 h=1*ay1y2 + 1*ay2y1 + 1*y1ay2 + 1*y1y2a + 1*y2ay1 + 1*y2y1a
+  f=a^3 - b^2 c^2                  p=7 steps=2 deg(f)=4 deg(h)=3 h=1*ay1y2 + 1*ay2y1 + 1*y1ay2 + 1*y1y2a + 1*y2ay1 + 1*y2y1a
+  f=linear only: 3a - 2b           p=0 steps=0 deg(f)=1 deg(h)=1 h=3*a
+  f=linear only: 3a - 2b           p=2 steps=0 deg(f)=1 deg(h)=1 h=1*a
+  f=linear only: 3a - 2b           p=3 steps=0 deg(f)=1 deg(h)=1 h=1*b
+  f=linear only: 3a - 2b           p=5 steps=0 deg(f)=1 deg(h)=1 h=3*a
+  f=linear only: 3a - 2b           p=7 steps=0 deg(f)=1 deg(h)=1 h=3*a
+total exact symbolic checks: 226
+ALL SYMBOLIC POLARIZATION CHECKS PASSED
+--- 2. Exhaustive additive maps on T_2(F_2), T_2(F_3), M_2(F_2) ---
+== Exhaustive F_q-linear maps on T_2(F_2) (2^9 = 512 maps) ==
+  T2(F2)   f=a^2                      p=2 status=ok deg(h)=2 |A|=8 r_f=1 r_h=2 f_preserving=36 both=36 time=0.00s h=1*ay1 + 1*y1a
+  T2(F2)   f=a^2 - b^2                p=2 status=ok deg(h)=2 |A|=8 r_f=2 r_h=2 f_preserving=36 both=36 time=0.01s h=1*ay1 + 1*y1a
+  T2(F2)   f=a^2 + a^2 b              p=2 status=ok deg(h)=2 |A|=8 r_f=2 r_h=2 f_preserving=17 both=17 time=0.01s h=1*ay1 + 1*y1a
+  T2(F2)   f=a^2 b - a b a            p=2 status=ok deg(h)=3 |A|=8 r_f=2 r_h=3 f_preserving=48 both=48 time=0.05s h=1*aby1 + 1*ay1b + 1*y1ab + 1*y1ba
+  T2(F2)   f=a^3 + a^2                p=2 status=ok deg(h)=3 |A|=8 r_f=1 r_h=3 f_preserving=47 both=47 time=0.06s h=1*ay1y2 + 1*ay2y1 + 1*y1ay2 + 1*y1y2a + 1*y2ay1 + 1*y2y1a
+  T2(F2)   f=a^2 + 2 a^2 b c^3        p=2 status=ok deg(h)=2 |A|=8 r_f=3 r_h=2 f_preserving=36 both=36 time=0.05s h=1*ay1 + 1*y1a
+== Exhaustive F_q-linear maps on T_2(F_3) (3^9 = 19683 maps) ==
+  T2(F3)   f=a^2                      p=3 status=ok deg(h)=2 |A|=27 r_f=1 r_h=2 f_preserving=33 both=33 time=0.26s h=1*ay1 + 1*y1a
+  T2(F3)   f=a^2 - b^2                p=3 status=ok deg(h)=2 |A|=27 r_f=2 r_h=2 f_preserving=33 both=33 time=0.35s h=1*ay1 + 1*y1a
+  T2(F3)   f=a^2 + a^2 b              p=3 status=ok deg(h)=2 |A|=27 r_f=2 r_h=2 f_preserving=27 both=27 time=1.11s h=1*ay1 + 1*y1a
+  T2(F3)   f=a^2 b - a b a            p=3 status=ok deg(h)=3 |A|=27 r_f=2 r_h=3 f_preserving=357 both=357 time=13.98s h=2*aby1 + 1*ay1b + 1*y1ab + 2*y1ba
+  T2(F3)   f=a^3 + a^2                p=3 status=ok deg(h)=3 |A|=27 r_f=1 r_h=3 f_preserving=33 both=33 time=2.54s h=1*ay1y2 + 1*ay2y1 + 1*y1ay2 + 1*y1y2a + 1*y2ay1 + 1*y2y1a
+== Exhaustive F_q-linear maps on M_2(F_2) (2^16 = 65536 maps) ==
+  M2(F2)   f=a^2                      p=2 status=ok deg(h)=2 |A|=16 r_f=1 r_h=2 f_preserving=56 both=56 time=0.56s h=1*ay1 + 1*y1a
+  M2(F2)   f=a^2 - b^2                p=2 status=ok deg(h)=2 |A|=16 r_f=2 r_h=2 f_preserving=56 both=56 time=1.58s h=1*ay1 + 1*y1a
+  M2(F2)   f=a^2 + a^2 b              p=2 status=ok deg(h)=2 |A|=16 r_f=2 r_h=2 f_preserving=7 both=7 time=2.19s h=1*ay1 + 1*y1a
+  M2(F2)   f=a^2 b - a b a            p=2 status=ok deg(h)=3 |A|=16 r_f=2 r_h=3 f_preserving=22 both=22 time=2.24s h=1*aby1 + 1*ay1b + 1*y1ab + 1*y1ba
+  M2(F2)   f=a^3 + a^2                p=2 status=ok deg(h)=3 |A|=16 r_f=1 r_h=3 f_preserving=13 both=13 time=1.23s h=1*ay1y2 + 1*ay2y1 + 1*y1ay2 + 1*y1y2a + 1*y2ay1 + 1*y2y1a
+ALL FINITE-RING POLARIZATION CHECKS PASSED
+--- 3. Benkovic--Eremita Example 3.4 finite-field exact table ---
+== Exact finite-field check of Benkovic--Eremita Example 3.4 ==
+  F_2^2 (order 4, basis 1,w,...,w^1, irred=(1, 1)): additive maps=16, identity-check passes=16, left centralizers=4, non-left=12, witness_imgs=(0, 1)
+  F_2^3 (order 8, basis 1,w,...,w^2, irred=(1, 1, 0)): additive maps=512, identity-check passes=512, left centralizers=8, non-left=504, witness_imgs=(0, 0, 1)
+  F_2^4 (order 16, basis 1,w,...,w^3, irred=(1, 0, 0, 1)): additive maps=65536, identity-check passes=65536, left centralizers=16, non-left=65520, witness_imgs=(0, 0, 0, 1)
+  F_3^2 (order 9, basis 1,w,...,w^1, irred=(1, 0)): additive maps=81, identity-check passes=81, left centralizers=9, non-left=72, witness_imgs=(0, 1)
+  F_3^3 (order 27, basis 1,w,...,w^2, irred=(1, 2, 0)): additive maps=19683, identity-check passes=19683, left centralizers=27, non-left=19656, witness_imgs=(0, 0, 1)
+ALL FINITE-FIELD EXAMPLE 3.4 CHECKS PASSED
+--- 4. M_4(F_2) visibility counterexample and standard-form census ---
+PASS alpha is an additive bijection of M_4(F_2): basis-pair additivity (256 pairs) and 65536-element bijectivity checked
+PASS f(X)=X+2X^2: nonlinear part vanishes in characteristic 2; every additive map preserves f
+PASS |GL_4(F_2)|=20160 (expected 20160)
+PASS standard-form matches: inner=0, anti=0 (expected 0, 0)
+PASS alpha is not central-valued, so lambda=0 is impossible
+ALL COUNTEREXAMPLE CHECKS PASSED
+==============================================================
+Swarm member checkers
+==============================================================
+--- m1: f-Jordan maps and f-biderivations ---
+p=2: equations=512, rank=53, nullity=11
+p=3: equations=512, rank=63, nullity=1
+p=5: equations=512, rank=63, nullity=1
+p=2 explicit F0 verified on all 4096 triples of M_2(F_2)^3
+p=2 F0(E12,E12)=E21 != 0, so F0 is not lambda*[x,y].
+p=2 Jordan square identity fails: lhs=(0, 0, 0, 0), rhs=(1, 0, 0, 1)
+p=3: kernel dimension 1 and spanned by F(x,y)=[x,y].
+p=5: kernel dimension 1 (same commutator family).
+Part 1: sigma(1)=1; sigma(E21^2)=0 but sigma(E21)^2=E11+E22.
+Part 1: sigma is neither a homomorphism nor an antihomomorphism.
+Part 2: sigma(x^3)=sigma(x)^3 verified on all 729 elements of A.
+Part 2: hence f(x,x,x)=2x^3 is preserved for f=X1X2X3+X2X1X3.
+Part 2: sigma(eps o delta)=(0, 0, 0, 0, 0, 0), sigma(eps)sigma(delta)+sigma(delta)sigma(eps)=(0, 0, 0, 2, 0, 0).
+Part 2: sigma is not a Jordan homomorphism; m!/2=3=0 in F_3.
+--- m11: M_2(F_2) sharpness census and s_4 obstruction ---
+PASS: all certificates use exact integer arithmetic over F_2
+alpha code: 0x1268
+additive maps: 65536
+homomorphisms / antihomomorphisms: 7 7
+unital homomorphisms / antihomomorphisms: 6 6
+additive central maps: 16
+standard-form maps: 112
+f-homomorphisms: 136
+nonstandard f-homomorphisms: 122
+bijective f-homomorphisms: 48
+bijective nonstandard f-homomorphisms: 36
+left f-centralizers on unital M_2(F_2): 16 (all are ordinary left centralizers)
+s_3(E11,E12,E21) = 0x8 and grouped s_4 vanishes on all 65536 tuples
+secondary nonunital centralizer certificate: PASS
+--- m12: one-variable polarization and characteristic-2 examples ---
+PASS M_2(F_2): polarized square identity on 256 all element pairs; square identity fails at e_11 (2 != 0); trace-square identity checked on 16 elements
+PASS M_4(F_2): polarized square identity on 256 all basis pairs (bilinear certificate); square identity fails at e_11 (2 != 0); trace-square identity checked on 65536 elements
+PASS M_2(F_2) derivation: polarized J_2 on all 256 pairs; original square-derivation identity fails at e_12 (0 != 9)
+PASS T_2(F_2): original mixed identity on all 8 elements; top H_3 on all 512 triples; lower H_2 fails at (e_11,e_22) (0 != 2); nonzero cancelling defects checked on all elements
+PASS F_2[u]/(u^2): f=X^3+X^2 identity on all 4 elements; P_2 and P_3 identities on all 16 pairs and 64 triples; E_2(1)=E_3(1)=u != 0 and E_2+E_3=0 on all elements
+ALL EXACT CHECKS PASSED
+PASS independent integer finite-difference/polarization checks: 102 cases
+PASS independent M_2(F_2) counterexample: 256 pairs and e_11 failure
+PASS independent M_2(F_2) derivation: 256 polarized pairs and e_12 failure
+PASS independent T_2(F_2) example: 8 elements, 512 top triples, lower witness and defects
+PASS independent dual-number formulas: all 4 elements, nonzero cancelling defects
+ALL INDEPENDENT RECOMPUTATIONS PASSED
+--- m5: multidegree polarization and exact counterexamples ---
+F4 proper left-centralizer counterexample: PASS
+  w=2 satisfies w^2=w+1; f(X)=X^4-X vanishes on F_4; phi(x)=x^2.
+  phi(f(x))=0=phi(x)x^3+phi(x) for all x, but phi(w)=w+1 != w.
+M2(F2) nonproper counterexample:
+  ring homomorphisms (including zero): 7
+  ring antihomomorphisms (including zero): 7
+  distinct hom-or-antihom maps: 13
+  alpha(E11)=E12, alpha(other basis)=0: additive, preserves X+2X^2.
+  Exhaustive standard-form search: no lambda*sigma+mu*I representation. PASS
+M2(F2) derivation degree-sharpness check: PASS
+  f=X^3+Y^3, delta=id is an f-derivation; D-1=2=0 in F_2, but m-1=1 != 0.
+  F_2-linear derivations found: 8 ; representations id=d+central: 0
+Multidegree polarization finite-difference check on M2(F2): PASS
+  Delta_(u,v) (X^2Y+YX^2)|_{X=u,v,Y=z} = (uv+vu)z + z(uv+vu).
+ALL EXACT CHECKS PASSED
+--- m3: coefficient-gcd transfer and M_4(F_2) counterexample ---
+EXHAUSTIVE ELIMINATION OF STANDARD FORMS lambda*phi + mu*I
+lambda=0: impossible because alpha(E12)=E12 is not scalar (C*I={0,I}).
+lambda=1, mu(E12)=0: phi(E12)=0000000000000010, square=0000000000000000
+lambda=1, mu(E12)=1: phi(E12)=1000010000100011, square=1000010000100001
+lambda=1, mu(E21)=0: phi(E21)=0000000000010000, square=0000000000000000
+lambda=1, mu(E21)=1: phi(E21)=1000010000110001, square=1000010000100001
+lambda=1, mu(E11)=0: actual phi(E11)=0000000000000011; hom needs 0000000000000001, anti needs 0000000000100000
+lambda=1, mu(E11)=1: actual phi(E11)=1000010000100010; hom needs 0000000000000001, anti needs 0000000000100000
+STANDARD-FORM ELIMINATION CERTIFIED: 0 surviving (lambda,orientation,mu-values).
+EXACT GF(2) CHECK PASSED
+--- m4: exact left one-sided freeness calibration ---
+PASS: F1(y,z)x + F2(x,z)y + F3(x,y)z = 0 identically over Z[entries].
+PASS: F1, F2, F3 are all nonzero functions.
+PASS: F3 is not central-valued, so the solution is nonstandard even
+      under the central-valued standard-solution convention.
+PASS: T_2 degree-2 one-sided identity F1(y)x+F2(x)y = 0 identically.
+PASS: its coefficient a=E22 is nonzero, so T_2 is not left-2-free.
+PASS: Amitsur-Levitzki s_4 vanishes on generic M_2 entries (degree-4 comparison).
+ALL EXACT CERTIFICATES VERIFIED.
+variables=204, scalar equations=16400 (tuple checks=4096)
+rank=188, nullity=16, free_cols_count=16
+NONZERO SOLUTION FOUND
+a,b,c= (1, 0, 0, 0) (1, 0, 0, 0) (0, 0, 0, 0)
+nonzero P count 8 S 8 T 8
+reduced verification: True
+original identity verification: True
+nonzero F counts: 96 96 96
+COUNTEREXAMPLE_LEFT_3_FREE (found nonzero identity)
+p=3 n=984 rank=968 nullity=16
+freeCols: 964 965 966 967 968 969 970 971 976 977 978 979 980 981 982 983
+ker[0] nnz=324 first: (4:2) (8:1) (13:1) (16:2) (17:1) (20:1) (21:1) (25:2) (28:2) (29:2) (32:1) (33:2) (37:2) (40:2) (41:2) (44:1) (45:2) (52:2) (56:1) (61:1)
+ker[1] nnz=324 first: (5:2) (9:1) (12:1) (16:1) (17:2) (20:1) (21:1) (24:2) (28:2) (29:2) (32:2) (33:1) (36:2) (40:2) (41:2) (44:2) (45:1) (53:2) (57:1) (60:1)
+ker[2] nnz=324 first: (6:2) (10:1) (15:1) (18:2) (19:1) (22:1) (23:1) (27:2) (30:2) (31:2) (34:1) (35:2) (39:2) (42:2) (43:2) (46:1) (47:2) (54:2) (58:1) (63:1)
+ker[3] nnz=324 first: (7:2) (11:1) (14:1) (18:1) (19:2) (22:1) (23:1) (26:2) (30:2) (31:2) (34:2) (35:1) (38:2) (42:2) (43:2) (46:2) (47:1) (55:2) (59:1) (62:1)
+ker[4] nnz=324 first: (4:1) (8:2) (13:2) (16:1) (17:2) (20:2) (21:2) (25:1) (28:1) (29:1) (32:2) (33:1) (36:2) (37:1) (41:1) (44:1) (45:1) (48:2) (56:1) (60:2)
+ker[5] nnz=324 first: (5:1) (9:2) (12:2) (13:2) (16:2) (20:2) (21:1) (24:1) (25:1) (28:1) (29:2) (32:1) (36:1) (40:1) (41:1) (44:1) (45:2) (49:2) (57:1) (60:2)
+ker[6] nnz=324 first: (6:1) (10:2) (15:2) (18:1) (19:2) (22:2) (23:2) (27:1) (30:1) (31:1) (34:2) (35:1) (38:2) (39:1) (43:1) (46:1) (47:1) (50:2) (58:1) (62:2)
+ker[7] nnz=324 first: (7:1) (11:2) (14:2) (15:2) (18:2) (22:2) (23:1) (26:1) (27:1) (30:1) (31:2) (34:1) (38:1) (42:1) (43:1) (46:1) (47:2) (51:2) (59:1) (62:2)
+ker[8] nnz=164 first: (4:2) (8:1) (16:2) (20:1) (28:2) (32:1) (36:2) (40:1) (48:2) (52:1) (60:2) (64:1) (72:1) (80:2) (84:1) (92:2) (96:1) (104:2) (112:2) (116:1)
+ker[9] nnz=326 first: (5:2) (9:1) (12:1) (13:2) (16:1) (17:1) (20:1) (24:2) (25:1) (28:2) (32:2) (33:2) (36:2) (40:2) (41:2) (44:2) (45:1) (49:2) (53:1) (60:1)
+ker[10] nnz=164 first: (6:2) (10:1) (18:2) (22:1) (30:2) (34:1) (38:2) (42:1) (50:2) (54:1) (62:2) (66:1) (74:1) (82:2) (86:1) (94:2) (98:1) (106:2) (114:2) (118:1)
+ker[11] nnz=326 first: (7:2) (11:1) (14:1) (15:2) (18:1) (19:1) (22:1) (26:2) (27:1) (30:2) (34:2) (35:2) (38:2) (42:2) (43:2) (46:2) (47:1) (51:2) (55:1) (62:1)
+ker[12] nnz=272 first: (13:2) (17:2) (21:2) (25:1) (29:1) (33:1) (49:2) (53:2) (57:2) (61:1) (65:1) (69:1) (85:2) (89:2) (93:2) (97:1) (101:1) (105:1) (108:2) (112:2)
+ker[13] nnz=272 first: (5:2) (9:1) (17:2) (21:1) (29:2) (33:1) (36:2) (40:2) (41:2) (44:2) (45:1) (48:2) (52:2) (53:2) (56:2) (57:1) (60:2) (64:2) (65:2) (68:2)
+ker[14] nnz=272 first: (15:2) (19:2) (23:2) (27:1) (31:1) (35:1) (51:2) (55:2) (59:2) (63:1) (67:1) (71:1) (87:2) (91:2) (95:2) (99:1) (103:1) (107:1) (110:2) (114:2)
+ker[15] nnz=272 first: (7:2) (11:1) (19:2) (23:1) (31:2) (35:1) (38:2) (42:2) (43:2) (46:2) (47:1) (50:2) (54:2) (55:2) (58:2) (59:1) (62:2) (66:2) (67:2) (70:2)
+nullspace_verified_all=YES (scope=all)
+--- m7: recovery theorem and M_4(F_4) / F_4 counterexamples ---
+PASS: alpha^2=id on all 16 matrix-unit basis elements
+PASS: alpha is a P(X^2)-homomorphism on all 256 basis pairs
+PASS: delta is a P(X^2)-derivation on all 256 basis pairs
+WITNESS x=E_11: alpha(x^2)+alpha(x)^2 = I_4 (nonzero)
+WITNESS x=E_11: delta(x^2)+delta(x)x+x delta(x) = w*I_4 (nonzero)
+alpha(x) = [[3, 0, 0, 0], [0, 2, 0, 0], [0, 0, 2, 0], [0, 0, 0, 2]]
+alpha(x)^2 = [[2, 0, 0, 0], [0, 3, 0, 0], [0, 0, 3, 0], [0, 0, 0, 3]]
+PASS: 260 non-dominating finite differences vanish
+PASS: 30 same-multidegree finite differences equal direct polarization
+PASS: 30 words have the exact diagonal multiplicity prod(r_i!)
+PASS: independent F4 witness arithmetic; square-hom defect is I4
+PASS: independent derivation defect is wI4 and alpha-involution trace calculation
+==============================================================
+ALL BD-56 EXACT REPRODUCTION CHECKS PASSED
+==============================================================

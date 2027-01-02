@@ -1,0 +1,10 @@
+size 10 wall seeds 108 orbits 93 closure 22080 sha256 3f1f37a5a78644ff8aa7d0e1239e49d2b86eca6b326ee8a4a4a70ee61df621c8
+size 11 wall seeds 9 orbits 9 closure 2160 sha256 18acbb3f55bddfa405589584681277e20cfbaf7fb1ecccf7c0eee72ff9a74013
+size 12 wall seeds 9 orbits 9 closure 1860 sha256 90f0b2a004d12c690af7cef5578349cd5ae04de984a8a5b5b18764f8d65fa746
+size 13 wall seeds 0 orbits 0 closure 0 sha256 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
+size 14 wall seeds 9 orbits 8 closure 1680 sha256 88ab3fffcf4cc5afaaba6190b35c7a29326181e9c4e58dff8254f133c4a70038
+size 15 wall seeds 1 orbits 1 closure 240 sha256 b275e21465558514e438461cfccf3fa730715b9fe7d09d77920df023cbc16b1d
+size 16 wall seeds 1 orbits 1 closure 120 sha256 b22535cbf8fa79ebd08d665cda876215d0d6aacd9615e837f809acca1c8b948f
+TOTAL wall seeds 137 orbits 121 closure supports 28140
+ALL M9 AUGMENTATION-WALL CHECKS PASSED (search frontier only, not a full residual census)
+EXIT:0

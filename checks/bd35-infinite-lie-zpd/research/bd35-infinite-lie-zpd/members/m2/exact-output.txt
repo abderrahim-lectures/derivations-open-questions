@@ -1,0 +1,94 @@
+== sl 2 1
+sl p=2 comp=1 N=0 dimL'=0 dimM'=0 dimSpanK=0 zpd=YES
+== sl 2 2
+sl p=2 comp=2 N=3 dimL'=1 dimM'=2 dimSpanK=2 zpd=YES
+== sl 2 1 1
+sl p=2 comp=1,1 N=2 dimL'=0 dimM'=1 dimSpanK=1 zpd=YES
+== sl 2 3
+sl p=2 comp=3 N=8 dimL'=8 dimM'=20 dimSpanK=20 zpd=YES
+== sl 2 2 1
+sl p=2 comp=2,1 N=6 dimL'=5 dimM'=10 dimSpanK=10 zpd=YES
+== sl 2 1 1 1
+sl p=2 comp=1,1,1 N=5 dimL'=3 dimM'=7 dimSpanK=7 zpd=YES
+== sl 2 2 1 1
+sl p=2 comp=2,1,1 N=10 dimL'=8 dimM'=37 dimSpanK=37 zpd=YES
+== sl 2 1 2 1
+sl p=2 comp=1,2,1 N=10 dimL'=8 dimM'=37 dimSpanK=37 zpd=YES
+== sl 2 2 2
+sl p=2 comp=2,2 N=11 dimL'=10 dimM'=45 dimSpanK=45 zpd=YES
+== sl 2 3 1
+sl p=2 comp=3,1 N=12 dimL'=11 dimM'=55 dimSpanK=55 zpd=YES
+== sl 2 1 1 1 1
+sl p=2 comp=1,1,1,1 N=9 dimL'=6 dimM'=30 dimSpanK=30 zpd=YES
+== sl 2 1 1 1 1 1
+sl p=2 comp=1,1,1,1,1 N=14 dimL'=10 dimM'=81 dimSpanK=81 zpd=YES
+== sl 3 2
+sl p=3 comp=2 N=3 dimL'=3 dimM'=0 dimSpanK=0 zpd=YES
+== sl 3 1 1
+sl p=3 comp=1,1 N=2 dimL'=1 dimM'=0 dimSpanK=0 zpd=YES
+== sl 3 3
+sl p=3 comp=3 N=8 dimL'=8 dimM'=20 dimSpanK=20 zpd=YES
+== sl 3 2 1
+sl p=3 comp=2,1 N=6 dimL'=5 dimM'=10 dimSpanK=10 zpd=YES
+== sl 3 1 2
+sl p=3 comp=1,2 N=6 dimL'=5 dimM'=10 dimSpanK=10 zpd=YES
+== sl 3 1 1 1
+sl p=3 comp=1,1,1 N=5 dimL'=3 dimM'=7 dimSpanK=6 zpd=NO
+WITNESS phi on basis wedges:
+  phi(e0,e2)=1
+OMEGA in M':
+  2 * e0^e2
+  1 * e1^e3
+value=2
+== sl 3 2 1 1
+sl p=3 comp=2,1,1 N=10 dimL'=8 dimM'=37 dimSpanK=37 zpd=YES
+== sl 3 2 2
+sl p=3 comp=2,2 N=11 dimL'=10 dimM'=45 dimSpanK=45 zpd=YES
+== sl 3 3 1
+sl p=3 comp=3,1 N=12 dimL'=11 dimM'=55 dimSpanK=55 zpd=YES
+== sl 3 1 1 1 1
+sl p=3 comp=1,1,1,1 N=9 dimL'=6 dimM'=30 dimSpanK=30 zpd=YES
+== sl 5 2 1
+sl p=5 comp=2,1 N=6 dimL'=5 dimM'=10 dimSpanK=10 zpd=YES
+== sl 5 1 1 1
+sl p=5 comp=1,1,1 N=5 dimL'=3 dimM'=7 dimSpanK=7 zpd=YES
+== sl 5 3
+sl p=5 comp=3 N=8 dimL'=8 dimM'=20 dimSpanK=20 zpd=YES
+== gl 2 1
+gl p=2 comp=1 N=1 dimL'=0 dimM'=0 dimSpanK=0 zpd=YES
+== gl 2 2
+gl p=2 comp=2 N=4 dimL'=3 dimM'=3 dimSpanK=3 zpd=YES
+== gl 2 1 1
+gl p=2 comp=1,1 N=3 dimL'=1 dimM'=2 dimSpanK=2 zpd=YES
+== gl 2 3
+gl p=2 comp=3 N=9 dimL'=8 dimM'=28 dimSpanK=28 zpd=YES
+== gl 2 2 1
+gl p=2 comp=2,1 N=7 dimL'=5 dimM'=16 dimSpanK=16 zpd=YES
+== gl 2 1 1 1
+gl p=2 comp=1,1,1 N=6 dimL'=3 dimM'=12 dimSpanK=12 zpd=YES
+== gl 2 2 1 1
+gl p=2 comp=2,1,1 N=11 dimL'=8 dimM'=47 dimSpanK=47 zpd=YES
+== gl 2 2 2
+gl p=2 comp=2,2 N=12 dimL'=10 dimM'=56 dimSpanK=56 zpd=YES
+== gl 2 3 1
+gl p=2 comp=3,1 N=13 dimL'=11 dimM'=67 dimSpanK=67 zpd=YES
+== gl 2 1 1 1 1
+gl p=2 comp=1,1,1,1 N=10 dimL'=6 dimM'=39 dimSpanK=39 zpd=YES
+== gl 3 2
+gl p=3 comp=2 N=4 dimL'=3 dimM'=3 dimSpanK=3 zpd=YES
+== gl 3 1 1
+gl p=3 comp=1,1 N=3 dimL'=1 dimM'=2 dimSpanK=2 zpd=YES
+== gl 3 3
+gl p=3 comp=3 N=9 dimL'=8 dimM'=28 dimSpanK=28 zpd=YES
+== gl 3 2 1
+gl p=3 comp=2,1 N=7 dimL'=5 dimM'=16 dimSpanK=16 zpd=YES
+== gl 3 1 1 1
+gl p=3 comp=1,1,1 N=6 dimL'=3 dimM'=12 dimSpanK=12 zpd=YES
+== gl 3 2 1 1
+gl p=3 comp=2,1,1 N=11 dimL'=8 dimM'=47 dimSpanK=47 zpd=YES
+== gl 3 2 2
+gl p=3 comp=2,2 N=12 dimL'=10 dimM'=56 dimSpanK=56 zpd=YES
+== gl 5 2 1
+gl p=5 comp=2,1 N=7 dimL'=5 dimM'=16 dimSpanK=16 zpd=YES
+== gl 5 1 1 1
+gl p=5 comp=1,1,1 N=6 dimL'=3 dimM'=12 dimSpanK=12 zpd=YES

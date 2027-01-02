@@ -1,0 +1,47 @@
+=== BD-14 part 5 exact reproduction ===
+--- 1. degree-8 counterexample for every char F != 3 ---
+PASS c_terms.tsv: 1440 terms, coefficients +-1
+PASS c is alternating in variables 5,6,7 over Z
+PASS h = [x0,x1x2x3x4x5x6x7] has 2 terms; f=c+h
+PASS T1: c(T1)=0, h(T1)=E01, f(T1)=E01 != 0
+PASS T2: c(T2)=I3 != 0; h(T2) trace = 0
+PASS trace identity tr(XY)=tr(YX) on all 81 matrix-unit pairs
+PASS separation: T1 forces lambda=1; T2 forces -I3=0, impossible
+THEOREM: char(F)!=3 => Z(f) subseteq Z(g), g not in F f + PI_{3,8}; N_F(3) <= 8
+ALL DEGREE-8 CHAR!=3 CHECKS PASSED
+--- 2. characteristic-3 degree-8 counterexample: arithmetic checks ---
+PASS h_trace_char3.tsv: 5040 cyclic classes, 3456 nonzero F_3 coefficients
+PASS T2 over F_3: c(T2)=I, tr(h(T2))=1, h(T2) is non-scalar
+PASS char-3 trace step: tr(f)=3c+tr(h)=c, so f=0 => c=0 => h=0
+PASS separation at T2: (1-lambda)h(T2)=lambda I with h(T2) non-scalar forces lambda=0 and lambda=1
+THEOREM (char 3): Z(c+h) subseteq Z(h), h not in F(c+h)+PI_{3,8}; N_F(3) <= 8
+ALL CHAR-3 ARITHMETIC CHECKS PASSED
+--- 3. characteristic-3 trace identity: exhaustive 9^8 matrix-unit check mod 3 ---
+EXHAUSTIVE TRACE IDENTITY PASSED over all 9^8 matrix-unit tuples mod 3: active=1949181 trails=264539520
+c(A)=tr(h(A)) for every matrix-unit tuple mod 3 => formal identity over every char-3 field
+--- 4. degree-7 central/identity dimension certificate ---
+degree-7 consequences of s_6: 56 polynomials, 5040 words
+  rank over F_2 = 48
+  rank over F_3 = 48
+  rank over F_5 = 48
+  rank over F_7 = 48
+PASS: 56 consequences of s_6 span a 48-dimensional space over F_2,F_3,F_5,F_7
+PASS: saved Magma certificate m2_rank57-output.txt reports rank 4992 of 5040 (nullity <= 48)
+CONCLUSION: dim PI_{3,7} = dim C_{3,7} = 48 over chars 0,2,3,5,7
+ALL DEGREE-7 CENTRAL/IDENTITY DIMENSION CHECKS PASSED
+--- 5. degree-7/8 matrix-unit evaluation-support census (all fields) ---
+hand checks passed: 5 small directed multigraphs
+m=7: vectors=6435; two DP counts agree on every vector
+  histogram={0: 5163, 4: 54, 6: 54, 8: 120, 12: 222, 14: 15, 16: 78, 18: 18, 20: 18, 24: 264, 28: 36, 36: 78, 42: 27, 48: 84, 56: 24, 72: 6, 84: 30, 96: 12, 108: 6, 120: 42, 144: 18, 168: 21, 240: 12, 252: 6, 336: 6, 720: 12, 840: 6, 5040: 3}
+  minimum |N(T)|=4; minimizing vectors=54; all minimizing patterns have one output matrix unit
+  witness multiplicities=(0, 0, 1, 1, 2, 0, 1, 0, 2)
+  witness edges=[(0, 2), (1, 0), (1, 1), (1, 1), (2, 0), (2, 2), (2, 2)]
+  witness words=[(2, 3, 1, 0, 5, 6, 4), (2, 3, 1, 0, 6, 5, 4), (3, 2, 1, 0, 5, 6, 4), (3, 2, 1, 0, 6, 5, 4)]; common output E(1, 0)
+m=8: vectors=12870; two DP counts agree on every vector
+  histogram={0: 10644, 8: 18, 12: 108, 16: 48, 24: 324, 32: 51, 36: 150, 40: 18, 48: 399, 56: 12, 60: 36, 64: 30, 72: 180, 96: 213, 108: 48, 120: 84, 128: 18, 144: 111, 160: 3, 192: 69, 240: 84, 288: 33, 384: 24, 432: 12, 480: 12, 576: 15, 720: 54, 768: 6, 864: 3, 960: 15, 1152: 9, 1440: 12, 1920: 6, 5040: 12, 5760: 6, 40320: 3}
+  minimum |N(T)|=8; minimizing vectors=18; all minimizing patterns have one output matrix unit
+  witness multiplicities=(1, 0, 1, 1, 2, 0, 1, 0, 2)
+  witness edges=[(0, 0), (0, 2), (1, 0), (1, 1), (1, 1), (2, 0), (2, 2), (2, 2)]
+  witness words=[(3, 4, 2, 0, 1, 6, 7, 5), (3, 4, 2, 0, 1, 7, 6, 5), (3, 4, 2, 1, 6, 7, 5, 0), (3, 4, 2, 1, 7, 6, 5, 0), (4, 3, 2, 0, 1, 6, 7, 5), (4, 3, 2, 0, 1, 7, 6, 5), (4, 3, 2, 1, 6, 7, 5, 0), (4, 3, 2, 1, 7, 6, 5, 0)]; common output E(1, 0)
+ALL DEGREE-7/8 MATRIX-UNIT EVALUATION-SUPPORT CHECKS PASSED (EVERY FIELD)
+=== ALL BD-14 PART-5 REPRODUCTION CHECKS PASSED ===

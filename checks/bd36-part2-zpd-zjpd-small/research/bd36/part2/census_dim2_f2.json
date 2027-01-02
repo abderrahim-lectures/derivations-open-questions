@@ -1,0 +1,123 @@
+{
+ "classes": [
+  {
+   "code": 0,
+   "commutative": true,
+   "index": 1,
+   "orbit": 1,
+   "zJpd": true,
+   "zJpd_U": 4,
+   "zJpd_gap": 0,
+   "zJpd_ker": 4,
+   "zpd": true,
+   "zpd_U": 4,
+   "zpd_gap": 0,
+   "zpd_ker": 4
+  },
+  {
+   "code": 1,
+   "commutative": true,
+   "index": 2,
+   "orbit": 6,
+   "zJpd": true,
+   "zJpd_U": 4,
+   "zJpd_gap": 0,
+   "zJpd_ker": 4,
+   "zpd": true,
+   "zpd_U": 3,
+   "zpd_gap": 0,
+   "zpd_ker": 3
+  },
+  {
+   "code": 2,
+   "commutative": true,
+   "index": 3,
+   "orbit": 3,
+   "zJpd": true,
+   "zJpd_U": 4,
+   "zJpd_gap": 0,
+   "zJpd_ker": 4,
+   "zpd": true,
+   "zpd_U": 3,
+   "zpd_gap": 0,
+   "zpd_ker": 3
+  },
+  {
+   "code": 9,
+   "commutative": false,
+   "index": 4,
+   "orbit": 3,
+   "zJpd": true,
+   "zJpd_U": 3,
+   "zJpd_gap": 0,
+   "zJpd_ker": 3,
+   "zpd": true,
+   "zpd_U": 2,
+   "zpd_gap": 0,
+   "zpd_ker": 2
+  },
+  {
+   "code": 33,
+   "commutative": false,
+   "index": 5,
+   "orbit": 3,
+   "zJpd": true,
+   "zJpd_U": 3,
+   "zJpd_gap": 0,
+   "zJpd_ker": 3,
+   "zpd": true,
+   "zpd_U": 2,
+   "zpd_gap": 0,
+   "zpd_ker": 2
+  },
+  {
+   "code": 41,
+   "commutative": true,
+   "index": 6,
+   "orbit": 6,
+   "zJpd": true,
+   "zJpd_U": 4,
+   "zJpd_gap": 0,
+   "zJpd_ker": 4,
+   "zpd": false,
+   "zpd_U": 1,
+   "zpd_gap": 1,
+   "zpd_ker": 2
+  },
+  {
+   "code": 126,
+   "commutative": true,
+   "index": 7,
+   "orbit": 3,
+   "zJpd": true,
+   "zJpd_U": 4,
+   "zJpd_gap": 0,
+   "zJpd_ker": 4,
+   "zpd": false,
+   "zpd_U": 0,
+   "zpd_gap": 2,
+   "zpd_ker": 2
+  },
+  {
+   "code": 129,
+   "commutative": true,
+   "index": 8,
+   "orbit": 3,
+   "zJpd": true,
+   "zJpd_U": 4,
+   "zJpd_gap": 0,
+   "zJpd_ker": 4,
+   "zpd": true,
+   "zpd_U": 2,
+   "zpd_gap": 0,
+   "zpd_ker": 2
+  }
+ ],
+ "field": "F_2",
+ "gl_orbits": 8,
+ "labeled_associative_tables": 28,
+ "stats": {
+  "N,Y": 2,
+  "Y,Y": 6
+ }
+}

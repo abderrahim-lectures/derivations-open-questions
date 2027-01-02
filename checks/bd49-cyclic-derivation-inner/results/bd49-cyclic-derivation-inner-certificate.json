@@ -1,0 +1,1630 @@
+{
+  "A0_zpd_certificate": {
+    "F_101": {
+      "constraints": 20,
+      "equals_product_functional": true,
+      "nullity": 1,
+      "rank": 15
+    },
+    "F_2": {
+      "constraints": 20,
+      "equals_product_functional": true,
+      "nullity": 1,
+      "rank": 15
+    },
+    "F_3": {
+      "constraints": 20,
+      "equals_product_functional": true,
+      "nullity": 1,
+      "rank": 15
+    },
+    "F_5": {
+      "constraints": 20,
+      "equals_product_functional": true,
+      "nullity": 1,
+      "rank": 15
+    },
+    "Q": {
+      "constraints": 20,
+      "equals_product_functional": true,
+      "nullity": 1,
+      "rank": 15
+    }
+  },
+  "A_m_family": {
+    "m=1": {
+      "F_2": {
+        "all_derivations": 2,
+        "cyclic_derivations": 1,
+        "gap": 1,
+        "inner_derivations": 0
+      },
+      "F_3": {
+        "all_derivations": 1,
+        "cyclic_derivations": 0,
+        "gap": 0,
+        "inner_derivations": 0
+      },
+      "F_5": {
+        "all_derivations": 1,
+        "cyclic_derivations": 0,
+        "gap": 0,
+        "inner_derivations": 0
+      },
+      "Q": {
+        "all_derivations": 1,
+        "cyclic_derivations": 0,
+        "gap": 0,
+        "inner_derivations": 0
+      }
+    },
+    "m=2": {
+      "F_2": {
+        "all_derivations": 5,
+        "cyclic_derivations": 3,
+        "gap": 3,
+        "inner_derivations": 0
+      },
+      "F_3": {
+        "all_derivations": 3,
+        "cyclic_derivations": 1,
+        "gap": 1,
+        "inner_derivations": 0
+      },
+      "F_5": {
+        "all_derivations": 3,
+        "cyclic_derivations": 1,
+        "gap": 1,
+        "inner_derivations": 0
+      },
+      "Q": {
+        "all_derivations": 3,
+        "cyclic_derivations": 1,
+        "gap": 1,
+        "inner_derivations": 0
+      }
+    },
+    "m=3": {
+      "F_2": {
+        "all_derivations": 9,
+        "cyclic_derivations": 6,
+        "gap": 6,
+        "inner_derivations": 0
+      },
+      "F_3": {
+        "all_derivations": 6,
+        "cyclic_derivations": 3,
+        "gap": 3,
+        "inner_derivations": 0
+      },
+      "F_5": {
+        "all_derivations": 6,
+        "cyclic_derivations": 3,
+        "gap": 3,
+        "inner_derivations": 0
+      },
+      "Q": {
+        "all_derivations": 6,
+        "cyclic_derivations": 3,
+        "gap": 3,
+        "inner_derivations": 0
+      }
+    },
+    "m=4": {
+      "F_2": {
+        "all_derivations": 14,
+        "cyclic_derivations": 10,
+        "gap": 10,
+        "inner_derivations": 0
+      },
+      "F_3": {
+        "all_derivations": 10,
+        "cyclic_derivations": 6,
+        "gap": 6,
+        "inner_derivations": 0
+      },
+      "F_5": {
+        "all_derivations": 10,
+        "cyclic_derivations": 6,
+        "gap": 6,
+        "inner_derivations": 0
+      },
+      "Q": {
+        "all_derivations": 10,
+        "cyclic_derivations": 6,
+        "gap": 6,
+        "inner_derivations": 0
+      }
+    },
+    "m=5": {
+      "F_2": {
+        "all_derivations": 20,
+        "cyclic_derivations": 15,
+        "gap": 15,
+        "inner_derivations": 0
+      },
+      "F_3": {
+        "all_derivations": 15,
+        "cyclic_derivations": 10,
+        "gap": 10,
+        "inner_derivations": 0
+      },
+      "F_5": {
+        "all_derivations": 15,
+        "cyclic_derivations": 10,
+        "gap": 10,
+        "inner_derivations": 0
+      },
+      "Q": {
+        "all_derivations": 15,
+        "cyclic_derivations": 10,
+        "gap": 10,
+        "inner_derivations": 0
+      }
+    }
+  },
+  "N3_zpd_certificate": {
+    "constraints": 9,
+    "nullity_over_F2": 1,
+    "nullity_over_Q": 1
+  },
+  "P2_zpd_idempotent_certificate": {
+    "all_generators_idempotent": true,
+    "generated_dimension": 4,
+    "idempotent_generators": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "is_unital_zpd": true
+  },
+  "associativity": {
+    "A0_zpd_dim4": {
+      "checked": 256,
+      "failures": [],
+      "n": 4
+    },
+    "A1_unitization_dim5": {
+      "checked": 625,
+      "failures": [],
+      "n": 5
+    },
+    "A2_rad_square_zero_dim3": {
+      "checked": 81,
+      "failures": [],
+      "n": 3
+    },
+    "C3": {
+      "checked": 81,
+      "failures": [],
+      "n": 3
+    },
+    "C_plus_zero": {
+      "checked": 16,
+      "failures": [],
+      "n": 2
+    },
+    "C_t_t3": {
+      "checked": 81,
+      "failures": [],
+      "n": 3
+    },
+    "C_times_C": {
+      "checked": 16,
+      "failures": [],
+      "n": 2
+    },
+    "C_times_Dual": {
+      "checked": 81,
+      "failures": [],
+      "n": 3
+    },
+    "Dual_numbers": {
+      "checked": 16,
+      "failures": [],
+      "n": 2
+    },
+    "M2": {
+      "checked": 256,
+      "failures": [],
+      "n": 4
+    },
+    "N2_nilpotent": {
+      "checked": 16,
+      "failures": [],
+      "n": 2
+    },
+    "N3_noncomm_dim3": {
+      "checked": 81,
+      "failures": [],
+      "n": 3
+    },
+    "P2_path_mod_len2_dim4": {
+      "checked": 256,
+      "failures": [],
+      "n": 4
+    },
+    "T2_upper_triangular": {
+      "checked": 81,
+      "failures": [],
+      "n": 3
+    },
+    "T3": {
+      "checked": 1296,
+      "failures": [],
+      "n": 6
+    },
+    "Z2_zero": {
+      "checked": 16,
+      "failures": [],
+      "n": 2
+    }
+  },
+  "dimension_table": {
+    "A0_zpd_dim4": {
+      "F_1000003": {
+        "all_derivations": 11,
+        "cyclic_derivations": 5,
+        "gap": 4,
+        "inner_derivations": 1
+      },
+      "F_101": {
+        "all_derivations": 11,
+        "cyclic_derivations": 5,
+        "gap": 4,
+        "inner_derivations": 1
+      },
+      "F_2": {
+        "all_derivations": 11,
+        "cyclic_derivations": 8,
+        "gap": 8,
+        "inner_derivations": 0
+      },
+      "F_3": {
+        "all_derivations": 11,
+        "cyclic_derivations": 5,
+        "gap": 4,
+        "inner_derivations": 1
+      },
+      "F_5": {
+        "all_derivations": 11,
+        "cyclic_derivations": 5,
+        "gap": 4,
+        "inner_derivations": 1
+      },
+      "F_7": {
+        "all_derivations": 11,
+        "cyclic_derivations": 5,
+        "gap": 4,
+        "inner_derivations": 1
+      },
+      "Q": {
+        "all_derivations": 11,
+        "cyclic_derivations": 5,
+        "gap": 4,
+        "inner_derivations": 1
+      }
+    },
+    "A1_unitization_dim5": {
+      "F_1000003": {
+        "all_derivations": 8,
+        "cyclic_derivations": 5,
+        "gap": 4,
+        "inner_derivations": 1
+      },
+      "F_101": {
+        "all_derivations": 8,
+        "cyclic_derivations": 5,
+        "gap": 4,
+        "inner_derivations": 1
+      },
+      "F_2": {
+        "all_derivations": 12,
+        "cyclic_derivations": 8,
+        "gap": 8,
+        "inner_derivations": 0
+      },
+      "F_3": {
+        "all_derivations": 8,
+        "cyclic_derivations": 5,
+        "gap": 4,
+        "inner_derivations": 1
+      },
+      "F_5": {
+        "all_derivations": 8,
+        "cyclic_derivations": 5,
+        "gap": 4,
+        "inner_derivations": 1
+      },
+      "F_7": {
+        "all_derivations": 8,
+        "cyclic_derivations": 5,
+        "gap": 4,
+        "inner_derivations": 1
+      },
+      "Q": {
+        "all_derivations": 8,
+        "cyclic_derivations": 5,
+        "gap": 4,
+        "inner_derivations": 1
+      }
+    },
+    "A2_rad_square_zero_dim3": {
+      "F_1000003": {
+        "all_derivations": 3,
+        "cyclic_derivations": 1,
+        "gap": 1,
+        "inner_derivations": 0
+      },
+      "F_101": {
+        "all_derivations": 3,
+        "cyclic_derivations": 1,
+        "gap": 1,
+        "inner_derivations": 0
+      },
+      "F_2": {
+        "all_derivations": 5,
+        "cyclic_derivations": 3,
+        "gap": 3,
+        "inner_derivations": 0
+      },
+      "F_3": {
+        "all_derivations": 3,
+        "cyclic_derivations": 1,
+        "gap": 1,
+        "inner_derivations": 0
+      },
+      "F_5": {
+        "all_derivations": 3,
+        "cyclic_derivations": 1,
+        "gap": 1,
+        "inner_derivations": 0
+      },
+      "F_7": {
+        "all_derivations": 3,
+        "cyclic_derivations": 1,
+        "gap": 1,
+        "inner_derivations": 0
+      },
+      "Q": {
+        "all_derivations": 3,
+        "cyclic_derivations": 1,
+        "gap": 1,
+        "inner_derivations": 0
+      }
+    },
+    "C3": {
+      "F_1000003": {
+        "all_derivations": 0,
+        "cyclic_derivations": 0,
+        "gap": 0,
+        "inner_derivations": 0
+      },
+      "F_101": {
+        "all_derivations": 0,
+        "cyclic_derivations": 0,
+        "gap": 0,
+        "inner_derivations": 0
+      },
+      "F_2": {
+        "all_derivations": 0,
+        "cyclic_derivations": 0,
+        "gap": 0,
+        "inner_derivations": 0
+      },
+      "F_3": {
+        "all_derivations": 0,
+        "cyclic_derivations": 0,
+        "gap": 0,
+        "inner_derivations": 0
+      },
+      "F_5": {
+        "all_derivations": 0,
+        "cyclic_derivations": 0,
+        "gap": 0,
+        "inner_derivations": 0
+      },
+      "F_7": {
+        "all_derivations": 0,
+        "cyclic_derivations": 0,
+        "gap": 0,
+        "inner_derivations": 0
+      },
+      "Q": {
+        "all_derivations": 0,
+        "cyclic_derivations": 0,
+        "gap": 0,
+        "inner_derivations": 0
+      }
+    },
+    "C_plus_zero": {
+      "F_1000003": {
+        "all_derivations": 1,
+        "cyclic_derivations": 0,
+        "gap": 0,
+        "inner_derivations": 0
+      },
+      "F_101": {
+        "all_derivations": 1,
+        "cyclic_derivations": 0,
+        "gap": 0,
+        "inner_derivations": 0
+      },
+      "F_2": {
+        "all_derivations": 1,
+        "cyclic_derivations": 1,
+        "gap": 1,
+        "inner_derivations": 0
+      },
+      "F_3": {
+        "all_derivations": 1,
+        "cyclic_derivations": 0,
+        "gap": 0,
+        "inner_derivations": 0
+      },
+      "F_5": {
+        "all_derivations": 1,
+        "cyclic_derivations": 0,
+        "gap": 0,
+        "inner_derivations": 0
+      },
+      "F_7": {
+        "all_derivations": 1,
+        "cyclic_derivations": 0,
+        "gap": 0,
+        "inner_derivations": 0
+      },
+      "Q": {
+        "all_derivations": 1,
+        "cyclic_derivations": 0,
+        "gap": 0,
+        "inner_derivations": 0
+      }
+    },
+    "C_t_t3": {
+      "F_1000003": {
+        "all_derivations": 2,
+        "cyclic_derivations": 0,
+        "gap": 0,
+        "inner_derivations": 0
+      },
+      "F_101": {
+        "all_derivations": 2,
+        "cyclic_derivations": 0,
+        "gap": 0,
+        "inner_derivations": 0
+      },
+      "F_2": {
+        "all_derivations": 2,
+        "cyclic_derivations": 1,
+        "gap": 1,
+        "inner_derivations": 0
+      },
+      "F_3": {
+        "all_derivations": 3,
+        "cyclic_derivations": 1,
+        "gap": 1,
+        "inner_derivations": 0
+      },
+      "F_5": {
+        "all_derivations": 2,
+        "cyclic_derivations": 0,
+        "gap": 0,
+        "inner_derivations": 0
+      },
+      "F_7": {
+        "all_derivations": 2,
+        "cyclic_derivations": 0,
+        "gap": 0,
+        "inner_derivations": 0
+      },
+      "Q": {
+        "all_derivations": 2,
+        "cyclic_derivations": 0,
+        "gap": 0,
+        "inner_derivations": 0
+      }
+    },
+    "C_times_C": {
+      "F_1000003": {
+        "all_derivations": 0,
+        "cyclic_derivations": 0,
+        "gap": 0,
+        "inner_derivations": 0
+      },
+      "F_101": {
+        "all_derivations": 0,
+        "cyclic_derivations": 0,
+        "gap": 0,
+        "inner_derivations": 0
+      },
+      "F_2": {
+        "all_derivations": 0,
+        "cyclic_derivations": 0,
+        "gap": 0,
+        "inner_derivations": 0
+      },
+      "F_3": {
+        "all_derivations": 0,
+        "cyclic_derivations": 0,
+        "gap": 0,
+        "inner_derivations": 0
+      },
+      "F_5": {
+        "all_derivations": 0,
+        "cyclic_derivations": 0,
+        "gap": 0,
+        "inner_derivations": 0
+      },
+      "F_7": {
+        "all_derivations": 0,
+        "cyclic_derivations": 0,
+        "gap": 0,
+        "inner_derivations": 0
+      },
+      "Q": {
+        "all_derivations": 0,
+        "cyclic_derivations": 0,
+        "gap": 0,
+        "inner_derivations": 0
+      }
+    },
+    "C_times_Dual": {
+      "F_1000003": {
+        "all_derivations": 1,
+        "cyclic_derivations": 0,
+        "gap": 0,
+        "inner_derivations": 0
+      },
+      "F_101": {
+        "all_derivations": 1,
+        "cyclic_derivations": 0,
+        "gap": 0,
+        "inner_derivations": 0
+      },
+      "F_2": {
+        "all_derivations": 2,
+        "cyclic_derivations": 1,
+        "gap": 1,
+        "inner_derivations": 0
+      },
+      "F_3": {
+        "all_derivations": 1,
+        "cyclic_derivations": 0,
+        "gap": 0,
+        "inner_derivations": 0
+      },
+      "F_5": {
+        "all_derivations": 1,
+        "cyclic_derivations": 0,
+        "gap": 0,
+        "inner_derivations": 0
+      },
+      "F_7": {
+        "all_derivations": 1,
+        "cyclic_derivations": 0,
+        "gap": 0,
+        "inner_derivations": 0
+      },
+      "Q": {
+        "all_derivations": 1,
+        "cyclic_derivations": 0,
+        "gap": 0,
+        "inner_derivations": 0
+      }
+    },
+    "Dual_numbers": {
+      "F_1000003": {
+        "all_derivations": 1,
+        "cyclic_derivations": 0,
+        "gap": 0,
+        "inner_derivations": 0
+      },
+      "F_101": {
+        "all_derivations": 1,
+        "cyclic_derivations": 0,
+        "gap": 0,
+        "inner_derivations": 0
+      },
+      "F_2": {
+        "all_derivations": 2,
+        "cyclic_derivations": 1,
+        "gap": 1,
+        "inner_derivations": 0
+      },
+      "F_3": {
+        "all_derivations": 1,
+        "cyclic_derivations": 0,
+        "gap": 0,
+        "inner_derivations": 0
+      },
+      "F_5": {
+        "all_derivations": 1,
+        "cyclic_derivations": 0,
+        "gap": 0,
+        "inner_derivations": 0
+      },
+      "F_7": {
+        "all_derivations": 1,
+        "cyclic_derivations": 0,
+        "gap": 0,
+        "inner_derivations": 0
+      },
+      "Q": {
+        "all_derivations": 1,
+        "cyclic_derivations": 0,
+        "gap": 0,
+        "inner_derivations": 0
+      }
+    },
+    "M2": {
+      "F_1000003": {
+        "all_derivations": 3,
+        "cyclic_derivations": 3,
+        "gap": 0,
+        "inner_derivations": 3
+      },
+      "F_101": {
+        "all_derivations": 3,
+        "cyclic_derivations": 3,
+        "gap": 0,
+        "inner_derivations": 3
+      },
+      "F_2": {
+        "all_derivations": 3,
+        "cyclic_derivations": 3,
+        "gap": 0,
+        "inner_derivations": 3
+      },
+      "F_3": {
+        "all_derivations": 3,
+        "cyclic_derivations": 3,
+        "gap": 0,
+        "inner_derivations": 3
+      },
+      "F_5": {
+        "all_derivations": 3,
+        "cyclic_derivations": 3,
+        "gap": 0,
+        "inner_derivations": 3
+      },
+      "F_7": {
+        "all_derivations": 3,
+        "cyclic_derivations": 3,
+        "gap": 0,
+        "inner_derivations": 3
+      },
+      "Q": {
+        "all_derivations": 3,
+        "cyclic_derivations": 3,
+        "gap": 0,
+        "inner_derivations": 3
+      }
+    },
+    "N2_nilpotent": {
+      "F_1000003": {
+        "all_derivations": 2,
+        "cyclic_derivations": 0,
+        "gap": 0,
+        "inner_derivations": 0
+      },
+      "F_101": {
+        "all_derivations": 2,
+        "cyclic_derivations": 0,
+        "gap": 0,
+        "inner_derivations": 0
+      },
+      "F_2": {
+        "all_derivations": 2,
+        "cyclic_derivations": 1,
+        "gap": 1,
+        "inner_derivations": 0
+      },
+      "F_3": {
+        "all_derivations": 2,
+        "cyclic_derivations": 1,
+        "gap": 1,
+        "inner_derivations": 0
+      },
+      "F_5": {
+        "all_derivations": 2,
+        "cyclic_derivations": 0,
+        "gap": 0,
+        "inner_derivations": 0
+      },
+      "F_7": {
+        "all_derivations": 2,
+        "cyclic_derivations": 0,
+        "gap": 0,
+        "inner_derivations": 0
+      },
+      "Q": {
+        "all_derivations": 2,
+        "cyclic_derivations": 0,
+        "gap": 0,
+        "inner_derivations": 0
+      }
+    },
+    "N3_noncomm_dim3": {
+      "F_1000003": {
+        "all_derivations": 6,
+        "cyclic_derivations": 3,
+        "gap": 2,
+        "inner_derivations": 1
+      },
+      "F_101": {
+        "all_derivations": 6,
+        "cyclic_derivations": 3,
+        "gap": 2,
+        "inner_derivations": 1
+      },
+      "F_2": {
+        "all_derivations": 6,
+        "cyclic_derivations": 5,
+        "gap": 5,
+        "inner_derivations": 0
+      },
+      "F_3": {
+        "all_derivations": 6,
+        "cyclic_derivations": 3,
+        "gap": 2,
+        "inner_derivations": 1
+      },
+      "F_5": {
+        "all_derivations": 6,
+        "cyclic_derivations": 3,
+        "gap": 2,
+        "inner_derivations": 1
+      },
+      "F_7": {
+        "all_derivations": 6,
+        "cyclic_derivations": 3,
+        "gap": 2,
+        "inner_derivations": 1
+      },
+      "Q": {
+        "all_derivations": 6,
+        "cyclic_derivations": 3,
+        "gap": 2,
+        "inner_derivations": 1
+      }
+    },
+    "P2_path_mod_len2_dim4": {
+      "F_1000003": {
+        "all_derivations": 3,
+        "cyclic_derivations": 3,
+        "gap": 1,
+        "inner_derivations": 2
+      },
+      "F_101": {
+        "all_derivations": 3,
+        "cyclic_derivations": 3,
+        "gap": 1,
+        "inner_derivations": 2
+      },
+      "F_2": {
+        "all_derivations": 3,
+        "cyclic_derivations": 3,
+        "gap": 1,
+        "inner_derivations": 2
+      },
+      "F_3": {
+        "all_derivations": 3,
+        "cyclic_derivations": 3,
+        "gap": 1,
+        "inner_derivations": 2
+      },
+      "F_5": {
+        "all_derivations": 3,
+        "cyclic_derivations": 3,
+        "gap": 1,
+        "inner_derivations": 2
+      },
+      "F_7": {
+        "all_derivations": 3,
+        "cyclic_derivations": 3,
+        "gap": 1,
+        "inner_derivations": 2
+      },
+      "Q": {
+        "all_derivations": 3,
+        "cyclic_derivations": 3,
+        "gap": 1,
+        "inner_derivations": 2
+      }
+    },
+    "T2_upper_triangular": {
+      "F_1000003": {
+        "all_derivations": 1,
+        "cyclic_derivations": 1,
+        "gap": 0,
+        "inner_derivations": 1
+      },
+      "F_101": {
+        "all_derivations": 1,
+        "cyclic_derivations": 1,
+        "gap": 0,
+        "inner_derivations": 1
+      },
+      "F_2": {
+        "all_derivations": 1,
+        "cyclic_derivations": 1,
+        "gap": 0,
+        "inner_derivations": 1
+      },
+      "F_3": {
+        "all_derivations": 1,
+        "cyclic_derivations": 1,
+        "gap": 0,
+        "inner_derivations": 1
+      },
+      "F_5": {
+        "all_derivations": 1,
+        "cyclic_derivations": 1,
+        "gap": 0,
+        "inner_derivations": 1
+      },
+      "F_7": {
+        "all_derivations": 1,
+        "cyclic_derivations": 1,
+        "gap": 0,
+        "inner_derivations": 1
+      },
+      "Q": {
+        "all_derivations": 1,
+        "cyclic_derivations": 1,
+        "gap": 0,
+        "inner_derivations": 1
+      }
+    },
+    "T3": {
+      "F_1000003": {
+        "all_derivations": 3,
+        "cyclic_derivations": 3,
+        "gap": 0,
+        "inner_derivations": 3
+      },
+      "F_101": {
+        "all_derivations": 3,
+        "cyclic_derivations": 3,
+        "gap": 0,
+        "inner_derivations": 3
+      },
+      "F_2": {
+        "all_derivations": 3,
+        "cyclic_derivations": 3,
+        "gap": 0,
+        "inner_derivations": 3
+      },
+      "F_3": {
+        "all_derivations": 3,
+        "cyclic_derivations": 3,
+        "gap": 0,
+        "inner_derivations": 3
+      },
+      "F_5": {
+        "all_derivations": 3,
+        "cyclic_derivations": 3,
+        "gap": 0,
+        "inner_derivations": 3
+      },
+      "F_7": {
+        "all_derivations": 3,
+        "cyclic_derivations": 3,
+        "gap": 0,
+        "inner_derivations": 3
+      },
+      "Q": {
+        "all_derivations": 3,
+        "cyclic_derivations": 3,
+        "gap": 0,
+        "inner_derivations": 3
+      }
+    },
+    "Z2_zero": {
+      "F_1000003": {
+        "all_derivations": 4,
+        "cyclic_derivations": 1,
+        "gap": 1,
+        "inner_derivations": 0
+      },
+      "F_101": {
+        "all_derivations": 4,
+        "cyclic_derivations": 1,
+        "gap": 1,
+        "inner_derivations": 0
+      },
+      "F_2": {
+        "all_derivations": 4,
+        "cyclic_derivations": 3,
+        "gap": 3,
+        "inner_derivations": 0
+      },
+      "F_3": {
+        "all_derivations": 4,
+        "cyclic_derivations": 1,
+        "gap": 1,
+        "inner_derivations": 0
+      },
+      "F_5": {
+        "all_derivations": 4,
+        "cyclic_derivations": 1,
+        "gap": 1,
+        "inner_derivations": 0
+      },
+      "F_7": {
+        "all_derivations": 4,
+        "cyclic_derivations": 1,
+        "gap": 1,
+        "inner_derivations": 0
+      },
+      "Q": {
+        "all_derivations": 4,
+        "cyclic_derivations": 1,
+        "gap": 1,
+        "inner_derivations": 0
+      }
+    }
+  },
+  "minimal_dimension_boundary": {
+    "CxC_unital_Q": {
+      "all": 0,
+      "cyclic": 0,
+      "inner": 0
+    },
+    "Dual_unital_Q": {
+      "all": 1,
+      "cyclic": 0,
+      "inner": 0
+    },
+    "field_1dim_F2": {
+      "all": 0,
+      "cyclic": 0,
+      "inner": 0
+    },
+    "field_1dim_Q": {
+      "all": 0,
+      "cyclic": 0,
+      "inner": 0
+    },
+    "zero_1dim_F2": {
+      "all": 1,
+      "cyclic": 1,
+      "inner": 0
+    },
+    "zero_1dim_Q": {
+      "all": 1,
+      "cyclic": 0,
+      "inner": 0
+    }
+  },
+  "modular_checks": [],
+  "source": "Bresar 2021, p. 103, Question (2) after Theorem 6.16",
+  "status": "REFUTED",
+  "task": "BD-49",
+  "witnesses": [
+    {
+      "derivation_checked": 8,
+      "derivation_failure_count": 0,
+      "derivation_failures": [],
+      "field": "Q",
+      "is_cyclic_derivation": true,
+      "is_inner": false,
+      "is_non_inner_cyclic_derivation": true,
+      "n": 2,
+      "name": "Z2_zero",
+      "nonzero": true,
+      "skew_checked": 4,
+      "skew_failures": []
+    },
+    {
+      "derivation_checked": 8,
+      "derivation_failure_count": 0,
+      "derivation_failures": [],
+      "field": "F_2",
+      "is_cyclic_derivation": true,
+      "is_inner": false,
+      "is_non_inner_cyclic_derivation": true,
+      "n": 2,
+      "name": "Z2_zero",
+      "nonzero": true,
+      "skew_checked": 4,
+      "skew_failures": []
+    },
+    {
+      "derivation_checked": 8,
+      "derivation_failure_count": 0,
+      "derivation_failures": [],
+      "field": "F_3",
+      "is_cyclic_derivation": true,
+      "is_inner": false,
+      "is_non_inner_cyclic_derivation": true,
+      "n": 2,
+      "name": "Z2_zero",
+      "nonzero": true,
+      "skew_checked": 4,
+      "skew_failures": []
+    },
+    {
+      "derivation_checked": 8,
+      "derivation_failure_count": 0,
+      "derivation_failures": [],
+      "field": "F_5",
+      "is_cyclic_derivation": true,
+      "is_inner": false,
+      "is_non_inner_cyclic_derivation": true,
+      "n": 2,
+      "name": "Z2_zero",
+      "nonzero": true,
+      "skew_checked": 4,
+      "skew_failures": []
+    },
+    {
+      "derivation_checked": 8,
+      "derivation_failure_count": 0,
+      "derivation_failures": [],
+      "field": "F_7",
+      "is_cyclic_derivation": true,
+      "is_inner": false,
+      "is_non_inner_cyclic_derivation": true,
+      "n": 2,
+      "name": "Z2_zero",
+      "nonzero": true,
+      "skew_checked": 4,
+      "skew_failures": []
+    },
+    {
+      "derivation_checked": 8,
+      "derivation_failure_count": 0,
+      "derivation_failures": [],
+      "field": "F_101",
+      "is_cyclic_derivation": true,
+      "is_inner": false,
+      "is_non_inner_cyclic_derivation": true,
+      "n": 2,
+      "name": "Z2_zero",
+      "nonzero": true,
+      "skew_checked": 4,
+      "skew_failures": []
+    },
+    {
+      "derivation_checked": 8,
+      "derivation_failure_count": 0,
+      "derivation_failures": [],
+      "field": "F_1000003",
+      "is_cyclic_derivation": true,
+      "is_inner": false,
+      "is_non_inner_cyclic_derivation": true,
+      "n": 2,
+      "name": "Z2_zero",
+      "nonzero": true,
+      "skew_checked": 4,
+      "skew_failures": []
+    },
+    {
+      "derivation_checked": 27,
+      "derivation_failure_count": 0,
+      "derivation_failures": [],
+      "field": "Q",
+      "is_cyclic_derivation": true,
+      "is_inner": false,
+      "is_non_inner_cyclic_derivation": true,
+      "n": 3,
+      "name": "A2_rad_square_zero",
+      "nonzero": true,
+      "skew_checked": 9,
+      "skew_failures": []
+    },
+    {
+      "derivation_checked": 27,
+      "derivation_failure_count": 0,
+      "derivation_failures": [],
+      "field": "F_2",
+      "is_cyclic_derivation": true,
+      "is_inner": false,
+      "is_non_inner_cyclic_derivation": true,
+      "n": 3,
+      "name": "A2_rad_square_zero",
+      "nonzero": true,
+      "skew_checked": 9,
+      "skew_failures": []
+    },
+    {
+      "derivation_checked": 27,
+      "derivation_failure_count": 0,
+      "derivation_failures": [],
+      "field": "F_3",
+      "is_cyclic_derivation": true,
+      "is_inner": false,
+      "is_non_inner_cyclic_derivation": true,
+      "n": 3,
+      "name": "A2_rad_square_zero",
+      "nonzero": true,
+      "skew_checked": 9,
+      "skew_failures": []
+    },
+    {
+      "derivation_checked": 27,
+      "derivation_failure_count": 0,
+      "derivation_failures": [],
+      "field": "F_5",
+      "is_cyclic_derivation": true,
+      "is_inner": false,
+      "is_non_inner_cyclic_derivation": true,
+      "n": 3,
+      "name": "A2_rad_square_zero",
+      "nonzero": true,
+      "skew_checked": 9,
+      "skew_failures": []
+    },
+    {
+      "derivation_checked": 27,
+      "derivation_failure_count": 0,
+      "derivation_failures": [],
+      "field": "F_7",
+      "is_cyclic_derivation": true,
+      "is_inner": false,
+      "is_non_inner_cyclic_derivation": true,
+      "n": 3,
+      "name": "A2_rad_square_zero",
+      "nonzero": true,
+      "skew_checked": 9,
+      "skew_failures": []
+    },
+    {
+      "derivation_checked": 27,
+      "derivation_failure_count": 0,
+      "derivation_failures": [],
+      "field": "F_101",
+      "is_cyclic_derivation": true,
+      "is_inner": false,
+      "is_non_inner_cyclic_derivation": true,
+      "n": 3,
+      "name": "A2_rad_square_zero",
+      "nonzero": true,
+      "skew_checked": 9,
+      "skew_failures": []
+    },
+    {
+      "derivation_checked": 27,
+      "derivation_failure_count": 0,
+      "derivation_failures": [],
+      "field": "F_1000003",
+      "is_cyclic_derivation": true,
+      "is_inner": false,
+      "is_non_inner_cyclic_derivation": true,
+      "n": 3,
+      "name": "A2_rad_square_zero",
+      "nonzero": true,
+      "skew_checked": 9,
+      "skew_failures": []
+    },
+    {
+      "derivation_checked": 64,
+      "derivation_failure_count": 0,
+      "derivation_failures": [],
+      "field": "Q",
+      "is_cyclic_derivation": true,
+      "is_inner": false,
+      "is_non_inner_cyclic_derivation": true,
+      "n": 4,
+      "name": "A0_zpd",
+      "nonzero": true,
+      "skew_checked": 16,
+      "skew_failures": []
+    },
+    {
+      "derivation_checked": 64,
+      "derivation_failure_count": 0,
+      "derivation_failures": [],
+      "field": "F_2",
+      "is_cyclic_derivation": true,
+      "is_inner": false,
+      "is_non_inner_cyclic_derivation": true,
+      "n": 4,
+      "name": "A0_zpd",
+      "nonzero": true,
+      "skew_checked": 16,
+      "skew_failures": []
+    },
+    {
+      "derivation_checked": 64,
+      "derivation_failure_count": 0,
+      "derivation_failures": [],
+      "field": "F_3",
+      "is_cyclic_derivation": true,
+      "is_inner": false,
+      "is_non_inner_cyclic_derivation": true,
+      "n": 4,
+      "name": "A0_zpd",
+      "nonzero": true,
+      "skew_checked": 16,
+      "skew_failures": []
+    },
+    {
+      "derivation_checked": 64,
+      "derivation_failure_count": 0,
+      "derivation_failures": [],
+      "field": "F_5",
+      "is_cyclic_derivation": true,
+      "is_inner": false,
+      "is_non_inner_cyclic_derivation": true,
+      "n": 4,
+      "name": "A0_zpd",
+      "nonzero": true,
+      "skew_checked": 16,
+      "skew_failures": []
+    },
+    {
+      "derivation_checked": 64,
+      "derivation_failure_count": 0,
+      "derivation_failures": [],
+      "field": "F_7",
+      "is_cyclic_derivation": true,
+      "is_inner": false,
+      "is_non_inner_cyclic_derivation": true,
+      "n": 4,
+      "name": "A0_zpd",
+      "nonzero": true,
+      "skew_checked": 16,
+      "skew_failures": []
+    },
+    {
+      "derivation_checked": 64,
+      "derivation_failure_count": 0,
+      "derivation_failures": [],
+      "field": "F_101",
+      "is_cyclic_derivation": true,
+      "is_inner": false,
+      "is_non_inner_cyclic_derivation": true,
+      "n": 4,
+      "name": "A0_zpd",
+      "nonzero": true,
+      "skew_checked": 16,
+      "skew_failures": []
+    },
+    {
+      "derivation_checked": 64,
+      "derivation_failure_count": 0,
+      "derivation_failures": [],
+      "field": "F_1000003",
+      "is_cyclic_derivation": true,
+      "is_inner": false,
+      "is_non_inner_cyclic_derivation": true,
+      "n": 4,
+      "name": "A0_zpd",
+      "nonzero": true,
+      "skew_checked": 16,
+      "skew_failures": []
+    },
+    {
+      "derivation_checked": 8,
+      "derivation_failure_count": 0,
+      "derivation_failures": [],
+      "field": "F_2",
+      "is_cyclic_derivation": true,
+      "is_inner": false,
+      "is_non_inner_cyclic_derivation": true,
+      "n": 2,
+      "name": "Dual_numbers",
+      "nonzero": true,
+      "skew_checked": 4,
+      "skew_failures": []
+    },
+    {
+      "derivation_checked": 8,
+      "derivation_failure_count": 0,
+      "derivation_failures": [],
+      "field": "F_2",
+      "is_cyclic_derivation": true,
+      "is_inner": false,
+      "is_non_inner_cyclic_derivation": true,
+      "n": 2,
+      "name": "N2_nilpotent",
+      "nonzero": true,
+      "skew_checked": 4,
+      "skew_failures": []
+    },
+    {
+      "derivation_checked": 8,
+      "derivation_failure_count": 0,
+      "derivation_failures": [],
+      "field": "F_3",
+      "is_cyclic_derivation": true,
+      "is_inner": false,
+      "is_non_inner_cyclic_derivation": true,
+      "n": 2,
+      "name": "N2_nilpotent",
+      "nonzero": true,
+      "skew_checked": 4,
+      "skew_failures": []
+    },
+    {
+      "derivation_checked": 27,
+      "derivation_failure_count": 0,
+      "derivation_failures": [],
+      "field": "F_2",
+      "is_cyclic_derivation": true,
+      "is_inner": false,
+      "is_non_inner_cyclic_derivation": true,
+      "n": 3,
+      "name": "C_t_t3",
+      "nonzero": true,
+      "skew_checked": 9,
+      "skew_failures": []
+    },
+    {
+      "derivation_checked": 27,
+      "derivation_failure_count": 0,
+      "derivation_failures": [],
+      "field": "F_3",
+      "is_cyclic_derivation": true,
+      "is_inner": false,
+      "is_non_inner_cyclic_derivation": true,
+      "n": 3,
+      "name": "C_t_t3",
+      "nonzero": true,
+      "skew_checked": 9,
+      "skew_failures": []
+    },
+    {
+      "derivation_checked": 8,
+      "derivation_failure_count": 0,
+      "derivation_failures": [],
+      "field": "F_2",
+      "is_cyclic_derivation": true,
+      "is_inner": false,
+      "is_non_inner_cyclic_derivation": true,
+      "n": 2,
+      "name": "C_plus_zero",
+      "nonzero": true,
+      "skew_checked": 4,
+      "skew_failures": []
+    },
+    {
+      "derivation_checked": 27,
+      "derivation_failure_count": 0,
+      "derivation_failures": [],
+      "field": "F_2",
+      "is_cyclic_derivation": true,
+      "is_inner": false,
+      "is_non_inner_cyclic_derivation": true,
+      "n": 3,
+      "name": "C_times_Dual",
+      "nonzero": true,
+      "skew_checked": 9,
+      "skew_failures": []
+    },
+    {
+      "derivation_checked": 27,
+      "derivation_failure_count": 0,
+      "derivation_failures": [],
+      "field": "Q",
+      "is_cyclic_derivation": true,
+      "is_inner": false,
+      "is_non_inner_cyclic_derivation": true,
+      "n": 3,
+      "name": "N3_noncomm",
+      "nonzero": true,
+      "skew_checked": 9,
+      "skew_failures": []
+    },
+    {
+      "derivation_checked": 27,
+      "derivation_failure_count": 0,
+      "derivation_failures": [],
+      "field": "F_2",
+      "is_cyclic_derivation": true,
+      "is_inner": false,
+      "is_non_inner_cyclic_derivation": true,
+      "n": 3,
+      "name": "N3_noncomm",
+      "nonzero": true,
+      "skew_checked": 9,
+      "skew_failures": []
+    },
+    {
+      "derivation_checked": 27,
+      "derivation_failure_count": 0,
+      "derivation_failures": [],
+      "field": "F_3",
+      "is_cyclic_derivation": true,
+      "is_inner": false,
+      "is_non_inner_cyclic_derivation": true,
+      "n": 3,
+      "name": "N3_noncomm",
+      "nonzero": true,
+      "skew_checked": 9,
+      "skew_failures": []
+    },
+    {
+      "derivation_checked": 27,
+      "derivation_failure_count": 0,
+      "derivation_failures": [],
+      "field": "F_5",
+      "is_cyclic_derivation": true,
+      "is_inner": false,
+      "is_non_inner_cyclic_derivation": true,
+      "n": 3,
+      "name": "N3_noncomm",
+      "nonzero": true,
+      "skew_checked": 9,
+      "skew_failures": []
+    },
+    {
+      "derivation_checked": 27,
+      "derivation_failure_count": 0,
+      "derivation_failures": [],
+      "field": "F_7",
+      "is_cyclic_derivation": true,
+      "is_inner": false,
+      "is_non_inner_cyclic_derivation": true,
+      "n": 3,
+      "name": "N3_noncomm",
+      "nonzero": true,
+      "skew_checked": 9,
+      "skew_failures": []
+    },
+    {
+      "derivation_checked": 27,
+      "derivation_failure_count": 0,
+      "derivation_failures": [],
+      "field": "F_101",
+      "is_cyclic_derivation": true,
+      "is_inner": false,
+      "is_non_inner_cyclic_derivation": true,
+      "n": 3,
+      "name": "N3_noncomm",
+      "nonzero": true,
+      "skew_checked": 9,
+      "skew_failures": []
+    },
+    {
+      "derivation_checked": 27,
+      "derivation_failure_count": 0,
+      "derivation_failures": [],
+      "field": "F_1000003",
+      "is_cyclic_derivation": true,
+      "is_inner": false,
+      "is_non_inner_cyclic_derivation": true,
+      "n": 3,
+      "name": "N3_noncomm",
+      "nonzero": true,
+      "skew_checked": 9,
+      "skew_failures": []
+    },
+    {
+      "derivation_checked": 64,
+      "derivation_failure_count": 0,
+      "derivation_failures": [],
+      "field": "Q",
+      "is_cyclic_derivation": true,
+      "is_inner": false,
+      "is_non_inner_cyclic_derivation": true,
+      "n": 4,
+      "name": "P2_path_mod_len2",
+      "nonzero": true,
+      "skew_checked": 16,
+      "skew_failures": []
+    },
+    {
+      "derivation_checked": 64,
+      "derivation_failure_count": 0,
+      "derivation_failures": [],
+      "field": "F_2",
+      "is_cyclic_derivation": true,
+      "is_inner": false,
+      "is_non_inner_cyclic_derivation": true,
+      "n": 4,
+      "name": "P2_path_mod_len2",
+      "nonzero": true,
+      "skew_checked": 16,
+      "skew_failures": []
+    },
+    {
+      "derivation_checked": 64,
+      "derivation_failure_count": 0,
+      "derivation_failures": [],
+      "field": "F_3",
+      "is_cyclic_derivation": true,
+      "is_inner": false,
+      "is_non_inner_cyclic_derivation": true,
+      "n": 4,
+      "name": "P2_path_mod_len2",
+      "nonzero": true,
+      "skew_checked": 16,
+      "skew_failures": []
+    },
+    {
+      "derivation_checked": 64,
+      "derivation_failure_count": 0,
+      "derivation_failures": [],
+      "field": "F_5",
+      "is_cyclic_derivation": true,
+      "is_inner": false,
+      "is_non_inner_cyclic_derivation": true,
+      "n": 4,
+      "name": "P2_path_mod_len2",
+      "nonzero": true,
+      "skew_checked": 16,
+      "skew_failures": []
+    },
+    {
+      "derivation_checked": 64,
+      "derivation_failure_count": 0,
+      "derivation_failures": [],
+      "field": "F_7",
+      "is_cyclic_derivation": true,
+      "is_inner": false,
+      "is_non_inner_cyclic_derivation": true,
+      "n": 4,
+      "name": "P2_path_mod_len2",
+      "nonzero": true,
+      "skew_checked": 16,
+      "skew_failures": []
+    },
+    {
+      "derivation_checked": 64,
+      "derivation_failure_count": 0,
+      "derivation_failures": [],
+      "field": "F_101",
+      "is_cyclic_derivation": true,
+      "is_inner": false,
+      "is_non_inner_cyclic_derivation": true,
+      "n": 4,
+      "name": "P2_path_mod_len2",
+      "nonzero": true,
+      "skew_checked": 16,
+      "skew_failures": []
+    },
+    {
+      "derivation_checked": 64,
+      "derivation_failure_count": 0,
+      "derivation_failures": [],
+      "field": "F_1000003",
+      "is_cyclic_derivation": true,
+      "is_inner": false,
+      "is_non_inner_cyclic_derivation": true,
+      "n": 4,
+      "name": "P2_path_mod_len2",
+      "nonzero": true,
+      "skew_checked": 16,
+      "skew_failures": []
+    },
+    {
+      "derivation_checked": 1,
+      "derivation_failure_count": 0,
+      "derivation_failures": [],
+      "field": "F_2",
+      "is_cyclic_derivation": true,
+      "is_inner": false,
+      "is_non_inner_cyclic_derivation": true,
+      "n": 1,
+      "name": "zero_1dim",
+      "nonzero": true,
+      "skew_checked": 1,
+      "skew_failures": []
+    }
+  ]
+}

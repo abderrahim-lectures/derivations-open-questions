@@ -1,0 +1,343 @@
+==================== Main BD-65 finite checks (verify_bd65.py) ====================
+=== BD-65 exact finite checks ===
+Exact arithmetic over F_2 (bitmask linear algebra) and F_3 (Gaussian elimination).
+
+--- Histograms of s-deg over all elements (F_2) ---
+M_2(F_2): {1: 2, 2: 14}
+M_3(F_2): {1: 2, 2: 98, 3: 412}
+T_2(F_2): {1: 8}
+T_3(F_2): {1: 64}
+T_4(F_2): {1: 1024}
+A4 (dim 4): {1: 16}
+F_2[t]/t^2: {1: 4}
+F_2[t]/t^3: {1: 8}
+F_2[t]/t^4: {1: 16}
+truncated free F_2<x,y> (len<=2): {1: 128}
+F_2[S_3]: {1: 64}
+incidence algebra of 3-point V: {1: 32}
+M_2(F_2[t]/t^2): {1: 32, 2: 224}
+M_2(F_2) x F_2: {1: 32}
+M_2(F_2) x M_2(F_2): {1: 60, 2: 196}
+M_2(F_2) x F_2: elementwise s-deg(t) = min_i s-deg(t_i) holds for all 32 elements
+M_2(F_2) x M_2(F_2): elementwise s-deg(t) = min_i s-deg(t_i) holds for all 256 elements
+
+--- Subsets of M_2(F_2) (all 16 elements) ---
+center Z: |S|=2, s-deg histogram {1: 2}
+commutator subspace [A,A]: |S|=8, s-deg histogram {1: 2, 2: 6}
+idempotents: |S|=8, s-deg histogram {1: 2, 2: 6}
+nilpotents: |S|=4, s-deg histogram {1: 1, 2: 3}
+units: |S|=6, s-deg histogram {1: 1, 2: 5}
+symmetric (X^T=X): |S|=8, s-deg histogram {1: 2, 2: 6}
+skew (X^T=-X): |S|=8, s-deg histogram {1: 2, 2: 6}
+
+--- Subsets of M_3(F_2) (all 512 elements) ---
+center Z: |S|=2, s-deg histogram {1: 2}
+commutator subspace [A,A]: |S|=256, s-deg histogram {1: 1, 2: 49, 3: 206}
+idempotents: |S|=58, s-deg histogram {1: 2, 2: 56}
+nilpotents: |S|=64, s-deg histogram {1: 1, 2: 21, 3: 42}
+units: |S|=168, s-deg histogram {1: 1, 2: 21, 3: 146}
+
+--- Proper two-sided ideal elements have s-deg 1 ---
+radical of A4 = span{x,y,xy}: |I|=8, histogram {1: 8}
+radical of F_2[t]/t^3 = (t): |I|=4, histogram {1: 4}
+radical of F_2[t]/t^4 = (t): |I|=8, histogram {1: 8}
+augmentation ideal of truncated free algebra: |I|=64, histogram {1: 64}
+radical of M_2(F_2[t]/t^2) = eps*M_2 (odd indices): |I|=16, histogram {1: 16}
+radical of T_2(F_2) = span{E01}: |I|=2, histogram {1: 2}
+
+--- Subsets of M_2(F_2[t]/t^2) (all 256 elements) ---
+center Z: |S|=4, s-deg histogram {1: 4}
+elements with zero eps-part (constant matrices): |S|=16, histogram {1: 2, 2: 14}
+radical eps*M_2: |S|=16, histogram {1: 16}
+units: |S|=96, histogram {1: 16, 2: 80}
+idempotents: |S|=26, histogram {1: 2, 2: 24}
+nilpotents: |S|=64, histogram {1: 16, 2: 48}
+
+--- F_3 algebras and subsets ---
+M_2(F_3): {1: 3, 2: 78}
+T_2(F_3): {1: 27}
+center of M_2(F_3): |S|=3, histogram {1: 3}
+trace-zero matrices (= [M_2(F_3),M_2(F_3)]): |S|=27, histogram {1: 1, 2: 26}
+idempotents of M_2(F_3): |S|=14, histogram {1: 2, 2: 12}
+nilpotents of M_2(F_3): |S|=9, histogram {1: 1, 2: 8}
+units of M_2(F_3): |S|=48, histogram {1: 2, 2: 46}
+symmetric matrices of M_2(F_3): |S|=27, histogram {1: 3, 2: 24}
+skew-symmetric matrices of M_2(F_3): |S|=3, histogram {1: 1, 2: 2}
+
+--- s-deg strictly below degree over the center (T_2(F_2)) ---
+E01 in T_2(F_2): algebraic degree over center = 2, s-deg = 1
+
+--- Relative strong degree: R = diagonal subalgebra of M_2(F_2) ---
+s-deg_R(E11) = 1 (R = diagonal matrices), s-deg_Q(E11) = 2
+
+--- Idempotent corner min bound is strict (M_2(F_2[t]/t^2)) ---
+eQe (e=E11) is 4-dimensional and isomorphic to F_2[t]/t^2: its own s-deg = 1
+s-deg(Q) = 2 (from the full histogram above), min corner bound = 1
+
+=== ALL BD-65 FINITE CHECKS PASSED ===
+[exit 0] Main BD-65 finite checks (verify_bd65.py)
+
+==================== Member m10 subset checks (verify_subsets.py) ====================
+
+F_2: dimension 1, 2 elements
+  all         count=    2 histogram={1: 2}
+  units       count=    1 histogram={1: 1}
+  nilpotents  count=    1 histogram={1: 1}
+  idempotents count=    2 histogram={1: 2}
+  commutators count=    1 histogram={1: 1}
+  center      count=    2 histogram={1: 2}
+  proper-generated-ideal exceptions=0; idempotent criterion exceptions=0; square-zero criterion exceptions=0 (1 elements); power-bound exceptions=0
+
+M_2(F_2): dimension 4, 16 elements
+  all         count=   16 histogram={1: 2, 2: 14}
+  units       count=    6 histogram={1: 1, 2: 5}
+  nilpotents  count=    4 histogram={1: 1, 2: 3}
+  idempotents count=    8 histogram={1: 2, 2: 6}
+  commutators count=    8 histogram={1: 2, 2: 6}
+  center      count=    2 histogram={1: 2}
+  proper-generated-ideal exceptions=0; idempotent criterion exceptions=0; square-zero criterion exceptions=0 (4 elements); power-bound exceptions=0
+
+M_3(F_2): dimension 9, 512 elements
+  all         count=  512 histogram={1: 2, 2: 98, 3: 412}
+  units       count=  168 histogram={1: 1, 2: 21, 3: 146}
+  nilpotents  count=   64 histogram={1: 1, 2: 21, 3: 42}
+  idempotents count=   58 histogram={1: 2, 2: 56}
+  commutators count=  256 histogram={1: 1, 2: 49, 3: 206}
+  center      count=    2 histogram={1: 2}
+  proper-generated-ideal exceptions=0; idempotent criterion exceptions=0; square-zero criterion exceptions=0 (22 elements); power-bound exceptions=0
+
+T_3(F_2): dimension 6, 64 elements
+  all         count=   64 histogram={1: 64}
+  units       count=    8 histogram={1: 8}
+  nilpotents  count=    8 histogram={1: 8}
+  idempotents count=   26 histogram={1: 26}
+  commutators count=    8 histogram={1: 8}
+  center      count=    2 histogram={1: 2}
+  proper-generated-ideal exceptions=0; idempotent criterion exceptions=0; square-zero criterion exceptions=0 (6 elements); power-bound exceptions=0
+
+M_2(F_2) x F_2: dimension 5, 32 elements
+  all         count=   32 histogram={1: 32}
+  units       count=    6 histogram={1: 6}
+  nilpotents  count=    4 histogram={1: 4}
+  idempotents count=   16 histogram={1: 16}
+  commutators count=    8 histogram={1: 8}
+  center      count=    4 histogram={1: 4}
+  proper-generated-ideal exceptions=0; idempotent criterion exceptions=0; square-zero criterion exceptions=0 (4 elements); power-bound exceptions=0
+
+M_2(F_2) x M_2(F_2): dimension 8, 256 elements
+  all         count=  256 histogram={1: 60, 2: 196}
+  units       count=   36 histogram={1: 11, 2: 25}
+  nilpotents  count=   16 histogram={1: 7, 2: 9}
+  idempotents count=   64 histogram={1: 28, 2: 36}
+  commutators count=   64 histogram={1: 28, 2: 36}
+  center      count=    4 histogram={1: 4}
+  proper-generated-ideal exceptions=0; idempotent criterion exceptions=0; square-zero criterion exceptions=0 (16 elements); power-bound exceptions=0
+
+M_2(F_2) ltimes M_2(F_2): dimension 8, 256 elements
+  all         count=  256 histogram={1: 32, 2: 224}
+  units       count=   96 histogram={1: 16, 2: 80}
+  nilpotents  count=   64 histogram={1: 16, 2: 48}
+  idempotents count=   26 histogram={1: 2, 2: 24}
+  commutators count=   64 histogram={1: 16, 2: 48}
+  center      count=    4 histogram={1: 4}
+  proper-generated-ideal exceptions=0; idempotent criterion exceptions=0; square-zero criterion exceptions=0 (28 elements); power-bound exceptions=0
+
+F_3: dimension 1, 3 elements over F_3
+  all         count=    3 histogram={1: 3}
+  units       count=    2 histogram={1: 2}
+  nilpotents  count=    1 histogram={1: 1}
+  idempotents count=    2 histogram={1: 2}
+  commutators count=    1 histogram={1: 1}
+  center      count=    3 histogram={1: 3}
+  proper-generated-ideal exceptions=0; idempotent criterion exceptions=0; square-zero criterion exceptions=0 (1 elements); power-bound exceptions=0
+
+M_2(F_3): dimension 4, 81 elements over F_3
+  all         count=   81 histogram={1: 3, 2: 78}
+  units       count=   48 histogram={1: 2, 2: 46}
+  nilpotents  count=    9 histogram={1: 1, 2: 8}
+  idempotents count=   14 histogram={1: 2, 2: 12}
+  commutators count=   27 histogram={1: 1, 2: 26}
+  center      count=    3 histogram={1: 3}
+  proper-generated-ideal exceptions=0; idempotent criterion exceptions=0; square-zero criterion exceptions=0 (9 elements); power-bound exceptions=0
+
+F_5: dimension 1, 5 elements over F_5
+  all         count=    5 histogram={1: 5}
+  units       count=    4 histogram={1: 4}
+  nilpotents  count=    1 histogram={1: 1}
+  idempotents count=    2 histogram={1: 2}
+  commutators count=    1 histogram={1: 1}
+  center      count=    5 histogram={1: 5}
+  proper-generated-ideal exceptions=0; idempotent criterion exceptions=0; square-zero criterion exceptions=0 (1 elements); power-bound exceptions=0
+
+M_2(F_5): dimension 4, 625 elements over F_5
+  all         count=  625 histogram={1: 5, 2: 620}
+  units       count=  480 histogram={1: 4, 2: 476}
+  nilpotents  count=   25 histogram={1: 1, 2: 24}
+  idempotents count=   32 histogram={1: 2, 2: 30}
+  commutators count=  125 histogram={1: 1, 2: 124}
+  center      count=    5 histogram={1: 5}
+  proper-generated-ideal exceptions=0; idempotent criterion exceptions=0; square-zero criterion exceptions=0 (25 elements); power-bound exceptions=0
+
+T_3(F_3): dimension 6, 729 elements over F_3
+  all         count=  729 histogram={1: 729}
+  units       count=  216 histogram={1: 216}
+  nilpotents  count=   27 histogram={1: 27}
+  idempotents count=   56 histogram={1: 56}
+  commutators count=   27 histogram={1: 27}
+  center      count=    3 histogram={1: 3}
+  proper-generated-ideal exceptions=0; idempotent criterion exceptions=0; square-zero criterion exceptions=0 (15 elements); power-bound exceptions=0
+
+ALL BD-65 EXACT SUBSET CHECKS PASSED
+[exit 0] Member m10 subset checks (verify_subsets.py)
+
+==================== Member m11 prime-PI certificates (verify_prime_pi.py) ====================
+GF(2)[x], n=2: q^n=0, q^(n-1)!=0, chi_q=T^2, commutator nonzero
+GF(2)[x], n=3: q^n=0, q^(n-1)!=0, chi_q=T^3, commutator nonzero
+GF(2)[x], n=4: q^n=0, q^(n-1)!=0, chi_q=T^4, commutator nonzero
+GF(3)[x], n=2: q^n=0, q^(n-1)!=0, chi_q=T^2, commutator nonzero
+GF(3)[x], n=3: q^n=0, q^(n-1)!=0, chi_q=T^3, commutator nonzero
+GF(3)[x], n=4: q^n=0, q^(n-1)!=0, chi_q=T^4, commutator nonzero
+GF(5)[x], n=2: q^n=0, q^(n-1)!=0, chi_q=T^2, commutator nonzero
+GF(5)[x], n=3: q^n=0, q^(n-1)!=0, chi_q=T^3, commutator nonzero
+GF(5)[x], n=4: q^n=0, q^(n-1)!=0, chi_q=T^4, commutator nonzero
+generic GF(2) case, n=2: generic closure and augmentation multiplicativity verified
+generic GF(2) case, n=3: generic closure and augmentation multiplicativity verified
+generic GF(3) case, n=2: generic closure and augmentation multiplicativity verified
+generic GF(3) case, n=3: generic closure and augmentation multiplicativity verified
+generic GF(5) case, n=2: generic closure and augmentation multiplicativity verified
+generic GF(5) case, n=3: generic closure and augmentation multiplicativity verified
+ALL 15 EXACT CHECKS PASSED
+Scope: matrix/augmentation certificates only; see report for the full proofs.
+[exit 0] Member m11 prime-PI certificates (verify_prime_pi.py)
+
+==================== Member m12 retract/Leavitt checks (verify_bd65.py) ====================
+=== BD-65 exact retract and acyclic-LPA checks over F_2 ===
+LPA isolated vertex: dim=1, sink path counts={0: 1}, elements=2, histogram={1: 2}, max=1
+ordinary path algebra isolated vertex: dim=1, elements=2, histogram={1: 2}, max=1
+LPA one edge: dim=4, sink path counts={1: 2}, elements=16, histogram={1: 2, 2: 14}, max=2
+ordinary path algebra one edge: dim=3, elements=8, histogram={1: 8}, max=1
+LPA two-edge line: dim=9, sink path counts={2: 3}, elements=512, histogram={1: 2, 2: 98, 3: 412}, max=3
+ordinary path algebra two-edge line: dim=6, elements=64, histogram={1: 64}, max=1
+LPA two parallel edges: dim=9, sink path counts={1: 3}, elements=512, histogram={1: 2, 2: 98, 3: 412}, max=3
+ordinary path algebra two parallel edges: dim=4, elements=16, histogram={1: 16}, max=1
+LPA two sinks: dim=8, sink path counts={1: 2, 2: 2}, elements=256, histogram={1: 60, 2: 196}, max=2
+ordinary path algebra two sinks: dim=5, elements=32, histogram={1: 32}, max=1
+LPA M_2 block plus isolated K block: dim=5, sink path counts={1: 2, 2: 1}, elements=32, histogram={1: 32}, max=1
+ordinary path algebra M_2 block plus isolated K block: dim=4, elements=16, histogram={1: 16}, max=1
+retract A=M_2(F_2) x M_2(F_2) -> B=M_2(F_2): all 256 product formulas and all projection/section inequalities passed; strict elementwise example s-deg_A(2)=1, s-deg_B(projection)=2, ring maxima=2
+ALL BD-65 EXACT CHECKS PASSED
+[exit 0] Member m12 retract/Leavitt checks (verify_bd65.py)
+
+==================== Member m1 primitive/subset checks (verify_bd65_subsets.py) ====================
+== M_2(F_2), 16 elements ==
+  whole ring: count=16, histogram={1: 2, 2: 14}
+  center: count=2, histogram={1: 2}
+  commutator subspace: count=8, histogram={1: 2, 2: 6}
+  idempotents: count=8, histogram={1: 2, 2: 6}
+  nilpotents: count=4, histogram={1: 1, 2: 3}
+  units: count=6, histogram={1: 1, 2: 5}
+== M_2(F_3), 81 elements ==
+  whole ring: count=81, histogram={1: 3, 2: 78}
+  center: histogram={1: 3}
+  commutator basis rows=3 (expected 3)
+  commutator subspace: count=27, histogram={1: 1, 2: 26}
+  idempotents: count=14, histogram={1: 2, 2: 12}
+  nilpotents: count=9, histogram={1: 1, 2: 8}
+  units: count=48, histogram={1: 2, 2: 46}
+== M_3(F_2), 512 elements ==
+  whole ring: count=512, histogram={1: 2, 2: 98, 3: 412}
+  center: count=2, histogram={1: 2}
+  commutator subspace: count=256, histogram={1: 1, 2: 49, 3: 206}
+  idempotents: count=58, histogram={1: 2, 2: 56}
+  nilpotents: count=64, histogram={1: 1, 2: 21, 3: 42}
+  units: count=168, histogram={1: 1, 2: 21, 3: 146}
+  certificate: M_3(F_2) has ring s-deg 3, but idempotents have max 2
+== products over F_2 ==
+  M_2(F_2) x F_2: count=32, histogram={1: 32}
+  M2 x F2 subsets all confirm min formula 1
+  M_2(F_2) x M_2(F_2): count=256, histogram={1: 60, 2: 196}
+  commutator subspace: count=64, histogram={1: 28, 2: 36}
+  nilpotents: count=16, histogram={1: 7, 2: 9}
+  idempotents: count=64, histogram={1: 28, 2: 36}
+  units: count=36, histogram={1: 11, 2: 25}
+  elementwise min formula checked on all 256 tuples
+== proper two-sided ideal ==
+  M_2(F_2) x 0: count=16, histogram={1: 16}
+ALL BD-65 FINITE CHECKS PASSED
+[exit 0] Member m1 primitive/subset checks (verify_bd65_subsets.py)
+
+==================== Member m6 relative-degree checks (relative_checker.py) ====================
+== Exact relative strong-degree checks over F_2 ==
+
+[M_2(F_2)] unital subrings enumerated: 12
+  R#00 size= 2 comm    basis_dim=1 hist={1: 16}
+  R#01 size= 4 comm    basis_dim=2 hist={1: 16}
+  R#02 size= 4 comm    basis_dim=2 hist={1: 16}
+  R#03 size= 4 comm    basis_dim=2 hist={1: 16}
+  R#04 size= 8 noncomm basis_dim=3 hist={1: 8, 2: 8}
+  R#05 size= 4 comm    basis_dim=2 hist={1: 16}
+  R#06 size= 4 comm    basis_dim=2 hist={1: 16}
+  R#07 size= 8 noncomm basis_dim=3 hist={1: 8, 2: 8}
+  R#08 size= 4 comm    basis_dim=2 hist={1: 16}
+  R#09 size= 4 comm    basis_dim=2 hist={1: 16}
+  R#10 size= 8 noncomm basis_dim=3 hist={1: 8, 2: 8}
+  R#11 size=16 noncomm basis_dim=4 hist={1: 2, 2: 14}
+  global element histogram over all 12 subrings: {1: 154, 2: 38}
+  degree-2 commutator criterion: ZERO failures on 12*16 = 192 pairs
+  all 8 commutative subrings have s-deg_R(t)=1 for all 16 t
+  each of the 3 noncommutative 8-element subrings (T_2(F_2) copies):
+     s-deg_R(t)=1 exactly for t in R, and =2 for the other 8 matrices
+  full M_2(F_2): s-deg=1 exactly for 0 and I, =2 for the other 14
+
+[T_3(F_2) subset M_3(F_2)] |T_3|=64, |M_3|=512
+  dim_F2 M(T_3(F_2)) = 36
+  histogram over all 512 matrices: {1: 192, 2: 192, 3: 128}
+  inside T_3 (64 matrices): {1: 64}
+  outside T_3 (448 matrices): {1: 128, 2: 192, 3: 128}
+  degree-2 commutator criterion: ZERO failures on all 512 matrices
+  lower-triangular pattern (t21,t31,t32) -> degree histogram:
+    (0, 0, 0): {1: 64}
+    (0, 0, 1): {1: 64}
+    (0, 1, 0): {2: 48, 3: 16}
+    (0, 1, 1): {2: 48, 3: 16}
+    (1, 0, 0): {1: 64}
+    (1, 0, 1): {3: 64}
+    (1, 1, 0): {2: 48, 3: 16}
+    (1, 1, 1): {2: 48, 3: 16}
+
+[C2 wall] explicit t = T_3(F_2) pair element of s-deg_R(t)=2, ambient degree 3,
+  satisfying the necessary commutator conditions for powers t and t^2:
+  t bits=0x43 matrix=[110;000;100]
+  t^2 bits=0xc3 matrix=[110;000;110]
+  s-deg_R(t)=2, deg_F2(t)=3
+  (so the level-2 commutator conditions are necessary but NOT sufficient)
+
+ALL EXACT RELATIVE CHECKS PASSED
+[exit 0] Member m6 relative-degree checks (relative_checker.py)
+
+==================== Member m5 arithmetic/localization checks (verify_arithmetic.py) ====================
+Jordan blocks J_n over prime fields
+  n=2: min-poly degrees over F_2,F_3,F_5,F_7 = [(2, 2), (3, 2), (5, 2), (7, 2)]
+  n=3: min-poly degrees over F_2,F_3,F_5,F_7 = [(2, 3), (3, 3), (5, 3), (7, 3)]
+  n=4: min-poly degrees over F_2,F_3,F_5,F_7 = [(2, 4), (3, 4), (5, 4), (7, 4)]
+Scalar multiples p0*J_n in finite simple quotients M_n(F_q)
+  p0=2, n=2: degrees over F_2,F_3,F_5,F_7 = [(2, 1), (3, 2), (5, 2), (7, 2)] (q=p0 gives zero matrix)
+  p0=2, n=3: degrees over F_2,F_3,F_5,F_7 = [(2, 1), (3, 3), (5, 3), (7, 3)] (q=p0 gives zero matrix)
+  p0=3, n=2: degrees over F_2,F_3,F_5,F_7 = [(2, 2), (3, 1), (5, 2), (7, 2)] (q=p0 gives zero matrix)
+  p0=3, n=3: degrees over F_2,F_3,F_5,F_7 = [(2, 3), (3, 1), (5, 3), (7, 3)] (q=p0 gives zero matrix)
+  p0=5, n=2: degrees over F_2,F_3,F_5,F_7 = [(2, 2), (3, 2), (5, 1), (7, 2)] (q=p0 gives zero matrix)
+  p0=5, n=3: degrees over F_2,F_3,F_5,F_7 = [(2, 3), (3, 3), (5, 1), (7, 3)] (q=p0 gives zero matrix)
+Minimal-polynomial degree histograms for all of M_2(F_q)
+  F_2: {1: 2, 2: 14}
+  F_3: {1: 3, 2: 78}
+  F_5: {1: 5, 2: 620}
+Dimension of M(M_2(F_q)) as an F_q-vector space of maps
+  F_2: rank = 16 = 2^4 = n^4
+  F_3: rank = 16 = 2^4 = n^4
+Lipschitz quaternion order reductions
+  multiplication table associative on 4^3 basis triples: yes
+  map Lambda -> F_2 (1,i,j,k -> 1) respects all 16 basis products: yes
+  i satisfies i^2+1=0 and i is not in Q*1: deg_Q(i)=2
+ALL EXACT ARITHMETIC CHECKS PASSED
+[exit 0] Member m5 arithmetic/localization checks (verify_arithmetic.py)
+

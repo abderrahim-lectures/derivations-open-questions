@@ -1,0 +1,6 @@
+F_2: independent membership recomputation passed for 40 pairs; counts match
+F_3: independent membership recomputation passed for 153 pairs; counts match
+F_3 nilpotent certificate: 513 commuting ordered pairs passed
+F_3 original age(1) certificate: 513 commuting ordered pairs passed
+F_2 invertible certificate: 64 commuting ordered pairs passed
+INDEPENDENT EXACT RECOMPUTATION PASSED

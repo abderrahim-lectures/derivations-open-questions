@@ -1,0 +1,249 @@
+BD-75 exact checker: thin Lie algebra and 2-local derivations
+==================================================================
+[1] Lie axioms (alternating + Jacobi on basis triples) over Q: PASS
+[1] Lie axioms (alternating + Jacobi on basis triples) over F_2: PASS
+[1] Lie axioms (alternating + Jacobi on basis triples) over F_3: PASS
+[1] Lie axioms (alternating + Jacobi on basis triples) over F_5: PASS
+[1] Lie axioms (alternating + Jacobi on basis triples) over F_7: PASS
+[2] D_(a,u,beta) derivation identity on basis brackets, parameter basis (N=9,K=7) over Q: PASS
+[2] D_(a,u,beta) derivation identity on basis brackets, parameter basis (N=6,K=5) over F_2: PASS
+[2] D_(a,u,beta) derivation identity on basis brackets, parameter basis (N=6,K=5) over F_3: PASS
+[2] D_(a,u,beta) derivation identity on basis brackets, parameter basis (N=6,K=5) over F_5: PASS
+[2] D_(a,u,beta) derivation identity on basis brackets, parameter basis (N=6,K=5) over F_7: PASS
+[3] Delta_AY over F_2: homogeneous True; 2-local on all pairs of degree<=3 truncation (1024) True; non-derivation witness True
+[3] Delta_AY over F_3: homogeneous True; 2-local on all pairs of degree<=2 truncation (6561) True; non-derivation witness True
+[3] Delta_AY over F_5: homogeneous True; 2-local on all pairs of degree<=1 truncation (15625) True; non-derivation witness True
+[3] Delta_AY over F_7: homogeneous True; 2-local on all pairs of degree<=0 truncation (2401) True; non-derivation witness True
+[3] Delta_AY non-additivity witness over Q: PASS
+[3] Delta_AY non-additivity witness over F_2: PASS
+[3] Delta_AY non-additivity witness over F_3: PASS
+[3] Delta_AY non-additivity witness over F_5: PASS
+[3] Delta_AY non-additivity witness over F_7: PASS
+[4] 2-local derivations Delta_phi, char p checks (phi(v)=sum_k R_k(t) v^k, (a-b)|(phi(a)-phi(b)))
+    F_2, phi=v: congruence True, 2-local on degree<=2 truncation True (256)
+    F_2, phi=t*v: congruence True, 2-local on degree<=2 truncation True (256)
+    F_2, phi=v^2: congruence True, 2-local on degree<=2 truncation True (256)
+    F_2, phi=t*v + v^2: congruence True, 2-local on degree<=2 truncation True (256)
+    F_3, phi=v: congruence True, 2-local on degree<=1 truncation True (729)
+    F_3, phi=t*v: congruence True, 2-local on degree<=1 truncation True (729)
+    F_3, phi=v^2: congruence True, 2-local on degree<=1 truncation True (729)
+    F_3, phi=t*v + v^2: congruence True, 2-local on degree<=1 truncation True (729)
+    F_5, phi=v: congruence True, 2-local on degree<=1 truncation True (15625)
+    F_5, phi=t*v: congruence True, 2-local on degree<=1 truncation True (15625)
+    F_5, phi=v^2: congruence True, 2-local on degree<=1 truncation True (15625)
+    F_5, phi=t*v + v^2: congruence True, 2-local on degree<=1 truncation True (15625)
+[5] Q checks of Delta_phi structured families (exact Fractions)
+    Q, phi=v: 2-local construction on 30^2 sample pairs: PASS
+    Q, phi=t*v: 2-local construction on 30^2 sample pairs: PASS
+    Q, phi=v^2: 2-local construction on 30^2 sample pairs: PASS
+    Q, phi=v^2: Delta(e1+e2)+Delta(e1) = e2 != (1/2)e2 = Delta(2e1+e2): PASS
+[6] Tang arXiv:2003.05627 Example 4.4 (theta=(1,1), lambda=2, q=3): exact failure
+    over Q: no derivation matches e_3 -> 2e_3, e_3+e_4 -> 0: PASS (inconsistent, rank 8)
+    over F_3: no derivation matches e_3 -> 2e_3, e_3+e_4 -> 0: PASS (inconsistent, rank 8)
+    over F_5: no derivation matches e_3 -> 2e_3, e_3+e_4 -> 0: PASS (inconsistent, rank 8)
+    over F_7: no derivation matches e_3 -> 2e_3, e_3+e_4 -> 0: PASS (inconsistent, rank 8)
+[7] Delta_(v^2) is not derivation + Tang Omega (linear in v): PASS
+[8] General split extension F e (+) V (V abelian, N arbitrary linear): Delta(c,v)=(0,v) if c!=0 else 0
+    F_2: V dim 1 (all N) and dim 2 (16 N): derivation identities, exhaustive 2-local condition and non-additivity PASS
+    F_3: V dim 1 (all N) and dim 2 (7 N): derivation identities, exhaustive 2-local condition and non-additivity PASS
+    F_5: V dim 1 (all N) and dim 2 (7 N): derivation identities, exhaustive 2-local condition and non-additivity PASS
+
+ALL BD-75 CHECKS PASSED
+
+==================================================================
+Supplementary check: Tang W(2,2) audit (exact deterministic JSON)
+==================================================================
+{
+  "arithmetic": "Fraction over Q and integer residue arithmetic modulo p",
+  "coordinate_formula_checks": {
+    "F_2": 32,
+    "F_3": 32,
+    "F_5": 32,
+    "F_7": 32,
+    "Q": 32
+  },
+  "fields": [
+    {
+      "alternating_checks": 14,
+      "basis_size": 14,
+      "char2_swap_first_failure": {
+        "residual": [
+          {
+            "basis": "I_-5",
+            "coefficient": "2"
+          }
+        ],
+        "x": [
+          {
+            "basis": "I_-3",
+            "coefficient": "1"
+          }
+        ],
+        "y": [
+          {
+            "basis": "I_-2",
+            "coefficient": "1"
+          }
+        ]
+      },
+      "char2_swap_passing_pair_identities": 154,
+      "derivation_identity_checks": 588,
+      "field": "Q",
+      "jacobi_checks": 2744
+    },
+    {
+      "alternating_checks": 14,
+      "basis_size": 14,
+      "char2_swap_first_failure": null,
+      "char2_swap_passing_pair_identities": 196,
+      "derivation_identity_checks": 588,
+      "field": "F_2",
+      "jacobi_checks": 2744
+    },
+    {
+      "alternating_checks": 14,
+      "basis_size": 14,
+      "char2_swap_first_failure": {
+        "residual": [
+          {
+            "basis": "I_-5",
+            "coefficient": "2"
+          }
+        ],
+        "x": [
+          {
+            "basis": "I_-3",
+            "coefficient": "1"
+          }
+        ],
+        "y": [
+          {
+            "basis": "I_-2",
+            "coefficient": "1"
+          }
+        ]
+      },
+      "char2_swap_passing_pair_identities": 164,
+      "derivation_identity_checks": 588,
+      "field": "F_3",
+      "jacobi_checks": 2744
+    },
+    {
+      "alternating_checks": 14,
+      "basis_size": 14,
+      "char2_swap_first_failure": {
+        "residual": [
+          {
+            "basis": "I_-5",
+            "coefficient": "2"
+          }
+        ],
+        "x": [
+          {
+            "basis": "I_-3",
+            "coefficient": "1"
+          }
+        ],
+        "y": [
+          {
+            "basis": "I_-2",
+            "coefficient": "1"
+          }
+        ]
+      },
+      "char2_swap_passing_pair_identities": 158,
+      "derivation_identity_checks": 588,
+      "field": "F_5",
+      "jacobi_checks": 2744
+    },
+    {
+      "alternating_checks": 14,
+      "basis_size": 14,
+      "char2_swap_first_failure": {
+        "residual": [
+          {
+            "basis": "I_-5",
+            "coefficient": "2"
+          }
+        ],
+        "x": [
+          {
+            "basis": "I_-3",
+            "coefficient": "1"
+          }
+        ],
+        "y": [
+          {
+            "basis": "I_-2",
+            "coefficient": "1"
+          }
+        ]
+      },
+      "char2_swap_passing_pair_identities": 154,
+      "derivation_identity_checks": 588,
+      "field": "F_7",
+      "jacobi_checks": 2744
+    }
+  ],
+  "floating_point": false,
+  "randomness": false,
+  "scope": "finite deterministic identity checks only; not a truncation proof",
+  "status": "all exact checks passed",
+  "witt_normalization": {
+    "coefficient_identity_checks": 117,
+    "correcting_element": [
+      {
+        "basis": "L_-2",
+        "coefficient": "2"
+      },
+      {
+        "basis": "L_1",
+        "coefficient": "3"
+      },
+      {
+        "basis": "L_4",
+        "coefficient": "-2"
+      }
+    ],
+    "diagonal_indices_checked": 9,
+    "reconstructed_element": [
+      {
+        "basis": "L_-2",
+        "coefficient": "2"
+      },
+      {
+        "basis": "L_0",
+        "coefficient": "-1"
+      },
+      {
+        "basis": "L_1",
+        "coefficient": "3"
+      },
+      {
+        "basis": "L_4",
+        "coefficient": "-2"
+      }
+    ],
+    "reconstruction_checks": 9,
+    "scope": "one deterministic inner-derivation example over Q"
+  }
+}
+
+==================================================================
+Supplementary check: split extensions F_p[t]/(t^n) (exact)
+==================================================================
+Exact finite-field checks (F_p[t]/(t^n), exhaustive over L x L):
+  p= 2, n=4: dim L=5, |L|=32, pairs=1024, derivations prechecked=18
+  p= 2, n=3: dim L=4, |L|=16, pairs=256, derivations prechecked=10
+  p= 3, n=3: dim L=4, |L|=81, pairs=6561, derivations prechecked=29
+  p= 5, n=2: dim L=3, |L|=125, pairs=15625, derivations prechecked=27
+  p= 7, n=2: dim L=3, |L|=343, pairs=117649, derivations prechecked=51
+All finite-field assertions passed.
+Exact rational checks in Q[t]/(t^n):
+  n=1: passed exact Fraction checks (sampled identities, not exhaustive)
+  n=2: passed exact Fraction checks (sampled identities, not exhaustive)
+  n=3: passed exact Fraction checks (sampled identities, not exhaustive)
+  n=4: passed exact Fraction checks (sampled identities, not exhaustive)
+Done.
+
+ALL BD-75 REPRODUCTION CHECKS FINISHED

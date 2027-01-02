@@ -1,0 +1,16 @@
+size 10 generated verified 2441 stats {'cases': 2503, 'basis_vectors': 10088, 'templates': 2639, 'K0': 2441, 'singleton_forced_cuts': 34102}
+size 10 closure 502200 orbits 2106 old intersection 0 sha256 88f6448750b8f87a60a885b4d44d4c4ae7fc0b5f4487d62b87c48fcc65bc0068
+size 11 generated verified 1799 stats {'cases': 1799, 'basis_vectors': 9048, 'templates': 1868, 'K0': 1799, 'singleton_forced_cuts': 25084}
+size 11 closure 417120 orbits 1738 old intersection 0 sha256 e5d17ca014e80bc628258597f87a5df627640c00694428300c4660efc166a896
+size 12 generated verified 562 stats {'cases': 562, 'basis_vectors': 3391, 'templates': 575, 'K0': 562, 'singleton_forced_cuts': 7852}
+size 12 closure 130320 orbits 547 old intersection 0 sha256 5adc6435690d73b306180f723c58a8ba579a4448b583085a3b6a65b158cfee7f
+size 13 generated verified 56 stats {'cases': 56, 'basis_vectors': 395, 'templates': 57, 'K0': 56, 'singleton_forced_cuts': 772}
+size 13 closure 13440 orbits 56 old intersection 0 sha256 8b18154a1e401009b6f9bf45533765d1e3ef1bbf97e690451cc69527e4c66056
+size 14 generated verified 3387 stats {'cases': 3387, 'basis_vectors': 23975, 'templates': 3388, 'K0': 3387, 'singleton_forced_cuts': 47332}
+size 14 closure 748800 orbits 3146 old intersection 0 sha256 0ae61e17f2732560e98c386f31669ceb4cfa5f0a00b2c1996b70fb90d49f5aab
+size 15 generated verified 1345 stats {'cases': 1345, 'basis_vectors': 10876, 'templates': 1345, 'K0': 1345, 'singleton_forced_cuts': 18742}
+size 15 closure 310440 orbits 1295 old intersection 0 sha256 d1a768e63a056560df776f6b1047afccece59a7797ac61b2ab61f8154c849f68
+size 16 generated verified 301 stats {'cases': 301, 'basis_vectors': 2737, 'templates': 301, 'K0': 301, 'singleton_forced_cuts': 4182}
+size 16 closure 71040 orbits 301 old intersection 0 sha256 47420bc740817bda6ae5c9b72328b36dab6bea20a99cb42a3e68be34229e46ee
+TOTAL generated 9891 orbits 9189 closure supports 2193360
+ALL M9 RESIDUAL-EXTENSION CERTIFICATES PASSED OVER EVERY FIELD

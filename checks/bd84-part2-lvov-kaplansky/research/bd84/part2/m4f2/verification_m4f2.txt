@@ -1,0 +1,21 @@
+PASS mask=05 rank=16 a=0021 b=2184
+PASS mask=27 rank=16 a=0021 b=2184
+PASS mask=46 rank=16 a=0021 b=2184
+PASS mask=48 rank=16 a=0021 b=2184
+PASS mask=15 rank=15 a=0421 b=c218
+PASS mask=58 rank=15 a=0421 b=c218
+PASS mask=45 rank=15 a=4821 b=4298
+PASS mask=51 rank=15 a=4821 b=4298
+PASS mask=23 rank=15 a=1842 b=ca98
+PASS mask=60 rank=15 a=1842 b=ca98
+ORBITS
+rep=03 size=6 direct=[5, 48] members=[3, 5, 12, 18, 40, 48]
+rep=06 size=6 direct=[] members=[6, 9, 17, 24, 34, 36]
+rep=10 size=3 direct=[] members=[10, 20, 33]
+rep=15 size=6 direct=[15, 23, 45, 51, 58, 60] members=[15, 23, 45, 51, 58, 60]
+rep=27 size=6 direct=[27, 46] members=[27, 29, 39, 46, 54, 57]
+rep=30 size=3 direct=[] members=[30, 43, 53]
+rep=63 size=1 direct=[] members=[63]
+verified direct witnesses=10; orbit-covered S=0 forms=18
+elementary S!=0 forms=32; unresolved S=0 forms=[6, 9, 10, 17, 20, 24, 30, 33, 34, 36, 43, 53, 63]
+UNRESOLVED_REPS=[6, 10, 30, 63]

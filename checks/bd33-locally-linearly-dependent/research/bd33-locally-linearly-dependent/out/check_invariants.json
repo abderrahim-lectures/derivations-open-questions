@@ -1,0 +1,413 @@
+{
+  "5": {
+    "case3_D1": {
+      "rank_dist": [
+        [
+          2,
+          124
+        ],
+        [
+          4,
+          500
+        ]
+      ],
+      "rows": 4,
+      "cols": 4,
+      "pf_plane_det_squareclass": 0
+    },
+    "case3_R_delta_char_not2_sq": {
+      "rank_dist": [
+        [
+          2,
+          144
+        ],
+        [
+          4,
+          480
+        ]
+      ],
+      "rows": 4,
+      "cols": 4,
+      "pf_plane_det_squareclass": 1
+    },
+    "case3_R_delta_char_not2_nonsq": {
+      "rank_dist": [
+        [
+          2,
+          104
+        ],
+        [
+          4,
+          520
+        ]
+      ],
+      "rows": 4,
+      "cols": 4,
+      "pf_plane_det_squareclass": -1
+    },
+    "alt_kind_m6": {
+      "rank_dist": [
+        [
+          3,
+          624
+        ]
+      ],
+      "rows": 6,
+      "cols": 4
+    },
+    "alt_kind_m5_rank2": {
+      "rank_dist": [
+        [
+          2,
+          24
+        ],
+        [
+          3,
+          600
+        ]
+      ],
+      "rows": 5,
+      "cols": 4
+    },
+    "alt_kind_m5_rank4": {
+      "rank_dist": [
+        [
+          3,
+          624
+        ]
+      ],
+      "rows": 5,
+      "cols": 4
+    },
+    "alt_kind_m4_D0": {
+      "rank_dist": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          120
+        ],
+        [
+          3,
+          500
+        ]
+      ],
+      "rows": 4,
+      "cols": 4
+    },
+    "alt_kind_m4_D1": {
+      "rank_dist": [
+        [
+          2,
+          24
+        ],
+        [
+          3,
+          600
+        ]
+      ],
+      "rows": 4,
+      "cols": 4
+    },
+    "alt_kind_m4_R_delta_char_not2_sq": {
+      "rank_dist": [
+        [
+          2,
+          48
+        ],
+        [
+          3,
+          576
+        ]
+      ],
+      "rows": 4,
+      "cols": 4
+    },
+    "alt_kind_m4_R_delta_char_not2_nonsq": {
+      "rank_dist": [
+        [
+          3,
+          624
+        ]
+      ],
+      "rows": 4,
+      "cols": 4
+    }
+  },
+  "7": {
+    "case3_D1": {
+      "rank_dist": [
+        [
+          2,
+          342
+        ],
+        [
+          4,
+          2058
+        ]
+      ],
+      "rows": 4,
+      "cols": 4,
+      "pf_plane_det_squareclass": 0
+    },
+    "case3_R_delta_char_not2_sq": {
+      "rank_dist": [
+        [
+          2,
+          300
+        ],
+        [
+          4,
+          2100
+        ]
+      ],
+      "rows": 4,
+      "cols": 4,
+      "pf_plane_det_squareclass": 1
+    },
+    "case3_R_delta_char_not2_nonsq": {
+      "rank_dist": [
+        [
+          2,
+          384
+        ],
+        [
+          4,
+          2016
+        ]
+      ],
+      "rows": 4,
+      "cols": 4,
+      "pf_plane_det_squareclass": -1
+    },
+    "alt_kind_m6": {
+      "rank_dist": [
+        [
+          3,
+          2400
+        ]
+      ],
+      "rows": 6,
+      "cols": 4
+    },
+    "alt_kind_m5_rank2": {
+      "rank_dist": [
+        [
+          2,
+          48
+        ],
+        [
+          3,
+          2352
+        ]
+      ],
+      "rows": 5,
+      "cols": 4
+    },
+    "alt_kind_m5_rank4": {
+      "rank_dist": [
+        [
+          3,
+          2400
+        ]
+      ],
+      "rows": 5,
+      "cols": 4
+    },
+    "alt_kind_m4_D0": {
+      "rank_dist": [
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          336
+        ],
+        [
+          3,
+          2058
+        ]
+      ],
+      "rows": 4,
+      "cols": 4
+    },
+    "alt_kind_m4_D1": {
+      "rank_dist": [
+        [
+          2,
+          48
+        ],
+        [
+          3,
+          2352
+        ]
+      ],
+      "rows": 4,
+      "cols": 4
+    },
+    "alt_kind_m4_R_delta_char_not2_sq": {
+      "rank_dist": [
+        [
+          3,
+          2400
+        ]
+      ],
+      "rows": 4,
+      "cols": 4
+    },
+    "alt_kind_m4_R_delta_char_not2_nonsq": {
+      "rank_dist": [
+        [
+          2,
+          96
+        ],
+        [
+          3,
+          2304
+        ]
+      ],
+      "rows": 4,
+      "cols": 4
+    }
+  },
+  "11": {
+    "case3_D1": {
+      "rank_dist": [
+        [
+          2,
+          1330
+        ],
+        [
+          4,
+          13310
+        ]
+      ],
+      "rows": 4,
+      "cols": 4,
+      "pf_plane_det_squareclass": 0
+    },
+    "case3_R_delta_char_not2_sq": {
+      "rank_dist": [
+        [
+          2,
+          1220
+        ],
+        [
+          4,
+          13420
+        ]
+      ],
+      "rows": 4,
+      "cols": 4,
+      "pf_plane_det_squareclass": 1
+    },
+    "case3_R_delta_char_not2_nonsq": {
+      "rank_dist": [
+        [
+          2,
+          1440
+        ],
+        [
+          4,
+          13200
+        ]
+      ],
+      "rows": 4,
+      "cols": 4,
+      "pf_plane_det_squareclass": -1
+    },
+    "alt_kind_m6": {
+      "rank_dist": [
+        [
+          3,
+          14640
+        ]
+      ],
+      "rows": 6,
+      "cols": 4
+    },
+    "alt_kind_m5_rank2": {
+      "rank_dist": [
+        [
+          2,
+          120
+        ],
+        [
+          3,
+          14520
+        ]
+      ],
+      "rows": 5,
+      "cols": 4
+    },
+    "alt_kind_m5_rank4": {
+      "rank_dist": [
+        [
+          3,
+          14640
+        ]
+      ],
+      "rows": 5,
+      "cols": 4
+    },
+    "alt_kind_m4_D0": {
+      "rank_dist": [
+        [
+          1,
+          10
+        ],
+        [
+          2,
+          1320
+        ],
+        [
+          3,
+          13310
+        ]
+      ],
+      "rows": 4,
+      "cols": 4
+    },
+    "alt_kind_m4_D1": {
+      "rank_dist": [
+        [
+          2,
+          120
+        ],
+        [
+          3,
+          14520
+        ]
+      ],
+      "rows": 4,
+      "cols": 4
+    },
+    "alt_kind_m4_R_delta_char_not2_sq": {
+      "rank_dist": [
+        [
+          3,
+          14640
+        ]
+      ],
+      "rows": 4,
+      "cols": 4
+    },
+    "alt_kind_m4_R_delta_char_not2_nonsq": {
+      "rank_dist": [
+        [
+          2,
+          240
+        ],
+        [
+          3,
+          14400
+        ]
+      ],
+      "rows": 4,
+      "cols": 4
+    }
+  }
+}

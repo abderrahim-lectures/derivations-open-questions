@@ -1,0 +1,62 @@
+=== BD-96 part 3 exact reproduction ===
+--- 1. Arbitrary-field proof checks (formulas, rank strata, tables, dualities) ---
+== A. Commutator component formulas over Z ==
+  D9a: basis commutator formulas over Z PASS
+  D9b: basis commutator formulas over Z PASS
+  P1: basis commutator formulas over Z PASS
+  P2: basis commutator formulas over Z PASS
+  P3: basis commutator formulas over Z PASS
+  P4: basis commutator formulas over Z PASS
+  P5: basis commutator formulas over Z PASS
+== B. Full quotient rank histograms, rank-one cones, T strata over F2/F3 ==
+  D9a F2: histogram [1, 2, 13, 50, 122, 68], rank-1 lines 2, T rank<=3 lines 6 (2 rank2 + 4 rank3) PASS
+  D9a F3: histogram [1, 4, 52, 342, 2364, 3798], rank-1 lines 2, T rank<=3 lines 6 (2 rank2 + 4 rank3) PASS
+  D9b F2: histogram [1, 1, 16, 52, 122, 64], rank-1 lines 1, T rank<=3 lines 6 (2 rank2 + 4 rank3) PASS
+  D9b F3: histogram [1, 2, 60, 360, 2412, 3726], rank-1 lines 1, T rank<=3 lines 6 (2 rank2 + 4 rank3) PASS
+  P1 F2: histogram [1, 7, 31, 119, 228, 126], rank-1 projective lines 7 = 2p+3 PASS
+  P1 F3: histogram [1, 18, 162, 1358, 7008, 11136], rank-1 projective lines 9 = 2p+3 PASS
+  P2--P5 F2/F3: histograms and rank-one cone counts match P1 PASS
+== C. Parameterized rank tables over F2,F3,F5 ==
+  D9a a=0 rank table p=2: PASS (32 parameter tuples)
+  D9a a=0 rank table p=3: PASS (243 parameter tuples)
+  D9a a=0 rank table p=5: PASS (200 parameter tuples)
+  D9a b=0 Case1 rank table p=2: PASS (16 parameter tuples)
+  D9a b=0 Case1 rank table p=3: PASS (81 parameter tuples)
+  D9a b=0 Case1 rank table p=5: PASS (100 parameter tuples)
+  D9a b=0 Case2 rank table p=2: PASS (8 parameter tuples)
+  D9a b=0 Case2 rank table p=3: PASS (27 parameter tuples)
+  D9a b=0 Case2 rank table p=5: PASS (50 parameter tuples)
+  D9b A1 rank table p=2: PASS
+  D9b A2 and B rank tables p=2: PASS
+  D9b A1 rank table p=3: PASS
+  D9b A2 and B rank tables p=3: PASS
+  D9b A1 rank table p=5: PASS
+  D9b A2 and B rank tables p=5: PASS
+== D. Poset dualities ==
+  D9a^op = D9c via [2, 1, 0, 3] PASS
+  D9b^op = D9b via [2, 1, 0, 3] PASS
+  P1^op = P5 via [2, 1, 0, 3, 4] PASS
+  P3^op = P4 via [2, 1, 0, 3, 4] PASS
+  P2^op = P2 via [2, 1, 0, 4, 3] PASS
+ALL BD-96 PART-3 PROOF CHECKS PASSED
+--- 2. D9a/D9b/D9c exact F_2 census ---
+D9a p 2 isoZ 187 selfcent 172 cands 32 strong_shifts 256 units 32 conj 32 inner_cands 32 normalizable 32 blocked 0 sec 1.631
+D9b p 2 isoZ 183 selfcent 183 cands 32 strong_shifts 256 units 32 conj 32 inner_cands 32 normalizable 32 blocked 0 sec 1.766
+D9c p 2 isoZ 187 selfcent 172 cands 32 strong_shifts 256 units 32 conj 32 inner_cands 32 normalizable 32 blocked 0 sec 1.489
+--- 3. D9a/D9b/D9c exact F_3 census ---
+D9a p 3 isoZ 877 selfcent 837 cands 243 strong_shifts 13122 units 3888 conj 243 inner_cands 243 normalizable 243 blocked 0 sec 36.354
+D9b p 3 isoZ 868 selfcent 868 cands 243 strong_shifts 13122 units 3888 conj 243 inner_cands 243 normalizable 243 blocked 0 sec 30.767
+D9c p 3 isoZ 877 selfcent 837 cands 243 strong_shifts 13122 units 3888 conj 243 inner_cands 243 normalizable 243 blocked 0 sec 17.077
+--- 4. P1--P5 exact F_2 census and constructive normalization ---
+P1 p=2: ambient=2295 abelian=207 selfcent=207 candidates=72 H1bad=0 H2bad=0 blocked=0 norm_ok=72 shifts_dim=14 strong_shifts=2048 units=32 conj=32 sec=0.246
+P2 p=2: ambient=2295 abelian=207 selfcent=207 candidates=72 H1bad=0 H2bad=0 blocked=0 norm_ok=72 shifts_dim=14 strong_shifts=2048 units=32 conj=32 sec=0.238
+P3 p=2: ambient=2295 abelian=207 selfcent=207 candidates=72 H1bad=0 H2bad=0 blocked=0 norm_ok=72 shifts_dim=14 strong_shifts=2048 units=32 conj=32 sec=0.247
+P4 p=2: ambient=2295 abelian=207 selfcent=207 candidates=72 H1bad=0 H2bad=0 blocked=0 norm_ok=72 shifts_dim=14 strong_shifts=2048 units=32 conj=32 sec=0.242
+P5 p=2: ambient=2295 abelian=207 selfcent=207 candidates=72 H1bad=0 H2bad=0 blocked=0 norm_ok=72 shifts_dim=14 strong_shifts=2048 units=32 conj=32 sec=0.246
+--- 5. P1--P5 exact F_3 census and constructive normalization ---
+P1 p=3: ambient=30208 abelian=928 selfcent=928 candidates=432 H1bad=0 H2bad=0 blocked=0 norm_ok=432 shifts_dim=14 strong_shifts=1417176 units=7776 conj=243 sec=6.701
+P2 p=3: ambient=30208 abelian=928 selfcent=928 candidates=432 H1bad=0 H2bad=0 blocked=0 norm_ok=432 shifts_dim=14 strong_shifts=1417176 units=7776 conj=243 sec=5.315
+P3 p=3: ambient=30208 abelian=928 selfcent=928 candidates=432 H1bad=0 H2bad=0 blocked=0 norm_ok=432 shifts_dim=14 strong_shifts=1417176 units=7776 conj=243 sec=5.685
+P4 p=3: ambient=30208 abelian=928 selfcent=928 candidates=432 H1bad=0 H2bad=0 blocked=0 norm_ok=432 shifts_dim=14 strong_shifts=1417176 units=7776 conj=243 sec=5.059
+P5 p=3: ambient=30208 abelian=928 selfcent=928 candidates=432 H1bad=0 H2bad=0 blocked=0 norm_ok=432 shifts_dim=14 strong_shifts=1417176 units=7776 conj=243 sec=5.536
+=== ALL BD-96 PART-3 REPRODUCTION CHECKS PASSED ===

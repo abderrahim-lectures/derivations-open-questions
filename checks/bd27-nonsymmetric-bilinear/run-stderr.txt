@@ -1,0 +1,4 @@
+p=2 total=8184
+p=2 total=4096 assoc=76
+p=3 total=531441 assoc=801
+WALL 313.40 s

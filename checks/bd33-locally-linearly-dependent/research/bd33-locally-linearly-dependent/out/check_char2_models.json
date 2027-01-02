@@ -1,0 +1,82 @@
+{
+  "GF(2)": {
+    "alt_kind_m4_R_delta_char2": {
+      "field": "GF(2)",
+      "dim": 4,
+      "rank_dist": [
+        [
+          3,
+          15
+        ]
+      ]
+    },
+    "case3_D2_t_char2": {
+      "field": "GF(2)",
+      "dim": 4,
+      "rank_dist": [
+        [
+          2,
+          7
+        ],
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    "case3_R_delta_char2": {
+      "field": "GF(2)",
+      "dim": 4,
+      "rank_dist": [
+        [
+          2,
+          5
+        ],
+        [
+          4,
+          10
+        ]
+      ]
+    }
+  },
+  "GF(4)": {
+    "alt_kind_m4_R_delta_char2": {
+      "field": "GF(4)",
+      "dim": 4,
+      "rank_dist": [
+        [
+          3,
+          255
+        ]
+      ]
+    },
+    "case3_D2_t_char2": {
+      "field": "GF(4)",
+      "dim": 4,
+      "rank_dist": [
+        [
+          2,
+          63
+        ],
+        [
+          4,
+          192
+        ]
+      ]
+    },
+    "case3_R_delta_char2": {
+      "field": "GF(4)",
+      "dim": 4,
+      "rank_dist": [
+        [
+          2,
+          51
+        ],
+        [
+          4,
+          204
+        ]
+      ]
+    }
+  }
+}

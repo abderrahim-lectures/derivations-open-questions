@@ -1,0 +1,1999 @@
+                                           Sums and products of two quadratic endomorphisms
+                                                of a countable-dimensional vector space
+                                                                        Clément de Seguins Pazzis∗†
+
+                                                                                 July 12, 2021
+
+
+
+
+arXiv:2107.04273v1 [math.RA] 9 Jul 2021
+                                                                                    Abstract
+                                                    Let V be a vector space with countable dimension over a ﬁeld, and
+                                                let u be an endomorphism of it which is locally ﬁnite, i.e. (uk (x))k≥0 is
+                                                linearly dependent for all x in V . We give several necessary and suﬃcient
+                                                conditions for the decomposability of u into the sum of two square-zero
+                                                endomorphisms. Moreover, if u is invertible, we give necessary and suﬃcient
+                                                conditions for the decomposability of u into the product of two involutions,
+                                                as well as for the decomposability of u into the product of two unipotent
+                                                endomorphisms of index 2. Our results essentially extend the ones that are
+                                                known in the ﬁnite-dimensional setting.
+                                                    In particular, we obtain that every strictly upper-triangular inﬁnite ma-
+                                                trix with entries in a ﬁeld is the sum of two square-zero inﬁnite matrices
+                                                (potentially non-triangular, though), and that every upper-triangular inﬁ-
+                                                nite matrix (with entries in a ﬁeld) with only ±1 on the diagonal is the
+                                                product of two involutory inﬁnite matrices.
+
+                                          AMS Classification: 15A23
+                                          Keywords: Decomposition, Square-zero endomorphisms, Involutions, Spaces with
+                                          countable dimension, Kaplansky invariants, Inﬁnite matrices.
+                                              ∗
+                                                Université de Versailles Saint-Quentin-en-Yvelines, Laboratoire de Mathématiques de Ver-
+                                          sailles, 45 avenue des Etats-Unis, 78035 Versailles cedex, France
+                                              †
+                                                e-mail address: dsp.prof@gmail.com
+
+
+
+
+                                                                                         1
+1     Introduction
+1.1    The problem
+Throughout, F denotes an arbitrary ﬁeld whose characteristic we denote by
+χ(F). Given a non-negative integer n, we denote by Mn (F) the algebra of all
+n by n matrices with entries in F. Given a vector space V over F, we denote
+by End(V ) the algebra of all endomorphisms of V , and by GL(V ) its group of
+invertible elements. Following the French convention, we denote by N the set of
+all non-negative integers.
+    Let A be an F-algebra. An element a ∈ A is called quadratic when it
+is annihilated by a polynomial of F[t] with degree 2. Among such elements
+are the square-zero elements (a2 = 0A ), the involutions (a2 = 1A ), the
+idempotent elements (a2 = a) and the unipotent elements of index 2
+((a − 1A )2 = 0A ).
+    Let p1 , . . . , pn be polynomials with degree 2 in F[t]. A (p1 , . . . , pn )-sum (re-
+spectively,
+      Pn a (p1 , . . . , pn )-product)Qin    A is an element x ∈ A that splits into
+                                           n
+x =     k=1 k a     (respectively, x  =    k=1 ak ) where ak ∈ A and pk (ak ) = 0 for
+all k ∈ [[1, n]]. Note that if x is a (p1 , . . . , pn )-sum (respectively, a (p1 , . . . , pn )-
+product) then every element of A that is conjugated to x is also a (p1 , . . . , pn )-
+sum (respectively, a (p1 , . . . , pn )-product).
+    In general, determining which elements of A are (p1 , . . . , pn )-sums or (p1 , . . . , pn )-
+products is an intractable problem. However, in matrix algebras, the solution is
+known in several interesting cases:
+
+    • For p1 = · · · = pn = t2 − t, the (p1 , . . . , pn )-products (i.e. the products of
+      n idempotents) in MN (F) have been determined by Ballantine [1];
+
+    • For p1 = · · · = pn = t2 − t, the (p1 , . . . , pn )-products (i.e. the products of
+      n involutions) in MN (F) have been determined by Gustafson, Halmos and
+      Radjavi [6] for n ≥ 4, and Djoković, Wonenburger, Hoﬀman and Paige
+      [4, 8, 21] for n = 2;
+
+    • For p1 = · · · = pn = t2 and n 6= 3, the (p1 , . . . , pn )-sums (i.e. the sums of n
+      square-zero matrices) in MN (F) have been determined by Wang, Wu and
+      Botha [20, 2].
+
+We also point to a recent classiﬁcation in MN (F) of all (p1 , p2 )-sums, and also
+to the one of all (p1 , p2 )-products [16] when p1 (0)p2 (0) 6= 0.
+
+
+                                              2
+    In the second half of the twentieth century, there have been comparable
+studies on the algebra of bounded operators of a Hilbert space (see [7, 11, 12, 20]).
+However, it is only very recently that serious results have been discovered for the
+algebra End(V ) of all endomorphisms of an infinite-dimensional vector space V .
+Let us cite an important result that combines theorems from [14, 15] (see also
+[3] and [17]) and [13]:
+
+Theorem 1.1. Let p1 , p2 , p3 , p4 be split polynomials of degree 2 in F[t]. Let V
+be an infinite-dimensional vector space. Then:
+
+(a) Every element of End(V ) is a (p1 , p2 , p3 , p4 )-sum.
+
+(b) If ∀i ∈ {1, 2, 3, 4}, pi (0) 6= 0, then every element of GL(V ) is a (p1 , p2 , p3 , p4 )-
+    product.
+
+     It can be shown that this result still holds if one allows at most two of the
+polynomials p1 , . . . , p4 to be irreducible over F, but we do not know if the result
+still holds with no restriction of irreducibility.
+     Better still, now we have a classiﬁcation of the (p1 , p2 , p3 )-sums (and of the
+(p1 , p2 , p3 )-products if p1 (0) p2 (0) p3 (0) 6= 0) when p1 , p2 , p3 are all split, among
+the endomorphisms that are not ﬁnite-rank perturbations of a scalar multiple of
+the identity (i.e. that are not of the form λ idV +w with λ ∈ F and w ∈ End(V )
+of ﬁnite rank). For the remaining endomorphisms of V , the classiﬁcation is prob-
+ably hopeless because it is deeply connected to corresponding open problems in
+the ﬁnite-dimensional case. However, in very speciﬁc instances the classiﬁca-
+tion is complete: sums of three square-zero elements of End(V ) are now well
+understood [14], as well as products of three involutions [13].
+     In the inﬁnite-dimensional setting, this essentially leaves us with the problem
+of decomposing an endomorphism into two quadratic summands or factors.
+     The aim of the present article is to obtain results in the most simple cases: the
+products of two involutions (as well as the twin case of products of two unipotent
+elements of index 2), and the sums of two square-zero elements. In the future,
+we plan to tackle more complicated situations, e.g. sums of two idempotents.
+
+   It is important ﬁrst to recall the known results in the ﬁnite-dimensional case.
+To this end, we need a useful concept:
+
+Definition 1.1. Let u ∈ End(V ). We say that u has the exchange property
+when there is a splitting V = V1 ⊕ V2 in which u(V1 ) ⊂ V2 and u(V2 ) ⊂ V1 .
+
+
+                                              3
+Remark 1. The exchange property is preserved in taking direct
+                                                        L sums of endo-
+morphisms. More precisely, let u ∈ End(V ), and let V =    Vi be a splitting
+                                                              i∈I
+in which each Vi is stable under u and the resulting endomorphism has the ex-
+change property. Then, for all i ∈ I, we choose aLsplitting Vi = L
+                                                                 Fi ⊕ Gi such
+that u(Fi ) ⊂ Gi and u(Gi ) ⊂ Fi , and we set F := Fi and G := Gi , so that
+                                                     i∈I            i∈I
+V = F ⊕ G, u(F ) ⊂ G and u(G) ⊂ F .
+Remark 2. The exchange property depends on u up to similarity. Remember
+that an endomorphism v of a vector space W is similar to u if and only if there
+                               ≃
+exists an isomorphism ϕ : V → W such that v = ϕ◦u◦ϕ−1 . If u has the exchange
+property, then we split V = E ⊕ F where u(E) ⊂ F and u(F ) ⊂ E; then, by
+setting E ′ := ϕ(E) and F ′ := ϕ(F ), we ﬁnd that W = E ′ ⊕ F ′ , v(E ′ ) ⊂ F ′ and
+v(F ′ ) ⊂ E ′ , and we conclude that v has the exchange property.
+   We are now ready to state the characterization of sums of two square-zero
+endomorphisms in the ﬁnite-dimensional case:
+Theorem 1.2 (Wang-Wu [20] and Botha [2]). Let V be a finite-dimensional
+vector space, and u ∈ End(V ). Then the following conditions are equivalent:
+ (i) u is the sum of two square-zero elements of End(V ).
+ (ii) The invariant factors of u are all even or odd (as polynomials).
+
+(iii) The endomorphism u has the exchange property.
+Moreover, if χ(F) 6= 2, these conditions are equivalent to:
+ (iv) u is similar to −u.
+    The next result requires that we deﬁne the (rectiﬁed) reciprocal polynomial
+of a monic polynomial p:
+Notation 1.2. Let p ∈ F[t] be a monic polynomial such that p(0) 6= 0. Denote
+by d the degree of p. Then we set
+
+                              p♯ := p(0)−1 td p(t−1 ),
+
+which we call the reciprocal polynomial of p.
+Theorem 1.3 (Djoković [4], Hoﬀman and Paige [8] and Wonenburger [21]). Let
+V be a finite-dimensional vector space, and u ∈ GL(V ). The following conditions
+are then equivalent:
+
+                                         4
+ (i) u is the product of two involutions.
+
+ (ii) u is similar to u−1 .
+
+(iii) The invariant factors of u are all quasi-palindromials, i.e. each one of
+      them p satisfies p♯ = p.
+
+   In the inﬁnite-dimensional case, there is no invariant factor to speak of, so
+the only sensible conjectures seem to be the following ones:
+
+Conjecture 1. Let V be an infinite-dimensional vector space, and u ∈ End(V ).
+Then, u is the sum of two square-zero endomorphisms of V if and only if u has
+the exchange property.
+    Moreover, if χ(F) 6= 2 then this condition is equivalent to having u similar
+to its opposite.
+
+Conjecture 2. Let V be an infinite-dimensional vector space, and u ∈ GL(V ).
+Then u is the product of two involutions in GL(V ) if and only if u is similar to
+its inverse.
+
+     Note that in any group the product of two involutions is conjugated to its
+inverse, but the converse is not true in general. Moreover, if u ∈ End(V ) has
+the exchange property then it is the sum of two square-zero endomorphisms and
+it is similar to its opposite. Assume indeed that V = V1 ⊕ V2 and u(V1 ) ⊂ V2
+and u(V2 ) ⊂ V1 . Denote by p1 (respectively, by p2 ) the projection of V on V1
+along V2 (respectively, on V2 along V1 ) then a := u p1 and b := u p2 have square
+zero and u = a + b. Moreover, one checks that −u = (p1 − p2 )u(p1 − p2 ) and
+(p1 − p2 )2 = idV . Hence, one of the main diﬃcult parts in Conjecture 1 consists
+in proving that the sum of two square-zero endomorphisms has the exchange
+property.
+
+1.2   Locally finite endomorphisms
+In this article, we will validate the above conjectures under rather stringent
+assumptions on V and u: we will assume that V has countable dimension and
+that u is locally ﬁnite:
+
+Definition 1.3. Let u be an endomorphism of a vector space V over F. This
+endows V with a structure of F[t]-module (so that t.x = u(x) for all x ∈ V ), and
+we denote by V u the resulting module. We say that u is locally finite whenever
+
+
+                                       5
+V u is a torsion module or, in other words, (uk (x))k∈N is linearly dependent over
+F for all x ∈ V . We say that u is locally nilpotent whenever ∀x ∈ V, ∃n ∈ N :
+un (x) = 0.
+    At this point, the reader might wonder why we choose to restrict the study
+to locally ﬁnite endomorphisms of countable-dimensional spaces. The reason is
+simple: in the ﬁnite-dimensional case, all the known proofs of Theorems 1.2 and
+1.3 involve a deep understanding of the conjugacy classes in the algebra End(V ).
+For example, they require at least the Jordan normal form of a nilpotent endo-
+morphism. In contrast, in the inﬁnite-dimensional case no clear understanding
+of the conjugacy classes is known beyond a very limited scope. The “locally
+ﬁnite+countable dimension” case is essentially the only one where there exists
+a sensible way of classifying the endomorphisms up to similarity.
+    Now we can state our main results:
+Theorem 1.4. Let V be a vector space with countable dimension, and u be a
+locally finite endomorphism of it. The following conditions are equivalent:
+ (i) u is the sum of two square-zero endomorphisms of V .
+
+ (ii) u has the exchange property.
+If in addition χ(F) 6= 2 then these conditions are equivalent to:
+(iii) u is similar to −u.
+Theorem 1.5. Let V be a vector space with countable dimension, and u be a
+locally finite automorphism of it. Then u is the product of two involutions in
+GL(V ) if and only if u is similar to its inverse.
+    We will also characterize the above properties in terms of the so-called Ka-
+plansky invariants of u (see Section 2 for a review of those invariants), which
+will lead to the following interesting special cases:
+Theorem 1.6. Let V be a vector space with countable dimension. Then every lo-
+cally nilpotent endomorphism of V is the sum of two square-zero endomorphisms
+of V .
+Theorem 1.7. Let V be a vector space with countable dimension, and u be a
+locally nilpotent endomorphism of V . Then idV +u is the product of two involu-
+tions of V , and it is also the product of two unipotent endomorphisms of index
+2.
+
+                                        6
+    These two results have interesting interpretations in terms of inﬁnite matri-
+ces. Let V be a vector space with infinite countable dimension. A column-ﬁnite
+matrix indexed over N and with entries in F is a family (ai,j )(i,j)∈N2 of elements
+of F such that {i ∈ N : ai,j 6= 0} is ﬁnite for all j ∈ N. This deﬁnes a vector
+space MCf (F), and it can be endowed with a structure of F-algebra by deﬁning
+the matrix product just like in the ﬁnite case. We denote by GLCf (F) its group
+of invertible elements.
+    Let B = (en )n∈N be a basis of V indexed over N. To every endomorphism
+                                                                        P         u
+of V , we assign the matrix MB (u) := (ui,j )(i,j)∈N2 in which u(ej ) = i∈N ui,j ei
+for all j ∈ N. This is a column-ﬁnite matrix, and the mapping u ∈ End(V ) 7→
+(ui,j )(i,j)∈N2 ∈ MCf (F) is easily shown to be an isomorphism of F-algebras.
+    Then one can prove the following results:
+
+   • An endomorphism u of V is locally nilpotent if and only if there exists
+     a basis B = (en )n∈N of V such that MB (u) = (ui,j ) is strictly upper-
+     triangular, i.e. ui,j = 0 for all i ≥ j.
+
+   • An endomorphism u of V is locally ﬁnite if and only if there exists a basis
+     B = (en )n∈N of V such that MB (u) = (ui,j ) is block upper-triangular, i.e.
+     there exists an increasing sequence (ni )i∈N of non-negative integers such
+     that, for all i ∈ N, for all k > ni+1 and all l ≤ ni , one has uk,l = 0.
+
+   In particular, Theorems 1.6 and 1.7 yield the following results, where we
+denote by IN the unity of the ring MCf (F):
+
+Theorem 1.8. Let A be a strictly upper-triangular matrix of MCf (F). Then A
+is the sum of two square-zero elements of MCf (F).
+
+Theorem 1.9. Let A be a strictly upper-triangular matrix of MCf (F). Then
+IN + A is the product of two involutions in GLCf (F).
+
+   We will also obtain the following result:
+
+Theorem 1.10. Let U be an upper-triangular matrix of MCf (F) in which every
+diagonal entry equals 1 or −1. Then U is the product of two involutions in
+GLCf (F).
+
+    In [18], Theorem 1.8 was stated and given an incorrect proof: this claim was
+later retracted [19]. In the appendix of the present article, we shall explain why
+the approach taken in [18] is hopeless.
+
+
+                                        7
+    The remainder of the article is structured as follows: in Section 2, we recall
+all the results on Kaplansky invariants that are necessary for our proofs. The
+next two sections are devoted to technical results that are used in the proofs of
+Theorems 1.4 and 1.5: in Section 3, we review some basic results on the sum and
+the product of two quadratic elements of an algebra; in Section 4, we consider
+2 by 2 block operators and for speciﬁc types of such operators we prove various
+decomposability results (into the sum of two square-zero endomorphisms, or
+into the product of two involutions or of two unipotent operators of index 2).
+Theorems 1.4 and 1.5 are proved in Sections 5 and 6, respectively: there, for
+each decomposition problem we also give a characterization solely in terms of
+Kaplansky invariants. Finally, in Section 7, we characterize the products of two
+unipotent endomorphisms of index 2 among the locally ﬁnite endomorphisms of
+a countable-dimensional vector space.
+    In the appendix, we shall dissect the ﬂaws of the strategy undertaken in [18]
+to prove Theorem 1.6.
+
+
+2     A review of Kaplansky invariants of locally-finite
+      endomorphisms of countable dimensional spaces
+2.1   The decomposition into p-primary parts
+Let u be an endomorphism of a vector space V . Remember that V u denotes
+the F[t]-module (V, +, •) where the scalar multiplication • is deﬁned by p • x :=
+p(u)[x] for all p ∈ F[t] and all x ∈ V .
+    In general, the torsion of u is the submodule
+                           
+                 Tor(u) := x ∈ V : ∃r ∈ F[t] r {0} : r(u)[x] = 0
+
+of V u . Hence, u is locally ﬁnite if and only if V = Tor(u). Given a non-zero
+polynomial p ∈ F[t], the p-torsion of u is deﬁned as
+
+                              Torp (u) := Ker p(u).
+
+It is a submodule of V u .
+     We denote by Irr(F) the set of all monic irreducible polynomials of F[t].
+Given p ∈ Irr(F), the p∞ -torsion of u is deﬁned as
+                                                         [
+          Torp∞ (u) := x ∈ V : ∃n ∈ N : pn (u)[x] = 0 =
+                      
+                                                            Torpn (u).
+                                                           n∈N
+
+
+                                        8
+Again, it is a submodule of V u . Using Bézout’s theorem, we obtain
+                                       M
+                          Tor(u) =          Torp∞ (u).
+                                      p∈Irr(F)
+
+Hence, u is locally ﬁnite if and only if
+                                     M
+                               V =       Torp∞ (u).
+                                   p∈Irr(F)
+
+Given p ∈ Irr(F), we will say that u is p-primary when Torp∞ (u) = V i.e. when
+p(u) is locally nilpotent.
+     In any case, u stabilizes Torp∞ (u) and induces a p-primary endomorphism of
+it, called the p-primary part of u and denoted by up .
+
+2.2   Kaplansky invariants
+From now on, we ﬁx a set ∞ which is not an ordinal (say ∞ = {{∅}}). We also
+denote by ω1 the ﬁrst uncountable ordinal.
+   Let u ∈ End(V ). By transﬁnite induction, we deﬁne a non-increasing se-
+quence pα (V u ) of submodules of V u as follows:
+
+   • V0 := V ;
+
+   • For every ordinal α that has a predecessor, pα (V u ) := p(u) pα−1 (V u ) ;
+                                                                              
+
+                                             T β u
+   • For every limit ordinal α, pα (V u ) :=  p (V ).
+                                                 β<α
+
+The sequence pα (V u ) α terminates and we denote by p∞ (V u ) its ﬁnal value.
+                       
+
+    For every ordinal α, the quotient pα (V u )/pα+1 (V u ) has a natural structure
+of vector space over the residue ﬁeld F[t]/(p), and for this vector space structure
+the mapping p(u) induces a linear map
+
+                  pα (V u )/pα+1 (V u ) −→ pα+1 (V u )/pα+2 (V u ).
+
+We denote by κα (u, p) the dimension over F[t]/(p) of the kernel of that map:
+it is called the Kaplansky invariant of order α of u with respect to p. It
+can also  be interpreted as the   dimension of the quotient space Ker p(u) ∩
+pα (V u ) / Ker p(u) ∩ pα+1 (V u ) over F[t]/(p).
+
+
+                                         9
+    Finally, the intersection Ker p(u) ∩ p∞ (V u ) is a vector space over F[t]/(p)
+and we denote its dimension by κ∞ (u, p).
+    By induction, one shows that Ker p(u)∩pα (V u ) = Ker p(up ) ∩pα Torp∞ (u)up
+                                                                                  
+
+for every ordinal α, and we deduce that κ∞ (up , p) = κ∞ (u, p) for every ordinal
+α, as well as for α = ∞. Thus, u and its p-primary part up have the same
+Kaplansky invariants with respect to p.
+    Note ﬁnally that if V has countable dimension, then the sequence pα (V u ) α
+                                                                                
+
+terminates at some countable ordinal, and in particular κα (u, p) = 0 for every
+uncountable ordinal α. In particular, in the countable-dimensional setting we
+shall only consider the invariants κα (u, p) where α belongs to ω1 ∪ {∞}.
+
+2.3   The classification theorem
+Theorem 2.1 (Ulm-Mackey-Kaplansky, see [5, 9]). Let u, v be locally finite
+endomorphisms of vector spaces with countable dimension. Then u and v are
+similar if and only if
+
+                ∀p ∈ Irr(F), ∀α ∈ ω1 ∪ {∞}, κα (u, p) = κα (v, p).
+
+2.4   Adapted bases
+The following results are generally attributed to Zippin, who proved analogous
+statements in the theory of countably-generated torsion modules over Z (i.e.
+countably-generated abelian groups).
+
+Theorem 2.2 (Adapted basis theorem). Let p ∈ Irr(F) have degree d, and let u
+be a p-primary endomorphism of a countable-dimensional vector space V . Then
+there is a family (ei )i∈I of vectors of V that is adapted to u in the following
+sense:
+
+   • The family (uk (ei ))i∈I, 0≤k<d is a basis of the vector space V ;
+
+   • For all i ∈ I, either p(u).ei = 0 or p(u).ei = ej for some j ∈ I.
+
+   We will need the following special case:
+
+Theorem 2.3 (Adapted basis theorem for locally nilpotent endomorphisms).
+Let u be a locally nilpotent endomorphism of a countable-dimensional vector
+space V . Then there is a basis B of V such that u maps every vector of B to
+either a vector of B or the zero vector.
+
+
+                                        10
+   Finally, we need to identify the possible Kaplansky invariants for a p-primary
+endomorphism:
+
+Definition 2.1. Let (mα )α∈ω1 ∪{∞} be a family of countable cardinals. We say
+that it is admissible whenever it satisﬁes the following two conditions:
+
+ (i) The set {α ∈ ω1 : mα 6= 0} is countable.
+
+ (ii) For every ordinal α ∈ ω1 , if mα+k = 0 for all k ∈ N then mβ = 0 for every
+      ordinal β ∈ ω1 such that α ≤ β.
+
+Theorem 2.4. Let (mα )α∈ω1 ∪{∞} be a family of countable cardinals, and p ∈
+Irr(F). The following conditions are equivalent:
+
+ (i) There exists a vector space V with countable dimension, together with a
+     p-primary endomorphism u of V such that κα (u, p) = mα for all α ∈
+     ω1 ∪ {∞}.
+
+ (ii) The family (mα )α∈ω1 ∪{∞} is admissible.
+
+2.5   Some consequences on the similarity of locally finite endo-
+      morphisms
+Notation 2.2. Let λ ∈ F r {0}, and let p ∈ F[t] be monic with degree d. Then
+we set
+                           Hλ (p) := λ−d p(λt).
+
+Proposition 2.5. Let u ∈ End(V ) and let p ∈ Irr(F) and λ ∈ F r {0}. Set
+q := Hλ (p). Then κα (λu, p) = κα (u, q) for every α ∈ ω1 ∪ {∞}.
+
+Proof. Set v := λu. We note that p(v) = λd q(u) and λd 6= 0. Thus, by transﬁnite
+induction pα (V v ) = q α (V u ) for every ordinal α, and by taking the intersection
+we deduce that p∞ (V v ) = q ∞ (V u ). Moreover, Ker p(v) = Ker q(u).
+   Let α be an ordinal. The mapping
+
+                    pα (V v )/pα+1 (V v ) → pα+1 (V v )/pα+2 (V v )
+
+induced by p(v) is a non-zero scalar multiple of the mapping
+
+                    q α (V u )/q α+1 (V u ) → q α+1 (V u )/q α+2 (V u )
+
+
+
+                                            11
+induced by q(u). Hence, they have the same kernel, denoted by Wα . Since p
+and q have the same degree, which we denote by d, the dimension of Wα over F
+equals both d κα (v, p) and d κα (u, q), and hence κα (v, p) = κα (u, q) because d is
+a non-zero integer.
+   The case α = ∞ is dealt with likewise.
+
+Proposition 2.6. Let u ∈ GL(V ) and let p ∈ Irr(F) r {t}. Then κα (u−1 , p) =
+κα (u, p♯ ) for every α ∈ ω1 ∪ {∞}.
+Proof. Set v := u−1 and q := p♯ . Here p(v) = p(0) q(u) u−d = p(0) u−d q(u). By
+transﬁnite induction, one shows that for each ordinal α, the subspace pα (V u )
+is stable under u and that u induces an automorphism of it. Then, by another
+transﬁnite induction, one deduces that pα (V v ) = q α (V u ) for every ordinal α.
+Let α be an ordinal. The mapping
+
+                    pα (V v )/pα+1 (V v ) → pα+1 (V v )/pα+2 (V v )
+
+induced by p(v) is the composite of the mapping
+
+                    q α (V u )/q α+1 (V u ) → q α+1 (V u )/q α+2 (V u )
+
+induced by q(u) and of the automorphism of q α+1 (V u )/q α+2 (V u ) induced by
+p(0)u−d , and hence they have the same kernel. Like in the proof of Proposition
+2.5, we use the observation that deg(q) = deg(p) to conclude that κα (u−1 , p) =
+κα (u, q). The case α = ∞ is dealt with similarly.
+
+   Using Kaplansky’s theorem, we deduce the following two corollaries:
+Corollary 2.7. Let V be a vector space with countable dimension, and u ∈
+End(V ) be locally finite. The following conditions are equivalent:
+ (i) u is similar to −u.
+                                                                           
+ (ii) For every polynomial p ∈ Irr(F), one has ∀α ∈ ω1 ∪ {∞}, κα u, H−1 (p) =
+      κα (u, p).
+Corollary 2.8. Let V be a vector space with countable dimension, and u ∈
+GL(V ) be locally finite. The following conditions are equivalent:
+ (i) u is similar to u−1 .
+ (ii) For every polynomial p ∈ Irr(F) r {t}, one has ∀α ∈ ω1 ∪ {∞}, κα (u, p♯ ) =
+      κα (u, p).
+
+                                            12
+2.6   Additional technical results
+Let p ∈ Irr(F), and let u ∈ End(V ) be p-primary. Let α be an ordinal. Remember
+that κα (u, p) is deﬁned as the dimension over K := F[t]/(p) of the kernel of the
+K-linear map
+                    pα (V u )/pα+1 (V u ) −→ pα+1 (V u )/pα+2 (V u )
+induced by p(u).
+
+Lemma 2.9. Let p ∈ Irr(F), and let u ∈ End(V ) be p-primary. Let k be a
+positive integer. Let α be an ordinal. Denote by d the degree of p. Then the
+kernel of the F-linear map
+
+                   pα (V u )/pα+k (V u ) −→ pα+1 (V u )/pα+k+1 (V u )
+
+induced by p(u) has its dimension over F equal to
+                                                k−1
+                                                X
+                                          d           κα+j (u, p).
+                                                j=0
+
+   To prove this result, we will use the following basic result:
+
+Lemma 2.10 (Exact sequence lemma). In the category of finite-dimensional
+vector spaces over F, let
+                                                u1               v1
+                       {0}       / A1                / B1            / / C1      / {0}
+                                            
+
+                                 a                           b                c
+                                                                       
+                       {0}       / A2               / B2            / / C2      / {0}
+                                                u2               v2
+
+be a commutative diagram in which the horizontal sequences are exact and the
+vertical morphism a is surjective. Then
+
+                         dim Ker b = dim Ker a + dim Ker c.
+
+Proof. This is a special case of the snake lemma (Lemma 9.1, chapter III of [10]).
+By this lemma, there is an exact sequence
+                   u         v
+   {0} → Ker a →0 Ker b →
+                        0
+                          Ker c → A2 / Im a → B2 / Im b → C2 / Im c → {0}
+
+
+
+                                                       13
+in which u0 and v0 are induced by u1 and v1 , respectively. Since a is surjective,
+this yields an exact sequence
+                                                    u0                  v0
+                      {0}             / Ker a          / Ker b             / / Ker c     / {0} .
+
+From this observation, the result follows immediately.
+
+Proof of Lemma 2.9. We prove the result by induction on k. The case k = 1 is
+obvious. Assume that k > 1. Then we apply Lemma 2.10 to the commutative
+diagram
+
+ pα+1 (V u )/pα+k+1 (V u )                     / pα (V u )/pα+k+1 (V u )                 / / pα (V u )/pα+1 (V u )
+                                  
+
+                  a                                                 b                                      c
+                                                                                                     
+ pα+2 (V u )/pα+k+2 (V )     u             / pα+1 (V u )/pα+k+2 (V u )                 / / pα+1 (V u )/pα+2 (V u )
+
+in which the horizontal morphisms are the canonical ones, and the vertical mor-
+phisms are all induced by p(u). However dimF Ker c = d κα (u, p), and by induc-
+                   k−1
+                    P
+tion dimF Ker a = d κ(α+1)+j (u, p). Hence,
+                            j=0
+
+                                                     k
+                                                     X
+                                       dimF Ker b = d κα+j (u, p).
+                                                             j=0
+
+
+
+
+    Remember that the dimension of the kernel of the composite of two surjective
+linear maps equals the sum of the dimensions of the kernels of the said maps.
+By induction, this leads to the following result:
+Lemma 2.11. Let p ∈ Irr(F), and let u ∈ End(V ) be p-primary. Let k and l
+be positive integers. Let α be an ordinal. Denote by d the degree of p. Then the
+kernel of the F-linear map
+
+                       pα (V u )/pα+k (V u ) −→ pα+l (V u )/pα+k+l (V u )
+
+induced by p(u)l has its dimension equal to
+
+                                                X   k−1
+                                                l−1 X
+                                            d             κα+i+j (u, p).
+                                                i=0 j=0
+
+
+                                                           14
+3    A review of basic results on quadratic elements
+Let p ∈ F[t] be monic with degree 2. The trace of p, denoted by tr(p), is deﬁned
+as the opposite of the coeﬃcient of p on t (it is the sum of the roots of p, counted
+with multiplicities). Let A be an F-algebra, and let a ∈ A satisfy p(a) = 0. Then
+                                                   
+                  a tr(p) 1A − a = tr(p) 1A − a a = p(0) 1A ,
+
+and we set
+                                  a⋆ := tr(p) 1A − a,
+called the p-conjugate of a. In particular, if p(0) 6= 0 then a is invertible and
+a⋆ = p(0) a−1 .
+
+Lemma 3.1 (Basic commutation lemma, lemma 1.1 of [16]). Let A be an F-
+algebra, and let p, q be monic polynomials with degree 2 in F[t]. Let (a, b) ∈ A2
+satisfy p(a) = q(b) = 0, and denote by a⋆ and b⋆ the p-conjugate of a and the
+q-conjugate of b, respectively. Then both a and b commute with ab⋆ + ba⋆ .
+
+Corollary 3.2. Let a and b be square-zero elements of an F-algebra. Set u :=
+a + b. Then a and b commute with u2 .
+
+Proof. Indeed, here we take p = q = t2 and we have a⋆ = −a and b⋆ = −b, so a
+and b commute with ab + ba = u2 − a2 − b2 = u2 .
+
+Corollary 3.3. Let a and b be elements of an F-algebra A such that (a − 1A )2 =
+0 = (b − 1A )2 . Set u := ab. Then both a and b commute with u + u−1 .
+
+Proof. Here, we take p = q = (t−1)2 = t2 −2t+1 and we note that (b−1 −1A )2 =
+0, and that b = (b−1 )−1 = (b−1 )⋆ and a−1 = a⋆ . Hence, a and b−1 commute
+with ab + b−1 a−1 = u + u−1 , which yields the claimed result.
+
+
+4    Block operators
+Let V be a vector space. We deﬁne the canonical injections
+
+             i1 : x ∈ V 7→ (x, 0) ∈ V 2   and i2 : x ∈ V 7→ (0, x) ∈ V 2
+
+and the canonical projections
+
+             π1 : (x, y) ∈ V 2 7→ x ∈ V   and π2 : (x, y) ∈ V 2 7→ y ∈ V.
+
+                                          15
+The mapping
+                   
+                         2
+                   End(V ) −→ M
+                               " 2 (End(V ))            #
+                M:               π1 ◦ u ◦ i1 π1 ◦ u ◦ i2
+                   u
+                           7−→
+                                 π2 ◦ u ◦ i1 π2 ◦ u ◦ i2
+
+is easily shown to be an isomorphism of F-algebras.
+    Let a ∈ End(V ). We denote by K(a) the endomorphism of V 2 such that
+                                               
+                                           0 a
+                             M (K(a)) =           ,
+                                          idV 0
+
+and by L(a) the endomorphism of V 2 such that
+                                              
+                                       0 − idV
+                        M (L(a)) =               .
+                                      idV   a
+                                                                            2
+Lemma 4.1. Assume       χ(F) 6= 2. Let a ∈ End(V ), and set b ∈ End(V )
+                      that
+                    a 0
+such that M (b) =         . Then b has the exchange property.
+                    0 −a
+                                            
+Proof. Set W1 := (x, x) | x ∈ V and W2 := (x, −x) | x ∈ V . As    χ(F) 6= 2,
+                2
+one sees that V = W1 ⊕ W2 . Noting that b : (x, y) 7→ a(x), −a(y) , one checks
+that b(W1 ) ⊂ W2 and b(W2 ) ⊂ W1 .
+
+Lemma
+         4.2. Let a be an element of an F-algebra A. Then the matrix B :=
+  a 0
+            is the product of two involutions in M2 (A). Moreover, if a2 − 1A is
+  0 a−1
+invertible, then B is also the product of two unipotent elements of index 2 in
+M2 (A).
+
+Proof. Firstly, one sees that
+
+                                     0 1A 0 a−1
+                                           
+                          a 0
+                                 =                ,
+                          0 a−1     1A 0    a 0
+
+which proves the ﬁrst result.
+   Next, assume that a2 − 1A is invertible. Setting
+                                                
+                                    1A a − 1A
+                             T :=                  ,
+                                    1A a−1 − 1A
+
+                                      16
+one computes that T is invertible, that
+                                      −1                
+                  −1      −1       −1 a   − 1A −(a − 1A )
+                 T = (a − a)
+                                        −1A       1A
+
+and that
+                                          1A a + a−1 − 2.1A
+                                                           
+                                −1
+                            T        BT =                     .
+                                          1A a + a−1 − 1A
+Hence,
+                                                   1A a + a−1 − 2.1A
+                                                                  
+                                 1   0
+                   T   −1
+                            BT = A                                     ,
+                                 1A 1A              0       1A
+which is the product of two unipotent elements of index 2. We conclude that so
+is B.
+
+
+5      Sums of two square-zero endomorphisms
+5.1     Main results
+Our aim here is to characterize the sums of two square-zero endomorphisms
+among the locally ﬁnite endomorphisms of a vector space with countable dimen-
+sion. The main goal is to prove Theorem 1.4, in which the implications (ii) ⇒ (i)
+and (ii) ⇒ (iii) are already known. Combining this theorem with Corollary 2.7
+will yield the following characterization over ﬁelds with characteristic diﬀerent
+from 2:
+
+Corollary 5.1. Assume that χ(F) 6= 2. Let V be a vector space with count-
+able dimension, and u ∈ End(V ) be locally finite. The following conditions are
+equivalent:
+
+    (i) u is the sum of two square-zero endomorphisms of V .
+
+ (ii) u has the exchange property.
+
+(iii) u is similar to its opposite.
+                                                                          
+(iv) For every polynomial p ∈ Irr(F), one has ∀α ∈ ω1 ∪ {∞}, κα u, H−1 (p) =
+     κα (u, p).
+
+
+
+
+                                               17
+    Over ﬁelds with characteristic 2, conditions (iii) and (iv) in this corollary are
+always satisﬁed (and trivially so!), and hence it is also interesting to characterize
+sums of two square-zero endomorphisms in terms of Kaplansky invariants.
+    Remember that every ordinal α has a unique expression as the sum δ + k
+where δ is an ordinal with no predecessor and k ∈ N. We say that α is even when
+k is even, and odd otherwise. Here is our result for ﬁelds with characteristic 2:
+
+Theorem 5.2. Let V be a vector space with countable dimension. Assume that
+χ(F) = 2. Let u ∈ End(V ) be locally finite. Then the following conditions are
+equivalent:
+
+ (i) u is the sum of two square-zero endomorphisms of V .
+
+ (ii) u has the exchange property.
+
+(iii) For every non-even polynomial p ∈ Irr(F) r {t} and for every even ordinal
+      α, one has κα (u, p) = 0.
+
+    The remainder of this section is organized as follows: in Section 5.2, we
+prove that endomorphisms of very speciﬁc types have the exchange property,
+most notably the locally nilpotent ones, and we also compute the Kaplansky
+invariants of block operators of type K(a). Section 5.3 consists of a simple
+lemma on automorphisms that are the sum of two square-zero endomorphisms.
+The proofs of Theorems 1.4 and 5.2 are given in the next three sections: in
+Section 5.4, we prove the implication (i) ⇒ (ii), while the implication (iii) ⇒ (i)
+is proved in Section 5.5 for ﬁelds with characteristic diﬀerent from 2; ﬁnally, the
+proof of Theorem 5.2 is carried out in Section 5.6.
+
+5.2   From the exchange property to conditions on the Kaplansky
+      invariants
+We start with the case of a locally nilpotent endomorphism. Note that the
+following result implies Theorem 1.6.
+
+Lemma 5.3. Let u be a locally nilpotent endomorphism of a vector space V with
+countable dimension. Then u has the exchange property.
+
+Proof. We note that u is t-primary. By Theorem 2.3, we can take a basis (xk )k∈K
+of V such that, for all k ∈ K, the vector u(xk ) equals zero or some xl . For
+
+
+
+                                         18
+y ∈ V , denote by ν(y) the least integer p ≥ 0 such that up (y) = 0, and note that
+ν(u(y)) = ν(y) − 1 whenever y 6= 0. Set then
+
+                  V0 := span{xk | k ∈ K such that ν(xk ) is even
+
+and
+                  V1 := span{xk | k ∈ K such that ν(xk ) is odd .
+Clearly, V = V0 ⊕ V1 and the above remark shows that u(V0 ) ⊂ V1 and u(V1 ) ⊂
+V0 .
+
+   Next, we adapt the method to obtain the following result:
+
+Lemma 5.4. Let p ∈ Irr(F) be even, and let u be a p-primary endomorphism of
+a vector space V with countable dimension. Then u has the exchange property.
+
+Proof. Denote by d the degree of p (this is an even integer). By Theorem 2.2, we
+can take a basis (ui (xk ))0≤i<d,k∈K of V that is adapted to u. Then, we consider
+the subspaces
+
+                  V0 := span ui (xk ) | k ∈ K, 0 ≤ i < d, i even
+                              
+
+
+and
+                   V1 := span ui (xk ) | k ∈ K, 0 ≤ i < d, i odd .
+                             
+
+Obviously V = V0 ⊕ V1 and u maps V0 into V1 . It remains to prove that u maps
+V1 into V0 , and for this it suﬃces to see that ud (xk ) ∈ V0 for all k ∈ K. Let
+k ∈ K. On the one hand p(u)[xk ] ∈ V0 because p(u)[xk ] equals either the zero
+vector or some xl . On the other hand, as p is even we have
+                                                d
+                                               2
+                                                 −1
+                                               X
+                           d
+                         u (xk ) = p(u)[xk ] +     ai u2i (xk ),
+                                                i=0
+
+for some list a0 , . . . , a d −1 ∈ Fd/2 . On the right-hand side of that equality sits a
+                               
+                             2
+vector of V0 . We conclude that u(V1 ) ⊂ V0 , which shows that u has the exchange
+property.
+
+   Alternatively, the result can be obtained thanks to Kaplansky’s theorem, to
+Theorem 2.4 and to the next lemma, whose proof we leave to the interested
+reader:
+
+                                           19
+Lemma 5.5. Let p ∈ Irr(F) be even and let a ∈ End(V ). Set b := K(a) ∈
+End(V 2 ), and define q ∈ F[t] by p(t) = q(t2 ). Then q is irreducible over F.
+Moreover, if a is q-primary, then b is p-primary and, for every α, ordinal or ∞,
+
+                                  κα (b, p) = κα (a, q).
+
+Lemma 5.6. Assume that χ(F) = 2. Let p ∈ Irr(F) r {t} be non-even and let
+a ∈ End(V ). Set b := K(a) and define q ∈ F[t] by q(t2 ) = p(t)2 . Then q is
+irreducible over F. Moreover, if a is q-primary, then b is p-primary and, for
+every ordinal δ with no predecessor and every k ∈ N,
+
+                 κδ+2k+1 (b, p) = κδ+k (a, q)    and    κδ+2k (b, p) = 0.
+
+Finally,
+                                 κ∞ (b, p) = κ∞ (a, q).
+
+Proof of Lemma 5.6. Note that the deﬁnition of q is correct because F has char-
+acteristic 2. Denote by d the degree of p, and note that it is also the degree of
+q.
+     If q were reducible, then we could write q = q1 q2 for non-constant monic
+polynomials q1 and q2 , and hence by the irreducibility of p we would gather that
+q1 (t2 ) = p = q2 (t2 ), contradicting the assumption that p is non-even. Hence, q
+is irreducible.                                                            
+                                                                2     a 0
+     Assume from now on that a is q-primary. Since M (b) =                    , we see that
+                                                                      0 a
+                k              
+                q (a)       0
+M (p2k (b)) =              k      for all k ∈ N. For every vector (x1 , x2 ) ∈ V 2 , we can
+                   0      q (a)
+ﬁnd k ∈ N such that q k (a)[x1 ] = 0 = q k (a)[x2 ], and hence (x1 , x2 ) ∈ Ker p2k (b).
+It follows that b is p-primary.
+     Next, a transﬁnite induction shows that, for every ordinal δ with no prede-
+cessor and every integer k ∈ N,
+                                                             2
+                              pδ+2k ((V 2 )b ) = q δ+k (V a ) .
+
+Taking the intersection over all pairs (δ, k), we deduce that
+                                                    2
+                           p∞ (V 2 )b = (q ∞ (V a ) .
+                                      
+
+    Next, we compute κ∞ (b, p). Since p(b) induces a surjective endomorphism
+of p∞ (b)(V 2 ), it induces a surjective linear map from Ker p2 (b) ∩ p∞ (b)(V 2 ) to
+
+                                            20
+Ker p(b) ∩ p∞ (b)(V 2 ) whose kernel equals Ker p(b) ∩ p∞ (b)(V 2 ), and it follows
+that
+     h                        i         h                     i
+ dimF Ker p2 (b) ∩ p∞ (V 2 )n = 2 dimF Ker p(b) ∩ p∞ (V 2 )b = 2 d κ∞ (b, p).
+
+Clearly, the above expression of p2 (b) shows that
+                                                                  2
+                Ker p2 (b) ∩ p∞ (b)(V 2 ) = Ker q(a) ∩ q ∞ (a)(V )
+
+and hence
+      h                      i
+ dimF Ker p2 (b) ∩ p∞ (V 2 )b = 2 dimF Ker q(a) ∩ q ∞ (a)(V ) = 2 d κ∞ (a, q).
+                                                            
+
+
+It easily follows that κ∞ (b, p) = κ∞ (a, q) (one needs to discuss whether κ∞ (b, p)
+is ﬁnite or not).
+    Next, we compute the Kaplansky invariants of b as functions of those of a.
+First, let α be an ordinal. By Lemma 2.11, the dimension over F of the kernel
+of the linear map
+
+               pα (V 2 )b /pα+2 (V 2 )b −→ pα+2 (V 2 )b /pα+4 (V 2 )b
+                                                                   
+
+
+induced by p2 (b) equals
+                                                               
+                      d κα (b, p) + 2 κα+1 (b, p) + κα+2 (b, p) .
+
+     Next, let δ be an ordinal
+                            2 with no predecessor,      and k be an integer. Then 
+                                                                  2
+pδ+2k (V 2 )b = q δ+k (V a ) , pδ+2k+2 (V 2 )b = q δ+k+1 (V a ) and pδ+2k+4 (V 2 )b =
+                                              
+                  2
+  q δ+k+2 (V a ) . From the above expression of q 2 (b), we gather that the surjective
+                
+
+linear mapping
+
+        pδ+2k (V 2 )b /pδ+2k+2 (V 2 )b −→ pδ+2k+2 (V 2 )b /pδ+2k+4 (V 2 )b
+                                                                           
+
+
+induced by p2 (b) is equivalent1 to the direct sum of two copies of the surjective
+linear mapping
+
+               q δ+k (V a )/q δ+k+1 (V a ) −→ q δ+k+1 (V a )/q δ+k+2 (V a )
+   1
+     Two linear maps a : U1 → U2 and b : V1 → V2 are called equivalent when there exist
+                    ≃               ≃
+isomorphisms ϕ : U1 → V1 and ψ : U2 → V2 such that b = ψ ◦ a ◦ ϕ−1 .
+
+
+
+
+                                           21
+induced by q(a). From this, we deduce the identity
+            κδ+2k (b, p) + 2 κδ+2k+1 (b, p) + κδ+2k+2 (b, p) = 2 κδ+k (a, q).
+   Hence, in order to conclude it remains to prove that κδ+2k (b, p) = 0 for every
+ordinal δ with no predecessor and every k ∈ N. The main diﬃculty lies in the
+case when δ = k = 0, and the general case will be seen as an easy corollary of it.
+   To solve the case when δ = k = 0, we need to prove that the linear mapping
+                        V /p((V 2 )b ) −→ p((V 2 )b )/p2 ((V 2 )b )
+induced by p(b) is injective. So, let (x, y) ∈ V 2 be such that p(b)(x, y) ∈
+Im p(b)2 . We need to prove that (x, y) ∈ Im p(b). To this end, we split
+p = r(t2 ) + ts(t2 ) where r and s are polynomials. Since p 6= t and p is irre-
+ducible, we see that r 6= 0.
+   Next,
+                                                r(a)2 + as(a)2
+                                                                           
+              r(a) as(a)                 2                            0
+M (p(b)) =                   and M (p(b) ) =                                    .
+              s(a) r(a)                                0       r(a)2 + as(a)2
+Hence there exists x1 ∈ V such that
+                  r(a)[x] + (as(a))[y] = r(a)2 [x1 ] + (as(a)2 )[x1 ].
+    Next, we note that deg r < deg p. Since r 6= 0, we deduce that p does not
+divide r. Since a is p-primary, it follows from Bézout’s theorem that r(a) is an
+automorphism of V .
+    Setting x0 := x1 , we obtain
+                                                            
+                    r(a) x − r(a)[x0 ] = (as(a)) s(a)[x0 ] − y
+and hence
+                   x − r(a)[x0 ] = (as(a)) r(a)−1 (s(a)[x0 ] − y) .
+                                                                
+
+Setting y0 := r(a)−1 (s(a)[x0 ] − y), we derive that x = r(a)[x0 ] + (as(a))[y0 ].
+Besides, r(a)[y0 ] = s(a)[x0 ] − y leads to y = s(a)[x0 ] + r(a)[y0 ] because χ(F) = 2.
+Hence, (x, y) = p(b)(x0 , y0 ), and the claimed result ensues.
+    Now, we can conclude. Let δ be an ordinal with   no predecessor, and let k ∈ N.
+Set W := q δ+k (V a ). We know that pδ+2k (V 2 )b = W 2 . Applying the previous
+result, where we replace V with W and a with the p-primary endomorphism of
+W it induces, we obtain that the linear mapping
+        pδ+2k (V 2 )b /pδ+2k+1 (V 2 )b −→ pδ+2k+1 (V 2 )b /pδ+2k+2 (V 2 )b
+                                                                            
+
+induced by p(b) is injective, which leads to κδ+2k (b, p) = 0.
+
+                                            22
+5.3   Invertible sums of two square-zero operators
+Lemma 5.7. Let V be a vector space and let u ∈ GL(V ). Assume that u = a+ b
+for square-zero elements a, b of End(V ). Then E = Ker a ⊕ Ker b, Im a = Ker a
+and Im b = Ker b.
+
+Proof. Since u is bijective, we ﬁnd Ker a ∩ Ker b = {0} and Im a + Im b = V .
+Note also that Im a ⊂ Ker a and Im b ⊂ Ker b because a2 = b2 = 0. For all
+x ∈ Ker a, we split x = x1 + y1 for some x1 ∈ Im a and some y1 ∈ Im b, and
+then x − x1 ∈ Ker a ∩ Ker b, leading to x = x1 ∈ Ker a. Thus, Im a = Ker a, and
+likewise Im b = Ker b, leading to V = Ker a ⊕ Ker b.
+
+5.4   Proof of (i) ⇒ (ii) in Theorem 1.4
+Let u ∈ End(V ) be locally ﬁnite. Assume that u = a+b for some endomorphisms
+a, b of V such that a2 = b2 = 0. By Corollary 3.2, u2 commutes with a and b.
+We wish to prove that u has the exchange property.
+    Assume ﬁrst that u is an automorphism. By Lemma 5.7, we have V = Ker a⊕
+Ker b. Then, we see that u(Ker a) ⊂ Im b ⊂ Ker b, and u(Ker b) ⊂ Im a ⊂ Ker a.
+Hence, u has the exchange property.
+    Let us now come back to the general case. Let p ∈ Irr(F) r {t}. Set q :=
+H−1 (p). Then q is irreducible. Moreover, pq is obviously even, leading to pq =
+r(t2 ) for some r ∈ F[t]. Then (pq)(u)S= r(u2 ), and since a and b commute with
+u2 we obtain that a and b stabilize     Torrn (u2 ).
+                                       n∈N
+
+   • If q 6= p, then
+                         [
+                               Torrn (u2 ) = Torp∞ (u) ⊕ Torq∞ (u),
+                         n∈N
+
+      and hence Torp∞ (u) ⊕ Torq∞ (u) is stable under both a and b.
+
+   • If q = p, then
+                                      [                   [
+                       Torp∞ (u) =         Torp2n (u) =         Torrn (u2 ),
+                                     n∈N                  n∈N
+
+      and hence Torp∞ (u) is stable under both a and b.
+
+
+
+
+                                            23
+   The above arguments show that V ′ :=
+                                                 L
+                                                      Torp∞ (u) is stable under a
+                                         p∈Irr(F)r{t}
+and b, and it follows that the automorphism u′ of V ′ induced by u is the sum
+of two square-zero endomorphisms. By the case treated in the above, u′ has
+the exchange property. Finally, the endomorphism of Tort∞ (u) induced by u is
+locally nilpotent, so by Lemma 5.3 it has the exchange property. Using Remark
+1, we conclude that u has the exchange property.
+
+5.5   Proof of (iii) ⇒ (ii) in Theorem 1.4
+Assume that χ(F) 6= 2. Let u ∈ End(V ) be locally ﬁnite and similar to its
+opposite. We wish to prove that u has the exchange property. First of all, ut is
+locally nilpotent, and hence it has the exchange property.
+     Now let p ∈ Irr(F) r {t}. If p is even, we already know that up has the
+exchange property (see Lemma 5.4). Assume now that p is non-even. Set q :=
+H−1 (p). Since χ(F) 6= 2 and p is neither even nor odd, we get p 6= q. On the
+other hand, since u is similar to its opposite, we obtain that −uq is similar to up .
+Hence, the endomorphism up,q of Torp∞ (u) ⊕ Torq∞ (u) induced by     u is similar
+                                                            u    0
+to the endomorphism b of Torp∞ (u)2 such that M (b) = p               . By Lemma
+                                                             0 −up
+4.1, b has the exchange property, and hence so does up,q .
+     Finally, by writing Irr(F) as the union of the orbits of the involution p 7→
+H−1 (p), we apply Remark 1 to conclude that u has the exchange property.
+     The proof of Theorem 1.4 is now complete (remember that the implications
+(ii) ⇒ (i) and (ii) ⇒ (iii) have been proved in the end of Section 1.1).
+
+5.6   Proof of Theorem 5.2
+Throughout this section, we assume that χ(F) = 2. Let u ∈ End(V ) be locally
+ﬁnite.
+     Assume that u = a + b for some square-zero endomorphisms a and b of V .
+Let p ∈ Irr(F) r {t} be non-even. We wish to prove that κα (u, p) = 0 for every
+even ordinal α.
+     First of all, we reduce the situation to the one where u is p-primary. We write
+p(t)2 = q(t2 ) for some q ∈ Irr(F) (see Lemma 5.6). Since a and b commute with
+u2 , they also commute with q(u2 ) = p(u)2 , and hence they stabilize Torp∞ (u).
+Thus, up is the sum of two square-zero endomorphisms. Hence, in the remainder
+of the proof we can assume that u is p-primary.
+
+
+                                         24
+    Next, u is now an automorphism, and hence by Lemma 5.7 we have V =
+Ker a ⊕ Ker b, Im b = Ker b and Im a = Ker a. Hence, u induces an isomorphism
+u1 from Ker a to Ker b and an isomorphism u2 from Ker b to Ker a. Through the
+isomorphism (x, y) ∈ (Ker a)2 7→ x+u1 (y) ∈ V , we obtain that uis similar to the
+                                                     0     u2 ◦ u1
+endomorphism c of (Ker a)2 such that M (c) =                       . In particular,
+                                                  idKer a     0
+c is p-primary, so by Lemma 5.6 we ﬁnd that κα (c, p) = 0 for every even ordinal
+α. Hence, κα (u, p) = κα (c, p) = 0 for every even ordinal α.
+
+    Conversely, assume that κα (u, p) = 0 for every even ordinal α and every
+non-even polynomial p ∈ Irr(F) r {t}. We wish to prove that u has the exchange
+property. By Remark 1 and Lemma 5.3, it will suﬃce to prove that up has the
+exchange property for every p ∈ Irr(F) r {t}. This is already known for p even,
+by Lemma 5.4.
+    Let now p ∈ Irr(F) r {t} be non-even. Hence, κα (up , p) = κα (u, p) = 0 for
+every even ordinal α. Now, set mδ+k := κδ+2k+1 (u, p) for every ordinal δ with no
+predecessor and every k ∈ N. Set also m∞ := κ∞ (u, p). Since (κα (u, p))α∈ω1 ∪{∞}
+is admissible (see Section 2.4), it is clear that so is (mβ )β∈ω1 ∪{∞} . By Theorem
+2.4, there exists a vector space W with countable dimension together with a
+q-primary endomorphism v ∈ End(W ) such that κβ (v, q) = mβ for every β ∈
+ω1 ∪ {∞}. Using                                                          ′       2
+                 Lemma    5.6, we obtain that the endomorphism v of W such
+                   0    v
+that M (v ′ ) =             is p-primary and satisﬁes κα (v ′ , p) = κα (up , p) for all
+                 idW 0
+α ∈ ω1 ∪ {∞}. By Kaplansky’s theorem (Theorem 2.1) v ′ is similar to up . Yet, it
+is obvious that v ′ has the exchange property, and hence so does up , by Remark
+2.
+    We conclude that u has the exchange property.
+    Thus, the implications (i) ⇒ (iii) and (iii) ⇒ (ii) from Theorem 5.2 are
+proved. The implication (ii) ⇒ (i) was already known, and hence the proof of
+Theorem 5.2 is complete.
+
+
+6     Products of two involutions
+6.1    Main result
+The aim of the present section is to prove Theorem 1.5. In order to do so, we
+will prove a deeper result, in which products of two involutions are characterized
+in terms of Kaplansky invariants:
+
+
+                                          25
+Theorem 6.1. Let V be a vector space with countable dimension. Let u ∈
+GL(V ) be locally finite. The following conditions are equivalent :
+
+  (i) u is the product of two involutions in the group GL(V ).
+
+ (ii) u is similar to its inverse.
+
+(iii) For every p ∈ Irr(F) r {t} and every α ∈ ω1 ∪ {∞}, one has κα (u, p) =
+      κα (u, p♯ ).
+
+    Here, the equivalence between conditions (ii) and (iii) is known (see Corollary
+2.8), and the implication (i) ⇒ (ii) is known. Hence, it suﬃces to prove that
+condition (iii) implies condition (i). To this end, an important remark will be
+useful:
+                                             L
+Remark 3. Let u ∈ End(V ) and let V =           Vi be such that each Vi is stable
+                                                  i∈I
+under u, and denote by ui the resulting endomorphism of Vi . Let p1 , . . . , pn be
+polynomials in F[t]. Assume that each ui is a (p1 , . . . , pn )-product. Then u is a
+                                                                           (1)          (n)
+(p1 , . . . , pn )-product. Indeed, for each i ∈ I, we can choose a list (ai , . . . , ai ) ∈
+                                n
+                                Q (k)            (k)
+End(Vi )n such that ui =          ai and pk (ai ) = 0 for all k ∈ [[1, n]]; then, for all
+                           k=1
+                       (k)                                                            (k)
+k ∈ [[1, n]] we deﬁne a as the endomorphism of V              such that (a(k) )|Vi = ai     for
+                                                         n
+all i ∈ I, and we ﬁnd that pk (a(k) ) = 0 and u =            a(k) .
+                                                         Q
+                                                        k=1
+
+
+6.2    On locally unipotent operators
+The proof of Theorem 1.9 is partly based upon the following result:
+
+Lemma 6.2. Let V be a vector space with countable dimension, and let u ∈
+End(V ) be locally nilpotent and B be a basis (considered as a set) that is adapted
+to u (with respect to the polynomial p := t). Let v ∈ End(V ). Assume that
+for every vector x ∈ B, there is a non-zero scalar λx such that v(x) = λx u(x)
+modulo span(uk (x))k≥2 . Then v is similar to u.
+
+Proof. First of all, we check that v is locally nilpotent. Given x ∈ B, one proves
+by induction that v k (x) ∈ span(ui (x))i≥k+1 for all k ∈ N, and it follows that
+v k (x) = 0 for some k ∈ N. Since B generates V , this is enough to see that v is
+locally nilpotent.
+
+
+                                             26
+    Next, we reduce the situation to the one where λx = 1 for all x ∈ B, as
+follows. We set λ0 := 1. Then, we set
+                                   +∞
+                                   Y
+                           µx :=         λuk (x) ∈ F r {0}
+                                   k=0
+
+for all x ∈ B (which makes sense because uk (x) = 0 for large enough k). Note
+that λx µu(x) = µx for all x ∈ B.
+    We deﬁne Λ as the automorphism of V that maps x to µ−1     x .x for all x ∈
+B. Then one checks that v ′ := Λ−1 ◦ v ◦ Λ satisﬁes v ′ (x) = u(x) modulo
+span(uk (x))k≥2 for all x ∈ B. Since v ′ is similar to v, no generality is lost
+in assuming that
+
+               ∀x ∈ B,   v(x) = u(x) modulo           span(uk (x))k≥2 .       (1)
+
+    We shall prove that v has the same Kaplansky invariants as u, and the
+conclusion will then follow from Kaplansky’s theorem. To do so, we start by
+giving a somewhat explicit computation of the tα (V u ) and tα (V v ) submodules.
+Since B is adapted to u, the restriction of u to the set X := B ∪ {0} is a mapping
+f : X → X. By transﬁnite induction, we deﬁne a chain of subsets (f α (X))α
+(indexed over the ordinals) as follows:
+
+   • f 0 (X) = X;
+
+   • For every ordinal α with a predecessor, f α (X) = f (f α−1 (X));
+
+   • For every limit ordinal α, we put f α (X) =
+                                                  T β
+                                                     f (X).
+                                                      β<α
+
+We also deﬁne f ∞ (X) as the intersection of all the f α (X) sets (the sequence
+f α (X) α actually terminates).
+   A transﬁnite induction shows that
+
+                          ∀α, tα (V u ) = span(f α (X)).
+
+Next, we prove that, for every ordinal α,
+
+                            tα (V v ) = span(f α (X)).
+
+Let us start with the case α = 1. Firstly, v(x) ∈ Im u for all x ∈ B (by
+assumption (1)), and hence Im v ⊂ Im u. Next, let x ∈ B. Denote by ν the
+
+                                           27
+least integer k > 0 such that uk (x) = 0. By downward induction, let us prove
+that uk (x) ∈ Im v for all k ≥ 1. Obviously uk (x) ∈ Im v for all k ≥ ν. Now, let
+k ≥ 1 be such that ul (x) ∈ Im v for all l > k. Then v(uk−1 (x)) − u(uk−1 (x)) ∈
+span(ul (x))l≥k+1 ; combining this with the induction hypothesis, we obtain that
+uk (x) ∈ Im v. Hence, by induction u(x) ∈ Im v. Varying x yields the inclusion
+Im u ⊂ Im v, and we conclude that
+
+                             Im u = Im v = span(f (X)).
+
+    More generally, assume that, for some ordinal α, we have tα (V v ) = tα (V u ) =
+span(f α (X)). Applying the above line of reasoning to the endomorphisms of
+span(f α (X)) induced by u and v, respectively, we obtain that tα+1 (V v ) =
+tα+1 (V u ) = span(f α+1 (X)). Let α be a limit ordinal for which tβ (V v ) =
+tβ (V u ) = span(f β (X)) for every ordinal β < α. Taking the intersection, we
+deduce that tα (V v ) = tα (V u ) = span(f α (X)).
+    Hence, the claimed result is obtained by transﬁnite induction. By taking the
+intersection, we also obtain
+
+                        t∞ (V u ) = t∞ (V v ) = span(f ∞ (X)).
+
+   Next, we shall use those equalities, together with the assumptions on v, to
+prove that u and v have the same Kaplansky invariants. Let α be an ordinal.
+Note that tα (V u )/tα+1 (V u ) = tα (V v )/tα+1 (V v ). For x ∈ f α(X) r f α+1 (X), de-
+ﬁne [x]α as the class ofx in the quotient vector space span(f α (X))/ span(f α+1 (X)).
+Then the family [x]α x∈f α (X)rf α+1 (X) is a basis of span(f α (X))/ span(f α+1 (X)),
+i.e. of tα (V u )/tα+1 (V u ). Thus, assumption (1) yields that the linear map tα (V u )/tα+1 (V u ) −→
+tα+1 (V u )/tα+2 (V u ) induced by u is precisely the one induced by v. Hence,
+κα (u, t) = κα (v, t).
+     In order to conclude, it remains to prove that κ∞ (u, t) = κ∞ (v, t). For x ∈ B,
+denote by ν(x) the least integer k > 0 such that uk (x) = 0 (that is, f k (x) = 0).
+For k ∈ N∗ , denote by Bk the subset of f ∞ (X) r {0} consisting of the vectors x
+such that ν(x) = k. Thus, u maps Bk+1 onto Bk for all k ∈ N∗ . Note that both
+u and v vanish everywhere on B1 . For n ∈ N, set
+
+                             En := span(B1 ∪ · · · ∪ Bn ).
+
+Note that
+                                             n
+                                             M                      
+                  ∀n ∈ N, (Ker u) ∩ En =           Ker u ∩ span(Bk )
+                                             k=1
+
+
+                                          28
+and that
+                ∀n ∈ N r {0, 1}, ∀x ∈ En , v(x) − u(x) ∈ En−2 .              (2)
+    Next, we prove by induction that v maps En onto En−1 for all n ∈ N∗ . First
+of all, (2) shows that v maps En into En−1 . Next, let n ≥ 2 be such that v maps
+En onto En−1 . Let x ∈ span(Bn+1 ). Then v(x) = u(x)+z for some z ∈ En−1 . By
+induction, z = v(y) for some y ∈ En , and hence u(x) = v(x−y) and x−y ∈ En+1 .
+As u(span(Bn+1 )) = span(Bn ), this yields span(Bn ) ⊂ v(En+1 ), and by the
+induction hypothesis we conclude that En ⊂ v(En+1 ). Hence, v(En+1 ) = En .
+    Finally, we shall prove that
+
+                 ∀n ∈ N, dim(Ker u ∩ En ) = dim(Ker v ∩ En ).
+
+Fix n ∈ N r {0, 1}, and let x ∈ En belong to Ker v. We split x = y + z where
+y ∈ span(Bn ) and z ∈ En−1 . Then, v(x) = u(y) modulo En−2 by (1). Hence,
+u(y) ∈ En−2 ∩ span(Bn−1 ) = {0}. Conversely, let y ∈ span(Bn ) ∩ Ker u. Then
+v(y) = u(y) modulo En−2 , and hence v(y) ∈ En−2 . It follows that v(y) = v(z)
+for some z ∈ En−1 , and hence y − z ∈ En ∩ Ker v. Denoting by πn the projection
+of En on span(Bn ) along En−1 , we sum up our recent ﬁndings by the equality
+
+                      πn (Ker v ∩ En ) = Ker u ∩ span(Bn ).
+
+Hence, by the rank theorem
+
+       dim(Ker v ∩ En ) = dim πn (Ker v ∩ En ) + dim(Ker v ∩ En−1 )
+                                                 
+                        = dim Ker u ∩ span(Bn ) + dim(Ker v ∩ En−1 ).
+
+By induction, we deduce that
+
+                 ∀n ∈ N, dim(Ker v ∩ En ) = dim(Ker u ∩ En ).
+
+By taking the upper bounds (in cardinals), we conclude that
+
+                 dim(Ker v ∩ t∞ (V v )) = dim(Ker u ∩ t∞ (V u )),
+
+that is κ∞ (v, t) = κ∞ (u, t).
+    Hence, the t-primary endomorphisms u and v have the same Kaplansky
+invariants. By Kaplansky’s theorem, they are similar.
+
+   We are now ready to prove Theorem 1.7.
+
+
+                                       29
+Proof of Theorem 1.7. We choose a basis B that is adapted to u (we consider
+that B is a set). For x ∈ B ∪ {0}, we denote by ν(x) the least integer k ≥ 0 such
+that uk (x) = 0. We deﬁne two endomorphisms a and b of V as follows on the
+basis B: for all x ∈ B,
+        (                                           (
+          x            if ν(x) is odd                 x + u(x) if ν(x) is odd
+a(x) =                                  and b(x) =
+          −x + u(x) if ν(x) is even                   −x          if ν(x) is even.
+
+Noting that ν(u(x)) = ν(x) − 1 for all x ∈ B, one easily checks that a2 = idV
+and b2 = idV . Moreover, for all x ∈ B,
+                           (
+                             x − u(x) + u2 (x) if ν(x) is odd
+                (ab)(x) =
+                             x − u(x)          if ν(x) is even.
+
+Thus v := ab − idV satisﬁes the conditions in Lemma 6.2, and hence it is similar
+to u. It follows that idV +v is similar to idV +u, and hence idV +u is similar to
+a (t2 − 1, t2 − 1)-product. Hence, idV +u is a (t2 − 1, t2 − 1)-product.
+    The proof that idV +u is the product of two unipotent endomorphisms of
+index 2 is essentially similar, the only diﬀerence being that a and b are now
+deﬁned as follows: for all x ∈ B,
+         (                                           (
+            x         if ν(x) is odd                   x + u(x) if ν(x) is odd
+ a(x) =                                 and b(x) =
+            x + u(x) if ν(x) is even                   x          if ν(x) is even.
+
+It is easily seen that a and b are unipotent of index 2, and one uses Lemma 6.2
+to obtain that idV +u is similar to ab. We conclude that idV +u is the product
+of two unipotent endomorphisms of index 2.
+
+6.3   Results on block operators
+                                                                           
+                                                                     0 −1A
+Lemma 6.3. Let A be an F-algebra, and let a ∈ A. Set b :=                     ∈
+                                                                    1A   a
+M2 (A). Then, in the algebra M2 (A), the element b is the product of two involu-
+tions, and it is also the product of two unipotent elements of index 2.
+
+Proof. Set c := 2 1A − a. Let ε ∈ {1, −1}. Then
+                                                       
+                  1A −εc      1A     0      a − 1A a − 2 1A
+                                         =                    .
+                   0 ε 1A ε 1A ε 1A           1A      1A
+
+                                       30
+Setting                                     
+                                   1A 1A − a
+                              T :=             ,
+                                    0   1A
+we see that T is invertible and that
+                                            
+                              a − 1A a − 2 1A −1
+                         T                     T = b.
+                                1A      1A
+                                                 
+                        1A −ε c            1A    0
+One checks that both               and                are annihilated by the poly-
+                         0 ε 1A           ε 1A ε 1A
+nomial (t − 1)(t − ε). Taking ε = −1 (respectively, ε = 1), we deduce that b
+is conjugated to the product of two involutions (respectively, of two unipotent
+elements of index 2), and hence it is the product of two involutions (respectively,
+of two unipotent elements of index 2).
+
+Notation 6.1. Let p ∈ F[t] be monic with degree d. For δ ∈ F r {0}, we set
+
+                             Rδ (p) := td p(t + δt−1 ),
+
+which is a monic polynomial of degree 2d.
+
+   Note that Rδ (p)(0) 6= 0. One checks that, given monic polynomials p and q,
+
+                             Rδ (pq) = Rδ (p) Rδ (q),
+
+    In particular if Rδ (p) is irreducible then so is p.
+    Note that R1 (p) is a quasi-palindromial for every monic polynomial p ∈ F[t].
+A sort of converse statement holds (it is folklore and we do not give any detail
+of its proof):
+
+Lemma 6.4. Let p ∈ F[t] be a quasi-palindromial with no root in {1, −1}. Then
+p = R1 (q) for some monic polynomial q ∈ F[t].
+
+Corollary 6.5. Let p ∈ F[t] ∈ Irr(F) r {t + 1, t − 1} be such that p = p♯ . Then
+p = R1 (q) for some q ∈ Irr(F) r {t + 2, t − 2}.
+
+Proof of Corollary 6.5. Lemma 6.4 yields a monic polynomial q ∈ F[t] such that
+R1 (q) = p. Using one of the above remarks, we ﬁnd that q is irreducible.
+Noting that R1 (t + 2) = (t + 1)2 and R1 (t − 2) = (t − 1)2 , we conclude that
+q 6∈ {t + 2, t − 2}.
+
+
+                                        31
+Lemma 6.6. Let p ∈ Irr(F) r {t − 2, t + 2}, and let V be a vector space. Assume
+that q := R1 (p) is irreducible and let a ∈ End(V ) be p-primary. Then L(a) is
+q-primary and, for every α, either an ordinal or ∞,
+
+                             κα (L(a), q) = κα (a, p).
+
+Proof. Set b := L(a) and denote by d the degree of p. First of all, we ﬁnd that
+                                                 
+                               −1
+                                         a   idV
+                           M b      =
+                                        − idV  0
+
+and hence                                     
+                                           a 0
+                             M b + b−1 =
+                                      
+                                                 .
+                                           0 a
+It follows that
+                                                             
+                       p(a)  0         d        d    p(a)  0
+             M q(b) =               M (b ) = M (b )
+                         0   p(a)                      0   p(a)
+
+and, more generally,
+
+                        p(a)n                           p(a)n
+                                                                 
+                    n           0         nd       nd           0
+    ∀n ∈ N, M (q(b) ) =               M (b ) = M (b )                 .
+                          0   p(a)n                       0   p(a)n
+
+Since a is p-primary, it is clear from the last point that L(a) is q-primary.
+     Next, since b is q-primary and invertible, we see that b induces an auto-
+morphism of every linear subspace it stabilizes, in particular it maps bijectively
+q α ((V 2 )b ) onto itself for every ordinal α as well as for α = ∞. Then we prove
+by transﬁnite induction that for every ordinal α,
+                                                         2
+                                  q α (V 2 )b = pα (V a ) .
+                                             
+
+                                                                2
+Indeed, if this holds for some ordinal α, then bd maps pα (V a ) onto itself, and
+hence the above description of q(b) shows that
+                                                      2
+                        q(b) q α (V 2 )b = pα+1 (V a ) ,
+                                       
+
+
+that is                                              2
+                          q α+1 (V 2 )b = pα+1 (V a ) .
+                                       
+
+
+
+                                        32
+Moreover, if for some ordinal α with no predecessor, we have
+                                                      2
+                       ∀β < α, q β (V 2 )b = pβ (V a ) ,
+                                          
+
+then, by taking the intersection we deduce that
+                                                   2
+                            q α (V 2 )b = pα (V a ) .
+                                       
+
+Hence, this holds for every ordinal α, and by taking the full intersection we
+obtain that it holds for α = ∞ as well.
+                                    The linear map from q α (V 2 )b /q α+1 (V 2 )b to
+                                                                                 
+    Next, let  α be an ordinal.
+q α+1 (V 2 )b /q α+2 (V 2 )b induced by q(b) equals the composite of the linear map
+                             
+
+             u : q α (V 2 )b /q α+1 (V 2 )b −→ q α+1 (V 2 )b /q α+2 (V 2 )b
+                                                                         
+
+induced by p(b + b−1 ) with the automorphism of q α+1 (V 2 )b /q α+2 (V 2 )b in-
+                                                                                
+
+duced by bd . Hence, its kernel equals the one of u, and by the above expression
+of p(b + b−1 ) we deduce that u is equivalent to the direct product of two copies
+of the F-linear mapping
+                 v := pα (V a )/pα+1 (V a ) −→ pα+1 (V a )/pα+2 (V a )
+induced by p(a). Since deg q = 2d, this yields
+             2 d κα (b, q) = dimF Ker u = 2 dimF Ker v = 2 d κα (a, p),
+and we conclude that κα (b, q) = κα (a, q). The equality κ∞ (b, q) = κ∞ (a, q) is
+obtained in a similar fashion.
+
+6.4   Proof of Theorem 1.5
+Let V be a vector space with countable dimension, and let u ∈ GL(V ) be locally
+ﬁnite. We already know that if u is the product of two involutions then u is
+similar to its inverse. Moreover, we know from Corollary 2.8 that conditions (ii)
+and (iii) are equivalent in Theorem 1.5. In order to conclude, it suﬃces to prove
+that condition (iii) implies condition (i).
+    Hence, let us assume that κα (u, p) = κα (u, p♯ ) for every α ∈ ω1 ∪ {∞} and
+every p ∈ Irr(F)r {t}. We wish to prove that u is the product of two involutions.
+    First of all, ut−1 is the sum of the identity of Tor(t−1)∞ (u) and of a locally
+nilpotent endomorphism of it. By Theorem 1.7, it is the product of two involu-
+tions. Likewise, −ut+1 = ab for some involutions a and b of Tor(t+1)∞ (u), and
+hence ut+1 = (−a)b is the product of two involutions.
+
+                                          33
+    Let p ∈ Irr(F) r {t, t − 1, t + 1} be a quasi-palindromial. By Corollary 6.5,
+p = R1 (q) for some q ∈ Irr(F) r {t + 2, t − 2}. The sequence (κα (u, p))α∈ω1 ∪{∞}
+is admissible, and hence there exists a q-primary endomorphism w of a vector
+space W with countable dimension such that κα (w, q) = κα (u, p) for all α ∈
+ω1 ∪ {∞}. By Lemma 6.3, L(w) is p-primary and κα (L(w), p) = κα (w, q) for all
+α ∈ ω1 ∪ {∞}. Hence, Kaplansky’s theorem shows that L(w) is similar to up .
+Besides, Lemma 6.6 shows that L(w) is the product of two involutions, and we
+conclude that so is up .
+    Finally, let p ∈ Irr(F)r{t} be such that p♯ 6= p. In particular p 6∈ {t−1, t+1}.
+Combining our assumptions with Corollary 2.8, we ﬁnd that
+
+  ∀α ∈ ω1 ∪ {∞}, κα u−1      , p = κα (up♯ , p♯ ) = κα (u, p♯ ) = κα (u, p) = κα (up , p),
+                                
+                          p♯
+
+and hence u−1p♯
+                is similar to up . We deduce that up♯ is similar to (up )−1 , and we
+conclude that the endomorphism vp of Torp∞ (u) ⊕ Tor(p♯ )∞ (u) induced by u is
+                                               2
+similar to the endomorphism w of Torp∞ (u) such that
+                                                
+                                       up   0
+                               M (w) =             .
+                                       0 (up )−1
+
+Lemma 4.2 shows that w is the product of two involutions, and we conclude that
+so is vp .
+    Splitting Irr(F) r {t} into the orbits of the involution p ∈ Irr(F) r {t} 7→ p♯ ,
+we conclude by Remark 3 that u is the product of two involutions.
+
+6.5    Proof of Theorem 1.10
+Let M ∈ MCf (F) be an upper-triangular matrix whose diagonal entries equal
+1 or −1. Denote by u an associated endomorphism of a vector space V over F.
+Let p ∈ Irr(F) r {t, t − 1, t + 1}. Then p(1) 6= 0 and p(−1) 6= 0, and hence p(M )
+is upper-triangular with all diagonal entries non-zero. It follows that p(u) is an
+automorphism of V , and hence κα (u, p) = 0 for all α ∈ ω1 ∪ {∞}. Noting that
+(t − 1)♯ = t − 1 and (t + 1)♯ = t + 1, we deduce that u satisﬁes condition (iii)
+from Theorem 1.5. Hence, u is the product of two involutory automorphisms
+of V , and we conclude that M is the product of two involutions in the group
+GLCf (F).
+
+
+
+
+                                             34
+7      Products of two unipotent endomorphisms of index
+       2
+For ﬁelds of characteristic 2, unipotent elements of index 2 coincide with invo-
+lutions. Throughout this section, we will assume that the characteristic of F
+diﬀers from 2, and in that case we will characterize the automorphisms that are
+the product of two unipotent automorphisms of index 2.
+
+7.1     Main result
+Our aim here is to prove the following theorem.
+
+Theorem 7.1. Let V be a vector space with countable dimension. Assume
+that χ(F) 6= 2. Let u ∈ GL(V ) be locally finite. The following conditions are
+equivalent:
+
+    (i) u is the product of two unipotent endomorphisms of index 2.
+
+ (ii) u is similar to its inverse, and κα (u, t + 1) = 0 for every even ordinal
+      α ∈ ω1 .
+
+(iii) For every p ∈ Irr(F) r {t}, one has ∀α ∈ ω1 ∪ {∞}, κα (u, p) = κα (u, p♯ ),
+      and κα (u, t + 1) = 0 for every even ordinal α ∈ ω1 .
+
+    Here, the equivalence between conditions (ii) and (iii) is a straightforward
+consequence of Corollary 2.8. The diﬃculty lies in the equivalence between con-
+ditions (i) and (iii). We will actually prove that condition (iii) implies condition
+(i) (Section 7.3) and that condition (i) implies condition (ii) (Section 7.4).
+
+7.2     A lemma on block operators
+Lemma 7.2. Set p := t + 2 and let a ∈ End(V ). Then L(a) is (t + 1)-primary
+if and only if a is (t + 2)-primary. Moreover:
+
+    (i) For every ordinal δ with no predecessor and every integer k,
+
+           κδ+2k+1 (L(a), t + 1) = κδ+k (a, t + 2)   and   κδ+2k (L(a), t + 1) = 0.
+
+ (ii) One has
+                              κ∞ (L(a), t + 1) = κ∞ (a, t + 2).
+
+
+                                          35
+Proof. The strategy of proof is quite similar to the one of Lemma 5.6.
+   Set b := L(a). We note that
+
+                                (b + id)2 = b c = c b
+
+where                                                     
+                                  a + 2 idV          0
+                         M (c) :=                            .
+                                      0          a + 2 idV
+Noting that R1 (t + 2) = (t + 1)2 , one uses a similar line of reasoning as in the
+proof of Lemma 6.6 to obtain that L(a) is (t + 1)-primary if and only if a is
+(t + 2)-primary. Moreover, one proves by transﬁnite induction that for every
+ordinal δ with no predecessor and every k ∈ N,
+                                                           2
+                    (t + 1)δ+2k (V 2 )b = (t + 2)δ+k (V a ) .
+                                       
+
+
+By taking the intersection, we also obtain that
+                                                        2
+                      (t + 1)∞ (V 2 )b = (t + 2)∞ (V a ) .
+                                      
+
+
+    Next, we compute κ∞ (b, t+1). Since b+id induces a surjective endomorphism
+          ∞     2 b
+of (t + 1)  (V ) , it induces a surjective linear map from Ker(b + id)2 ∩ (t +
+   ∞    2 b                           ∞   2 b
+                                              
+1) (V ) to Ker(b + id) ∩ (t + 1) (V ) whose kernel equals Ker(b + id) ∩
+(t + 1)∞ (V 2 )b , and it follows that
+      h                               i         h                            i
+dimF Ker(b + id)2 ∩ (t + 1)∞ (V 2 )b = 2 dimF Ker(b + id) ∩ (t + 1)∞ (V 2 )b
+                                         = 2 κ∞ (b, t + 1).
+
+Clearly, the above expression of (b + id)2 shows that
+                                                                           2
+        Ker(b + id)2 ∩ (t + 1)∞ (V 2 )b = Ker(a + 2 idV ) ∩ (t + 2)∞ (V a )
+                                       
+
+
+and hence
+    h                               i       h                                 i
+dimF Ker(b + id)2 ∩ (t + 1)∞ (V 2 )b = 2 dimF Ker(a + 2 idV ) ∩ (t + 2)∞ (V a )
+                                         = 2 κ∞ (a, t + 2).
+
+It follows that κ∞ (b, t + 1) = κ∞ (a, t + 2).
+
+
+
+                                         36
+    Next, we compute the remaining Kaplansky invariants of b as functions of
+those of a. First of all, let α be an ordinal. By Lemma 2.11, the dimension over
+F of the kernel of the linear map
+  (t + 1)α (V 2 )b /(t + 1)α+2 (V 2 )b −→ (t + 1)α+2 (V 2 )b /(t + 1)α+4 (V 2 )b
+                                                                              
+
+induced by (b + id)2 equals
+                  κα (b, t + 1) + 2 κα+1 (b, t + 1) + κα+2 (b, t + 1).
+    Next, let δ be an ordinal with no predecessor, and k ∈ N. Then, for all
+i ∈ {0, 1, 2},
+                                                             2
+                 (t + 1)δ+2k+2i (V 2 )b = (t + 2)δ+k+i (V a ) .
+                                       
+
+The surjective linear mapping
+(t+1)δ+2k (V 2 )b /(t+1)δ+2k+2 (V 2 )b −→ (t+1)δ+2k+2 (V 2 )b /(t+1)δ+2k+4 (V 2 )b
+                                                                                
+
+induced by (b + id)2 has its kernel equal to the one of the surjective linear
+mapping induced by c, which is equivalent to the direct sum of two copies of the
+surjective linear mapping
+   (t + 2)δ+k (V a )/(t + 2)δ+k+1 (V a ) −→ (t + 2)δ+k+1 (V a )/(t + 2)δ+k+2 (V a )
+induced by a + 2 idV . From this, we deduce the identity
+   κδ+2k (b, t + 1) + 2 κδ+2k+1 (b, t + 1) + κδ+2k+2 (b, t + 1) = 2 κδ+k (a, t + 2).
+   Hence, in order to conclude it remains to prove that κδ+2k (b, t + 1) = 0 for
+every ordinal δ with no predecessor and every k ∈ N. Just like in the proof of
+Lemma 5.6, it suﬃces to do so in the special case when δ = k = 0.
+   Thus, we need to prove that the linear mapping
+             V /(b + id)((V 2 )b ) −→ (b + id)((V 2 )b )/(b + id)2 ((V 2 )b )
+induced by b + id is injective.
+   Let (x, y) ∈ V 2 be such that (b + id)(x, y) ∈ Im(b + id)2 . We need to prove
+that (x, y) ∈ Im(b + id). Set a′ := a + 2 idV . The assumption on (x, y) yields
+that x − y = a′ (z) for some z ∈ V . Setting y0 := −z, and x0 := y − a′ (y0 ) + y0 =
+y+a′ (z)−z = x−z, we gather that x = x0 −y0 and y = x−a′ (z) = x0 +a′ (y0 )−y0 ,
+that is (x, y) = (b + id)(x0 , y0 ). Thus, the claimed statement is proved. We
+conclude that κ0 (b, t + 1) = 0.
+   We deduce that κδ+2k (b, t + 1) = 0 for every ordinal δ with no predecessor
+and every k ∈ N, which completes the proof.
+
+                                           37
+7.3   Proof of (iii) ⇒ (i) in Theorem 7.1
+Let V be a vector space with countable dimension, and let u ∈ GL(V ) be
+locally ﬁnite. Assume that for every p ∈ Irr(F) r {t} and every α ∈ ω1 ∪ {∞},
+κα (u, p) = κα (u, p♯ ), and that for every even ordinal α ∈ ω1 , κα (u, t + 1) = 0.
+By Theorem 1.7, ut−1 is the product of two unipotent endomorphisms of index
+2. Let p ∈ Irr(F) r {t} be such that p 6= p♯ . In particular p 6∈ {t − 1, t + 1}.
+With the same line of reasoning as in the proof of Theorem 1.5, one ﬁnds that
+the endomorphism vp of Torp∞ (u) ⊕ Tor(p♯ )∞ (u) induced by u is similar to the
+                                                                     
+                                  2                       up     0
+endomorphism w of Torp∞ (u) such that M (w) =                           . Because p
+                                                           0 (up )−1
+is coprime with both t + 1 and t − 1, we see that w2 − id = (w − id)(w + id)
+is an automorphism. Hence, by Lemma 4.2, the matrix M (w) is the product of
+two unipotent elements of index 2 of M2 End(Torp∞ (u)) , and hence vp is the
+product of two unipotent endomorphisms of index 2 of Torp∞ (u) ⊕ Tor(p♯ )∞ (u).
+    Let p ∈ Irr(F) r {t − 1, t + 1} be such that p♯ = p. Then p = R1 (q) for
+some q ∈ Irr(F) r {t − 2, t + 2}. With the same line of reasoning as in the proof
+of Theorem 1.5, one ﬁnds a vector space W with countable dimension and a
+q-primary endomorphism w of W such that up is similar to L(w). Lemma 6.3
+shows that L(w) is the product of two unipotent endomorphisms of index 2 of
+W 2 , and hence up is the product of two unipotent endomorphisms of index 2.
+    Finally, for every α ∈ ω1 , write α = δ + k for some ordinal δ with no
+predecessor and some k ∈ N, and set
+
+                             mα := κδ+2k+1 (u, t + 1).
+
+Set also
+                               m∞ := κ∞ (u, t + 1).
+Clearly, (mα )α∈ω1 ∪{∞} is an admissible family of cardinals, and hence there
+is a vector space Z with countable dimension together with a (t + 2)-primary
+endomorphism z of Z such that mα = κα (z, t + 2) for all α ∈ ω1 ∪ {∞}. By
+combining Lemma 7.2 with Kaplansky’s theorem, we ﬁnd that ut+1 is similar to
+L(z). By Lemma 6.3 the endomorphism L(z) is the product of two unipotent
+endomorphisms of index 2, and hence so is ut+1 .
+    Since p ∈ Irr(F) 7→ p♯ ∈ Irr(F) is an involution, we combine the above results
+with Remark 3 to conclude that u is the product of two unipotent endomorphisms
+of index 2.
+
+
+                                        38
+7.4   Proof of (i) ⇒ (ii) in Theorem 7.1
+Let V be a vector space with countable dimension, and let u ∈ GL(V ) be
+locally ﬁnite. Assume that u = ab for some endomorphisms a, b of V such that
+(a − idV )2 = (b − idV )2 = 0.
+    First of all, we reduce the situation to the one where 1 is not an eigenvalue of
+u. Let p ∈ Irr(F) r {t − 1}. By Corollary 3.3, a and b commute with u + u−1 and
+hence they stabilize Ker R1 (q)[u] = Ker q(u + u−1 ) for each monic polynomial
+q ∈ F[t]. If p = p♯ then p = R1 (q) for some q ∈ Irr(F); by the above we see that
+a and b stabilize Ker R1 (q n ) = Torpn (u) for all n ∈ N, and we conclude that a
+and b stabilize Torp∞ (u). In particular, they stabilize Tor(t+1)∞ (u) and hence
+ut+1 is a (t − 1)2 , (t − 1)2 -product.
+    Assume now that p 6= p♯ . Then pp♯ = R1 (q) for some monic q ∈ F[t]. This
+time around, we see that a and b stabilize Ker R1 (q n ) = Torpn (u) ⊕ Tor(p♯ )n (u)
+for all n ∈ N, and hence they stabilize Torp∞ (u) ⊕ Tor(p♯ )∞ (u).
+    Finally, a and b stabilize Ker (u + u−1 )k = Ker(u + idV )2k for all k ∈ N,
+                                                 
+
+and hence they stabilize Tor(t+1)∞ (u).             L
+    It follows that a and b stabilize W :=                 Torp∞ (u). The induced
+                                             p∈Irr(F)r{t−1}
+endomorphisms aW and bW are unipotent of index 2, and aW bW is the endo-
+morphism of W induced by u. Hence, in order to prove that condition (ii) holds,
+it suﬃces to do so under the additional provision that u − idV is invertible.
+    So, from now on we assume that u − idV is invertible. Let us write u − idV =
+ab − idV = a(b − a−1 ) and note that b − idV and −(a−1 − idV ) have square zero.
+Hence, b − a−1 = (b − idV ) − (a−1 − idV ) is both invertible and the sum of two
+square-zero endomorphisms. Setting
+       V0 := Ker(a−1 − idV ) = Ker(a − idV ) and        V1 := Ker(b − idV ),
+we deduce from Lemma 5.7 that V = V0 ⊕ V1 , that a − idV = a(idV −a−1 )
+                                          ≃
+induces an isomorphism u1 : Ker(b − idV ) → Ker(a − idV ) (because a induces
+an automorphism of Ker(a − idV )), and b − idV induces an isomorphism u2 :
+              ≃
+Ker(a − idV ) → Ker(b − idV ). Then,
+                              (
+                               (V0 )2 −→ V
+                          ϕ:
+                               (x, y) 7−→ x + u2 (y)
+is an isomorphism of vector spaces and
+                                                                              
+     −1                    0 u1 u2           −1                       0         0
+M (ϕ ◦ (a − idV ) ◦ ϕ) =             and M (ϕ ◦ (b − idV ) ◦ ϕ) =                  .
+                           0   0                                    idV0        0
+
+                                        39
+Setting c := u1 u2 ∈ GL(V0 ), we deduce that
+                                                                      
+             −1              idV0   c    idV0          0      idV0 +c   c
+        M (ϕ ◦ u ◦ ϕ) =                                    =                 .
+                               0  idV0 idV0          idV0       idV0  idV0
+
+The matrix                                 
+                         idV0     −(idV0 +c)
+                    T :=                      ∈ M2 (End(V0 ))
+                           0         idV0
+is obviously invertible and
+                                                                 
+                         −1                −1       0     − idV0
+                  T M (ϕ      ◦ u ◦ ϕ) T        =                   .
+                                                  idV0   2 idV0 +c
+
+Hence, u is similar to L(2 idV0 +c). By Lemma 6.3, we deduce that u is the
+product of two involutions, and hence it is similar to its inverse.
+    It remains to consider the Kaplansky invariants    of u associated with the
+polynomial t + 1. Since ut+1 is a (t − 1)2 , (t − 1)2 -product, the above applies
+to it, which shows that ut+1 is similar to L(d) for some endomorphism d of a
+vector space with countable dimension. Hence, by Lemma 7.2, κα (u, t + 1) =
+κα (ut+1 , t + 1) = 0 for every even ordinal α ∈ ω1 . We conclude that u satisﬁes
+condition (ii) in Theorem 7.1.
+    This completes the proof of Theorem 7.1.
+
+
+A     Appendix. On decomposing a locally nilpotent en-
+      domorphism into the sum of two square-zero ones
+Theorem 1.7 was claimed in [18], but later the author retracted that claim. The
+incorrect proof that appeared in [18] relied upon a lemma (lemma 2.1 there)
+that can be restated as follows:
+
+     Every strictly upper-triangular matrix of MCf (F) is conjugated (in
+     the ring MCf (F)) to some matrix in which every row and column
+     contains at most one non-zero coeﬃcient.
+
+    Here, we shall prove that this statement is wrong. To this end we need sev-
+eral additional deﬁnitions. Let u be
+                                   T ann endomorphism of a vector space V . We
+deﬁne the core of u as Co(u) :=       u (V ).
+                                   n∈N
+We say that u is a finite Jordan cell with size n if there exists a basis
+
+                                           40
+(e1 , . . . , en ) of V such that u(ei ) = ei−1 for all i ∈ [[2, n]], and u(e1 ) = 0. In
+that case Co(u) = {0}.
+We say that u is an infinite Jordan cell if there exists a basis (en )n∈N of V such
+that u(en ) = en−1 for all n ∈ N r {0}, and u(e0 ) = 0. In that case Co(u) = V .
+     Now, we recall the following basic result:
+Proposition A.1. Assume that we have a splitting of u into a (potentiallyL
+infinite) direct sum of Jordan cells (finite or not): in other words V =   Vi
+                                                                                  i∈I
+where each subspace Vi is stable under u and the resulting endomorphism ui is
+a Jordan cell. Then u(Co(u)) = Co(u).
+                                    L            L
+Proof. We obviously have Co(u) =       Co(ui ) =   Vi where J is the set of all
+                                          i∈I          i∈J
+i ∈ I such that Vi is inﬁnite-dimensional. We conclude that
+                                 X           X
+                      u(Co(u)) =    u(Vi ) =   Vi = Co(u).
+                                    i∈J          i∈J
+
+
+
+
+   From there, we reprove the following known result:
+Proposition A.2. There exist a vector space V with countable dimension and
+an endomorphism u of V that is locally nilpotent and yet is not a direct sum of
+Jordan cells.
+Proof. Let s, t be independent indeterminates, and consider the subspace V of
+F[s, t] spanned by 1 = s0 t0 and the monomials of the form si tj where 0 ≤ i <
+j. Then, consider the endomorphism u of V deﬁned on that basis as follows:
+u(1) = 0, u(si tj ) = si−1 tj for all 0 < i < j, and u(tj ) = 1 for all j ∈ N r {0}.
+It is locally nilpotent because on the one hand u(1) = 0, and on the other hand
+ui+2 (si tj ) = 0 for all 0 ≤ i < j. One sees that for all n ∈ N, the range of un
+is spanned by 1 and the monomials si tj such that 0 ≤ i < j − n. It follows
+that Co(u) = Span(1), to the eﬀect that u(Co(u)) = {0} ( Co(u). Hence,
+Proposition A.1 shows that u is not a direct sum of Jordan cells.
+
+   Now, we can turn to the connection of the above with lemma 2.1 from [18].
+Here is a restatement of its ﬁrst part:
+
+      Let V be a vector space with inﬁnite countable dimension, and let
+      u ∈ End(V ) be locally nilpotent. Then u is represented, in some
+
+                                            41
+       basis of V , by a matrix in which every row and column contains at
+       most one non-zero coeﬃcient.
+
+    Note that the matrix from the conclusion is not claimed to be strictly upper-
+triangular.
+    We will show that the above statement is false, because of the following
+result:
+
+Proposition A.3. Let u be an endomorphism of a vector space V equipped with
+a basis (en )n∈N . Assume that u is locally nilpotent and that the matrix of u in
+(en )n∈N contains at most one non-zero coefficient in each one of its rows and
+columns. Then u is a direct sum of Jordan cells.
+
+    Hence, the logical consequence of lemma 2.1 from [18] would be that every
+locally nilpotent endomorphism of a countable-dimensional vector space is a
+direct sum of Jordan cells, contradicting Proposition A.2.
+
+Proof of Proposition A.3. We ﬁrst deﬁne a binary relation R on N as follows:
+iRj if and only if u(ej ) is a non-zero scalar multiple of ei . Since every column
+(respectively, row) of the matrix of u in (en )n∈N has at most one non-zero entry,
+we ﬁnd that, for all j ∈ N, there is at most one i ∈ N such that iRj (respectively,
+jRi).
+    Next, we deﬁne ∼ as the sharpest equivalence relation that implies R, i.e.
+given (x, y) ∈ N2 , one has x ∼ y if and only if there exists a chain (a0 , . . . , an )
+of elements of N (possibly with n = 0) such that x = a0 , y = an and, for all
+i ∈ [[0, n − 1]], ai Rai+1 or ai+1 Rai .
+    GivenL an equivalence class X for ∼, we set VX := Span(ek )k∈X . Hence
+V =          VX.
+      X∈N/∼
+     Now, let us ﬁx X ∈ N/ ∼. We will prove that u stabilizes X and the
+endomorphism of VX induced by u is a Jordan cell: this will complete the proof.
+     Some preliminary work is required on the structure of X. To start with,
+there is no sequence (an )n∈N ∈ NN such that an+1 Ran for all n ∈ N, because for
+such a sequence we would have by induction that un (ea0 ) is a non-zero scalar
+multiple of ean for all n ∈ N, contradicting the fact that u is locally nilpotent.
+In particular, in a chain (b0 , . . . , bn ) such that bi Rbi+1 for all i ∈ [[0, n − 1]], the
+bi ’s are pairwise distinct (otherwise we would have a subchain (bi , . . . , bj−1 , bj )
+with j > i and bi = bj , and the inﬁnite sequence (bj , bj−1 , . . . , bi , bj−1 , . . . , bi , . . . )
+
+
+
+                                                  42
+obtained by repeating the chain (bj , bj−1 , . . . , bi+1 ) ad libitum would satisfy the
+above assumption).
+    Now, because of the previous facts, there must be an element a0 ∈ X such
+that there is no b ∈ X with bRa0 . In particular, we have u(ea0 ) = 0. If there
+is some a1 ∈ X such that a0 Ra1 , we continue, otherwise we stop. If in the ﬁrst
+case there is some a2 ∈ X such that a1 Ra2 , then we continue, otherwise we stop.
+And so on. This leads to two possibilities:
+
+  (i) Either we end up with a ﬁnite sequence (a0 , . . . , ap ) ∈ X p+1 such that
+      ai Rai+1 for all i ∈ [[0, p − 1]], and no element x ∈ X satisﬁes xRa0 or
+      ap Rx.
+      In that case, using the ﬁrst remark after the deﬁnition of R, we see that
+      if an element x ∈ X satisﬁes either xRai or ai Rx for some i ∈ [[0, p]], then
+      x ∈ {a0 , . . . , ap }. Hence, by coming back to the deﬁnition of ∼, it follows
+      that X = {a0 , . . . , ap }. Moreover, we know from a previous remark that
+      the ai ’s are pairwiseQp       distinct. By induction, we deﬁne a ﬁnite sequence
+      (f0 , . . . , fp ) ∈ k=0 (Feak r {0}) such that f0 = ea0 and, for all i ∈ [[1, p]],
+      fi is the non-zero vector of Span(eai ) such that u(fi ) = fi−1 . Note that
+      (f0 , . . . , fp ) is a basis of VX and remember that u(f0 ) = 0. If follows that u
+      stabilizes VX and the induced endomorphism is a Jordan cell (of size p + 1).
+
+ (ii) Or we have an inﬁnite sequence (an )n∈N such that ai Rai+1 for all i ∈ N, and
+      no element x ∈ X satisﬁes xRa0 . Like in case (i), the ai ’s are then pairwise
+                 Q X = {an | n ∈ N}. By induction, we construct a sequence
+      distinct and
+      (fn )n∈N ∈ n∈N (Fean r {0}) such that f0 = ea0 and, for all n ∈ N r {0},
+      fn is the sole non-zero vector of Span(ean ) such that u(fn ) = fn−1 . Note
+      that u(f0 ) = 0. Hence, (fn )n∈N is a basis of VX , u stabilizes VX , and the
+      induced endomorphism is an inﬁnite Jordan cell.
+
+This completes the proof.
+
+    To ﬁnish, we give, in the formulation of [18], an explicit counterexample
+that corresponds to the example u from the proof of Proposition A.2. Using
+the notation from that proof, we denote by M ∈ MCf (F) the matrix of u in
+the basis (1, t, t2 , st2 , t3 , st3 , s2 t3 , . . . , tn , stn , . . . , sn−1 tn , . . . ). The matrix M can
+be easily computed: its column number 0 is zero, and for each j ∈ N r {0},
+its column number j contains exactly one non-zero entry, which equals 1 and
+is located on row number 0 if j = n(n+1)                 2     + 1 for some n ∈ N, and located on
+row number j − 1 otherwise. Interestingly, with the notable exception of the
+
+                                                    43
+ﬁrst one, each row of this matrix has at most one non-zero entry, so it is very
+close to satisfying the conclusion of lemma 2.1 of [18]! Note that M is strictly
+upper-triangular. However, u is not a direct sum of Jordan cells so we know
+from Proposition A.3 that it cannot be represented by a matrix in which every
+row and column contains at most one non-zero entry. Hence, M is conjugated
+to no such matrix.
+
+
+References
+[1] C. S. Ballantine, Products of idempotent matrices, Linear Algebra Appl. 19
+    (1967), 81–86.
+
+[2] J.D. Botha, Sums of two square-zero matrices over an arbitrary ﬁeld, Linear
+    Algebra Appl. 436 (2012), 516–524.
+
+[3] S. Breaz, Endomorphisms of free modules as sums of four quadratic endo-
+    morphisms, Linear Multilinear Algebra 66 (2018), 2215–2217.
+
+[4] D.Ž. Djoković, Products of two involutions, Arch. Math. (Basel) 18 (1967),
+    582–584.
+
+[5] L. Fuchs, Infinite Abelian Groups, Vol. 1, Pure and Applied Mathematics
+    36, Academic Press, 1970.
+
+[6] W.H. Gustafson, P.R. Halmos, H. Radjavi, Products of involutions, Linear
+    Algebra Appl. 13 (1976), 157–162.
+
+[7] P.R. Halmos, S. Kakutani, Products of symmetries, Bull. Amer. Math. Soc.
+    64 (1958), 77–78.
+
+[8] F. Hoﬀman, E.C. Paige, Products of two involutions in the general linear
+    group, Indiana Univ. Math. J. 20 (1971), 1017–1020.
+
+[9] I. Kaplansky, Inﬁnite Abelian Groups, University of Michigan Press, Ann
+    Arbor, 1954.
+
+[10] S. Lang, Algebra, third edition, Graduate Texts in Mathematics 211,
+    Springer Verlag, New York, 2002.
+
+[11] C. Pearcy, D. Topping, Sums of small numbers of idempotents, Michigan
+    Math. J. 14-4 (1967), 453–465.
+
+                                      44
+[12] H. Radjavi, The group generated by involutions, Proc. R. Ir. Acad. 81A
+    (1981), 9–12.
+
+[13] C. de Seguins Pazzis, Products of involutions of an inﬁnite-dimensional
+    vector space, Canadian J. Math. 73 (2021), 195–220.
+
+[14] C. de Seguins Pazzis, Sums of quadratic endomorphisms of an inﬁnite-
+    dimensional vector space, Proc. Edinburgh Math. Soc. 61 (2018), 437–447.
+
+[15] C. de Seguins Pazzis, Sums of three quadratic endomorphisms of an inﬁnite-
+    dimensional vector space, Acta Sci. Math. (Szeged) 83 (2017), 83–111.
+
+[16] C. de Seguins Pazzis, The sum and the product of two quadratic matrices,
+    preprint, arXiv: https://arxiv.org/abs/1703.01109, (2017).
+
+[17] Y. Shitov, Sums of square-zero endomorphisms of a free module, Linear
+    Algebra Appl. 507 (2016), 191–197.
+
+[18] R. Slowik, Sums of square-zero inﬁnite matrices, Linear Multilinear Algebra
+    64 (2016), 1760–1768.
+
+[19] R. Slowik, Corrigendum to “Sums of square-zero inﬁnite matrices”, Linear
+    Multilinear Algebra 66 (2018), 1277.
+
+[20] J.-H. Wang, P.Y. Wu, Sums of square-zero operators, Studia Math. 99
+    (1991), 115–127.
+
+[21] M.J. Wonenburger, Transformations which are products of two involutions,
+    J. Math. Mech. 65 (1966), 327–338.
+
+
+
+
+                                      45
+

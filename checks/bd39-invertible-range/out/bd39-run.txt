@@ -1,0 +1,21 @@
+=== BD-39 exact checks ===
+All arithmetic is exact over F_p, p in {2,3,5}.
+C1 p=2: pairs=16, zero_products=9, range_units=0, idempotents=2, orthogonal_idempotent_pairs=3, c^2=(0, 0, 1), c^3=(0, 0, 0)
+C1 p=3: pairs=81, zero_products=25, range_units=0, idempotents=2, orthogonal_idempotent_pairs=3, c^2=(0, 0, 1), c^3=(0, 0, 0)
+C1 p=5: pairs=625, zero_products=81, range_units=0, idempotents=2, orthogonal_idempotent_pairs=3, c^2=(0, 0, 1), c^3=(0, 0, 0)
+C2 p=2: mode=all_pairs, domain_size=16, zero_product_pairs=58, range_units=0, c^2=E03 nonzero, c^3=0
+C2 p=3: mode=all_pairs, domain_size=81, zero_product_pairs=417, range_units=0, c^2=E03 nonzero, c^3=0
+C2 p=5: mode=basis_pairs, domain_size=625, zero_product_pairs=None, range_units=0, c^2=E03 nonzero, c^3=0
+C3 p=2: mode=all_pairs, checked_pairs=256, zero_product_pairs=58, range_units=0, c=tI is a two-sided non-zero-divisor, det(T(X))=t^2 det(X)
+C3 p=3: mode=all_pairs, checked_pairs=6561, zero_product_pairs=417, range_units=0, c=tI is a two-sided non-zero-divisor, det(T(X))=t^2 det(X)
+C3 p=5: mode=basis_pairs, checked_pairs=16, zero_product_pairs=8, range_units=0, c=tI is a two-sided non-zero-divisor, det(T(X))=t^2 det(X)
+P1 p=2: A=F, B=FxF, T(x)=(x,0), range_units=0, c=(1,0) unit in N0 with inverse c, T=c*Phi
+P2 p=2: A=M2(F), B=dual numbers, T(1)=0, nonzero map, image^2=0, zero_product_pairs=58, range_units=0
+P3 p=2: A=M2(F), B=M2(F)x dual, c=(I,0) central idempotent, defect q(X)=(0,X12 eps) square-zero, cPhi kills it, range_units=0, zero_product_pairs=58
+P1 p=3: A=F, B=FxF, T(x)=(x,0), range_units=0, c=(1,0) unit in N0 with inverse c, T=c*Phi
+P2 p=3: A=M2(F), B=dual numbers, T(1)=0, nonzero map, image^2=0, zero_product_pairs=417, range_units=0
+P3 p=3: A=M2(F), B=M2(F)x dual, c=(I,0) central idempotent, defect q(X)=(0,X12 eps) square-zero, cPhi kills it, range_units=0, zero_product_pairs=417
+P1 p=5: A=F, B=FxF, T(x)=(x,0), range_units=0, c=(1,0) unit in N0 with inverse c, T=c*Phi
+P2 p=5: A=M2(F), B=dual numbers, T(1)=0, nonzero map, image^2=0, zero_product_pairs=4705, range_units=0
+P3 p=5: A=M2(F), B=M2(F)x dual, c=(I,0) central idempotent, defect q(X)=(0,X12 eps) square-zero, cPhi kills it, range_units=0, zero_product_pairs=4705
+ALL BD39 CHECKS PASSED

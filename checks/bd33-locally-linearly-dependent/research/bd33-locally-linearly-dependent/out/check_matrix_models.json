@@ -1,0 +1,152 @@
+[
+  {
+    "name": "alt_kind_m6",
+    "rows": 6,
+    "cols": 4,
+    "params": 4,
+    "dimension": 4,
+    "all_singular": true,
+    "LLD": true,
+    "Mx_x_zero": true,
+    "mode": "over_Q"
+  },
+  {
+    "name": "alt_kind_m5_rank2",
+    "rows": 5,
+    "cols": 4,
+    "params": 4,
+    "dimension": 4,
+    "all_singular": true,
+    "LLD": true,
+    "Mx_x_zero": true,
+    "mode": "over_Q"
+  },
+  {
+    "name": "alt_kind_m5_rank4",
+    "rows": 5,
+    "cols": 4,
+    "params": 4,
+    "dimension": 4,
+    "all_singular": true,
+    "LLD": true,
+    "Mx_x_zero": true,
+    "mode": "over_Q"
+  },
+  {
+    "name": "alt_kind_m4_D0",
+    "rows": 4,
+    "cols": 4,
+    "params": 4,
+    "dimension": 4,
+    "all_singular": true,
+    "LLD": true,
+    "Mx_x_zero": true,
+    "mode": "over_Q"
+  },
+  {
+    "name": "alt_kind_m4_D1",
+    "rows": 4,
+    "cols": 4,
+    "params": 4,
+    "dimension": 4,
+    "all_singular": true,
+    "LLD": true,
+    "Mx_x_zero": true,
+    "mode": "over_Q"
+  },
+  {
+    "name": "alt_kind_m4_R_delta_char_not2",
+    "rows": 4,
+    "cols": 4,
+    "params": 4,
+    "dimension": 4,
+    "all_singular": true,
+    "LLD": true,
+    "Mx_x_zero": true,
+    "mode": "over_Q"
+  },
+  {
+    "name": "alt_kind_m4_R_delta_char2",
+    "rows": 4,
+    "cols": 4,
+    "params": 4,
+    "dimension": 4,
+    "all_singular": true,
+    "LLD": true,
+    "Mx_x_zero": true,
+    "mode": "mod2"
+  },
+  {
+    "name": "case3_D1",
+    "rows": 4,
+    "cols": 4,
+    "params": 4,
+    "dimension": 4,
+    "fail_minor_rows": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "det": "a**4 + 2*a**2*b*d + b**2*d**2",
+    "all_singular": false,
+    "LLD": true,
+    "Mx_x_zero": false,
+    "mode": "over_Q"
+  },
+  {
+    "name": "case3_R_delta_char_not2",
+    "rows": 4,
+    "cols": 4,
+    "params": 4,
+    "dimension": 4,
+    "fail_minor_rows": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "det": "a**4 + 2*a**2*b*d + 2*a**2*c**2*delta + b**2*d**2 + 2*b*c**2*d*delta + c**4*delta**2",
+    "all_singular": false,
+    "LLD": true,
+    "Mx_x_zero": false,
+    "mode": "over_Q"
+  },
+  {
+    "name": "case3_D2_t_char2",
+    "rows": 4,
+    "cols": 4,
+    "params": 4,
+    "dimension": 4,
+    "fail_minor_rows": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "det": "a**4 - 2*a**2*b*d - 2*a**2*c**2*t + b**2*d**2 - 2*b*c**2*d*t + c**4*t**2",
+    "all_singular": false,
+    "LLD": true,
+    "Mx_x_zero": false,
+    "mode": "mod2"
+  },
+  {
+    "name": "case3_R_delta_char2",
+    "rows": 4,
+    "cols": 4,
+    "params": 4,
+    "dimension": 4,
+    "fail_minor_rows": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "det": "a**2*b**2 - 2*a**2*b*d + a**2*d**2 - 2*a*b**2*d*delta - 2*a*b*c**2 - 2*a*b*c*d + 2*a*b*d**2*delta - 2*a*c**2*d - 2*a*c*d**2 + b**2*d**2*delta**2 - 2*b*c**2*d*delta - 2*b*c*d**2*delta + c**4 + 2*c**3*d + c**2*d**2",
+    "all_singular": false,
+    "LLD": true,
+    "Mx_x_zero": false,
+    "mode": "mod2"
+  }
+]
+ALL_4x4_MODELS_OK

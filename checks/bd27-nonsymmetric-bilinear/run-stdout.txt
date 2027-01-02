@@ -1,0 +1,195 @@
+=== BD-27 exact checks (exact integer arithmetic, no floating point) ===
+
+[A] Certificate: A = F_3[S_3], dim 6 over F_3
+basis order: 0=(012)=e, 1=(021), 2=(102), 3=(120), 4=(201), 5=(210)
+associative=yes, unital=yes
+dim Z (uv=0 tensors) = 30 = 36-6, so A is zpd: yes
+dim J (uv=vu=0 tensors) = 26
+dim K = ker mu cap ker mu^op = 27
+defect dim K - dim J = 1
+explicit bilinear form f(e_i,e_j) (rows i, columns j):
+  0 0 0 1 2 0
+  0 0 2 0 0 1
+  0 2 0 0 0 1
+  2 0 0 1 0 0
+  0 0 0 0 0 0
+  0 0 0 0 0 0
+exhaustive check over all 531441 pairs: zero-product-both-ways pairs = 5265, violations = 0
+non-standard witness: f(e_3,e_0)=2 but f(e_0,e_3)=1 (any Phi(xy)+Psi(yx) has f(x,1)=f(1,x))
+tensor witness w in K\J: nonzero coordinates [(3, 2), (4, 2), (8, 1), (13, 1)]; f(w) = 1 != 0
+
+[B] Certificate: A = M_2(F_p[eps]/eps^2), dim 8, f(x,y)=tr(x_0 y_1)
+p=2: zpd=yes (dim Z=56=64-8), dim J=49, dim K=50, defect=1
+  f vanishes on J (exact spanning set): yes; f(1,eps E11)=1 != f(eps E11,1)=0 mod 2; exhaustive check on all 256^2 pairs: ok
+p=3: zpd=yes (dim Z=56=64-8), dim J=49, dim K=50, defect=1
+  f vanishes on J (exact spanning set): yes; f(1,eps E11)=1 != f(eps E11,1)=0 mod 3; exact J-span check (no pair enumeration over 3^16 pairs)
+
+[C] Census of all unital associative algebra tables
+dim 2 over F_2: tables=4, associative=4, zpd=1, zpd with defect>0=0, max defect among zpd=0
+dim 2 over F_3: tables=9, associative=9, zpd=3, zpd with defect>0=0, max defect among zpd=0
+dim 3 over F_2: tables=4096, associative=76, zpd=16, zpd with defect>0=0, max defect among zpd=0
+
+[D] Exact table: dim Z, dim J, dim K, defect, zpd (via analyze.cpp)
+M2(F2)                   p=2 n= 4 dimZ= 12 dimJ=  9 dimK=  9 defect=0 zpd=yes
+M2(F3)                   p=3 n= 4 dimZ= 12 dimJ=  9 dimK=  9 defect=0 zpd=yes
+M3(F2)                   p=2 n= 9 dimZ= 72 dimJ= 64 dimK= 64 defect=0 zpd=yes
+M3(F3)                   p=3 n= 9 dimZ= 72 dimJ= 64 dimK= 64 defect=0 zpd=yes
+T2(F2)                   p=2 n= 3 dimZ=  6 dimJ=  5 dimK=  5 defect=0 zpd=yes
+T2(F3)                   p=3 n= 3 dimZ=  6 dimJ=  5 dimK=  5 defect=0 zpd=yes
+T3(F2)                   p=2 n= 6 dimZ= 30 dimJ= 27 dimK= 27 defect=0 zpd=yes
+T3(F3)                   p=3 n= 6 dimZ= 30 dimJ= 27 dimK= 27 defect=0 zpd=yes
+kA2(F2)                  p=2 n= 3 dimZ=  6 dimJ=  5 dimK=  5 defect=0 zpd=yes
+kA2(F3)                  p=3 n= 3 dimZ=  6 dimJ=  5 dimK=  5 defect=0 zpd=yes
+kA3(F2)                  p=2 n= 6 dimZ= 30 dimJ= 27 dimK= 27 defect=0 zpd=yes
+kA3(F3)                  p=3 n= 6 dimZ= 30 dimJ= 27 dimK= 27 defect=0 zpd=yes
+F x T2 (F2)              p=2 n= 4 dimZ= 12 dimJ= 11 dimK= 11 defect=0 zpd=yes
+T2 x T2 (F2)             p=2 n= 6 dimZ= 30 dimJ= 28 dimK= 28 defect=0 zpd=yes
+F x M2 (F2)              p=2 n= 5 dimZ= 20 dimJ= 17 dimK= 17 defect=0 zpd=yes
+Tri(F,F^2,F) (F2)        p=2 n= 4 dimZ= 12 dimJ= 10 dimK= 10 defect=0 zpd=yes
+Tri(F,F^2,F) (F3)        p=3 n= 4 dimZ= 12 dimJ= 10 dimK= 10 defect=0 zpd=yes
+Q_2v_3a_112(F2)          p=2 n= 5 dimZ= 20 dimJ= 17 dimK= 17 defect=0 zpd=yes
+Q_2v_3a_121(F2)          p=2 n= 5 dimZ= 20 dimJ= 17 dimK= 17 defect=0 zpd=yes
+Q_3v_2a_Vout(F2)         p=2 n= 5 dimZ= 20 dimJ= 18 dimK= 18 defect=0 zpd=yes
+Q_3v_2a_Vin(F2)          p=2 n= 5 dimZ= 20 dimJ= 18 dimK= 18 defect=0 zpd=yes
+Q_3v_2a_chain(F2)        p=2 n= 5 dimZ= 20 dimJ= 18 dimK= 18 defect=0 zpd=yes
+Q_3v_2a_cycle2(F2)       p=2 n= 5 dimZ= 20 dimJ= 18 dimK= 18 defect=0 zpd=yes
+Q_2v_3a_112(F3)          p=3 n= 5 dimZ= 20 dimJ= 17 dimK= 17 defect=0 zpd=yes
+Q_2v_3a_121(F3)          p=3 n= 5 dimZ= 20 dimJ= 17 dimK= 17 defect=0 zpd=yes
+Q_3v_2a_Vout(F3)         p=3 n= 5 dimZ= 20 dimJ= 18 dimK= 18 defect=0 zpd=yes
+Q_3v_2a_Vin(F3)          p=3 n= 5 dimZ= 20 dimJ= 18 dimK= 18 defect=0 zpd=yes
+Q_3v_2a_chain(F3)        p=3 n= 5 dimZ= 20 dimJ= 18 dimK= 18 defect=0 zpd=yes
+Q_3v_2a_cycle2(F3)       p=3 n= 5 dimZ= 20 dimJ= 18 dimK= 18 defect=0 zpd=yes
+F2[S3]                   p=2 n= 6 dimZ= 29 dimJ= 26 dimK= 27 defect=1 zpd=no
+F3[S3]                   p=3 n= 6 dimZ= 30 dimJ= 26 dimK= 27 defect=1 zpd=yes
+M2(F2[x]/x^2)            p=2 n= 8 dimZ= 56 dimJ= 49 dimK= 50 defect=1 zpd=yes
+M2(F3[x]/x^2)            p=3 n= 8 dimZ= 56 dimJ= 49 dimK= 50 defect=1 zpd=yes
+M2(F2[x]/x^3)            p=2 n=12 dimZ=132 dimJ=121 dimK=123 defect=2 zpd=yes
+M2(F2[x]/x^4)            p=2 n=16 dimZ=240 dimJ=225 dimK=228 defect=3 zpd=yes
+M2(F2[x,y]/(x,y)^2)      p=2 n=12 dimZ=132 dimJ=121 dimK=123 defect=2 zpd=yes
+M2(F3[x,y]/(x,y)^2)      p=3 n=12 dimZ=132 dimJ=121 dimK=123 defect=2 zpd=yes
+T2(F2[eps]/eps^2)        p=2 n= 6 dimZ= 28 dimJ= 26 dimK= 28 defect=2 zpd=no
+T2(F3[eps]/eps^2)        p=3 n= 6 dimZ= 28 dimJ= 26 dimK= 28 defect=2 zpd=no
+4-point incidence algebras over F_2: 16 unlabeled posets
+I4_01 n= 4 dimZ= 12 dimJ= 12 dimK= 12 defect=0 zpd=yes
+I4_02 n= 5 dimZ= 20 dimJ= 19 dimK= 19 defect=0 zpd=yes
+I4_03 n= 6 dimZ= 30 dimJ= 28 dimK= 28 defect=0 zpd=yes
+I4_04 n= 7 dimZ= 42 dimJ= 39 dimK= 39 defect=0 zpd=yes
+I4_05 n= 6 dimZ= 30 dimJ= 28 dimK= 28 defect=0 zpd=yes
+I4_06 n= 7 dimZ= 42 dimJ= 39 dimK= 39 defect=0 zpd=yes
+I4_07 n= 6 dimZ= 30 dimJ= 28 dimK= 28 defect=0 zpd=yes
+I4_08 n= 7 dimZ= 42 dimJ= 39 dimK= 39 defect=0 zpd=yes
+I4_09 n= 8 dimZ= 56 dimJ= 52 dimK= 52 defect=0 zpd=yes
+I4_10 n= 8 dimZ= 56 dimJ= 52 dimK= 52 defect=0 zpd=yes
+I4_11 n= 9 dimZ= 72 dimJ= 67 dimK= 67 defect=0 zpd=yes
+I4_12 n= 7 dimZ= 42 dimJ= 39 dimK= 39 defect=0 zpd=yes
+I4_13 n= 8 dimZ= 56 dimJ= 52 dimK= 52 defect=0 zpd=yes
+I4_14 n= 9 dimZ= 72 dimJ= 67 dimK= 67 defect=0 zpd=yes
+I4_15 n= 9 dimZ= 72 dimJ= 67 dimK= 67 defect=0 zpd=yes
+I4_16 n=10 dimZ= 90 dimJ= 84 dimK= 84 defect=0 zpd=yes
+
+[E] Structure theorem checks in characteristic != 2 (F_3): skew solutions = D/E
+case                 dimA dimAA dimD dimE skewdim defect sym_total Vdim total_ok
+F3[S3]                  6     3    4    0       4      1         6    10 yes
+M2(F3)                  4     3    3    0       3      0         4     7 yes
+T2(F3)                  3     1    1    0       1      0         3     4 yes
+T3(F3)                  6     3    3    0       3      0         6     9 yes
+kA3(F3)                 6     3    3    0       3      0         6     9 yes
+Tri(F,F^2,F)(F3)        4     2    2    0       2      0         4     6 yes
+M2(F3[x]/x^2)           8     6    7    0       7      1         8    15 yes
+
+=== ALL BD-27 CHECKS PASSED ===
+
+=== BD-27 dimension <=5 exhaustive census (member m6, integrated) ===
+BD-27 member m6 exact output -- exhaustive dimension <=5 censuses over F_2 and F_3
+All arithmetic is exact modular linear algebra; no floating point or randomization.
+
+[1] F_2 dimension 4: direct exhaustive census of all labeled unital associative tables
+    labeled associative unital tables = 8184
+    labeled zpd tables (dim Z=12) = 1176
+    labeled zpd tables with defect>0 = 0
+    full unital basis-change orbits (isomorphism classes) = 25
+    zpd isomorphism classes = 5; orbit sizes = [56, 56, 168, 224, 672]
+      orbit_size=  56 (dimZ,dimJ,dimK)=(12, 10, 10) defect=0 rep_table=128
+      orbit_size=  56 (dimZ,dimJ,dimK)=(12, 12, 12) defect=0 rep_table=2286
+      orbit_size= 168 (dimZ,dimJ,dimK)=(12, 10, 10) defect=0 rep_table=129
+      orbit_size= 224 (dimZ,dimJ,dimK)=(12, 9, 9) defect=0 rep_table=412
+      orbit_size= 672 (dimZ,dimJ,dimK)=(12, 11, 11) defect=0 rep_table=135
+    all 1176 labeled zpd tables have dimJ=dimK (defect 0)
+
+[2] F_3 dimension 4: exhaustive structural enumeration of idempotent-generated algebras
+    (every zpd algebra is generated by idempotents, Bresar 2021 Thm 2.27)
+    raw structural tables = 43, distinct exact tables = 43, bad_assoc=0, bad_unit=0
+    distinct zpd tables = 12, defect>0 among them = 0
+    zpd isomorphism classes = 5 (same five structural families as over F_2)
+    independent dual-space check on all 12 zpd tables: mismatches=0
+
+[3] F_2 dimension 5: exhaustive structural enumeration of idempotent-generated algebras
+    raw structural tables = 528, distinct exact tables = 336, bad_assoc=0, bad_unit=0
+    distinct zpd tables = 70, defect>0 among them = 0
+    independent dual-space check on all 70 zpd tables: mismatches=0
+
+[4] F_3 dimension 5: exhaustive structural enumeration of idempotent-generated algebras
+    raw structural tables = 1005, distinct exact tables = 813, bad_assoc=0, bad_unit=0
+    distinct zpd tables = 82, defect>0 among them = 0
+    independent dual-space check on all 82 zpd tables: mismatches=0
+
+[5] Dimensions 1-3: direct exhaustive censuses (all labeled unital associative tables)
+    dim1 F_2: tables=1 zpd=1 defect>0=0 invariants={(0, 0, 0): 1}
+    dim1 F_3: tables=1 zpd=1 defect>0=0 invariants={(0, 0, 0): 1}
+    dim2 F_2: tables=4 zpd=1 defect>0=0 invariants={(0, 0, 2): 1, (1, 1, 2): 2, (2, 2, 2): 1}
+    dim2 F_3: tables=9 zpd=3 defect>0=0 invariants={(0, 0, 2): 3, (1, 1, 2): 3, (2, 2, 2): 3}
+    dim3 F_2: tables=76 zpd=16 defect>0=0
+      invariants={(0, 0, 6): 8, (3, 3, 6): 12, (4, 4, 6): 16, (5, 5, 6): 24, (6, 5, 5): 12, (6, 6, 6): 4}
+    dim3 F_3: tables=801 zpd=144 defect>0=0
+      invariants={(0, 0, 6): 144, (3, 3, 6): 72, (4, 4, 6): 225, (5, 5, 6): 216, (6, 5, 5): 72, (6, 6, 6): 72}
+
+[6] Independent check of coordinator's S_3 examples
+    F_2[S_3]: (dimZ,dimJ,dimK)=(29, 26, 27), zpd=False, defect=1
+    F_3[S_3]: (dimZ,dimJ,dimK)=(30, 26, 27), zpd=True, defect=1
+
+CONCLUSION: every zpd unital algebra of dimension <=5 over F_2 or F_3 has defect 0,
+hence is two-sided zero product determined. Therefore no zpd non-2-zpd example of
+dimension <6 exists over F_2 or F_3; F_3[S_3] attains dimension 6 over F_3.
+ALL M6 CHECKS PASSED
+
+=== BD-27 cyclic radical-square-zero family C_n (member m4, integrated) ===
+=== Cyclic radical-square-zero family C_n: exact checks ===
+n= 2: claimed Z rank=12 (=4n^2-2n), claimed K rank=10 (=4n^2-3n), g1/g2 identities OK for p in [2, 3, 1009]
+n= 3: claimed Z rank=30 (=4n^2-2n), claimed K rank=27 (=4n^2-3n), g1/g2 identities OK for p in [2, 3, 1009]
+n= 4: claimed Z rank=56 (=4n^2-2n), claimed K rank=52 (=4n^2-3n), g1/g2 identities OK for p in [2, 3, 1009]
+n= 5: claimed Z rank=90 (=4n^2-2n), claimed K rank=85 (=4n^2-3n), g1/g2 identities OK for p in [2, 3, 1009]
+n= 6: claimed Z rank=132 (=4n^2-2n), claimed K rank=126 (=4n^2-3n), g1/g2 identities OK for p in [2, 3, 1009]
+n= 7: claimed Z rank=182 (=4n^2-2n), claimed K rank=175 (=4n^2-3n), g1/g2 identities OK for p in [2, 3, 1009]
+n= 8: claimed Z rank=240 (=4n^2-2n), claimed K rank=232 (=4n^2-3n), g1/g2 identities OK for p in [2, 3, 1009]
+brute force p=2 n=2 (dim 4): dimZ=12 dimJ=10 dimK=10 Def=0 zpd=yes
+brute force p=2 n=3 (dim 6): dimZ=30 dimJ=27 dimK=27 Def=0 zpd=yes
+brute force p=2 n=4 (dim 8): dimZ=56 dimJ=52 dimK=52 Def=0 zpd=yes
+brute force p=2 n=5 (dim 10): dimZ=90 dimJ=85 dimK=85 Def=0 zpd=yes
+brute force p=3 n=2 (dim 4): dimZ=12 dimJ=10 dimK=10 Def=0 zpd=yes
+brute force p=3 n=3 (dim 6): dimZ=30 dimJ=27 dimK=27 Def=0 zpd=yes
+brute force p=3 n=4 (dim 8): dimZ=56 dimJ=52 dimK=52 Def=0 zpd=yes
+brute force p=5 n=2 (dim 4): dimZ=12 dimJ=10 dimK=10 Def=0 zpd=yes
+C_4 over F_3: Frobenius=yes (assoc form space dim 4); symmetric nondeg associative form exists=False (sym space dim 2)
+C_4 over F_3: dim Der(A,A*)=3, dim[A,A]=2, dim H^1(A,A*)=1
+=== ALL CYCLIC FAMILY CHECKS PASSED ===
+
+=== BD-27 descent from F_3[S_3] (member m4, integrated) ===
+=== Independent exact verification of F_3[S_3] descent ===
+[A] F3[S3]: dimZ=30 dimJ=26 dimK=27 defect=1 zpd=True
+[B] two-sided ideals of A: 10, dimensions {0: 1, 1: 2, 2: 1, 3: 2, 4: 1, 5: 2, 6: 1}
+[C] proper quotients of A: 8, all zpd and Def=0; dims: [1, 1, 2, 3, 3, 4, 5, 5]
+    (ideal_dim, quot_dim, dimZ, dimJ, dimK, defect): [(1, 5, 20, 17, 17, 0), (1, 5, 20, 17, 17, 0), (2, 4, 12, 10, 10, 0), (3, 3, 6, 5, 5, 0), (3, 3, 6, 5, 5, 0), (4, 2, 2, 2, 2, 0), (5, 1, 0, 0, 0, 0), (5, 1, 0, 0, 0, 0)]
+[D] all 56632 subspaces: 300 nonzero subalgebras, 156 unital; the only unital zpd subalgebra with Def>0 is A itself
+    proper unital zpd subalgebra dimensions: [(1, 19), (2, 9), (3, 6)] (all Def=0)
+    nonunital subalgebras with zpd Def>0: 2 labelled copies of a 5-dim ideal (rankmu=5, dimZ=20, dimJ=16, dimK=17, Def=1)
+[D2] judge witness R (dim5 nonunital ideal): rankmu=5 dimZ=20 dimJ=16 dimK=17 Def=1 zpd=yes identity=None
+[D3] R/I (dim4 nonunital, no identity): rankmu=4 dimZ=12 dimJ=7 dimK=9 Def=2 zpd=yes
+    quotient-only unique tables: 216; unital 141 (zpd 40 all Def=0); nonunital 75 (zpd Def>0: 2 tables, all dim4 Def=2)
+    unital zpd quotient (dim,Def) dist [((1, 0), 2), ((2, 0), 15), ((3, 0), 20), ((4, 0), 1), ((5, 0), 2)]
+[E] proper section/subalgebra tables: 317 (union; 318 incl. A); unital 194, nonunital 123; zpd total 119, of which Def>0: 4 nonunital (two dim4 Def=2, two dim5 Def=1)
+    proper unital zpd (dim,Def) dist: [((1, 0), 2), ((2, 0), 15), ((3, 0), 24), ((4, 0), 1), ((5, 0), 2)]
+    proper nonunital zpd Def>0 (dim,Def,rankmu,dimZ,dimJ,dimK) dist: [((4, 2, 4, 12, 7, 9), 2), ((5, 1, 5, 20, 16, 17), 2)]
+[F] unitizations of 123 nonunital section tables: no unitization of dim<=5 is zpd Def>0; exactly 2 zpd Def>0 unitizations, both dim6 (unitizations of the two dim5 kernels of characters; dims 6,30,26,27, Def=1, both isomorphic to A)
+[G] A/J^2 is the 4-dim cyclic rad-square-zero algebra C_4 (basis e0,e1,alpha,beta verified)
+=== ALL DESCENT CHECKS PASSED ===
+=== BD-27 REPRODUCTION PASSED ===

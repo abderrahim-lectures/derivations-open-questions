@@ -1,0 +1,331 @@
+=== BD-50 primary exact checker (coordinator copy of m10's checker) ===
+=== Idempotent generation and exact commutator identities ===
+n=2: dim=3, arrows=1, all e_i+a_idempotent and [D,Y]=sum arrows verified
+n=3: dim=7, arrows=3, all e_i+a_idempotent and [D,Y]=sum arrows verified
+n=4: dim=15, arrows=6, all e_i+a_idempotent and [D,Y]=sum arrows verified
+n=5: dim=31, arrows=10, all e_i+a_idempotent and [D,Y]=sum arrows verified
+n=6: dim=63, arrows=15, all e_i+a_idempotent and [D,Y]=sum arrows verified
+n=7: dim=127, arrows=21, all e_i+a_idempotent and [D,Y]=sum arrows verified
+n=8: dim=255, arrows=28, all e_i+a_idempotent and [D,Y]=sum arrows verified
+n=9: dim=511, arrows=36, all e_i+a_idempotent and [D,Y]=sum arrows verified
+All arrow differences and commutator identities passed.
+
+=== Shift-graph coloring and square-zero decompositions ===
+n=2: chi(S(n))=1; proper coloring and 1 square-zero summands verified
+n=3: chi(S(n))=2; proper coloring and 2 square-zero summands verified
+n=4: chi(S(n))=2; proper coloring and 2 square-zero summands verified
+n=5: chi(S(n))=3; proper coloring and 3 square-zero summands verified
+n=8: chi(S(n))=3; proper coloring and 3 square-zero summands verified
+n=9: chi(S(n))=4; proper coloring and 4 square-zero summands verified
+n=16: chi(S(n))=4; proper coloring and 4 square-zero summands verified
+n=17: chi(S(n))=5; proper coloring and 5 square-zero summands verified
+n=33: chi(S(n))=6; proper coloring and 6 square-zero summands verified
+Binary coloring and all-arrow decompositions passed.
+
+=== Deterministic exact chromatic-number checks ===
+n=2: no 0-coloring; binary 1-coloring checked above
+n=3: no 1-coloring; binary 2-coloring checked above
+n=4: no 1-coloring; binary 2-coloring checked above
+n=5: no 2-coloring; binary 3-coloring checked above
+n=6: no 2-coloring; binary 3-coloring checked above
+n=7: no 2-coloring; binary 3-coloring checked above
+n=8: no 2-coloring; binary 3-coloring checked above
+Small shift-graph chromatic numbers agree with ceil(log2(n)).
+
+=== Rank-bit parts for every positive path ===
+n=2: 1 positive paths; no composable pair in any rank-bit part
+n=3: 4 positive paths; no composable pair in any rank-bit part
+n=4: 11 positive paths; no composable pair in any rank-bit part
+n=5: 26 positive paths; no composable pair in any rank-bit part
+n=8: 247 positive paths; no composable pair in any rank-bit part
+n=10: 1013 positive paths; no composable pair in any rank-bit part
+All rank-bit part checks passed.
+
+=== Exhaustive finite-field square-zero support checks ===
+Q_2 over F_5: dimension=3, |S|=5; every square-zero arrow support is independent
+Q_3 over F_2: dimension=7, |S|=12; every square-zero arrow support is independent
+  all-arrow commutator is not one square-zero element; k=2
+Q_3 over F_3: dimension=7, |S|=45; every square-zero arrow support is independent
+Q_4 over F_2: dimension=15, |S|=672; every square-zero arrow support is independent
+  all-arrow commutator is not one square-zero element; k=2
+All exhaustive finite-field checks passed.
+
+=== Exact rational norm bounds and global obstruction ===
+n=2: k=1, ||X_n||<=3/16, ||Z_n||<=1/16, ||C_n||<=1/256
+n=3: k=2, ||X_n||<=2/27, ||Z_n||<=1/27, ||C_n||<=1/2187
+n=4: k=2, ||X_n||<=5/128, ||Z_n||<=3/128, ||C_n||<=3/32768
+n=5: k=3, ||X_n||<=3/125, ||Z_n||<=2/125, ||C_n||<=2/78125
+n=8: k=3, ||X_n||<=9/1024, ||Z_n||<=7/1024, ||C_n||<=7/4194304
+n=9: k=4, ||X_n||<=5/729, ||Z_n||<=4/729, ||C_n||<=4/4782969
+n=16: k=4, ||X_n||<=17/8192, ||Z_n||<=15/8192, ||C_n||<=15/536870912
+n=17: k=5, ||X_n||<=9/4913, ||Z_n||<=8/4913, ||C_n||<=8/410338673
+n=33: k=6, ||X_n||<=17/35937, ||Z_n||<=16/35937, ||C_n||<=16/42618442977
+L=0: coordinate n=2 has k=1>L; nonzero scale gamma=1/256
+L=1: coordinate n=3 has k=2>L; nonzero scale gamma=1/6561
+L=2: coordinate n=5 has k=3>L; nonzero scale gamma=1/390625
+L=3: coordinate n=9 has k=4>L; nonzero scale gamma=1/43046721
+L=4: coordinate n=17 has k=5>L; nonzero scale gamma=1/6975757441
+L=5: coordinate n=33 has k=6>L; nonzero scale gamma=1/1406408618241
+L=6: coordinate n=65 has k=7>L; nonzero scale gamma=1/318644812890625
+For every finite L, some coordinate forbids an L-summand decomposition.
+Finite truncations converge with exact tail bound (N+1)^(-6).
+
+ALL BD-50 EXACT CHECKS PASSED
+
+=== BD-50 independent exact checker (coordinator copy of m11's checker) ===
+BD-50 exact counterexample checks
+Arithmetic: Fraction and integer only; deterministic; no randomness.
+n=1 dim=1 k=ceil(log2(n))=0 ||D||1=1 ||Y||1=0
+  alpha=1/2 beta=1
+  opnorm(alpha D)=1/2 opnorm(beta Y)=0 opnorm(scaled commutator)=0
+n=2 dim=3 k=ceil(log2(n))=1 ||D||1=3 ||Y||1=1
+  alpha=1/8 beta=1/4
+  opnorm(alpha D)=1/4 opnorm(beta Y)=1/4 opnorm(scaled commutator)=1/32
+n=3 dim=7 k=ceil(log2(n))=2 ||D||1=6 ||Y||1=5/2
+  alpha=1/21 beta=2/21
+  opnorm(alpha D)=1/7 opnorm(beta Y)=1/7 opnorm(scaled commutator)=4/441
+n=4 dim=15 k=ceil(log2(n))=2 ||D||1=10 ||Y||1=13/3
+  alpha=1/44 beta=3/64
+  opnorm(alpha D)=1/11 opnorm(beta Y)=11/128 opnorm(scaled commutator)=9/2816
+n=5 dim=31 k=ceil(log2(n))=3 ||D||1=15 ||Y||1=77/12
+  alpha=1/80 beta=12/445
+  opnorm(alpha D)=1/16 opnorm(beta Y)=5/89 opnorm(scaled commutator)=3/2225
+n=6 dim=63 k=ceil(log2(n))=3 ||D||1=21 ||Y||1=87/10
+  alpha=1/132 beta=5/291
+  opnorm(alpha D)=1/22 opnorm(beta Y)=137/3492 opnorm(scaled commutator)=25/38412
+n=7 dim=127 k=ceil(log2(n))=3 ||D||1=28 ||Y||1=223/20
+  alpha=1/203 beta=20/1701
+  opnorm(alpha D)=1/29 opnorm(beta Y)=7/243 opnorm(scaled commutator)=40/115101
+n=8 dim=255 k=ceil(log2(n))=3 ||D||1=36 ||Y||1=481/35
+  alpha=1/296 beta=35/4128
+  opnorm(alpha D)=1/37 opnorm(beta Y)=121/5504 opnorm(scaled commutator)=245/1221888
+Shift-graph chromatic numbers (deterministic exhaustive backtracking):
+  n=2: chi=1, ceil(log2(n))=1, vertices=1
+  n=3: chi=2, ceil(log2(n))=2, vertices=3
+  n=4: chi=2, ceil(log2(n))=2, vertices=6
+  n=5: chi=3, ceil(log2(n))=3, vertices=10
+  n=6: chi=3, ceil(log2(n))=3, vertices=15
+  n=7: chi=3, ceil(log2(n))=3, vertices=21
+  global sum with k=0 summands fails at component n=2 (component length 1)
+  global sum with k=1 summands fails at component n=3 (component length 2)
+  global sum with k=2 summands fails at component n=5 (component length 3)
+  global sum with k=3 summands fails at component n=9 (component length 4)
+  global sum with k=4 summands fails at component n=17 (component length 5)
+  global sum with k=5 summands fails at component n=33 (component length 6)
+ALL EXACT CHECKS PASSED
+
+=== BD-50 positive-boundary checker (coordinator copy of m12's checker) ===
+BD-50 exact free-algebra and generic-matrix checks
+PASS: [e,x] equals its two-square-zero decomposition
+PASS: [ef,x] equals its four-square-zero decomposition
+PASS: square-zero summand S1
+PASS: S1 factorization
+PASS: S1 reverse product vanishes
+PASS: S1 ideal awareness (every term contains x exactly once)
+PASS: square-zero summand S2
+PASS: S2 factorization
+PASS: S2 reverse product vanishes
+PASS: S2 ideal awareness (every term contains x exactly once)
+PASS: square-zero summand S3
+PASS: S3 factorization
+PASS: S3 reverse product vanishes
+PASS: S3 ideal awareness (every term contains x exactly once)
+PASS: square-zero summand S4
+PASS: S4 factorization
+PASS: S4 reverse product vanishes
+PASS: S4 ideal awareness (every term contains x exactly once)
+PASS: square-zero summand S5
+PASS: S5 factorization
+PASS: S5 reverse product vanishes
+PASS: S5 ideal awareness (every term contains x exactly once)
+PASS: square-zero summand S6
+PASS: S6 factorization
+PASS: S6 reverse product vanishes
+PASS: S6 ideal awareness (every term contains x exactly once)
+PASS: all 6 summands are orthogonally factorizable square-zero elements
+PASS: generic M_2 raw decomposition: decomposition equality
+PASS: generic M_2 raw decomposition: product 1 left idempotent
+PASS: generic M_2 raw decomposition: product 1 right idempotent
+PASS: generic M_2 raw decomposition: product 2 left idempotent
+PASS: generic M_2 raw decomposition: product 2 right idempotent
+PASS: generic M_2 raw decomposition: single 1 idempotent
+PASS: generic M_2 raw decomposition: single 2 idempotent
+PASS: M_2 raw construction uses 12 square-zero summands
+PASS: generic M_2 padded decomposition: decomposition equality
+PASS: generic M_2 padded decomposition: product 1 left idempotent
+PASS: generic M_2 padded decomposition: product 1 right idempotent
+PASS: generic M_2 padded decomposition: product 2 left idempotent
+PASS: generic M_2 padded decomposition: product 2 right idempotent
+PASS: generic M_2 padded decomposition: product 3 left idempotent
+PASS: generic M_2 padded decomposition: product 3 right idempotent
+PASS: generic M_2 padded decomposition: single 1 idempotent
+PASS: generic M_2 padded decomposition: single 2 idempotent
+PASS: generic M_2 padded decomposition: single 3 idempotent
+PASS: generic M_2 padded decomposition: single 4 idempotent
+PASS: generic M_2 padded decomposition: single 5 idempotent
+PASS: M_2 padded construction has uniform count 22
+PASS: odd row identity
+PASS: odd column identity
+PASS: odd row/column idempotent E
+PASS: odd row/column idempotent F
+PASS: odd row/column idempotent G
+PASS: odd row/column idempotent H
+PASS: odd row/column idempotent K
+PASS: generic M_3 raw decomposition: decomposition equality
+PASS: generic M_3 raw decomposition: product 1 left idempotent
+PASS: generic M_3 raw decomposition: product 1 right idempotent
+PASS: generic M_3 raw decomposition: product 2 left idempotent
+PASS: generic M_3 raw decomposition: product 2 right idempotent
+PASS: generic M_3 raw decomposition: product 3 left idempotent
+PASS: generic M_3 raw decomposition: product 3 right idempotent
+PASS: generic M_3 raw decomposition: single 1 idempotent
+PASS: generic M_3 raw decomposition: single 2 idempotent
+PASS: generic M_3 raw decomposition: single 3 idempotent
+PASS: generic M_3 raw decomposition: single 4 idempotent
+PASS: generic M_3 raw decomposition: single 5 idempotent
+PASS: M_3 raw construction uses 22 square-zero summands
+PASS: odd row identity
+PASS: odd column identity
+PASS: odd row/column idempotent E
+PASS: odd row/column idempotent F
+PASS: odd row/column idempotent G
+PASS: odd row/column idempotent H
+PASS: odd row/column idempotent K
+PASS: generic M_3 padded decomposition: decomposition equality
+PASS: generic M_3 padded decomposition: product 1 left idempotent
+PASS: generic M_3 padded decomposition: product 1 right idempotent
+PASS: generic M_3 padded decomposition: product 2 left idempotent
+PASS: generic M_3 padded decomposition: product 2 right idempotent
+PASS: generic M_3 padded decomposition: product 3 left idempotent
+PASS: generic M_3 padded decomposition: product 3 right idempotent
+PASS: generic M_3 padded decomposition: single 1 idempotent
+PASS: generic M_3 padded decomposition: single 2 idempotent
+PASS: generic M_3 padded decomposition: single 3 idempotent
+PASS: generic M_3 padded decomposition: single 4 idempotent
+PASS: generic M_3 padded decomposition: single 5 idempotent
+PASS: M_3 padded construction has uniform count 22
+PASS: generic M_4 raw decomposition: decomposition equality
+PASS: generic M_4 raw decomposition: product 1 left idempotent
+PASS: generic M_4 raw decomposition: product 1 right idempotent
+PASS: generic M_4 raw decomposition: product 2 left idempotent
+PASS: generic M_4 raw decomposition: product 2 right idempotent
+PASS: generic M_4 raw decomposition: single 1 idempotent
+PASS: generic M_4 raw decomposition: single 2 idempotent
+PASS: M_4 raw construction uses 12 square-zero summands
+PASS: generic M_4 padded decomposition: decomposition equality
+PASS: generic M_4 padded decomposition: product 1 left idempotent
+PASS: generic M_4 padded decomposition: product 1 right idempotent
+PASS: generic M_4 padded decomposition: product 2 left idempotent
+PASS: generic M_4 padded decomposition: product 2 right idempotent
+PASS: generic M_4 padded decomposition: product 3 left idempotent
+PASS: generic M_4 padded decomposition: product 3 right idempotent
+PASS: generic M_4 padded decomposition: single 1 idempotent
+PASS: generic M_4 padded decomposition: single 2 idempotent
+PASS: generic M_4 padded decomposition: single 3 idempotent
+PASS: generic M_4 padded decomposition: single 4 idempotent
+PASS: generic M_4 padded decomposition: single 5 idempotent
+PASS: M_4 padded construction has uniform count 22
+PASS: odd row identity
+PASS: odd column identity
+PASS: odd row/column idempotent E
+PASS: odd row/column idempotent F
+PASS: odd row/column idempotent G
+PASS: odd row/column idempotent H
+PASS: odd row/column idempotent K
+PASS: generic M_5 raw decomposition: decomposition equality
+PASS: generic M_5 raw decomposition: product 1 left idempotent
+PASS: generic M_5 raw decomposition: product 1 right idempotent
+PASS: generic M_5 raw decomposition: product 2 left idempotent
+PASS: generic M_5 raw decomposition: product 2 right idempotent
+PASS: generic M_5 raw decomposition: product 3 left idempotent
+PASS: generic M_5 raw decomposition: product 3 right idempotent
+PASS: generic M_5 raw decomposition: single 1 idempotent
+PASS: generic M_5 raw decomposition: single 2 idempotent
+PASS: generic M_5 raw decomposition: single 3 idempotent
+PASS: generic M_5 raw decomposition: single 4 idempotent
+PASS: generic M_5 raw decomposition: single 5 idempotent
+PASS: M_5 raw construction uses 22 square-zero summands
+PASS: odd row identity
+PASS: odd column identity
+PASS: odd row/column idempotent E
+PASS: odd row/column idempotent F
+PASS: odd row/column idempotent G
+PASS: odd row/column idempotent H
+PASS: odd row/column idempotent K
+PASS: generic M_5 padded decomposition: decomposition equality
+PASS: generic M_5 padded decomposition: product 1 left idempotent
+PASS: generic M_5 padded decomposition: product 1 right idempotent
+PASS: generic M_5 padded decomposition: product 2 left idempotent
+PASS: generic M_5 padded decomposition: product 2 right idempotent
+PASS: generic M_5 padded decomposition: product 3 left idempotent
+PASS: generic M_5 padded decomposition: product 3 right idempotent
+PASS: generic M_5 padded decomposition: single 1 idempotent
+PASS: generic M_5 padded decomposition: single 2 idempotent
+PASS: generic M_5 padded decomposition: single 3 idempotent
+PASS: generic M_5 padded decomposition: single 4 idempotent
+PASS: generic M_5 padded decomposition: single 5 idempotent
+PASS: M_5 padded construction has uniform count 22
+PASS: generic M_6 raw decomposition: decomposition equality
+PASS: generic M_6 raw decomposition: product 1 left idempotent
+PASS: generic M_6 raw decomposition: product 1 right idempotent
+PASS: generic M_6 raw decomposition: product 2 left idempotent
+PASS: generic M_6 raw decomposition: product 2 right idempotent
+PASS: generic M_6 raw decomposition: single 1 idempotent
+PASS: generic M_6 raw decomposition: single 2 idempotent
+PASS: M_6 raw construction uses 12 square-zero summands
+PASS: generic M_6 padded decomposition: decomposition equality
+PASS: generic M_6 padded decomposition: product 1 left idempotent
+PASS: generic M_6 padded decomposition: product 1 right idempotent
+PASS: generic M_6 padded decomposition: product 2 left idempotent
+PASS: generic M_6 padded decomposition: product 2 right idempotent
+PASS: generic M_6 padded decomposition: product 3 left idempotent
+PASS: generic M_6 padded decomposition: product 3 right idempotent
+PASS: generic M_6 padded decomposition: single 1 idempotent
+PASS: generic M_6 padded decomposition: single 2 idempotent
+PASS: generic M_6 padded decomposition: single 3 idempotent
+PASS: generic M_6 padded decomposition: single 4 idempotent
+PASS: generic M_6 padded decomposition: single 5 idempotent
+PASS: M_6 padded construction has uniform count 22
+PASS: odd row identity
+PASS: odd column identity
+PASS: odd row/column idempotent E
+PASS: odd row/column idempotent F
+PASS: odd row/column idempotent G
+PASS: odd row/column idempotent H
+PASS: odd row/column idempotent K
+PASS: generic M_7 raw decomposition: decomposition equality
+PASS: generic M_7 raw decomposition: product 1 left idempotent
+PASS: generic M_7 raw decomposition: product 1 right idempotent
+PASS: generic M_7 raw decomposition: product 2 left idempotent
+PASS: generic M_7 raw decomposition: product 2 right idempotent
+PASS: generic M_7 raw decomposition: product 3 left idempotent
+PASS: generic M_7 raw decomposition: product 3 right idempotent
+PASS: generic M_7 raw decomposition: single 1 idempotent
+PASS: generic M_7 raw decomposition: single 2 idempotent
+PASS: generic M_7 raw decomposition: single 3 idempotent
+PASS: generic M_7 raw decomposition: single 4 idempotent
+PASS: generic M_7 raw decomposition: single 5 idempotent
+PASS: M_7 raw construction uses 22 square-zero summands
+PASS: odd row identity
+PASS: odd column identity
+PASS: odd row/column idempotent E
+PASS: odd row/column idempotent F
+PASS: odd row/column idempotent G
+PASS: odd row/column idempotent H
+PASS: odd row/column idempotent K
+PASS: generic M_7 padded decomposition: decomposition equality
+PASS: generic M_7 padded decomposition: product 1 left idempotent
+PASS: generic M_7 padded decomposition: product 1 right idempotent
+PASS: generic M_7 padded decomposition: product 2 left idempotent
+PASS: generic M_7 padded decomposition: product 2 right idempotent
+PASS: generic M_7 padded decomposition: product 3 left idempotent
+PASS: generic M_7 padded decomposition: product 3 right idempotent
+PASS: generic M_7 padded decomposition: single 1 idempotent
+PASS: generic M_7 padded decomposition: single 2 idempotent
+PASS: generic M_7 padded decomposition: single 3 idempotent
+PASS: generic M_7 padded decomposition: single 4 idempotent
+PASS: generic M_7 padded decomposition: single 5 idempotent
+PASS: M_7 padded construction has uniform count 22
+ALL BD-50 EXACT CHECKS PASSED
+
+ALL BD-50 COORDINATOR CHECKS PASSED

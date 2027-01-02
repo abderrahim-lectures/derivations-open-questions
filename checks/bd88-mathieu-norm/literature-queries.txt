@@ -1,0 +1,38 @@
+BD-88 literature query log (2027-01-01)
+
+Sources consulted:
+- sources/Bresar1991Distance.txt (Glasgow Math. J. 33 (1991) 89-93), downloaded PDF of Mathieu 1989
+  (Canad. Math. Bull. 32 (1989) 490-497) and Timoney 2003 (Bull. Sci. Math. 127 (2003) 597-609),
+  Timoney arXiv:math/0509491, zbMATH records, OpenAlex citation lists, arXiv API.
+
+zbMATH queries (REST via .skill/zbmath-query/scripts/zbmath.py):
+- search 'au:Mathieu ti:derivations' -> Zbl 0641.46037 (Mathieu 1989, Canad. Math. Bull. 32, 490-497),
+  Zbl 0722.46029 (Mathieu 1990, Bull. Aust. Math. Soc. 42, 115-120), ...
+- show 0641.46037, 0722.46029 -> Problem p. 497 of the 1989 paper; 1990 paper is about boundedness.
+- search 'au:Bresar ti:derivation' -> Bresar 1991 etc.
+- search 'ab:"composition of two derivations"' -> only unrelated records.
+- search 'ab:"product of two derivations" & ab:norm' -> no records.
+- search 'ti:"symmetrised two-sided multiplications"' -> Zbl 1044.47027 (Magajna-Turnsek 2003).
+- search 'ti:"norm of a symmetric elementary operator"' -> Zbl 1055.47030 (Magajna 2004).
+- search 'au:Stampfli ti:"norm of a derivation"' -> Zbl 0197.10501 (Stampfli 1970).
+- search 'au:Blanco ti:elementary operators & au:Ransford' -> Zbl 1070.47025 (Blanco-Boumazgour-Ransford 2004).
+- search 'au:Mathieu ti:"Elementary operators on prime"' -> Zbl 0648.46052 (Mathieu 1989a, Math. Ann. 284,
+  223-244, DOI 10.1007/BF01442873), Proposition 2.3 used by Bresar.
+
+OpenAlex / web:
+- OpenAlex work search for Mathieu 1989 (W2324425420, 26 citations), Mathieu 1990 (W2129510397, 26),
+  Bresar 1991 (W2132714173, 497 fetched in API result), Timoney 2003, Magajna 2004, BBR 2004.
+- Filtered citing titles/abstracts of Bresar 1991 for norm/composition/product/prime/derivation:
+  no paper improving 1/6 or computing the sharp constant for ad_a o ad_b.
+- Web searches (Linkup/Ceramic): "norm of the product of two derivations", "composition of two derivations"
+  prime C*-algebra, sharp constant 1/6/1/4, Mathieu Hilbert space conjecture. Located Timoney 2003,
+  Blanco-Boumazgour-Ransford 2004, Magajna 2004, Magajna-Turnsek 2003, and survey literature on U_{a,b};
+  no later resolution of the general ad_a o ad_b norm constant.
+
+Local sources checked:
+- sources/Bresar1991Distance.txt: Theorem 1, Theorem 2, Remark 4 (1/6 bound, sharpness left open).
+- books/ and other sources/: no further statement of the Mathieu composition constant.
+
+Conclusion of the bounded search: Mathieu's conjecture for U_{a,b} (the ab=ba=0 part) was solved in
+2003-2004; the sharp constant for general products of two derivations and improvement of Bresar's 1/6
+were not located in the literature as of 2027-01-01 (bounded search, not a proof of absence).

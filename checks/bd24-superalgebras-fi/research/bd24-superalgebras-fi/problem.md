@@ -1,0 +1,3 @@
+BD-24. Source: M. Bresar, Commuting maps: a survey, Taiwan J. Math. 8 (2004), 361-397, p. 374: "The problem to study more general functional identities in superalgebras now naturally appears." Register state: open (partly developed); Wang's d-superfree subsets are recorded in Bresar 2023, p. 2330002-41.
+
+Concrete goal for this run: settle exact subproblems of the graded functional-identity programme over stated classes and fields, namely the center/supercenter structure of prime superalgebras, the two-sided generalized identities E(x)yF(z) in Z_s(A) and E(x)yF(z)=0, and linear k-supercommuting maps on small matrix and Clifford-field superalgebras. Document the remaining general wall without claiming the whole research direction solved.

@@ -1,0 +1,326 @@
+"""Exact deterministic verification for the b_kappa semidirect families.
+
+All arithmetic is exact (Fractions for Q; prime fields for F_p).
+No floating point and no randomized steps.
+
+Family L(m, a):
+  basis h, e, v_1,...,v_m
+  [h,e]=e, V abelian, [h,v]=H v, [e,v]=E v
+  H = diag(a+1, a, 1,...,1),  E v_2 = v_1, E kills v_1,v_3,...,v_m.
+For a in Q with a != 0, -1 this is a non-zpd Lie algebra of dimension m+2.
+The script
+  (1) verifies the Lie algebra identities and the criterion subspaces over Q,
+  (2) checks the explicit alternating certificate phi,
+  (3) independently checks non-zpd by exhaustive pair enumeration over F_3/F_5,
+  (4) checks the age(1) normalization.
+"""
+from fractions import Fraction as Q
+from itertools import product
+
+# ---------- exact linear algebra over Q ----------
+
+def rref(rows):
+    """RREF over Q. Returns (rref_rows, pivot_columns). Mutates a copy."""
+    A = [list(r) for r in rows]
+    if not A:
+        return [], []
+    ncols = len(A[0])
+    piv = []
+    r = 0
+    for c in range(ncols):
+        p = None
+        for i in range(r, len(A)):
+            if A[i][c] != 0:
+                p = i
+                break
+        if p is None:
+            continue
+        A[r], A[p] = A[p], A[r]
+        inv = Q(1) / A[r][c]
+        A[r] = [x * inv for x in A[r]]
+        for i in range(len(A)):
+            if i != r and A[i][c] != 0:
+                f = A[i][c]
+                A[i] = [A[i][j] - f * A[r][j] for j in range(ncols)]
+        piv.append(c)
+        r += 1
+        if r == len(A):
+            break
+    return A, piv
+
+
+def rank(rows):
+    A, piv = rref(rows)
+    return len(piv)
+
+
+def nullspace(rows, ncols):
+    """Basis of {x : rows * x = 0} over Q."""
+    A, piv = rref(rows)
+    free = [c for c in range(ncols) if c not in piv]
+    basis = []
+    for f in free:
+        v = [Q(0)] * ncols
+        v[f] = Q(1)
+        for i, pc in enumerate(piv):
+            v[pc] = -A[i][f]
+        basis.append(v)
+    return basis
+
+
+def det(M):
+    A = [list(map(Q, r)) for r in M]
+    n = len(A)
+    d = Q(1)
+    for c in range(n):
+        p = None
+        for i in range(c, n):
+            if A[i][c] != 0:
+                p = i
+                break
+        if p is None:
+            return Q(0)
+        if p != c:
+            A[c], A[p] = A[p], A[c]
+            d = -d
+        d *= A[c][c]
+        inv = Q(1) / A[c][c]
+        for i in range(c + 1, n):
+            f = A[i][c] * inv
+            if f:
+                for j in range(c, n):
+                    A[i][j] -= f * A[c][j]
+    return d
+
+
+def matmul(A, B):
+    n = len(A)
+    m = len(B[0])
+    k = len(B)
+    return [[sum(A[i][t] * B[t][j] for t in range(k)) for j in range(m)] for i in range(n)]
+
+
+def matvec(A, v):
+    return [sum(A[i][j] * v[j] for j in range(len(v))) for i in range(len(A))]
+
+
+def sub(A, B):
+    return [[A[i][j] - B[i][j] for j in range(len(A[0]))] for i in range(len(A))]
+
+
+def family(m, a):
+    a = Q(a)
+    H = [[Q(0)] * m for _ in range(m)]
+    H[0][0] = a + 1
+    if m >= 2:
+        H[1][1] = a
+    for i in range(2, m):
+        H[i][i] = Q(1)
+    E = [[Q(0)] * m for _ in range(m)]
+    E[0][1] = Q(1)  # E v_2 = v_1
+    return H, E
+
+
+def check_family_Q(m, a):
+    H, E = family(m, a)
+    a = Q(a)
+    # Lie identities
+    assert det(H) != 0, "H must be invertible"
+    # [H,E] = E
+    assert sub(matmul(H, E), matmul(E, H)) == E
+    # pencil H + tE is upper triangular with constant nonzero diagonal
+    # H and H+tE are upper triangular (E strictly upper triangular)
+    for M in (H, E):
+        for i in range(1, m):
+            for j in range(i):
+                assert M[i][j] == 0
+    for i in range(m):
+        assert H[i][i] != 0 and E[i][i] == 0
+
+    # Phi = [H | E] : Q^{2m} -> Q^m, kernel K
+    Phi = [H[i] + E[i] for i in range(m)]
+    K = nullspace(Phi, 2 * m)
+    assert len(K) == m
+
+    # ker E and U = {0} + ker E
+    kerE = nullspace(E, m)
+    assert len(kerE) == m - 1  # E has rank 1
+    U = []
+    for z in kerE:
+        U.append([Q(0)] * m + z)
+    # U subset K
+    for v in U:
+        assert all(sum(Phi[i][j] * v[j] for j in range(2 * m)) == 0 for i in range(m))
+    assert rank(U) == len(U) == m - 1
+
+    # explicit omega = (e1, -(a+1) e2) in K \ U
+    omega = [Q(0)] * (2 * m)
+    omega[0] = Q(1)
+    omega[m + 1] = -(a + 1)
+    assert all(sum(Phi[i][j] * omega[j] for j in range(2 * m)) == 0 for i in range(m))
+    assert rank(U + [omega]) == m
+
+    # certificate phi on b wedge V: phi(h,.)=0, phi(e,v)= coefficient of v_2 (index 1)
+    lam_h = [Q(0)] * m
+    lam_e = [Q(0)] * m
+    lam_e[1] = Q(1)
+
+    def phi_pair(pair):
+        # pair = (w_h, w_e) relative to h∧w_h + e∧w_e
+        return sum(lam_h[j] * pair[j] + lam_e[j] * pair[m + j] for j in range(m))
+
+    for v in U:
+        assert phi_pair(v) == 0
+    assert phi_pair(omega) == -(a + 1) and phi_pair(omega) != 0
+
+    # verify phi vanishes on every element of span K' generated by the criterion:
+    # K' span = Lambda^2 V + span{(alpha h + beta e) wedge z : (alpha H + beta E)z=0}.
+    # For alpha != 0 the pencil is invertible (upper triangular nonzero diagonal).
+    # For alpha = 0, ker E has zero v_2 coordinate, so phi(e,z)=0.
+    for z in kerE:
+        assert z[1] == 0
+
+    return {"m": m, "a": a, "dimK_space": len(K), "dimU": m - 1,
+            "omega": omega, "phi_omega": phi_pair(omega)}
+
+
+# ---------- exact finite-field full-pair check ----------
+
+def rank_mod(rows, p):
+    rows = [list(r) for r in rows]
+    if not rows:
+        return 0
+    ncols = len(rows[0])
+    r = 0
+    for c in range(ncols):
+        piv = None
+        for i in range(r, len(rows)):
+            if rows[i][c] % p:
+                piv = i
+                break
+        if piv is None:
+            continue
+        rows[r], rows[piv] = rows[piv], rows[r]
+        inv = pow(rows[r][c], p - 2, p)
+        rows[r] = [(x * inv) % p for x in rows[r]]
+        for i in range(len(rows)):
+            if i != r and rows[i][c] % p:
+                f = rows[i][c]
+                rows[i] = [(rows[i][j] - f * rows[r][j]) % p for j in range(ncols)]
+        r += 1
+        if r == len(rows):
+            break
+    return r
+
+
+def structure_HE(H, E, p):
+    m = len(H)
+    n = m + 2
+    B = [[[0] * n for _ in range(n)] for _ in range(n)]
+
+    def setbr(i, j, vec):
+        for k, c in enumerate(vec):
+            B[i][j][k] = c % p
+            B[j][i][k] = (-c) % p
+
+    # [h,e]=e
+    setbr(0, 1, [0, 1] + [0] * m)
+    for j in range(m):
+        setbr(0, 2 + j, [0, 0] + [int(H[i][j]) % p for i in range(m)])
+        setbr(1, 2 + j, [0, 0] + [int(E[i][j]) % p for i in range(m)])
+    return B
+
+
+def structure(m, a, p):
+    H, E = family(m, a)
+    return structure_HE(H, E, p)
+
+
+def bracket(v, w, B, p):
+    n = len(v)
+    out = [0] * n
+    for i in range(n):
+        if v[i]:
+            for j in range(n):
+                if w[j]:
+                    c = v[i] * w[j]
+                    bij = B[i][j]
+                    for k in range(n):
+                        if bij[k]:
+                            out[k] = (out[k] + c * bij[k]) % p
+    return out
+
+
+def full_prime_check_from_B(B, p):
+    n = len(B)
+    br = []
+    for i in range(n):
+        for j in range(i + 1, n):
+            br.append([x % p for x in B[i][j]])
+    dimder = rank_mod(br, p)
+    dimM = n * (n - 1) // 2 - dimder
+
+    pairs = [(i, j) for i in range(n) for j in range(i + 1, n)]
+    pos = {pr: c for c, pr in enumerate(pairs)}
+    rows = []
+    vecs = list(product(range(p), repeat=n))
+    for x in vecs:
+        for y in vecs:
+            if all(t == 0 for t in bracket(x, y, B, p)):
+                row = [0] * len(pairs)
+                for (i, j) in pairs:
+                    row[pos[(i, j)]] = (x[i] * y[j] - x[j] * y[i]) % p
+                if any(row):
+                    rows.append(row)
+    dimKp = rank_mod(rows, p)
+    return {"p": p, "n": n, "dimK_prime": dimKp,
+            "dimM_prime": dimM, "zpd": dimKp == dimM}
+
+
+def full_prime_check(m, a, p):
+    B = structure(m, a, p)
+    out = full_prime_check_from_B(B, p)
+    out.update({"m": m, "a": int(a) % p})
+    return out
+
+
+def char2_base_matrices(m):
+    """H=diag(0,1,0,...,0), E swaps v1 and v2, kills v3,...,vm (over F_2)."""
+    H = [[0] * m for _ in range(m)]
+    H[1][1] = 1
+    E = [[0] * m for _ in range(m)]
+    E[0][1] = 1
+    E[1][0] = 1
+    return H, E
+
+
+def check_char2_base(m):
+    H, E = char2_base_matrices(m)
+    B = structure_HE(H, E, 2)
+    return full_prime_check_from_B(B, 2)
+
+
+def check_age1():
+    # Original age(1): basis H,E,u,v. [H,E]=2E, [H,u]=u, [H,v]=-v,
+    # [E,v]=u; everything else 0.
+    # Normalize h'=H/2, then [h',E]=E, H'=diag(1/2,-1/2), E v = u.
+    # Family convention H=diag(a+1,a), E v_2=v_1 with a=-1/2.
+    a = Q(-1, 2)
+    H, E = family(2, a)
+    assert H == [[Q(1, 2), Q(0)], [Q(0), Q(-1, 2)]]
+    assert E == [[Q(0), Q(1)], [Q(0), Q(0)]]
+    return check_family_Q(2, a)
+
+
+if __name__ == "__main__":
+    print("Q family checks:")
+    for (m, a) in [(2, 1), (2, Q(-1, 2)), (2, 3), (3, 1), (4, 2)]:
+        print(check_family_Q(m, a))
+    print("age(1) normalized check:", check_age1())
+    print("finite-field exhaustive pair checks:")
+    for (m, a, p) in [(2, 1, 3), (2, 1, 5), (3, 1, 3)]:
+        print(full_prime_check(m, a, p))
+    print("characteristic 2 base family (H=diag(0,1,0..), E swap first two):")
+    for m in (2, 3):
+        print(check_char2_base(m))
+    print("ALL CHECKS PASSED")

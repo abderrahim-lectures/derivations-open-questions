@@ -1,0 +1,10 @@
+2 documents match ut:"maximal singular subspace" py:1980-2026:
+1. Zbl 0592.15008 | 1985 | zbMATH Open Web Interface contents unavailable due to conflicting licenses.; zbMATH Open Web Interface contents unavailable due to conflicting licenses.; zbMATH Open Web Interface contents unavailable due to conflicting licenses.
+   zbMATH Open Web Interface contents unavailable due to conflicting licenses.
+   zbMATH Open Web Interface contents unavailable due to conflicting licenses.
+   MSC 15A30 | review by J.Zemánek | doi:10.1080/03081088508817691 | https://zbmath.org/3950735
+2. Zbl 1007.05039 | 2002 | Gelbord, Boaz; Meshulam, Roy
+   Spaces of singular matrices and matroid parity
+   Eur. J. Comb. 23, No. 4, 389-397 (2002).
+   MSC 05B35 15A99 | review by James F.Lawrence (Fairfax) | doi:10.1006/eujc.2002.0573 | https://zbmath.org/1800368
+(results 1-2 of 2)

@@ -1,0 +1,6 @@
+'BD63.n_one_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BD63.compressionSubspace_singular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BD63.exists_compression_add_det_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BD63.compressionSubspace_maximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BD63.compressionSubspace_two_zero_one_maximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BD63.compressionSubspace_two_one_two_maximal' depends on axioms: [propext, Classical.choice, Quot.sound]

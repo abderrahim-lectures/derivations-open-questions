@@ -1,0 +1,198 @@
+=== BD-41 part 5 exact reproduction ===
+[1/5] T_n four-summand theorem and regular normal form
+F_2, n=1: 1 matrices; four-summand certificates PASS; 1 regular two-summand certificates PASS
+F_2, n=2: 2 matrices; four-summand certificates PASS; 1 regular two-summand certificates PASS
+F_2, n=3: 8 matrices; four-summand certificates PASS; 2 regular two-summand certificates PASS
+F_2, n=4: 64 matrices; four-summand certificates PASS; 8 regular two-summand certificates PASS
+F_2, n=5: 1024 matrices; four-summand certificates PASS; 64 regular two-summand certificates PASS
+F_2, n=6: 32768 matrices; four-summand certificates PASS; 1024 regular two-summand certificates PASS
+F_3, n=1: 1 matrices; four-summand certificates PASS; 1 regular two-summand certificates PASS
+F_3, n=2: 3 matrices; four-summand certificates PASS; 2 regular two-summand certificates PASS
+F_3, n=3: 27 matrices; four-summand certificates PASS; 12 regular two-summand certificates PASS
+F_3, n=4: 729 matrices; four-summand certificates PASS; 216 regular two-summand certificates PASS
+F_3, n=5: 59049 matrices; four-summand certificates PASS; 11664 regular two-summand certificates PASS
+ALL FINITE CERTIFICATES PASSED
+SYMBOLIC REGULAR NORMAL FORM n=4 PASSED
+upper intertwiner X:
+Matrix([[1, 0, 0, 0], [0, 1/r01, -r02/(r01**2*r12), r02*r13/(r01**2*r12**2*r23) - r03/(r01**2*r12*r23) + r02**2/(r01**3*r12**2)], [0, 0, 1/(r01*r12), -r13/(r01*r12**2*r23) - r02/(r01**2*r12**2)], [0, 0, 0, 1/(r01*r12*r23)]])
+[2/5] branching quiver counterexample and exact counts
+=== Q and symbolic/all-field identities ===
+vertices 0..4; arrows a:0->1, b:1->2, c:2->3, d:3->4, z:1->3
+composable-arrow unordered edges: [('a', 'b'), ('a', 'z'), ('b', 'c'), ('c', 'd'), ('d', 'z')]
+max independent-set size in C5: 2
+pairs of independent sets covering all 5 arrows: 0
+explicit proper 3-coloring of C5 exists, so chi(C5)=3
+p=2: [U,V] = -a+b+c-d+z-bc-zd; S1=-a+c, S2=b+z-bc, S3=-d-zd; all S_i^2=0 and S1+S2+S3=[U,V] verified
+p=3: [U,V] = -a+b+c-d+z-bc-zd; S1=-a+c, S2=b+z-bc, S3=-d-zd; all S_i^2=0 and S1+S2+S3=[U,V] verified
+p=5: [U,V] = -a+b+c-d+z-bc-zd; S1=-a+c, S2=b+z-bc, S3=-d-zd; all S_i^2=0 and S1+S2+S3=[U,V] verified
+p=7: [U,V] = -a+b+c-d+z-bc-zd; S1=-a+c, S2=b+z-bc, S3=-d-zd; all S_i^2=0 and S1+S2+S3=[U,V] verified
+
+=== F2 exhaustive enumeration of S(FQ) and S+S ===
+|J| = 16384 |S| = 2112 (including 0)
+x mask = 671 ; number of ordered pairs (s,t) in S^2 with s+t=x: 0
+number of elements of J not in S+S: 512
+all 512 missing elements have arrow coefficients a,b,c,d,z all 1 (arbitrary 9 higher-path coefficients)
+x is one of the missing elements; therefore x requires >=3 square-zero summands.
+
+ALL QUIVER THEOREM CHECKS PASSED
+p=2 r=14 N=16384 |S|=2112
+x idx=671 isS(x)=0
+x in S+S? 0 #representations(s,x-s) count=0
+p=3 r=14 N=4782969 |S|=123201
+x idx=43889 isS(x)=0
+x in S+S? 0 #representations(s,x-s) count=0
+[3/5] exact T_5(F_5) sumset scan
+|S|=65625
+p=5 n=5 |S|=65625 |S+S|=9765625 missing=0 first=-1
+[4/5] rooted-tree posets on 8 vertices over F_2
+{
+  "n": 8,
+  "labeled_trees": 262144,
+  "rooted_labeled_candidates": 2097152,
+  "unlabelled_rooted_trees": 115,
+  "max_radical_dim": 24,
+  "selected_height_at_least_5": 57,
+  "height_distribution_all": {
+    "2": 1,
+    "3": 14,
+    "4": 38,
+    "5": 36,
+    "6": 19,
+    "7": 6,
+    "8": 1
+  },
+  "selected_radical_dim_distribution": {
+    "13": 1,
+    "14": 2,
+    "15": 4,
+    "16": 6,
+    "17": 6,
+    "18": 8,
+    "19": 8,
+    "20": 6,
+    "21": 5,
+    "22": 5,
+    "23": 3,
+    "24": 3
+  }
+}
+poset 0 m=24 nS=168960 missing=0 sec=3.52722
+poset 1 m=23 nS=102912 missing=0 sec=1.38821
+poset 2 m=22 nS=57600 missing=0 sec=0.936681
+poset 3 m=24 nS=209920 missing=0 sec=3.02925
+poset 4 m=23 nS=135168 missing=0 sec=1.35194
+poset 5 m=22 nS=81408 missing=0 sec=0.488145
+poset 6 m=21 nS=45312 missing=0 sec=0.210251
+poset 7 m=24 nS=193024 missing=0 sec=3.71612
+poset 8 m=23 nS=161792 missing=0 sec=1.10341
+poset 9 m=22 nS=101376 missing=0 sec=1.0304
+poset 10 m=21 nS=59904 missing=0 sec=0.772207
+poset 11 m=20 nS=33024 missing=0 sec=0.346479
+poset 12 m=22 nS=86784 missing=0 sec=0.654245
+poset 13 m=21 nS=71168 missing=0 sec=0.355152
+poset 14 m=20 nS=40960 missing=0 sec=0.144844
+poset 15 m=19 nS=22272 missing=0 sec=0.0461389
+poset 16 m=20 nS=33664 missing=0 sec=0.0960316
+poset 17 m=19 nS=25856 missing=0 sec=0.0472573
+poset 18 m=18 nS=13824 missing=0 sec=0.0249067
+poset 19 m=18 nS=11712 missing=0 sec=0.035611
+poset 20 m=17 nS=7808 missing=0 sec=0.0116228
+poset 21 m=22 nS=137728 missing=0 sec=0.634865
+poset 22 m=21 nS=84480 missing=0 sec=0.272353
+poset 23 m=20 nS=49152 missing=0 sec=0.1233
+poset 24 m=19 nS=26880 missing=0 sec=0.0440092
+poset 25 m=21 nS=69888 missing=0 sec=0.280131
+poset 26 m=20 nS=57856 missing=0 sec=0.135694
+poset 27 m=19 nS=32768 missing=0 sec=0.0423839
+poset 28 m=18 nS=17664 missing=0 sec=0.0243776
+poset 29 m=19 nS=26240 missing=0 sec=0.0541039
+poset 30 m=18 nS=20224 missing=0 sec=0.0196859
+poset 31 m=17 nS=10752 missing=0 sec=0.00957054
+poset 32 m=17 nS=9024 missing=0 sec=0.0110572
+poset 33 m=16 nS=6016 missing=0 sec=0.0156558
+poset 34 m=20 nS=52992 missing=0 sec=0.104654
+poset 35 m=19 nS=29952 missing=0 sec=0.0413794
+poset 36 m=18 nS=16128 missing=0 sec=0.0197327
+poset 37 m=19 nS=44544 missing=0 sec=0.0456329
+poset 38 m=18 nS=24576 missing=0 sec=0.0195632
+poset 39 m=17 nS=13056 missing=0 sec=0.0124603
+poset 40 m=18 nS=18816 missing=0 sec=0.0258558
+poset 41 m=17 nS=14592 missing=0 sec=0.0126492
+poset 42 m=16 nS=7680 missing=0 sec=0.0165511
+poset 43 m=16 nS=6336 missing=0 sec=0.0165608
+poset 44 m=15 nS=4224 missing=0 sec=0.00621342
+poset 45 m=19 nS=23040 missing=0 sec=0.0509263
+poset 46 m=18 nS=17664 missing=0 sec=0.0221718
+poset 47 m=17 nS=12288 missing=0 sec=0.0110545
+poset 48 m=16 nS=6528 missing=0 sec=0.0170132
+poset 49 m=16 nS=9600 missing=0 sec=0.017211
+poset 50 m=15 nS=4992 missing=0 sec=0.00655397
+poset 51 m=15 nS=4032 missing=0 sec=0.00648716
+poset 52 m=14 nS=2688 missing=0 sec=0.00291921
+poset 53 m=16 nS=5376 missing=0 sec=0.0163614
+poset 54 m=15 nS=3840 missing=0 sec=0.00730709
+poset 55 m=14 nS=2304 missing=0 sec=0.00405196
+poset 56 m=13 nS=1536 missing=0 sec=0.00133743
+DONE posets=57 bad=0 total_missing=0 sec=22.0245
+[5/5] offline literature and metadata checks
+PASS: SHA-256 of deseguins-pazzis-2107.04273.pdf matches the archived source
+PASS: SHA-256 of slowik-2019.pdf matches the archived source
+PASS: de Seguins Pazzis PDF has the archived 368703-byte size
+PASS: Słowik PDF has the archived 373671-byte size
+PASS: de Seguins Pazzis states that F is an arbitrary field
+PASS: de Seguins Pazzis Theorem 1.8 quote is present verbatim
+PASS: de Seguins Pazzis abstract warning is present verbatim
+PASS: the column-finite ambient-matrix hypothesis is present
+PASS: strict upper triangularity means ui,j=0 for i>=j
+PASS: the exchange-property summand construction is present
+PASS: Lemma 5.3 (the locally nilpotent exchange-property step) is present
+PASS: Słowik's secondary statement about Hou--Li--Zheng is present verbatim
+PASS: Słowik's own characteristic hypothesis is not confused with Hou--Li--Zheng's
+PASS: Crossref identifies the Hou--Li--Zheng DOI and title
+PASS: Crossref volume/issue/pages are 66(9), 1917--1924
+PASS: Crossref distinguishes online 2017 from print 2018
+PASS: Crossref author names are Xin Hou, Shangzhi Li, Qingqing Zheng
+PASS: OpenAlex reports closed access and no repository full text
+PASS: OpenAlex has no Hou--Li--Zheng full-text content
+PASS: OpenAlex lists only the DOI landing location and no PDF
+PASS: OpenAlex abstract token positions confirm the strictly-upper-triangular wording
+PASS: OpenAlex abstract token positions confirm the at-most-four wording
+PASS: OpenAlex has adjacent 'by' and ')' tokens in both index phrases; no index set is inferred
+PASS: arXiv exact-title query returns zero records
+PASS: HAL query hal-hou-doi-query.json returns zero records
+PASS: HAL query hal-hou-title-query.json returns zero records
+PASS: Semantic Scholar reports CLOSED and supplies no abstract/full text
+PASS: zbMATH API record identifies Zbl 1395.15026 but withholds its summary
+PASS: Crossref identifies the published de Seguins Pazzis article
+PASS: Published de Seguins Pazzis pages are 70(21), 6718--6752
+PASS: Published de Seguins Pazzis online/print dates are 2021/2022
+PASS: HAL published-abstract metadata repeats the non-triangular warning
+PASS: HAL metadata supplies no deposited file
+PASS: OpenAlex links the published article to arXiv:2107.04273
+PASS: exact symbolic identity: leading corner of AB equals product of leading corners
+PASS: exact symbolic identity: a triangular-matrix commutator has zero diagonal
+PASS: mod 2: non-triangular square-zero corner counterexample has S^2=0
+PASS: mod 2: its leading 1x1 corner is not square-zero
+PASS: mod 3: non-triangular square-zero corner counterexample has S^2=0
+PASS: mod 3: its leading 1x1 corner is not square-zero
+PASS: mod 5: non-triangular square-zero corner counterexample has S^2=0
+PASS: mod 5: its leading 1x1 corner is not square-zero
+PASS: mod 2: strictly upper-triangular incidence-projection example has S^2=0
+PASS: mod 2: projection to the poset support has nonzero square E_14
+PASS: mod 3: strictly upper-triangular incidence-projection example has S^2=0
+PASS: mod 3: projection to the poset support has nonzero square E_14
+PASS: mod 5: strictly upper-triangular incidence-projection example has S^2=0
+PASS: mod 5: projection to the poset support has nonzero square E_14
+PASS: mod 2: E12+E23 is the stated commutator
+PASS: mod 2: the lower-bound witness has nonzero square E13
+PASS: mod 2: both summands in the lower-bound witness are square-zero
+PASS: mod 3: E12+E23 is the stated commutator
+PASS: mod 3: the lower-bound witness has nonzero square E13
+PASS: mod 3: both summands in the lower-bound witness are square-zero
+PASS: mod 5: E12+E23 is the stated commutator
+PASS: mod 5: the lower-bound witness has nonzero square E13
+PASS: mod 5: both summands in the lower-bound witness are square-zero
+ALL BD41 PART5 LITERATURE CHECKS PASSED
+BD41 PART5 OUTPUT ASSERTIONS PASSED
+ALL BD41 PART5 CHECKS PASSED
+WALL=122.54 EXIT=0

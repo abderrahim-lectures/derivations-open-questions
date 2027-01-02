@@ -1,0 +1,1005 @@
+{
+  "scope": "One-variable functions; ranks use constructive minimal-polynomial class representatives.",
+  "F2": {
+    "class_count": 13,
+    "matrix_count_audited": 512,
+    "ranks_entry_central_by_degree": {
+      "1": [
+        1,
+        1
+      ],
+      "2": [
+        2,
+        2
+      ],
+      "3": [
+        3,
+        3
+      ],
+      "4": [
+        4,
+        4
+      ],
+      "5": [
+        5,
+        5
+      ],
+      "6": [
+        6,
+        6
+      ],
+      "7": [
+        7,
+        7
+      ],
+      "8": [
+        8,
+        8
+      ],
+      "9": [
+        9,
+        9
+      ],
+      "10": [
+        10,
+        9
+      ]
+    },
+    "unique_f2_central_mask": 952,
+    "classes": [
+      {
+        "minimal_polynomial_low_to_high": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "representative": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "minimal_polynomial_low_to_high": [
+          0,
+          0,
+          1
+        ],
+        "representative": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "minimal_polynomial_low_to_high": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "representative": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "minimal_polynomial_low_to_high": [
+          0,
+          1
+        ],
+        "representative": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "minimal_polynomial_low_to_high": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "representative": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "minimal_polynomial_low_to_high": [
+          0,
+          1,
+          1
+        ],
+        "representative": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "minimal_polynomial_low_to_high": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "representative": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "minimal_polynomial_low_to_high": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "representative": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "minimal_polynomial_low_to_high": [
+          1,
+          0,
+          1
+        ],
+        "representative": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "minimal_polynomial_low_to_high": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "representative": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "minimal_polynomial_low_to_high": [
+          1,
+          1
+        ],
+        "representative": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "minimal_polynomial_low_to_high": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "representative": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "minimal_polynomial_low_to_high": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "representative": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  "F3": {
+    "class_count": 36,
+    "matrix_count_audited": 19683,
+    "ranks_entry_central_by_degree": {
+      "1": [
+        1,
+        1
+      ],
+      "2": [
+        2,
+        2
+      ],
+      "3": [
+        3,
+        3
+      ],
+      "4": [
+        4,
+        4
+      ],
+      "5": [
+        5,
+        5
+      ],
+      "6": [
+        6,
+        6
+      ],
+      "7": [
+        7,
+        7
+      ],
+      "8": [
+        8,
+        8
+      ]
+    },
+    "unique_f2_central_mask": null,
+    "classes": [
+      {
+        "minimal_polynomial_low_to_high": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "representative": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "minimal_polynomial_low_to_high": [
+          0,
+          0,
+          1
+        ],
+        "representative": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "minimal_polynomial_low_to_high": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "representative": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "minimal_polynomial_low_to_high": [
+          0,
+          0,
+          2,
+          1
+        ],
+        "representative": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "minimal_polynomial_low_to_high": [
+          0,
+          1
+        ],
+        "representative": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "minimal_polynomial_low_to_high": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "representative": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          2,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "minimal_polynomial_low_to_high": [
+          0,
+          1,
+          1
+        ],
+        "representative": [
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "minimal_polynomial_low_to_high": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "representative": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          2,
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "minimal_polynomial_low_to_high": [
+          0,
+          1,
+          2,
+          1
+        ],
+        "representative": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          2,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "minimal_polynomial_low_to_high": [
+          0,
+          2,
+          0,
+          1
+        ],
+        "representative": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "minimal_polynomial_low_to_high": [
+          0,
+          2,
+          1
+        ],
+        "representative": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "minimal_polynomial_low_to_high": [
+          0,
+          2,
+          1,
+          1
+        ],
+        "representative": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "minimal_polynomial_low_to_high": [
+          0,
+          2,
+          2,
+          1
+        ],
+        "representative": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "minimal_polynomial_low_to_high": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "representative": [
+          0,
+          0,
+          2,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "minimal_polynomial_low_to_high": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "representative": [
+          0,
+          0,
+          2,
+          1,
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "minimal_polynomial_low_to_high": [
+          1,
+          0,
+          2,
+          1
+        ],
+        "representative": [
+          0,
+          0,
+          2,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "minimal_polynomial_low_to_high": [
+          1,
+          1
+        ],
+        "representative": [
+          2,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          2
+        ]
+      },
+      {
+        "minimal_polynomial_low_to_high": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "representative": [
+          0,
+          0,
+          2,
+          1,
+          0,
+          2,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "minimal_polynomial_low_to_high": [
+          1,
+          1,
+          1
+        ],
+        "representative": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "minimal_polynomial_low_to_high": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "representative": [
+          0,
+          0,
+          2,
+          1,
+          0,
+          2,
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "minimal_polynomial_low_to_high": [
+          1,
+          1,
+          2,
+          1
+        ],
+        "representative": [
+          0,
+          0,
+          2,
+          1,
+          0,
+          2,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "minimal_polynomial_low_to_high": [
+          1,
+          2,
+          0,
+          1
+        ],
+        "representative": [
+          0,
+          0,
+          2,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "minimal_polynomial_low_to_high": [
+          1,
+          2,
+          1
+        ],
+        "representative": [
+          2,
+          1,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          2
+        ]
+      },
+      {
+        "minimal_polynomial_low_to_high": [
+          1,
+          2,
+          1,
+          1
+        ],
+        "representative": [
+          0,
+          0,
+          2,
+          1,
+          0,
+          1,
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "minimal_polynomial_low_to_high": [
+          1,
+          2,
+          2,
+          1
+        ],
+        "representative": [
+          0,
+          0,
+          2,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "minimal_polynomial_low_to_high": [
+          2,
+          0,
+          0,
+          1
+        ],
+        "representative": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "minimal_polynomial_low_to_high": [
+          2,
+          0,
+          1
+        ],
+        "representative": [
+          1,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "minimal_polynomial_low_to_high": [
+          2,
+          0,
+          1,
+          1
+        ],
+        "representative": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "minimal_polynomial_low_to_high": [
+          2,
+          0,
+          2,
+          1
+        ],
+        "representative": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "minimal_polynomial_low_to_high": [
+          2,
+          1
+        ],
+        "representative": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "minimal_polynomial_low_to_high": [
+          2,
+          1,
+          0,
+          1
+        ],
+        "representative": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          2,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "minimal_polynomial_low_to_high": [
+          2,
+          1,
+          1,
+          1
+        ],
+        "representative": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          2,
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "minimal_polynomial_low_to_high": [
+          2,
+          1,
+          2,
+          1
+        ],
+        "representative": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          2,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "minimal_polynomial_low_to_high": [
+          2,
+          2,
+          0,
+          1
+        ],
+        "representative": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "minimal_polynomial_low_to_high": [
+          2,
+          2,
+          1,
+          1
+        ],
+        "representative": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "minimal_polynomial_low_to_high": [
+          2,
+          2,
+          2,
+          1
+        ],
+        "representative": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,324 @@
+Bulletin of the Iranian Mathematical Society (2019) 45:911–916
+https://doi.org/10.1007/s41980-018-0172-0
+
+ORIGINAL PAPER
+
+
+
+Sums of Square-Zero Infinite Matrices Revisited
+
+Roksana Słowik1
+
+Received: 20 July 2018 / Revised: 28 September 2018 / Accepted: 2 October 2018 /
+Published online: 5 October 2018
+© The Author(s) 2018
+
+
+Abstract
+We improve some earlier results and prove that every N × N column finite matrix over
+a field of characteristic different from 2 is a sum of at most 10 square-zero matrices.
+
+Keywords Square-zero matrix · Sum · Infinite matrix
+
+Mathematics Subject Classification Primary 15A99; Secondary 15B99
+
+
+1 Introduction
+
+Representing the elements of an algebra as the sums or products of elements with
+some particular properties is of interest of many authors. One of such ‘properties’ is
+being square-zero. It is known [9] that n ×n complex matrix can be written as a sum of
+square-zero matrices if and only if its trace is equal to 0. It is also known [1] that every
+linear bounded operator is a sum of (at most) 64 square-zero operators. Recently, Hou,
+Li and Zheng [3] showed that every infinite strictly upper triangular matrix over an
+associative ring with identity can be written as a sum of at most 4 square-zero matrices.
+   In [7,8] it was shown that every N × N column finite, i.e., having only a finite
+number of nonzero entries in each column, matrix defined over a field F such that
+char(F) = 2 can be written as a sum of (at most) 12 square-zero matrices.
+   In this short note we will improve the result from [7,8] and prove the following:
+Theorem 1.1 Let F be a field of characteristic different from 2. Every N × N column
+finite matrix can be written as a sum of at most 10 square-zero matrices.
+  Additionally, we will show an example of a class of matrices for which 8 square-zero
+matrices are sufficient. More precisely we will also prove.
+
+
+Communicated by Bamdad Yahaghi.
+
+B Roksana Słowik
+    roksana.slowik@gmail.com
+
+1   Institute of Mathematics, Silesian University of Technology, Kaszubska 23, 44-100 Gliwice, Poland
+
+
+                                                                                          123
+912                                          Bulletin of the Iranian Mathematical Society (2019) 45:911–916
+
+
+Theorem 1.2 Let F be an infinite field of characteristic different from 2. If for every
+n, k ∈ N either,
+                   2n             
+                                 2n+2k            2n
+                       aii = ±         aii and        aii = 0,                   (1.1)
+                        i=1                 i=1                   i=1
+or
+                      
+                      2n−1                
+                                        2n+2k−1                    
+                                                                   2n−1
+                             aii = ±                 aii and               aii = 0,               (1.2)
+                      i=1                   i=1                     i=1
+then any N × N column finite matrix a whose i-th diagonal entry is equal to aii can
+be written as a sum of 8 square-zero matrices.
+
+
+2 Proofs
+
+Let’s introduce the notation. The algebra consisting of all of N×N column finite matri-
+ces over a field F will be denoted by MC f (F). We will write T∞ (F), N U T∞ (F),
+D∞ (F) and N L TC f (F) for its subalgebras of upper triangular, strictly upper trian-
+gular, diagonal and strictly lower triangular column finite matrices, respectively. By
+j∞ we will mean the infinite Jordan block, i.e.,
+                                        ⎡                              ⎤
+                                         0        1    0   0      ···
+                                    ⎢             0    1   0           ⎥
+                                    ⎢                                  ⎥
+                                    ⎢                  0   1           ⎥
+                               j∞ = ⎢                                  ⎥.
+                                    ⎢                             .. ⎥
+                                    ⎢                      0         .⎥
+                                    ⎣                                  ⎦
+                                                                  ..
+                                                                     .
+
+For any a and any invertible b, by a b we will denote the element b−1 ab.
+  Before we prove the main theorems let’s cite some auxiliary results.
+  From Lemma 2.1 given in [4] one can deduce the following.
+
+Lemma 2.1 Let F be any field. If t ∈ N U T∞ (F) is such that ti,i+1 = 0, then there
+exists x ∈ T∞ (F) such that t x = j∞ .
+
+     From Proposition 2.1 [5] (see also [6]) we derive.
+
+Lemma 2.2 If t ∈ T∞ (F) is such that tii = t j j for all i = j, then there exists
+y ∈ T∞ (F) such that t y is a diagonal matrix with the property (t y )ii = tii .
+
+    Now, we move to our problem. Let a ∈ MC f (F) be an arbitrary matrix. We write
+it as the following sum:
+
+                                                           ai j      for i > j
+                      a = l + t with              li j =                                            (2.1)
+                                                           0         for i ≤ j.
+
+     The below proposition refers to l from the decomposition given above.
+
+123
+Bulletin of the Iranian Mathematical Society (2019) 45:911–916                       913
+
+
+Proposition 2.3 [7, Prop.2.5] Let F be a field and let l ∈ N L T∞ (F) be a column
+finite matrix. Then l is a sum of at most 4 square-zero matrices.
+    We will focus on t.
+    In investigations from [7] a theorem from [9] was used. Namely, the theorem stating
+that n × n matrix over C is a sum of (some number of) square-zero matrices if and only
+if its trace is 0. Moreover, any 2 × 2 complex matrix is a sum of at most 2 square-zero
+matrices. In our case it could be generalized for fields of characteristic different from
+2. Let’s explain this issue in more details. The proof presented by Wang and Wu uses
+the fact that every matrix with zero trace defined over a field of characteristic 0 is
+similar to a matrix with zero main diagonal. This statement can be found in [2] as an
+exercise. In the same task one reads that if char(F) = 0, then the above conclusion is
+false. However, there are always some exceptions. In particular we have
+Lemma 2.4 Let F be a field of characteristic different from 2. For any a ∈ F\{0},
+b ∈ F the matrix
+
+                                                  a b
+                                                  0 −a
+
+is similar to,
+
+                                                  0a
+                                                     .
+                                                  a0
+
+Proof It can be checked that for,
+
+                                                       1 1
+                                             x=
+                                                       1 −1
+
+we have,
+                                                   x
+                                          a 0              0a
+                                                       =      ,
+                                          0 −a             a0
+
+whereas for any b = 0, the matrix,
+
+                                                 1   1
+                                          y=
+                                                 0 −2ab−1
+
+fulfills the condition,
+                                                  y
+                                         a b               a 0
+                                                       =        .
+                                         0 −a              0 −a
+
+                                                                                   
+                                                                                   
+   Notice that the assumption char(F) = 2 in the above lemma is indispensable. From
+the latter result it follows immediately.
+
+                                                                              123
+914                                    Bulletin of the Iranian Mathematical Society (2019) 45:911–916
+
+
+Corollary 2.5 Let F be a field of characteristic different from 2. For any a, b ∈ F the
+matrix,
+
+                                          a b
+                                          0 −a
+
+is a sum of at most 2 square-zero matrices.
+
+  Now we get back to t defined with accordance to (2.1). Instead of writing it as a
+sum of a diagonal and strictly triangular matrix, we decompose it as follows.
+
+                                      ⎧
+                                      ⎪
+                                      ⎪ ti j     if i < j + 1
+                                      ⎪
+                                      ⎨t
+                                         ij      if j = i + 1       and     ti j = 0
+       t = t1 + t2 , where (t2 )i j =                                                         (2.2)
+                                      ⎪
+                                      ⎪ 1        if j = i + 1       and     ti j = 0
+                                      ⎪
+                                      ⎩
+                                        0        otherwise.
+
+  Obviously t2 is strictly upper triangular matrix with no zero entries in the first
+superdiagonal, whereas t1 has nonzero entries only in the main and (maybe) the first
+superdiagonal. Thus, by Lemma 2.1, t2 is similar to j∞ . Therefore we have,
+
+Lemma 2.6 For any field F, the matrix t2 defined as in (2.2) is a sum of 2 square-zero
+matrices.
+
+  Consider now t1 . Decompose it into,
+
+                                      t1 = t3 + t4 ,
+
+  with t3 , t4 are of the forms,
+                            ⎡                      ⎤
+                             x1 0 0 0 0 · · ·
+                           ⎢ 0 x2 (t1 )23 0 0      ⎥
+                           ⎢                       ⎥
+                           ⎢ 0 0 x3 0 0            ⎥
+                           ⎢                       ⎥
+                      t3 = ⎢ 0 0 0 x4 (t1 )45      ⎥,
+                           ⎢                       ⎥
+                           ⎢ 0 0 0 0 x5            ⎥
+                           ⎣                       ⎦
+                               ..             ..
+                                .                .
+                           ⎡                               ⎤
+                             y1 (t1 )12 0 0 0 0 · · ·                                         (2.3)
+                           ⎢ 0 y2 0 0 0 0                  ⎥
+                           ⎢                               ⎥
+                           ⎢ 0 0 y3 (t1 )34 0 0            ⎥
+                           ⎢                               ⎥
+                           ⎢ 0 0 0 y4 0 0                  ⎥
+                      t4 = ⎢                               ⎥,
+                           ⎢ 0 0 0 0 y5 (t1 )56            ⎥
+                           ⎢                               ⎥
+                           ⎢ 0 0 0 0 0 y6                  ⎥
+                           ⎣                               ⎦
+                              ..                      ..
+                               .                         .
+
+123
+Bulletin of the Iranian Mathematical Society (2019) 45:911–916                                             915
+
+
+where xi , yi can be found inductively, using the following recurrence:
+
+                                   y2i−1 = (t1 )2i−1,2i−1 − x2i−1
+                                   y2i = −y2i−1
+                   x1 = 0,                                        for i ≥ 1.                          (2.4)
+                                   x2i = (t1 )2i,2i − y2i−1
+                                   x2i+1 = −x2i
+
+   By definition (2.4) each block of t3 and t4 , except of the first 1 × 1 block in t3 , is
+of the form,
+
+                                                 a b
+                                                      ,
+                                                 0 −a
+
+   so by Corollary 2.5 we get.
+
+Lemma 2.7 If F is a field of characteristic different from 2, then t3 and t4 , given as in
+(2.3) are both sums of at most 2 square-zero matrices.
+
+   Now, Theorem 1.1 follows from Proposition 2.3 and Lemmas 2.6, 2.7.
+   Using the same idea we prove our second result.
+
+Proof of Theorem 1.2: We prove the theorem in the case when assumption (1.1) is
+satisfied. Case (1.2) is analogous.
+   Let’s write t from (2.1) as,
+
+                                                            xi    if j = i
+                         t = d + t1 with di j =
+                                                            0     otherwise,
+
+where xi are defined as in (2.4). Clearly, in this case (t1 )ii = yi for all i ∈ N. One can
+check that,
+
+           
+           2n                         
+                                      2n+1                         
+                                                                   2n−1                     
+                                                                                            2n−1
+   x2n =         tii , x2n+1 = −             tii and y2n−1 =              tii ,   y2n = −          tii .
+           i=1                         i=1                          i=1                      i=1
+
+Since a satisfies assumption (1.1), t also satisfies it. Hence, the elements of the main
+diagonal of t1 , are pairwise different. By Lemma 2.2, this means that for some x ∈
+T∞ (F) the matrix t1x is diagonal and (t1x )ii = yi with y2i = −y2i−1 . By our previous
+considerations, t1x is a sum of 2 square-zero matrices. Clearly, d is a sum of 2 square-
+zero matrices as well. Concluding, t is a sum of 4 square-zero matrices, and our result
+follows.                                                                               
+                                                                                       
+
+
+Open Access This article is distributed under the terms of the Creative Commons Attribution 4.0 Interna-
+tional License (http://creativecommons.org/licenses/by/4.0/), which permits unrestricted use, distribution,
+and reproduction in any medium, provided you give appropriate credit to the original author(s) and the
+source, provide a link to the Creative Commons license, and indicate if changes were made.
+
+
+                                                                                              123
+916                                           Bulletin of the Iranian Mathematical Society (2019) 45:911–916
+
+
+References
+1. Fillmore, P.A.: Sums of operators with square zero. Acta Sci. Math. (Szeged) 28, 285–288 (1967)
+2. Halmos, P.R.: Finite-Dimensional Vector Spaces, Reprinting of the: 2nd edn., Undergraduate Texts in
+   Mathematics, vol. 1974, p. 109. Springer, New York, Heidelberg (1958)
+3. Hou, X., Li, S., Zheng, Q.: On the decompositions of infinite upper triangular matrices over rings. Linear
+   Multilinear Algebra. https://doi.org/10.1080/03081087.2017.1376615
+4. Słowik, R.: Expressing infinite matrices as products of involutions. Linear Algebra Appl. 438, 399–404
+   (2013)
+5. Słowik, R.: Every infinite triangular matrix is similar to a generalized infinite Jordan matrix. Linear
+   Multilinear Algebra 65, 1362–1373 (2017)
+6. Słowik, R.: Corrigendum to ‘Every infinite triangular matrix is similar to a generalized infinite Jordan
+   matrix’. Linear Multilinear Algebra. https://doi.org/10.1080/03081087.2017.1397094
+7. Słowik, R.: Sums of square-zero infinite matrices. Linear Multilinear Algebra 64, 1760–1768 (2016)
+8. Słowik, R.: Corrigendum to ‘Sums of square-zero infinite matrices’ [Linear Multilinear Algebra 64
+   (2016), 1760–1768]. Linear Multilinear Algebra. https://doi.org/10.1080/03081087.2017.1397093
+9. Wang, J.-H., Wu, P.-Y.: Sums of square zero operators. Stud. Math. 99, 115–127 (1991)
+
+
+
+
+123
+

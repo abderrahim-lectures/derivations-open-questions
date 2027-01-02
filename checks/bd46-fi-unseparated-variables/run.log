@@ -1,0 +1,1390 @@
+=== BD-46 reproduction: coordinator core checks ===
+=== BD-46 exact core checks (integer arithmetic over prime fields) ===
+structure M_2(F_2) n=1: subspaces=5 sum|K_U|=29 sum|L_U|=29 OK
+structure M_2(F_2) n=2: subspaces=67 sum|K_U|=1837 sum|L_U|=1837 OK
+structure M_2(F_3) n=1: subspaces=6 sum|K_U|=118 sum|L_U|=118 OK
+structure M_3(F_2) n=1: subspaces=16 sum|K_U|=1017 sum|L_U|=1017 OK
+count q=2 k=1 n=1: brute=3 formula=3 OK
+count q=2 k=1 n=2: brute=10 formula=10 OK
+count q=3 k=1 n=2: brute=33 formula=33 OK
+count q=2 k=2 n=1: brute=326146 formula=326146 OK
+count table (F_q-linear solution pairs on M_k(F_q)):
+  q=2 k=1 n=1: 3
+  q=2 k=1 n=2: 10
+  q=2 k=1 n=3: 36
+  q=2 k=2 n=1: 326146
+  q=2 k=2 n=2: 283759153216
+  q=2 k=3 n=1: 38685625597164189516824568
+  q=3 k=1 n=1: 5
+  q=3 k=1 n=2: 33
+  q=3 k=1 n=3: 261
+  q=3 k=2 n=1: 258227841
+  q=3 k=2 n=2: 392524059670887681
+  q=3 k=3 n=1: 12415941670800521879064753127476950394261
+  q=5 k=1 n=1: 9
+  q=5 k=1 n=2: 145
+  q=5 k=1 n=3: 3225
+  q=5 k=2 n=1: 1220698437505
+  q=5 k=2 n=2: 26076437001379379296890625
+  q=5 k=3 n=1: 26469779601696885582118312640886870215162634849548339843625
+central one-term M_2(F_2): nonzero_scalar_pairs=1350 (plus zero pairs 326146 -> 327496) OK
+scp_maps=16
+scp_pairs=256
+onto_scp=8
+bracket_maps=32
+square_maps=1
+domain_f2_solutions=7
+zero_divisor_pairs=27
+zero_divisor_evaluations=6912
+P_noncentral_witnesses=12
+Q_noncentral_witnesses=12
+ALL BD46 CORE CHECKS PASSED
+
+=== BD-46 reproduction: exhaustive M_2(F_2) bilinear census ===
+Exact arithmetic only: integers modulo 2 or 3; no randomness, no floating point
+Main census: R=M_2(F_2), n=1, all additive (=F_2-linear) ordered map pairs
+g_maps_exhausted=65536
+Subspace census (mask bits are vectors 0,1,2,3 in F_2^2):
+  U_mask= 1, dim_U=0: g_count=1
+  U_mask= 3, dim_U=1: g_count=255
+  U_mask= 5, dim_U=1: g_count=255
+  U_mask= 9, dim_U=1: g_count=255
+  U_mask=15, dim_U=2: g_count=64770
+Zero-identity equation ranks:
+  rank= 0: g_count=    1, f_per_g=65536, contribution=65536
+  rank= 8: g_count=  765, f_per_g=  256, contribution=195840
+  rank=16: g_count=64770, f_per_g=    1, contribution=64770
+Central-identity equation ranks:
+  rank= 0: g_count=    1, f_per_g=65536, contribution=65536
+  rank= 8: g_count=  765, f_per_g=  256, contribution=195840
+  rank=12: g_count=   90, f_per_g=   16, contribution=1440
+  rank=16: g_count=64680, f_per_g=    1, contribution=64680
+zero_pairs=326146
+central_pairs=327496
+both_nonzero_zero_pairs=195075
+nonzero_central_pairs=1350
+zero_pair_sha256=81396da1f3f6bf5ec0c1fa61428109d54b83406f0b31c9dbc36289e7b17c9a2f
+central_pair_sha256=b28c0e2fb9021c7b953294d6c940ca1f2e66f432e9c036b3c7bc067fb70c1380
+M_2(F_2): four nonzero additive maps, both individual terms zero; checked 256 ordered (x,y) pairs and all additivity squares
+M_2(F_2): xy+xy=0 for f1=f2=g1=g2=id; checked 256 pairs
+M_2(F_3): four nonzero additive maps, both individual terms zero; checked 6561 ordered (x,y) pairs and all additivity squares
+M_2(F_3): same cancellation law fails at x=y=I; 2I=(2,0,0,2)
+M_2(F_2): f(x)=xE22, g(y)=E11y are nonzero and f(x)g(y)=0; map codes (f,g)=(32800,33); checked all 256 ordered pairs
+ALL FULL-CENSUS AND EXAMPLE ASSERTIONS PASSED
+
+=== BD-46 reproduction: extra exact checks ===
+--- entangled M_2(F) example, all subspaces, domain/free examples ---
+=== Entangled example M_2(F_p): f1(x)=x, f2(x)=x*C, g1(y)=E11*y, g2(y)=E21*y ===
+  F_2: verified identity on all 256 pairs (x,y) -> 0
+  F_3: verified identity on all 6561 pairs (x,y) -> 0
+  F_5: verified identity on all 390625 pairs (x,y) -> 0
+  symbolic over Q: True
+
+=== n=1 zero-product counterexample: f(x)=x E12, g(y)=E11 y (both nonzero, f g=0) ===
+  F_2: True
+  F_3: True
+  F_5: True
+
+=== Field F_3, n=2 additive census sum f_i(x)g_i(y)=0 ===
+total additive pairs = 81  satisfying = 33
+
+=== All 67 subspaces of F_2^4 = F_2^2 tensor F_2^2 ===
+counts scalar/column/both/neither: {'scalar': 3, 'column': 3, 'both': 10, 'neither': 51}
+  dim 0 {'scalar': 0, 'column': 0, 'both': 1, 'neither': 0}
+  dim 1 {'scalar': 0, 'column': 0, 'both': 9, 'neither': 6}
+  dim 2 {'scalar': 3, 'column': 3, 'both': 0, 'neither': 29}
+  dim 3 {'scalar': 0, 'column': 0, 'both': 0, 'neither': 15}
+  dim 4 {'scalar': 0, 'column': 0, 'both': 0, 'neither': 1}
+  dim-1 subspaces: (#L, dim W_L, dim L0_min, class):
+    ((1,), 1, 1, 'both')
+    ((2,), 1, 1, 'both')
+    ((3,), 1, 1, 'both')
+    ((4,), 1, 1, 'both')
+    ((5,), 1, 1, 'both')
+    ((6,), 2, 2, 'neither')
+    ((7,), 2, 2, 'neither')
+    ((8,), 1, 1, 'both')
+    ((9,), 2, 2, 'neither')
+    ((10,), 1, 1, 'both')
+    ((11,), 2, 2, 'neither')
+    ((12,), 1, 1, 'both')
+    ((13,), 2, 2, 'neither')
+    ((14,), 2, 2, 'neither')
+    ((15,), 1, 1, 'both')
+
+=== Free algebra F<X,Y> example ===
+  mod 2 identity: True
+  mod 3 identity: True
+
+=== Commutative domain Z example ===
+  f1(x)=x, f2(x)=5x, g1(y)=-5y, g2(y)=y: True
+
+--- central subspace pairs M_2(F_2), n=1 ---
+k=2,n=1,M_2(F_2): total subspace pairs = 4489
+pairs with AB subset F_2 I = 187
+  of which AB=0 = 181
+  of which nonzero scalar line pairs = 6
+mismatches with decomposition theorem = 0
+
+--- finite SCP checks ---
+M2(F2) exhaustive: #f with solution, #pairs, #onto_f = (16, 256, 8)
+M2(F3) standard-pair count and single-SCP count = (13122, 162)
+M3(F2) standard single/pair/onto-single counts = (512, 262144, 256)
+M3(F3) [D,X] = (1, 0, 0, 0, 1, 0, 0, 0, 1)
+M2(F2) zero and central examples certified = True
+T2(F3) nonstandard SCP witness f(E11),f(E12),f(E22) = ((1, 0, 0), (0, 2, 0), (2, 0, 0))
+
+--- PI/central-polynomial boundary checks ---
+=== M_2(F_2) ===
+checked 256 pairs A,B: [A,B]^2 scalar in all cases (96 nonzero values)
+witness A=E12,B=E21: [A,B]=(1, 0, 0, 1), [A,B]^2=(1, 0, 0, 1)=I
+checked s4 on all 256 matrix-unit 4-tuples: identically 0
+checked C_{12|34} on all 256 matrix-unit 4-tuples: scalar
+checked E on all 256 matrix-unit 4-tuples: scalar
+checked P_2 (char 2) on all 256 matrix-unit 4-tuples: scalar
+product is not a PI: E11*E12=(0, 1, 0, 0)
+commutator is not a PI: [E11,E12]=(0, 1, 0, 0)
+=== M_2(F_3) ===
+checked 6561 pairs A,B: [A,B]^2 scalar in all cases (3888 nonzero values)
+witness A=E12,B=E21: [A,B]=(1, 0, 0, 2), [A,B]^2=(1, 0, 0, 1)=I
+checked s4 on all 256 matrix-unit 4-tuples: identically 0
+checked C_{12|34} on all 256 matrix-unit 4-tuples: scalar
+checked E on all 256 matrix-unit 4-tuples: scalar
+product is not a PI: E11*E12=(0, 1, 0, 0)
+commutator is not a PI: [E11,E12]=(0, 1, 0, 0)
+ALL EXACT CHECKS PASSED
+M_2 kind=pi degree=1: rows=4 ncols=1 rank_Q=1 SNF_nonzero=[1]
+   mod 2: rank=1 nullity=0
+   mod 3: rank=1 nullity=0
+   mod 5: rank=1 nullity=0
+   mod 7: rank=1 nullity=0
+   mod 11: rank=1 nullity=0
+M_2 kind=pi degree=2: rows=14 ncols=2 rank_Q=2 SNF_nonzero=[1, 1]
+   mod 2: rank=2 nullity=0
+   mod 3: rank=2 nullity=0
+   mod 5: rank=2 nullity=0
+   mod 7: rank=2 nullity=0
+   mod 11: rank=2 nullity=0
+M_2 kind=pi degree=3: rows=56 ncols=6 rank_Q=6 SNF_nonzero=[1, 1, 1, 1, 1, 1]
+   mod 2: rank=6 nullity=0
+   mod 3: rank=6 nullity=0
+   mod 5: rank=6 nullity=0
+   mod 7: rank=6 nullity=0
+   mod 11: rank=6 nullity=0
+M_2 kind=pi degree=4: rows=222 ncols=24 rank_Q=23 SNF_nonzero=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+   mod 2: rank=23 nullity=1
+   mod 3: rank=23 nullity=1
+   mod 5: rank=23 nullity=1
+   mod 7: rank=23 nullity=1
+   mod 11: rank=23 nullity=1
+M_2 kind=central degree=1: rows=4 ncols=1 rank_Q=1 SNF_nonzero=[1]
+   mod 2: rank=1 nullity=0
+   mod 3: rank=1 nullity=0
+   mod 5: rank=1 nullity=0
+   mod 7: rank=1 nullity=0
+   mod 11: rank=1 nullity=0
+M_2 kind=central degree=2: rows=12 ncols=2 rank_Q=2 SNF_nonzero=[1, 1]
+   mod 2: rank=2 nullity=0
+   mod 3: rank=2 nullity=0
+   mod 5: rank=2 nullity=0
+   mod 7: rank=2 nullity=0
+   mod 11: rank=2 nullity=0
+M_2 kind=central degree=3: rows=44 ncols=6 rank_Q=6 SNF_nonzero=[1, 1, 1, 1, 1, 1]
+   mod 2: rank=6 nullity=0
+   mod 3: rank=6 nullity=0
+   mod 5: rank=6 nullity=0
+   mod 7: rank=6 nullity=0
+   mod 11: rank=6 nullity=0
+M_2 kind=central degree=4: rows=168 ncols=24 rank_Q=21 SNF_nonzero=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2]
+   mod 2: rank=20 nullity=4
+   mod 3: rank=21 nullity=3
+   mod 5: rank=21 nullity=3
+   mod 7: rank=21 nullity=3
+   mod 11: rank=21 nullity=3
+All SNF computations completed exactly.
+central degree4 spanning ranks mod 2: s4+C=3, plus E=3, plus P2=4
+central degree4 spanning ranks mod 3: s4+C=2, plus E=3
+central degree4 spanning ranks mod 5: s4+C=3, plus E=3
+central degree4 spanning ranks mod 7: s4+C=3, plus E=3
+central degree4 spanning ranks mod 11: s4+C=3, plus E=3
+--- degree-5 PI nullity for M_2(F_2) ---
+# M_2(F_2), kind=pi, degree=5
+ncols=120 rank=90 nullity=30
+--- degree-5 PI nullity for M_2(F_3) ---
+# M_2(F_3), kind=pi, degree=5
+ncols=120 rank=91 nullity=29
+--- degree-5 PI nullity for M_2(F_5) ---
+# M_2(F_5), kind=pi, degree=5
+ncols=120 rank=91 nullity=29
+--- degree-5 PI nullity for M_2(F_7) ---
+# M_2(F_7), kind=pi, degree=5
+ncols=120 rank=91 nullity=29
+--- degree-5 PI nullity for M_2(F_11) ---
+# M_2(F_11), kind=pi, degree=5
+ncols=120 rank=91 nullity=29
+--- degree-5 PI nullity for M_2(F_13) ---
+# M_2(F_13), kind=pi, degree=5
+ncols=120 rank=91 nullity=29
+--- degree-5 PI nullity for M_2(F_17) ---
+# M_2(F_17), kind=pi, degree=5
+ncols=120 rank=91 nullity=29
+# M_3(F_2), kind=pi, degree=4
+ncols=24 rank=24 nullity=0
+# M_3(F_2), kind=central, degree=4
+ncols=24 rank=24 nullity=0
+
+--- literature-audit finite counterexamples ---
+ring=M_2(F_3), elements=81; phi([[a,b],[c,d]])=[[0,b],[c,0]]
+additive_checks=6561; all passed
+nonscalar_commutant_checks=78; C(A)=span{I,A} for every non-scalar A
+commuting_pairs=945; CP_checks=945; all passed
+range_size=9; range noncommutative: [E12,E21]=(1, 0, 0, 2)
+phi(I)=0 and non-scalar E11 lies in ker(phi), ruling out alpha*psi+mu*I with alpha nonzero
+ALL EXACT CHECKS PASSED
+ring=T_2(F_2), elements=8
+additive_checks=64; all passed
+SCP_checks=64; all passed
+center=[(0, 0, 0), (1, 0, 1)]; expected [zero, identity]
+nilpotent_ideal_membership_checks=32; I={0,E12}, I^2=0
+naive_standard_form=lambda*A+mu(A)*I: impossible (lambda=1 forced at E12; off-diagonal contradiction at E11)
+psi(E11)= (1, 1, 0) psi(E12)= (0, 1, 0)
+ALL EXACT CHECKS PASSED
+p=2, k=1, n=3; nonzero_identity_checks=1; all passed
+p=3, k=1, n=4; nonzero_identity_checks=2; all passed
+p=5, k=1, n=6; nonzero_identity_checks=4; all passed
+p=5, k=2, n=10; nonzero_identity_checks=4; all passed
+p=7, k=1, n=8; nonzero_identity_checks=6; all passed
+p=7, k=3, n=20; nonzero_identity_checks=6; all passed
+ALL EXACT FINITE-FIELD CHECKS PASSED
+
+--- multiplicative equations censuses (m6) ---
+{
+  "ring": "F_3",
+  "num_elements": 3,
+  "num_arbitrary_maps": 27,
+  "automorphism_count": 1,
+  "counts": {
+    "xy": 65,
+    "yx": 65,
+    "prod": 33
+  },
+  "orbits_under_Aut": {
+    "xy": 65,
+    "yx": 65,
+    "prod": 33
+  },
+  "unit_endpoint_check_xy": {
+    "num_units": 2,
+    "num_unital_mult_maps": 3,
+    "predicted_unit_solutions": 12,
+    "actual_unit_solutions": 12,
+    "equal": true,
+    "predicted_subset_of_sol": true,
+    "units": [
+      1,
+      2
+    ],
+    "psis": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ]
+  },
+  "unit_endpoint_check_yx": {
+    "num_units": 2,
+    "num_unital_mult_maps": 3,
+    "predicted_unit_solutions": 12,
+    "actual_unit_solutions": 12,
+    "equal": true,
+    "predicted_subset_of_sol": true,
+    "units": [
+      1,
+      2
+    ],
+    "psis": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ]
+  },
+  "regular_endpoint_check_xy": {
+    "predicted": 48,
+    "actual": 48,
+    "equal": true,
+    "predicted_subset_of_sol": true
+  },
+  "regular_endpoint_check_yx": {
+    "predicted": 48,
+    "actual": 48,
+    "equal": true,
+    "predicted_subset_of_sol": true
+  },
+  "xy_equals_yx": true,
+  "field_theorem_check_xy": {
+    "num_unital_mult_maps": 3,
+    "predicted_size": 65,
+    "actual_size": 65,
+    "equal": true,
+    "psis": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ]
+  },
+  "field_theorem_check_yx": {
+    "num_unital_mult_maps": 3,
+    "predicted_size": 65,
+    "actual_size": 65,
+    "equal": true,
+    "psis": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ]
+  },
+  "Eprod_domain_check": {
+    "predicted_size": 33,
+    "actual_size": 33,
+    "equal": true,
+    "num_unital_mult_maps": 3,
+    "psis": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ]
+  }
+}
+{
+  "ring": "F_4",
+  "num_elements": 4,
+  "num_arbitrary_maps": 256,
+  "automorphism_count": 2,
+  "counts": {
+    "xy": 547,
+    "yx": 547,
+    "prod": 268
+  },
+  "orbits_under_Aut": {
+    "xy": 346,
+    "yx": 346,
+    "prod": 169
+  },
+  "unit_endpoint_check_xy": {
+    "num_units": 3,
+    "num_unital_mult_maps": 4,
+    "predicted_unit_solutions": 36,
+    "actual_unit_solutions": 36,
+    "equal": true,
+    "predicted_subset_of_sol": true,
+    "units": [
+      1,
+      2,
+      3
+    ],
+    "psis": [
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        3,
+        2
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ]
+    ]
+  },
+  "unit_endpoint_check_yx": {
+    "num_units": 3,
+    "num_unital_mult_maps": 4,
+    "predicted_unit_solutions": 36,
+    "actual_unit_solutions": 36,
+    "equal": true,
+    "predicted_subset_of_sol": true,
+    "units": [
+      1,
+      2,
+      3
+    ],
+    "psis": [
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        3,
+        2
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ]
+    ]
+  },
+  "regular_endpoint_check_xy": {
+    "predicted": 420,
+    "actual": 420,
+    "equal": true,
+    "predicted_subset_of_sol": true
+  },
+  "regular_endpoint_check_yx": {
+    "predicted": 420,
+    "actual": 420,
+    "equal": true,
+    "predicted_subset_of_sol": true
+  },
+  "xy_equals_yx": true,
+  "field_theorem_check_xy": {
+    "num_unital_mult_maps": 4,
+    "predicted_size": 547,
+    "actual_size": 547,
+    "equal": true,
+    "psis": [
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        3,
+        2
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ]
+    ]
+  },
+  "field_theorem_check_yx": {
+    "num_unital_mult_maps": 4,
+    "predicted_size": 547,
+    "actual_size": 547,
+    "equal": true,
+    "psis": [
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        3,
+        2
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ]
+    ]
+  },
+  "Eprod_domain_check": {
+    "predicted_size": 268,
+    "actual_size": 268,
+    "equal": true,
+    "num_unital_mult_maps": 4,
+    "psis": [
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        3,
+        2
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ]
+    ]
+  }
+}
+{
+  "ring": "F_2[e]/e^2",
+  "num_elements": 4,
+  "num_arbitrary_maps": 256,
+  "automorphism_count": 1,
+  "counts": {
+    "xy": 820,
+    "yx": 820,
+    "prod": 298
+  },
+  "orbits_under_Aut": {
+    "xy": 820,
+    "yx": 820,
+    "prod": 298
+  },
+  "unit_endpoint_check_xy": {
+    "num_units": 2,
+    "num_unital_mult_maps": 5,
+    "predicted_unit_solutions": 20,
+    "actual_unit_solutions": 20,
+    "equal": true,
+    "predicted_subset_of_sol": true,
+    "units": [
+      1,
+      3
+    ],
+    "psis": [
+      [
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        1
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ]
+    ]
+  },
+  "unit_endpoint_check_yx": {
+    "num_units": 2,
+    "num_unital_mult_maps": 5,
+    "predicted_unit_solutions": 20,
+    "actual_unit_solutions": 20,
+    "equal": true,
+    "predicted_subset_of_sol": true,
+    "units": [
+      1,
+      3
+    ],
+    "psis": [
+      [
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        1
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ]
+    ]
+  },
+  "regular_endpoint_check_xy": {
+    "predicted": 340,
+    "actual": 340,
+    "equal": true,
+    "predicted_subset_of_sol": true
+  },
+  "regular_endpoint_check_yx": {
+    "predicted": 340,
+    "actual": 340,
+    "equal": true,
+    "predicted_subset_of_sol": true
+  },
+  "xy_equals_yx": true
+}
+{
+  "ring": "F_2 x F_2",
+  "num_elements": 4,
+  "num_arbitrary_maps": 256,
+  "automorphism_count": 2,
+  "counts": {
+    "xy": 1225,
+    "yx": 1225,
+    "prod": 400
+  },
+  "orbits_under_Aut": {
+    "xy": 757,
+    "yx": 757,
+    "prod": 250
+  },
+  "unit_endpoint_check_xy": {
+    "num_units": 1,
+    "num_unital_mult_maps": 16,
+    "predicted_unit_solutions": 16,
+    "actual_unit_solutions": 16,
+    "equal": true,
+    "predicted_subset_of_sol": true,
+    "units": [
+      3
+    ],
+    "psis": [
+      [
+        0,
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        0,
+        2,
+        3
+      ],
+      [
+        0,
+        0,
+        3,
+        3
+      ],
+      [
+        0,
+        1,
+        0,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        2,
+        0,
+        3
+      ],
+      [
+        0,
+        2,
+        1,
+        3
+      ],
+      [
+        0,
+        3,
+        0,
+        3
+      ],
+      [
+        1,
+        1,
+        1,
+        3
+      ],
+      [
+        1,
+        1,
+        3,
+        3
+      ],
+      [
+        1,
+        3,
+        1,
+        3
+      ],
+      [
+        2,
+        2,
+        2,
+        3
+      ],
+      [
+        2,
+        2,
+        3,
+        3
+      ],
+      [
+        2,
+        3,
+        2,
+        3
+      ],
+      [
+        3,
+        3,
+        3,
+        3
+      ]
+    ]
+  },
+  "unit_endpoint_check_yx": {
+    "num_units": 1,
+    "num_unital_mult_maps": 16,
+    "predicted_unit_solutions": 16,
+    "actual_unit_solutions": 16,
+    "equal": true,
+    "predicted_subset_of_sol": true,
+    "units": [
+      3
+    ],
+    "psis": [
+      [
+        0,
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        0,
+        2,
+        3
+      ],
+      [
+        0,
+        0,
+        3,
+        3
+      ],
+      [
+        0,
+        1,
+        0,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        2,
+        0,
+        3
+      ],
+      [
+        0,
+        2,
+        1,
+        3
+      ],
+      [
+        0,
+        3,
+        0,
+        3
+      ],
+      [
+        1,
+        1,
+        1,
+        3
+      ],
+      [
+        1,
+        1,
+        3,
+        3
+      ],
+      [
+        1,
+        3,
+        1,
+        3
+      ],
+      [
+        2,
+        2,
+        2,
+        3
+      ],
+      [
+        2,
+        2,
+        3,
+        3
+      ],
+      [
+        2,
+        3,
+        2,
+        3
+      ],
+      [
+        3,
+        3,
+        3,
+        3
+      ]
+    ]
+  },
+  "regular_endpoint_check_xy": {
+    "predicted": 272,
+    "actual": 272,
+    "equal": true,
+    "predicted_subset_of_sol": true
+  },
+  "regular_endpoint_check_yx": {
+    "predicted": 272,
+    "actual": 272,
+    "equal": true,
+    "predicted_subset_of_sol": true
+  },
+  "xy_equals_yx": true
+}
+ALL ASSERTIONS PASSED
+{
+  "ring": "T_2(F_2)",
+  "num_elements": 8,
+  "num_additive_maps": 512,
+  "num_units": 2,
+  "units": [
+    5,
+    7
+  ],
+  "automorphism_count": 2,
+  "automorphisms": [
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    [
+      0,
+      3,
+      2,
+      1,
+      6,
+      5,
+      4,
+      7
+    ]
+  ],
+  "unital_mult_indices": [
+    5,
+    68,
+    84,
+    198,
+    214,
+    257,
+    320,
+    387
+  ],
+  "unital_anti_indices": [
+    5,
+    68,
+    198,
+    257,
+    273,
+    320,
+    387,
+    403
+  ],
+  "xy": {
+    "count": 6116,
+    "orbits_under_Aut": 3396
+  },
+  "yx": {
+    "count": 6116,
+    "orbits_under_Aut": 3396
+  },
+  "prod": {
+    "count": 952,
+    "orbits_under_Aut": 572
+  },
+  "unit_endpoint_xy": {
+    "num_unital_multiplicative": 8,
+    "num_unital_antimultiplicative": 8,
+    "predicted": 32,
+    "actual": 32,
+    "equal": true,
+    "predicted_subset_of_solutions": true
+  },
+  "unit_endpoint_yx": {
+    "num_unital_multiplicative": 8,
+    "num_unital_antimultiplicative": 8,
+    "predicted": 32,
+    "actual": 32,
+    "equal": true,
+    "predicted_subset_of_solutions": true
+  },
+  "regular_endpoint_xy": {
+    "predicted": 768,
+    "actual": 768,
+    "equal": true,
+    "predicted_subset_of_solutions": true
+  },
+  "regular_endpoint_yx": {
+    "predicted": 768,
+    "actual": 768,
+    "equal": true,
+    "predicted_subset_of_solutions": true
+  },
+  "Eprod_regular": {
+    "F_unit_predicted": 16,
+    "F_unit_actual": 16,
+    "F_unit_equal": true,
+    "G_one_normal_form_size": 200,
+    "G_one_actual_size": 200,
+    "G_one_normal_form_equal": true,
+    "G_one_by_F": {
+      "0": 64,
+      "1": 12,
+      "2": 32,
+      "3": 12,
+      "4": 32,
+      "5": 8,
+      "6": 32,
+      "7": 8
+    },
+    "G_one_F_zero_expected_all_g_with_g1": 64,
+    "degenerate_f_zero_count": 512
+  }
+}
+ALL ASSERTIONS PASSED
+{
+  "ring": "M_2(F_2)",
+  "num_additive_maps": 65536,
+  "num_units": 6,
+  "num_unital_multiplicative_endos": 6,
+  "endos": [
+    [
+      1,
+      2,
+      4,
+      8
+    ],
+    [
+      3,
+      2,
+      15,
+      10
+    ],
+    [
+      5,
+      15,
+      4,
+      12
+    ],
+    [
+      8,
+      4,
+      2,
+      1
+    ],
+    [
+      10,
+      15,
+      2,
+      3
+    ],
+    [
+      12,
+      4,
+      15,
+      5
+    ]
+  ],
+  "total_solution_pairs": 65626,
+  "histogram_by_dim_solution_space": {
+    "0": 90,
+    "16": 1
+  },
+  "by_F_class": {
+    "zero": {
+      "num_f": 1,
+      "num_pairs": 65536
+    },
+    "invertible": {
+      "num_f": 36,
+      "num_pairs": 36
+    },
+    "singular_nonzero": {
+      "num_f": 54,
+      "num_pairs": 54
+    }
+  },
+  "zero_f_solution_count": 65536,
+  "predicted_F_unit_solution_pairs": 36,
+  "actual_F_unit_f_count": 36,
+  "predicted_F_unit_f_count": 36,
+  "F_unit_f_sets_equal": true,
+  "singular_examples": [
+    {
+      "f_imgs": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "F": 2,
+      "dim_g_solutions": 0,
+      "num_g": 1
+    },
+    {
+      "f_imgs": [
+        0,
+        0,
+        1,
+        3
+      ],
+      "F": 3,
+      "dim_g_solutions": 0,
+      "num_g": 1
+    },
+    {
+      "f_imgs": [
+        0,
+        0,
+        2,
+        1
+      ],
+      "F": 1,
+      "dim_g_solutions": 0,
+      "num_g": 1
+    },
+    {
+      "f_imgs": [
+        0,
+        0,
+        2,
+        3
+      ],
+      "F": 3,
+      "dim_g_solutions": 0,
+      "num_g": 1
+    },
+    {
+      "f_imgs": [
+        0,
+        0,
+        3,
+        1
+      ],
+      "F": 1,
+      "dim_g_solutions": 0,
+      "num_g": 1
+    }
+  ]
+}
+ALL ASSERTIONS PASSED
+{
+  "symbolic": {
+    "e11_e21_zero": true,
+    "det_multiplicative": true,
+    "fX_gY_equals_hXY": true
+  },
+  "F2_table_solution_verified": true,
+  "F2_c_table": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "F2_h_table": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0
+  ],
+  "F2_f_table": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0
+  ],
+  "F2_g_table": [
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0
+  ],
+  "num_psi_unital_multiplicative_in_form": 0,
+  "forced_b_table": {
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "3": 1,
+    "4": 0,
+    "5": 0,
+    "6": 0,
+    "7": 0,
+    "8": 0,
+    "9": 1,
+    "10": 0,
+    "11": 1,
+    "12": 0,
+    "13": 0,
+    "14": 0,
+    "15": 0
+  },
+  "first_multiplicativity_violation": [
+    1,
+    5,
+    1,
+    1,
+    0,
+    1
+  ]
+}
+ALL ASSERTIONS PASSED
+
+--- mixed identities and triple-zero census (m7) ---
+PASS: independent enumeration of all 65536 linear maps and all 67^3 image triples.
+map triples: 40551217156
+all maps nonzero: 27666511875
+at least one zero map: 12884705281
+annihilating image-subspace triples: 20611
+all image subspaces nonzero: 7344
+all 89 nonempty image-dimension counts agree with census_output.txt
+verify_census.py sha256: 4187ec3d2304cb77cdbc886d14735fdb032a40e54a33a60b269897ea72dba9b4
+PASS: all 36*4096 unit-value candidates checked on basis pairs;
+PASS: every solution rechecked on all 256 input pairs.
+unit-value solutions: 216
+solutions for each ordered pair (a,b): [6]
+all solutions surjective in f,g,k: yes
+inner-automorphism formula triples: 216
+solution set equals formula set: yes
+special f(x)g(y)=xy solutions: 6
+verify_mixed.py sha256: b566e84c220191c3bbb64443c9965ea69f8a5f49de2a7b31700c9c5196fa68d2
+
+--- one-variable finite census (m3 finite outputs) ---
+=== 1. [f(x),x^2]=0 on prime matrix rings ===
+M_2(F_2): Hom dim 16, constraint rank 11, solution dim 5, standard dim 5, equal=True
+M_2(F_3): Hom dim 16, constraint rank 11, solution dim 5, standard dim 5, equal=True
+M_3(F_2): Hom dim 81, constraint rank 71, solution dim 10, standard dim 10, equal=True
+M_2(F_2) [as F2-space]: Hom dim 16, rank 11, solution dim 5, standard dim 5, equal=True
+M_2(F_4) [as F2-space]: Hom dim 64, rank 46, solution dim 18, standard dim 18, equal=True
+M_2(F_8) [as F2-space]: Hom dim 144, rank 105, solution dim 39, standard dim 39, equal=True
+T_2(F_2): Hom dim 9, rank 4, solution dim 5, standard dim 4, extra=1
+T_2(F_3): Hom dim 9, rank 5, solution dim 4, standard dim 4, extra=0
+T_3(F_2): Hom dim 36, rank 29, solution dim 7, standard dim 7, extra=0
+T_3(F_3): Hom dim 36, rank 29, solution dim 7, standard dim 7, extra=0
+
+=== 2. f(x)^2=x^2 exact solution counts ===
+M_2(F_2): 1 solution(s) among 32 maps satisfying [f(x),x^2]=0 (all additive maps space size 65536)
+M_2(F_3): 2 solution(s) among 243 maps satisfying [f(x),x^2]=0 (all additive maps space size 43046721)
+M_3(F_2): 1 solution(s) among 1024 maps satisfying [f(x),x^2]=0 (all additive maps space size 2417851639229258349412352)
+M_3(F_3): 2 solution(s) among 59049 maps satisfying [f(x),x^2]=0 (all additive maps space size 443426488243037769948249630619149892803)
+M_2(F_4): 1 solution(s) among 262144 additive maps satisfying [f(x),x^2]=0
+T_2(F_2): 1 solution(s) among 32 maps satisfying [f(x),x^2]=0
+T_2(F_3): 2 solution(s) among 81 maps satisfying [f(x),x^2]=0
+T_3(F_2): 1 solution(s) among 128 maps satisfying [f(x),x^2]=0
+T_3(F_3): 2 solution(s) among 2187 maps satisfying [f(x),x^2]=0
+
+=== 3. f(x)x = xg(x): pair solution dimension vs parameter family ===
+M_2(F_2): solution dim 8, family rank 8, equal=True
+M_2(F_3): solution dim 8, family rank 8, equal=True
+M_3(F_2): solution dim 18, family rank 18, equal=True
+T_2(F_2): solution dim 6, family rank 6, equal=True
+T_2(F_3): solution dim 6, family rank 6, equal=True
+T_3(F_2): solution dim 12, family rank 12, equal=True
+T_3(F_3): solution dim 12, family rank 12, equal=True
+
+=== 4. Explicit certificates/counterexamples ===
+T_2(F_2) nonstandard char-2 map verified on all 8 ring elements; [f(E12),E12]=E12 != 0
+f(X)Xg(X)=0 explicit nonzero pair on M_2(F_p) verified for p in [2, 3, 5]
+
+=== BD-46 reproduction finished ===

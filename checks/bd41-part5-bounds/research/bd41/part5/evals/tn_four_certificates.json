@@ -1,0 +1,84 @@
+{
+  "all_checks_passed": true,
+  "arithmetic": "exact Python integers modulo the stated prime",
+  "records": [
+    {
+      "four_summand_identities_passed": true,
+      "matrices_exhaustively_checked": 1,
+      "n": 1,
+      "prime": 2,
+      "regular_matrices_two_summands_checked": 1
+    },
+    {
+      "four_summand_identities_passed": true,
+      "matrices_exhaustively_checked": 2,
+      "n": 2,
+      "prime": 2,
+      "regular_matrices_two_summands_checked": 1
+    },
+    {
+      "four_summand_identities_passed": true,
+      "matrices_exhaustively_checked": 8,
+      "n": 3,
+      "prime": 2,
+      "regular_matrices_two_summands_checked": 2
+    },
+    {
+      "four_summand_identities_passed": true,
+      "matrices_exhaustively_checked": 64,
+      "n": 4,
+      "prime": 2,
+      "regular_matrices_two_summands_checked": 8
+    },
+    {
+      "four_summand_identities_passed": true,
+      "matrices_exhaustively_checked": 1024,
+      "n": 5,
+      "prime": 2,
+      "regular_matrices_two_summands_checked": 64
+    },
+    {
+      "four_summand_identities_passed": true,
+      "matrices_exhaustively_checked": 32768,
+      "n": 6,
+      "prime": 2,
+      "regular_matrices_two_summands_checked": 1024
+    },
+    {
+      "four_summand_identities_passed": true,
+      "matrices_exhaustively_checked": 1,
+      "n": 1,
+      "prime": 3,
+      "regular_matrices_two_summands_checked": 1
+    },
+    {
+      "four_summand_identities_passed": true,
+      "matrices_exhaustively_checked": 3,
+      "n": 2,
+      "prime": 3,
+      "regular_matrices_two_summands_checked": 2
+    },
+    {
+      "four_summand_identities_passed": true,
+      "matrices_exhaustively_checked": 27,
+      "n": 3,
+      "prime": 3,
+      "regular_matrices_two_summands_checked": 12
+    },
+    {
+      "four_summand_identities_passed": true,
+      "matrices_exhaustively_checked": 729,
+      "n": 4,
+      "prime": 3,
+      "regular_matrices_two_summands_checked": 216
+    },
+    {
+      "four_summand_identities_passed": true,
+      "matrices_exhaustively_checked": 59049,
+      "n": 5,
+      "prime": 3,
+      "regular_matrices_two_summands_checked": 11664
+    }
+  ],
+  "selection": "exhaustive; no random or floating-point checks"
+}

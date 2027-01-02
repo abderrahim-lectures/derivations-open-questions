@@ -1,0 +1,2 @@
+modulus=29 n=28 representation_rank=8 tangent_rank=776 selected_points=776 tested=1646 regular=815
+kernel_intersection_dimension=8 expected=8; all 8 generators satisfy every selected tangent equation

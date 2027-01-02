@@ -1,0 +1,32 @@
+== 0. Theorem 3.1 algebraic identities (free associative algebra) ==
+PASS  Theorem 3.1 eq (31) is exactly H1(x+y)-H1(x)-H1(y)
+PASS  Theorem 3.1 eq (32) is exactly (1/2)[H2(x+y)-H2(x-y)-2H2(y)]
+PASS  Theorem 3.1 eq (33) is exactly eq (32) - eq (31)_{x^2}
+PASS  Theorem 3.1 eq (34) is exactly eq (33) - [D(x)y,x]
+== 1. Aff_+(R): group law, Haar measure, modular function, trace ==
+PASS  group law is associative
+PASS  (1,0) is the identity
+PASS  (a,b)^{-1} = (1/a,-b/a)
+PASS  left Haar density a^{-2} da db is left-invariant  [Jac(ca,cb+d)=c^2, a=A/c gives a^{-2} da db = A^{-2} dA dB]
+PASS  right translation by (c,d) multiplies left Haar measure by 1/c  [dmu(x h) = c^{-1} dmu(x); hence Delta(c,d)=c]
+PASS  inversion formula dmu(x^{-1}) = Delta(x) dmu(x), Delta(a,b)=a  [dmu(x^{-1}) = (1/a) da db = a * a^{-2} da db]
+PASS  ||1_K||_1 = ||1_K||_2^2 = 1/2 and ||1_K * delta_h||_1 = ||1_K||_1  [h=(c,0), Delta(h)=c; right convolution contributes the factor Delta(h)]
+PASS  evaluation at e is not a symmetric trace on Aff_+(R)  [(f*g)(e)=1/2, (g*f)(e)=log(2)-1/2 >0 difference; tau = f(e) fails]
+== 2. L^1 cap L^2 fails to be a right M(G)-ideal on Aff_+(R) ==
+PASS  exact L^2 term is 4^n/2 (geometric with ratio 4 > 1)  [w_n^2 * ||1_K*delta_(16^n,0)||_2^2 = 2**(2*n - 1)]
+PASS  supports [16^n,2*16^n] are pairwise disjoint  [2*16^k < 16^(k+1) for all k>=1]
+PASS  exact L^1 term is 2^{-n-1}, summable with total 1/2  [||1_K * mu||_1 <= 1/2]
+PASS  partial L^2 sums diverge (sum 4^n/2 = infinity)  [sum_{n>=1} 2^{-2n} * 2^{4n} / 2 = sum 4^n /2 diverges]
+PASS  finite partial L^2 norms are exact rationals increasing geometrically  [first partial sums: [Fraction(2, 1), Fraction(10, 1), Fraction(42, 1), Fraction(170, 1)]]
+== 3. Pushforward P(f)(a)=int f(a,b)db and modular traces ==
+PASS  pushforward convolution kernel: db = c dt gives factor c/c^2 = 1/c  [P(f*g)(a) = int F(c) G(a/c) dc/c, the group algebra of (0,infty)]
+PASS  Delta(st) = Delta(s) Delta(t) is symmetric  [every bounded function of Delta gives a continuous trace]
+PASS  Delta(stu)=Delta(s)Delta(t)Delta(u) is totally symmetric  [used in tau(a*mu*b) = tau(mu*a*b) for modular traces]
+== 4. Local but not 2-local derivation on Q[t]/(t^3) ==
+PASS  E1 and E2 are derivations of Q[t]/(t^3)
+PASS  non-derivation certificate: D(t^2)=0 != 2 t^2 = D(t)t + tD(t)
+PASS  local condition for x1 != 0: E=E1-(2 x2/x1)E2 gives E(x)=D(x)
+PASS  local condition for x1 = 0: D(x)=0, so E=0 works
+PASS  not 2-local: unique derivation matching D(t)=t has E(t^2)=2t^2 != 0  [pair (t,t^2) admits no joint derivation]
+
+ALL 25 BD-17 EXACT CHECKS PASSED

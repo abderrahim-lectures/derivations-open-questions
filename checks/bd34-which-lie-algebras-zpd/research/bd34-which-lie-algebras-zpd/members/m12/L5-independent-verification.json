@@ -1,0 +1,280 @@
+{
+  "symbolic": {
+    "plucker_identity": "a12*a34-a13*a24+a14*a23=0",
+    "commuting_reduction": "-a14^2=0"
+  },
+  "residual": [
+    {
+      "p": 2,
+      "residual_commuting_ordered_pairs": 64,
+      "dim_residual_kernel": 3,
+      "dim_residual_span": 2,
+      "residual_kernel_basis": [
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "p": 3,
+      "residual_commuting_ordered_pairs": 513,
+      "dim_residual_kernel": 3,
+      "dim_residual_span": 2,
+      "residual_kernel_basis": [
+        [
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "p": 5,
+      "residual_commuting_ordered_pairs": 6625,
+      "dim_residual_kernel": 3,
+      "dim_residual_span": 2,
+      "residual_kernel_basis": [
+        [
+          0,
+          0,
+          4,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    }
+  ],
+  "full": [
+    {
+      "name": "L5",
+      "p": 2,
+      "n": 5,
+      "dim_M": 7,
+      "dim_span_K": 6,
+      "commuting_ordered_pairs": 256,
+      "zpd": false,
+      "non_zpd_certificate": {
+        "alternating_form_on_wedge_basis": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "wedge_basis": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "m_in_M_prime": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bracket_matrix_times_m": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "c_dot_m": 1,
+        "vanishing_checked_on_ordered_pairs": 256
+      },
+      "board_certificate_verified": true
+    },
+    {
+      "name": "L5",
+      "p": 3,
+      "n": 5,
+      "dim_M": 7,
+      "dim_span_K": 6,
+      "commuting_ordered_pairs": 4617,
+      "zpd": false,
+      "non_zpd_certificate": {
+        "alternating_form_on_wedge_basis": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "wedge_basis": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "m_in_M_prime": [
+          0,
+          0,
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bracket_matrix_times_m": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "c_dot_m": 2,
+        "vanishing_checked_on_ordered_pairs": 4617
+      },
+      "board_certificate_verified": true
+    }
+  ]
+}

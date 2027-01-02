@@ -1,0 +1,17 @@
+Zbl 1528.15002  https://zbmath.org/7678709  (zbMATH id 7678709)
+title:      zbMATH Open Web Interface contents unavailable due to conflicting licenses.
+original:   zbMATH Open Web Interface contents unavailable due to conflicting licenses.
+authors:    zbMATH Open Web Interface contents unavailable due to conflicting licenses. [de-seguins-pazzis.clement]
+source:     zbMATH Open Web Interface contents unavailable due to conflicting licenses.
+year:       2022 | journal article | zbMATH Open Web Interface contents unavailable due to conflicting licenses. | database Zbl
+MSC 2020:   15A03 (primary) Vector spaces, linear dependence, rank, lineability
+            15A23 Factorization of matrices
+keywords:   zbMATH Open Web Interface contents unavailable due to conflicting licenses.; zbMATH Open Web Interface contents unavailable due to conflicting licenses.; zbMATH Open Web Interface contents unavailable due to conflicting licenses.; zbMATH Open Web Interface contents unavailable due to conflicting licenses.; zbMATH Open Web Interface contents unavailable due to conflicting licenses.; zbMATH Open Web Interface contents unavailable due to conflicting licenses.
+links:      doi 10.1080/03081087.2021.1968332 https://doi.org/10.1080/03081087.2021.1968332
+            arxiv 2107.04273 https://arxiv.org/abs/2107.04273
+references: 23, 22 of them matched to zbMATH documents
+
+[summary, English]
+Not available through the API (zbMATH: "contents unavailable due to conflicting licenses"). Read it on the zbMATH page or at the publisher (DOI link).
+
+zbMATH Open data, CC BY-SA 4.0 unless the record names another licence; a review is by the reviewer named above.

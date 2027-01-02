@@ -1,0 +1,12 @@
+PASS M_2(F_2): polarized square identity on 256 all element pairs; square identity fails at e_11 (2 != 0); trace-square identity checked on 16 elements
+PASS M_4(F_2): polarized square identity on 256 all basis pairs (bilinear certificate); square identity fails at e_11 (2 != 0); trace-square identity checked on 65536 elements
+PASS M_2(F_2) derivation: polarized J_2 on all 256 pairs; original square-derivation identity fails at e_12 (0 != 9)
+PASS T_2(F_2): original mixed identity on all 8 elements; top H_3 on all 512 triples; lower H_2 fails at (e_11,e_22) (0 != 2); nonzero cancelling defects checked on all elements
+PASS F_2[u]/(u^2): f=X^3+X^2 identity on all 4 elements; P_2 and P_3 identities on all 16 pairs and 64 triples; E_2(1)=E_3(1)=u != 0 and E_2+E_3=0 on all elements
+ALL EXACT CHECKS PASSED
+PASS independent integer finite-difference/polarization checks: 102 cases
+PASS independent M_2(F_2) counterexample: 256 pairs and e_11 failure
+PASS independent M_2(F_2) derivation: 256 polarized pairs and e_12 failure
+PASS independent T_2(F_2) example: 8 elements, 512 top triples, lower witness and defects
+PASS independent dual-number formulas: all 4 elements, nonzero cancelling defects
+ALL INDEPENDENT RECOMPUTATIONS PASSED

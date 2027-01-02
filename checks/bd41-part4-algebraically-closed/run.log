@@ -1,0 +1,27 @@
+A9 certificate over every field
+  dimension 9, all 729 associativity triples verified
+  symbolic z^2: constant = lam^2; degree-2 r,u,v = a^2+b^2, a*b, a*b; after lam=a=b=0 only w = cu^2
+  S(A9) = span{v,r,p,q,w}, dim 5; phi = coeff of u; phi([x,y]) = 1
+  augmentation ideal dim 8: J^5=0, J^4!=0, no two-sided identity
+  F_2: |S|=32, dim span S=5, phi([x,y])=1
+  F_3: |S|=243, dim span S=5, phi([x,y])=1
+ALL A9 CHECKS PASSED
+Peirce certificates (exact)
+  weak scalar-cycle identity s=p-q+u-tv, s^2=0, [u,v]=s-u+tv verified
+  two-dimensional corner lemma q^2-tq=(t+nu)w, q^3-tq^2=(t+nu)^2 w verified
+  sum=6 positive quadruples: 10 all covered; sum=7: 20 all covered
+  sum=8 positive quadruples: 35 ; uncovered by the uniform lemma: [(2, 2, 2, 2)]
+ALL PEIRCE CHECKS PASSED
+Local nilpotent profile and identity checks (exact)
+  J dim5 profiles: [(2, 1, 1, 1)]
+  J dim6 profiles: [(2, 1, 1, 2), (2, 1, 2, 1), (2, 2, 1, 1), (2, 1, 1, 1, 1)]
+  J dim7 profiles: [(2, 1, 2, 2), (2, 2, 1, 2), (2, 2, 2, 1), (2, 3, 1, 1), (2, 1, 1, 1, 2), (2, 1, 1, 2, 1), (2, 1, 2, 1, 1), (2, 2, 1, 1, 1), (2, 1, 1, 1, 1, 1)]
+  J dim7 excluded: d2=1 profiles [(2, 1, 2, 2), (2, 1, 1, 1, 2), (2, 1, 1, 2, 1), (2, 1, 2, 1, 1), (2, 1, 1, 1, 1, 1)] plus (2,3,1,1),(2,2,1,2)
+  J dim7 remaining wall profiles: [(2, 2, 2, 1), (2, 2, 1, 1, 1)]
+  Lemma 3 symmetric-quadruple identity and profile-H lifting identity z^2=0 verified
+ALL LOCAL CASE CHECKS PASSED
+field F2: |S|=4, dim S=2, dim C=3, dim(S+C)=4, N_inf=True
+field F4: |S|=112, dim S=4, dim C=3, dim(S+C)=4, N_inf=False
+BASE-CHANGE COUNTEREXAMPLE CHECKS PASSED
+ALL BD41 PART4 CHECKS PASSED
+WALL=7.91 EXIT=0

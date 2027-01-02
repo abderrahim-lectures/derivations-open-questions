@@ -1,0 +1,11 @@
+{
+  "v_dim": 4,
+  "w_dim": 2,
+  "p": 2,
+  "total": 4096,
+  "counts": {
+    "zpd": 4096,
+    "non_zpd": 0
+  },
+  "non_zpd_examples": []
+}

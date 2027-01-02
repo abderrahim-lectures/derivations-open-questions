@@ -1,0 +1,139 @@
+BD-63 d5 exact output
+Reproduce: bash .ultramath/smycxdvql/m7/reproduce.sh
+
+
+===== skew_f2_search.out =====
+Alt_3(F_2): nonzero canonical cosets=63 determinant_tests=212 singular_extensions=0
+Alt_5(F_2): nonzero canonical cosets=32767 determinant_tests=673476 singular_extensions=0
+
+===== pare_identity_check.out =====
+n=4: R13=x1^2*x2*tail; R23=-x1*x2^2*tail; det(M+B)=x1*x2*(x1+x2)*tail (exact over Z)
+  hence in characteristic 2: det=x1*x2*(x1+x2)*tail, identically zero as a function on F_2^n
+n=5: R13=x1^2*x2*tail; R23=-x1*x2^2*tail; det(M+B)=x1*x2*(x1+x2)*tail (exact over Z)
+  hence in characteristic 2: det=x1*x2*(x1+x2)*tail, identically zero as a function on F_2^n
+n=6: R13=x1^2*x2*tail; R23=-x1*x2^2*tail; det(M+B)=x1*x2*(x1+x2)*tail (exact over Z)
+  hence in characteristic 2: det=x1*x2*(x1+x2)*tail, identically zero as a function on F_2^n
+n=7: R13=x1^2*x2*tail; R23=-x1*x2^2*tail; det(M+B)=x1*x2*(x1+x2)*tail (exact over Z)
+  hence in characteristic 2: det=x1*x2*(x1+x2)*tail, identically zero as a function on F_2^n
+n=8: R13=x1^2*x2*tail; R23=-x1*x2^2*tail; det(M+B)=x1*x2*(x1+x2)*tail (exact over Z)
+  hence in characteristic 2: det=x1*x2*(x1+x2)*tail, identically zero as a function on F_2^n
+n=9: R13=x1^2*x2*tail; R23=-x1*x2^2*tail; det(M+B)=x1*x2*(x1+x2)*tail (exact over Z)
+  hence in characteristic 2: det=x1*x2*(x1+x2)*tail, identically zero as a function on F_2^n
+n=10: R13=x1^2*x2*tail; R23=-x1*x2^2*tail; det(M+B)=x1*x2*(x1+x2)*tail (exact over Z)
+  hence in characteristic 2: det=x1*x2*(x1+x2)*tail, identically zero as a function on F_2^n
+All symbolic assertions passed for 4 <= n <= 10; the proof in bd63-n5.md is the general cofactor expansion.
+
+===== pare5_certificate.out =====
+x=00000 det(B+phi(x))=0
+x=00001 det(B+phi(x))=0
+x=00010 det(B+phi(x))=0
+x=00011 det(B+phi(x))=0
+x=00100 det(B+phi(x))=0
+x=00101 det(B+phi(x))=0
+x=00110 det(B+phi(x))=0
+x=00111 det(B+phi(x))=0
+x=01000 det(B+phi(x))=0
+x=01001 det(B+phi(x))=0
+x=01010 det(B+phi(x))=0
+x=01011 det(B+phi(x))=0
+x=01100 det(B+phi(x))=0
+x=01101 det(B+phi(x))=0
+x=01110 det(B+phi(x))=0
+x=01111 det(B+phi(x))=0
+x=10000 det(B+phi(x))=0
+x=10001 det(B+phi(x))=0
+x=10010 det(B+phi(x))=0
+x=10011 det(B+phi(x))=0
+x=10100 det(B+phi(x))=0
+x=10101 det(B+phi(x))=0
+x=10110 det(B+phi(x))=0
+x=10111 det(B+phi(x))=0
+x=11000 det(B+phi(x))=0
+x=11001 det(B+phi(x))=0
+x=11010 det(B+phi(x))=0
+x=11011 det(B+phi(x))=0
+x=11100 det(B+phi(x))=0
+x=11101 det(B+phi(x))=0
+x=11110 det(B+phi(x))=0
+x=11111 det(B+phi(x))=0
+B=
+0 0 1 0 0
+0 0 1 0 0
+0 0 0 0 0
+0 0 0 0 0
+0 0 0 0 0
+CERTIFIED: dim span(phi)=5, B not in span(phi), and all 32 matrices B+phi(x) are singular over F_2.
+The cyclic Pare space is therefore NOT inclusion-maximal for n=5 over F_2.
+
+===== draisma10_certificate.out =====
+modulus=11 n=10 representation_rank=8 tangent_rank=92 selected_points=92 tested=145 regular=93
+kernel_intersection_dimension=8 expected=8; all 8 generators satisfy every selected tangent equation
+
+===== draisma28_certificate.out =====
+modulus=29 n=28 representation_rank=8 tangent_rank=776 selected_points=776 tested=1646 regular=815
+kernel_intersection_dimension=8 expected=8; all 8 generators satisfy every selected tangent equation
+
+===== pare_f2_search.out =====
+cyclic Pare n=3 field=F_2 dimension=3 cosets=63 determinant_tests=204 exceptions=0
+cyclic Pare n=5 field=F_2 dimension=5 cosets=1048575 determinant_tests=4895031 exceptions=86
+exception canonical matrix (rows):
+0 0 1 0 0
+0 0 1 0 0
+0 0 0 0 0
+0 0 0 0 0
+0 0 0 0 0
+exception canonical matrix (rows):
+0 0 0 1 0
+0 0 0 1 0
+0 0 0 0 0
+0 0 0 0 0
+0 0 0 0 0
+exception canonical matrix (rows):
+0 0 1 1 0
+0 0 1 1 0
+0 0 0 0 0
+0 0 0 0 0
+0 0 0 0 0
+exception canonical matrix (rows):
+0 0 0 1 0
+0 0 0 0 0
+0 0 0 1 0
+0 0 0 0 0
+0 0 0 0 0
+exception canonical matrix (rows):
+0 0 1 1 0
+0 0 1 0 0
+0 0 0 1 0
+0 0 0 0 0
+0 0 0 0 0
+exception canonical matrix (rows):
+0 0 0 0 0
+0 0 0 1 0
+0 0 0 1 0
+0 0 0 0 0
+0 0 0 0 0
+exception canonical matrix (rows):
+0 0 1 0 0
+0 0 1 1 0
+0 0 0 1 0
+0 0 0 0 0
+0 0 0 0 0
+exception canonical matrix (rows):
+0 0 0 0 0
+0 0 0 0 1
+0 0 0 0 1
+0 0 0 0 0
+0 0 0 0 0
+exception canonical matrix (rows):
+0 0 1 0 0
+0 0 1 0 1
+0 0 0 0 1
+0 0 0 0 0
+0 0 0 0 0
+exception canonical matrix (rows):
+0 0 0 1 0
+0 0 0 1 1
+0 0 0 0 1
+0 0 0 0 0
+0 0 0 0 0
+... further exceptions suppressed ...

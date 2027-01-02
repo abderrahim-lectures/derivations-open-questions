@@ -1,0 +1,17 @@
+{
+  "response":{
+    "numFound":1,
+    "start":0,
+    "maxScore":5.9682026,
+    "numFoundExact":true,
+    "docs":[{
+      "title_s":["Sums and products of pairs of quadratic endomorphisms of a countable-dimensional vector space"],
+      "abstract_s":["Let V be a vector space with countable dimension over a field, and let u be an endomorphism of it which is locally finite, i.e. (Formula presented.) are linearly dependent for all x in V. We give several necessary and sufficient conditions for the decomposability of u into the sum of two square-zero endomorphisms. Moreover, if u is invertible, we give necessary and sufficient conditions for the decomposability of u into the product of two involutions, as well as for the decomposability of u into the product of two unipotent endomorphisms of index 2. Our results essentially extend the ones that are known in the finite-dimensional setting. In particular, we obtain that every strictly upper-triangular infinite matrix with entries in a field is the sum of two square-zero infinite matrices (potentially non-triangular, though) and that every upper-triangular infinite matrix (with entries in a field) with only (Formula presented.) on the diagonal is the product of two involutory infinite matrices."],
+      "authFullName_s":["Clément de Seguins Pazzis"],
+      "uri_s":"https://hal.science/hal-03993036v1",
+      "doiId_s":"10.1080/03081087.2021.1968332",
+      "producedDateY_i":2021,
+      "publicationDate_s":"2021"
+    }]
+  }
+}
