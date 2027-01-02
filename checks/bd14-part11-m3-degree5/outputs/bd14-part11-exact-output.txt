@@ -1,0 +1,128 @@
+=== BD-14 m11 inherited certificates: c=1,2 sizes 35..37 and c=1 size 33 ===
+G46 rebuilt from 38+4 determinant-+1 templates: 120 vertices, 46-regular
+left-S5 adjacency/fibre/evaluation transport verified; 1200 sibling checks passed
+adjacency sha256 1458461730ad8c0ccc28ecba89a6f2a8670807116e59fa9c8aaa402f01c582a5
+c=1 verified: sizes 33,35,36,37; 27 records on all 120 cores
+size 35 {"c1_rooted": 89073866844651377505600, "c2_rooted": 64140490040879051640, "disconnected_base": 4436, "disconnected_weighted": 266160, "generalized_line_base": 2524, "generalized_line_weighted": 151440, "residual_base": 30588, "residual_weighted": 1914720, "simple_cross_base": 28064, "simple_cross_weighted": 1763280, "size": 35}
+size 36 {"c1_rooted": 99253737341182963506240, "c2_rooted": 53511289179885975780, "disconnected_base": 270, "disconnected_weighted": 16200, "generalized_line_base": 1746, "generalized_line_weighted": 104760, "residual_base": 12463, "residual_weighted": 795540, "simple_cross_base": 10717, "simple_cross_weighted": 690780, "size": 36}
+size 37 {"c1_rooted": 104767833860137572589920, "c2_rooted": 41929684584040061880, "disconnected_base": 8, "disconnected_weighted": 480, "generalized_line_base": 788, "generalized_line_weighted": 47280, "residual_base": 4766, "residual_weighted": 308400, "simple_cross_base": 3978, "simple_cross_weighted": 261120, "size": 37}
+[{"c1_rooted": 89073866844651377505600, "c2_rooted": 64140490040879051640, "disconnected_base": 4436, "disconnected_weighted": 266160, "generalized_line_base": 2524, "generalized_line_weighted": 151440, "residual_base": 30588, "residual_weighted": 1914720, "simple_cross_base": 28064, "simple_cross_weighted": 1763280, "size": 35}, {"c1_rooted": 99253737341182963506240, "c2_rooted": 53511289179885975780, "disconnected_base": 270, "disconnected_weighted": 16200, "generalized_line_base": 1746, "generalized_line_weighted": 104760, "residual_base": 12463, "residual_weighted": 795540, "simple_cross_base": 10717, "simple_cross_weighted": 690780, "size": 36}, {"c1_rooted": 104767833860137572589920, "c2_rooted": 41929684584040061880, "disconnected_base": 8, "disconnected_weighted": 480, "generalized_line_base": 788, "generalized_line_weighted": 47280, "residual_base": 4766, "residual_weighted": 308400, "simple_cross_base": 3978, "simple_cross_weighted": 261120, "size": 37}]
+=== ALL BD-14 m11 EXACT CHECKS PASSED: c=1 size 33 and c=1/c=2 sizes 35--37 ===
+=== BD-14 PART 11: EXACT CHECKS FOR DISCONNECTED SUPPORTS OF SIZES 37..33 ===
+G46 rebuilt: symmetric 46-regular on 120 words
+chi_G46 exact; every nontrivial root r satisfies r^2 < 405
+left-S5 adjacency/fibre transport verified; 1200 deletion-sibling checks passed
+building exact C++ census/connectivity/enumeration executables...
+boundary e1..e10 recomputed; e11=e12=84 (T6=88,89,90); e13=87, e14=88, e15=88, e16>=88 (T6=94,96,97); tail 104-c for c>=16
+refined survivor tables: s=37 -> c in 1..10; s=36,35,34 -> c in 1..12; s=33 -> c in 1..13
+exact ext<=87 censuses parsed: 21642 orbits, 3863202 connectivity pairs scheduled
+exact Dinic connectivity computed: 21642 orbits, 3863202 nonadjacent pairs; 8825 capped-flow witness lines
+c=4 parent-quad 12 endpoint simple-cross records verified exactly on the full 52-word core
+s=37: eligible orbits=3301, special cut orbits=7, residual base total=92314
+  disconnected-remainder corrections (weighted): {3: 1200}
+  c=3 distinct_smallest_component_supports=59866495302615840 residuals=1805
+  c=4 distinct_smallest_component_supports=2377724430431160 residuals=90504
+  c=5 distinct_smallest_component_supports=5578535043240 residuals=5
+  c=6 distinct_smallest_component_supports=39349208520 residuals=0
+  c=7 distinct_smallest_component_supports=108471000 residuals=0
+  c=8 distinct_smallest_component_supports=1953360 residuals=0
+  c=9 distinct_smallest_component_supports=35040 residuals=0
+  c=10 distinct_smallest_component_supports=3360 residuals=0
+s=36: eligible orbits=5176, special cut orbits=14, residual base total=232369
+  disconnected-remainder corrections (weighted): {3: 42000, 4: 240}
+  c=3 distinct_smallest_component_supports=100583630215014520 residuals=2630
+  c=4 distinct_smallest_component_supports=3991563516245250 residuals=229707
+  c=5 distinct_smallest_component_supports=14065637360160 residuals=20
+  c=6 distinct_smallest_component_supports=129093882320 residuals=6
+  c=7 distinct_smallest_component_supports=607199640 residuals=0
+  c=8 distinct_smallest_component_supports=15425100 residuals=2
+  c=9 distinct_smallest_component_supports=499280 residuals=0
+  c=10 distinct_smallest_component_supports=46680 residuals=2
+  c=11 distinct_smallest_component_supports=240 residuals=0
+  c=12 distinct_smallest_component_supports=20 residuals=2
+s=35: eligible orbits=8041, special cut orbits=28, residual base total=563900
+  disconnected-remainder corrections (weighted): {3: 714840, 4: 7920}
+  c=3 distinct_smallest_component_supports=157023811299153840 residuals=3363
+  c=4 distinct_smallest_component_supports=6227455856850000 residuals=560360
+  c=5 distinct_smallest_component_supports=32053330710840 residuals=21
+  c=6 distinct_smallest_component_supports=376789305360 residuals=0
+  c=7 distinct_smallest_component_supports=2849674320 residuals=0
+  c=8 distinct_smallest_component_supports=96246000 residuals=56
+  c=9 distinct_smallest_component_supports=4629360 residuals=0
+  c=10 distinct_smallest_component_supports=430320 residuals=52
+  c=11 distinct_smallest_component_supports=6480 residuals=0
+  c=12 distinct_smallest_component_supports=480 residuals=48
+s=34: eligible orbits=13201, special cut orbits=56, residual base total=1317562
+  disconnected-remainder corrections (weighted): {3: 7881240, 4: 127080, 5: 240}
+  c=3 distinct_smallest_component_supports=228090250305270360 residuals=2678
+  c=4 distinct_smallest_component_supports=9056497650537420 residuals=1312926
+  c=5 distinct_smallest_component_supports=66349935153120 residuals=0
+  c=6 distinct_smallest_component_supports=986817005940 residuals=0
+  c=7 distinct_smallest_component_supports=11421602520 residuals=0
+  c=8 distinct_smallest_component_supports=492031560 residuals=756
+  c=9 distinct_smallest_component_supports=31433160 residuals=0
+  c=10 distinct_smallest_component_supports=2967840 residuals=650
+  c=11 distinct_smallest_component_supports=85200 residuals=0
+  c=12 distinct_smallest_component_supports=5760 residuals=552
+s=33: eligible orbits=21642, special cut orbits=110, residual base total=2910501
+  disconnected-remainder corrections (weighted): {3: 63264720, 4: 1324920, 5: 8640, 6: 240}
+  c=3 distinct_smallest_component_supports=308647622570178080 residuals=3008
+  c=4 distinct_smallest_component_supports=12313342402370400 residuals=2891668
+  c=5 distinct_smallest_component_supports=125315535197280 residuals=25
+  c=6 distinct_smallest_component_supports=2335821598400 residuals=0
+  c=7 distinct_smallest_component_supports=39641014080 residuals=0
+  c=8 distinct_smallest_component_supports=2111231400 residuals=6552
+  c=9 distinct_smallest_component_supports=166807080 residuals=0
+  c=10 distinct_smallest_component_supports=16347360 residuals=5200
+  c=11 distinct_smallest_component_supports=732720 residuals=0
+  c=12 distinct_smallest_component_supports=48160 residuals=4048
+  c=13 distinct_smallest_component_supports=480 residuals=0
+no-isolated disconnected special remainders: [(33, 3, (0, 1, 24), 2)] (all singleton-linked)
+independently rechecked affine/common-line bridge candidate records: 163
+s=35: c=1 rooted (m11)=89073866844651377505600; c=2 rooted (m11)=64140490040879051640
+s=36: c=1 rooted (m11)=99253737341182963506240; c=2 rooted (m11)=53511289179885975780
+s=37: c=1 rooted (m11)=104767833860137572589920; c=2 rooted (m11)=41929684584040061880
+s=33: c=1 rooted (m11)=60939560121767588756880; c=2 open
+s=34: c=1,2 open (m11 SAT control at size 34 is SAT); c=3..12 proved above
+Main new theorem: every disconnected support of sizes 37, 36 and 35 is rigid over every field;
+at size 34 every support with smallest component c in 3..12 is rigid; at size 33 c=1 and c in 3..13 are rigid.
+Remaining wall: sizes 17..32; at size 34 c=1,2; at size 33 c=2; sizes 10..16 outside C_{9,16} union E_{10,16}.
+=== ALL BD-14 PART-11 EXACT CHECKS PASSED (SIZES 37,36,35 COMPLETE; 34,33 c>=3) ===
+README.md: OK
+boundary5.cpp: OK
+boundary_extend.cpp: OK
+boundary_levels_print.cpp: OK
+c34_connectivity.cpp: OK
+census_low.cpp: OK
+connectivity_all.cpp: OK
+data/bridges.json: OK
+data/new_templates.json: OK
+data/templates_m3_d5.tsv: OK
+enum_class.cpp: OK
+enum_residuals_base.cpp: OK
+global_wide.cpp: OK
+low_boundary.cpp: OK
+low_small.cpp: OK
+m11/bd14.py: OK
+m11/cross35.json.gz: OK
+m11/cross36.json.gz: OK
+m11/cross37.json.gz: OK
+m11/edge35.json.gz: OK
+m11/edge36.json.gz: OK
+m11/edge37.json.gz: OK
+m11/inputs/adjacency46.txt: OK
+m11/inputs/bridges.json: OK
+m11/inputs/new_templates.json: OK
+m11/inputs/templates_m3_d5.tsv: OK
+m11/line35.json.gz: OK
+m11/line36.json.gz: OK
+m11/line37.json.gz: OK
+m11/proof.md: OK
+m11/rebuild_graph.py: OK
+m11/residuals35.json.gz: OK
+m11/residuals36.json.gz: OK
+m11/residuals37.json.gz: OK
+m11/verify_certificates.py: OK
+match_bridge.cpp: OK
+reproduce.sh: OK
+verify_part11.py: OK
