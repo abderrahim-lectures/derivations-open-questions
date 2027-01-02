@@ -531,7 +531,9 @@
     "Herstein1961Lie",
     "BresarHersteinIII2002"
    ],
-   "lean": null
+   "lean": "lean/BresarDerivations/BD71.lean:BresarDerivations.BD71.cor_answer",
+   "lean_note": "Lean 4.37.0 build of lean-omm/lean/BresarDerivations/BD71.lean; #print axioms cor_answer: [propext, Classical.choice, Quot.sound]; no sorry; re-run locally 2027-01-01; the mirror copy replaced 18 bare closing simp tactics by simp only [...] steps",
+   "lean_url": "https://github.com/abderrahim-lectures/derivations-open-questions/blob/main/lean-omm/lean/BresarDerivations/BD71.lean"
   },
   {
    "id": "bd_72",
