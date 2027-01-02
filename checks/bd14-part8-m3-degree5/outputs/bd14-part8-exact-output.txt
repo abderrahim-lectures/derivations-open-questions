@@ -1,0 +1,125 @@
+=== BD-14 PART 8: EXACT CHECKS FOR SIZES 45..55 ===
+G46 rebuilt from 38 old + 4 new determinant-+-1 templates: symmetric 46-regular
+chi_G46 exact; all nontrivial roots satisfy r^2 < 405
+left-S5 adjacency/fibre transport verified; 1200 deletion-sibling checks passed
+boundary minima e1..e10 and S*=empty 9/10-set census verified
+boundary extension certified: e11=84 e12=84 e13=87 (no 11-set<=83, 12-set<=83, 13-set<=86)
+Q (73-vertex common non-neighbour graph) vertex connectivity >= 23 verified
+120 partner-closed cores C_v rebuilt: rounds 13+2, size 58
+closure C_v minus 27 bridge words = empty (rounds 15+9+5+2); C_v minus 4-word set has core 49 (2+2+1)
+27 common-line bridge records verified exactly on the full 59-word core-0 support
+c=2 simple-cross bridge endpoint sets verified: {'edge_01324': 12, 'edge_02134': 12, 'edge_0_1': 8, 'edge_0_24': 8, 'edge_0_8': 7, 'edge_0_14': 10}
+c=4 simple-cross bridge set verified: 12 distinct T-side endpoints
+size-55 c=1 census: 21,865 partner-closed 4-deletions per vertex, all connected;
+  residual= 2623800 singleton-linked= 19102374018234793800
+exact Boolean SAT UNSAT certificates: no partner-closed proper component of sizes 45..55 with N_Q0 <= 74-s
+  (encoding control s=17 is SAT)
+c=1 branch sizes 45..55: singleton linkage or 27-line-bridge on two-component remainder
+edge orbit table: 31 orbits, 2760 edges; exact Dinic kappa > 74-s for all eligible orbits
+c=2 branch sizes 45..55: residual cores 54,46,44 covered by 12,8,7/10 endpoint sets
+low-boundary orbits: 5-sets <=75 have 10 orbits (2 <=71, 4 <=73, 6 <=74); 6-sets <=74 have 2 orbits
+c=5 branch sizes 45..49 and c=6 branch sizes 45..46: all remainders connected and singleton-linked
+sharpened survivor table for sizes 45..55 verified; every survivor is c in {1..6}
+  exact wall: sizes 17..44 remain; size-44 survivors are [1, 2, 3, 4, 5, 6]
+exact counts:
+  s=52 c=1: 307672263083351237760
+  s=53 c=1: 130169034381417831360
+  s=54 c=1: 51576409849241027520
+  s=55 c=1: 19102374018237417600
+  s=55 c=1 residual partner-closed: 2623800
+  s=45 c=2: 566733137531912760
+  s=46 c=2: 242001811320258960
+  s=47 c=2: 95802331675428240
+  s=48 c=2: 35067659938428360
+  s=49 c=2: 11833018183266240
+  s=50 c=2: 3667964591940360
+  s=51 c=2: 1040247532892640
+  s=52 c=2: 268644432385380
+  s=53 c=2: 62825246976960
+  s=54 c=2: 13217116947480
+  s=55 c=2: 2481609641040
+  s=45 c=5: 32797200
+  s=46 c=5: 3188880
+  s=47 c=5: 227280
+  s=48 c=5: 10560
+  s=49 c=5: 240
+  s=45 c=6: 4800
+  s=46 c=6: 120
+BD-14 PART 8: every disconnected support of size 45..55 is rigid over every field
+  c=1,2 proved here; c=3,4 by verify_c34.py (sizes 45..55); c=5 (45..49); c=6 (45..46).
+=== ALL BD-14 PART-8 EXACT CHECKS PASSED ===
+=== BD-14 PART 8: EXACT C=3,4 CERTIFICATES FOR SIZES 45..55 ===
+G46 rebuilt; four new determinant-+-1 templates verified; symmetric 46-regular
+left-S5 adjacency/fibre transport verified; 1200 deletion-sibling checks passed
+c=3 connected containing 0: 2047; e_c=63; low-boundary hist={63: 3, 64: 3, 66: 6, 67: 12, 68: 12, 69: 13, 70: 6, 71: 36, 72: 12, 73: 42, 74: 57, 75: 92}
+c=3 low-boundary orbits=100 components=11760 orbit-sizes={40: 3, 120: 97}
+c=4 connected containing 0: 83113; e_c=64; low-boundary hist={64: 1, 70: 20, 71: 24, 72: 12, 73: 24, 74: 52, 75: 68}
+c=4 low-boundary orbits=58 components=6030 orbit-sizes={30: 3, 60: 11, 120: 44}
+exact max-flow connectivity passed for 158 orbits; nonadjacent pairs=73248; cap histogram={1: 49, 2: 35, 3: 20, 4: 10, 5: 18, 6: 8, 7: 5, 8: 4, 9: 4, 10: 2, 12: 2, 13: 1}
+parent quad exhaustive simple-cross census: 480 ordered records, 12 T-side words
+12 selected parent bridges directly verified on all 30 transports (360 full-support checks)
+PARENT_BRIDGE {"E": 1, "j": 1, "u": [2, 0, 6, 0, 1], "v": [2, 4, 6, 0, 1], "word_u": 24, "word_v": 75}
+PARENT_BRIDGE {"E": 7, "j": 0, "u": [8, 7, 5, 6, 1], "v": [0, 7, 5, 6, 1], "word_u": 0, "word_v": 77}
+PARENT_BRIDGE {"E": 1, "j": 0, "u": [0, 2, 6, 0, 1], "v": [4, 2, 6, 0, 1], "word_u": 0, "word_v": 81}
+PARENT_BRIDGE {"E": 7, "j": 1, "u": [7, 8, 5, 6, 1], "v": [7, 0, 5, 6, 1], "word_u": 24, "word_v": 83}
+PARENT_BRIDGE {"E": 7, "j": 1, "u": [6, 0, 2, 6, 1], "v": [6, 4, 2, 6, 1], "word_u": 0, "word_v": 85}
+PARENT_BRIDGE {"E": 7, "j": 0, "u": [0, 6, 2, 6, 1], "v": [4, 6, 2, 6, 1], "word_u": 24, "word_v": 87}
+PARENT_BRIDGE {"E": 1, "j": 1, "u": [2, 0, 6, 1, 0], "v": [2, 4, 6, 1, 0], "word_u": 25, "word_v": 99}
+PARENT_BRIDGE {"E": 7, "j": 4, "u": [6, 1, 3, 1, 0], "v": [6, 1, 3, 1, 8], "word_u": 1, "word_v": 101}
+PARENT_BRIDGE {"E": 1, "j": 0, "u": [0, 2, 6, 1, 0], "v": [4, 2, 6, 1, 0], "word_u": 1, "word_v": 105}
+PARENT_BRIDGE {"E": 2, "j": 1, "u": [2, 0, 6, 5, 1], "v": [2, 4, 6, 5, 1], "word_u": 25, "word_v": 107}
+PARENT_BRIDGE {"E": 2, "j": 1, "u": [1, 0, 3, 5, 1], "v": [1, 8, 3, 5, 1], "word_u": 25, "word_v": 109}
+PARENT_BRIDGE {"E": 2, "j": 0, "u": [0, 1, 3, 5, 1], "v": [8, 1, 3, 5, 1], "word_u": 1, "word_v": 111}
+COUNT s=45 c=3 orbits=100 components=11760 total=51343758836120 singleton_assigned=51343758835720 bridge_assigned=400
+COUNT s=45 c=4 orbits=58 components=6030 total=1813047079560 singleton_assigned=935213160 bridge_assigned=1812111866400
+COUNT s=46 c=3 orbits=68 components=8080 total=14035069767960 singleton_assigned=14035069767960 bridge_assigned=0
+COUNT s=46 c=4 orbits=41 components=3990 total=474709227480 singleton_assigned=108500760 bridge_assigned=474600726720
+COUNT s=47 c=3 orbits=49 components=5800 total=3439914657600 singleton_assigned=3439914657600 bridge_assigned=0
+COUNT s=47 c=4 orbits=25 components=2430 total=110382099360 singleton_assigned=9837360 bridge_assigned=110372262000
+COUNT s=48 c=3 orbits=35 components=4120 total=749961372160 singleton_assigned=749961372160 bridge_assigned=0
+COUNT s=48 c=4 orbits=19 components=1710 total=22576798260 singleton_assigned=653760 bridge_assigned=22576144500
+COUNT s=49 c=3 orbits=31 components=3640 total=144036825600 singleton_assigned=144036825600 bridge_assigned=0
+COUNT s=49 c=4 orbits=13 components=1350 total=4013565120 singleton_assigned=28320 bridge_assigned=4013536800
+COUNT s=50 c=3 orbits=19 components=2200 total=24076938480 singleton_assigned=24076938480 bridge_assigned=0
+COUNT s=50 c=4 orbits=7 components=630 total=610756200 singleton_assigned=600 bridge_assigned=610755600
+COUNT s=51 c=3 orbits=17 components=1960 total=3449232040 singleton_assigned=3449232040 bridge_assigned=0
+COUNT s=51 c=4 orbits=1 components=30 total=77968800 singleton_assigned=0 bridge_assigned=77968800
+COUNT s=52 c=3 orbits=12 components=1440 total=414970680 singleton_assigned=414970680 bridge_assigned=0
+COUNT s=52 c=4 orbits=1 components=30 total=8121750 singleton_assigned=0 bridge_assigned=8121750
+COUNT s=53 c=3 orbits=8 components=960 total=40773960 singleton_assigned=40773960 bridge_assigned=0
+COUNT s=53 c=4 orbits=1 components=30 total=663000 singleton_assigned=0 bridge_assigned=663000
+COUNT s=54 c=3 orbits=4 components=480 total=3142080 singleton_assigned=3142080 bridge_assigned=0
+COUNT s=54 c=4 orbits=1 components=30 total=39780 singleton_assigned=0 bridge_assigned=39780
+COUNT s=55 c=3 orbits=2 components=240 total=178080 singleton_assigned=178080 bridge_assigned=0
+COUNT s=55 c=4 orbits=1 components=30 total=1560 singleton_assigned=480 bridge_assigned=1080
+SIZE55_C3 C=['01234', '01243', '10234'] ext=63 mult=120 U=54 core=24 rounds=[22, 8] per_component=1431 transported=171720 all_connected_linked=1
+SIZE55_C3 C=['01234', '01324', '02134'] ext=64 mult=120 U=53 core=42 rounds=[11] per_component=53 transported=6360 all_connected_linked=1
+SIZE55_C4 C=['01234', '01243', '10234', '10243'] ext=64 mult=30 U=52 core=52 J=[2] total=1560 connected=1560 singleton_linked=480 old_bridge_101=1050 new_bridge_105=30
+SIZE55_C4 residual deletion indices= [61, 63, 64, 65, 67, 69, 70, 71, 75, 76, 77, 81, 82, 83, 85, 87, 88, 89, 90, 91, 92, 93, 99, 100, 101, 105, 106, 107, 109, 111, 112, 113, 114, 115, 116, 117]
+SIZE55_C4 residual deletion words= ['23041', '23140', '23401', '23410', '24031', '24130', '24301', '24310', '30241', '30412', '30421', '31240', '31402', '31420', '32041', '32140', '32401', '32410', '34012', '34021', '34102', '34120', '40231', '40312', '40321', '41230', '41302', '41320', '42031', '42130', '42301', '42310', '43012', '43021', '43102', '43120']
+RESIDUAL s=45 c=3 C=(0, 2, 6) words=['01234', '01324', '02134'] ext=64 mult=120 U=53 core=42 J=[0, 1, 3, 4] rounds=[11] bridge={"E": 6, "j": 0, "u": [8, 6, 3, 1, 0], "v": [4, 6, 3, 1, 0], "word_u": 2, "word_v": 46}
+RESIDUAL s=45 c=3 C=(0, 2, 8) words=['01234', '01324', '02314'] ext=67 mult=120 U=50 core=42 J=[0, 1, 2, 3, 4] rounds=[8] bridge={"E": 6, "j": 0, "u": [8, 6, 3, 1, 0], "v": [0, 6, 3, 1, 0], "word_u": 2, "word_v": 43}
+RESIDUAL s=45 c=3 C=(0, 6, 12) words=['01234', '02134', '03124'] ext=67 mult=120 U=50 core=42 J=[0, 1, 2, 3, 4] rounds=[8] bridge={"E": 6, "j": 0, "u": [8, 6, 1, 3, 0], "v": [4, 6, 1, 3, 0], "word_u": 0, "word_v": 44}
+RESIDUAL s=45 c=3 C=(0, 8, 12) words=['01234', '02314', '03124'] ext=69 mult=40 U=48 core=42 J=[0, 1, 2, 3, 4] rounds=[6] bridge={"E": 6, "j": 0, "u": [8, 3, 6, 1, 0], "v": [4, 3, 6, 1, 0], "word_u": 8, "word_v": 70}
+RESIDUAL s=46 c=4 C=(0, 2, 6, 8) ext=70 mult=60 core=42 J=[0, 1, 2, 4] bridge={"E": 6, "j": 0, "u": [8, 6, 3, 1, 0], "v": [0, 6, 3, 1, 0], "word_u": 2, "word_v": 43}
+RESIDUAL s=46 c=4 C=(0, 2, 6, 12) ext=70 mult=60 core=42 J=[0, 2, 3, 4] bridge={"E": 6, "j": 0, "u": [8, 6, 3, 1, 0], "v": [4, 6, 3, 1, 0], "word_u": 2, "word_v": 46}
+RESIDUAL s=45 c=4 C=(0, 2, 6, 8) mult=60 residual_deletions=[44, 45, 68, 69, 90, 91, 104, 105, 110, 111] residual_words=['14203', '14230', '24103', '24130', '34012', '34021', '41203', '41230', '42103', '42130']
+RESIDUAL s=45 c=4 C=(0, 2, 6, 12) mult=60 residual_deletions=[44, 45, 46, 47, 64, 88, 104, 105, 106, 107] residual_words=['14203', '14230', '14302', '14320', '23401', '32401', '41203', '41230', '41302', '41320']
+RESIDUAL s=45 c=4 exceptional (0, 2, 6, 12) (46,) {"E": 6, "j": 0, "u": [8, 6, 1, 3, 0], "v": [4, 6, 1, 3, 0], "word_u": 0, "word_v": 44}
+residual transported totals: c3_s45=400 c4_s46=120 c4_s45=1200; all direct checks passed
+scope wall: sizes 45..55 proved; no size-44 claim (parent cover k=12; new core-deletion censuses)
+=== ALL BD-14 PART-8 C=3,4 EXACT CHECKS PASSED (SIZES 45--55) ===
+README.md: OK
+verify_part8.py: OK
+verify_c34.py: OK
+boundary5.cpp: OK
+low_boundary.cpp: OK
+boundary_levels.cpp: OK
+connectivity23.cpp: OK
+boundary_extend.cpp: OK
+edge_orbits.cpp: OK
+low56_census.cpp: OK
+c34_connectivity.cpp: OK
+search_bridges.cpp: OK
+data/bridges.json: OK
+reproduce.sh: OK
