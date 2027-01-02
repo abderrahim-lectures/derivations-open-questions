@@ -221,6 +221,18 @@ UNICODE = {
     "\u2084": r"\ensuremath{{}_{4}}",
     "\u2085": r"\ensuremath{{}_{5}}",
     "\u2087": r"\ensuremath{{}_{7}}",
+    "\u00b9": r"\ensuremath{{}^{1}}",
+    "\u00b3": r"\ensuremath{{}^{3}}",
+    "\u207f": r"\ensuremath{{}^{n}}",
+    "\u0394": r"\ensuremath{\Delta}",
+    "\u03a6": r"\ensuremath{\Phi}",
+    "\u03b4": r"\ensuremath{\delta}",
+    "\u03bb": r"\ensuremath{\lambda}",
+    "\u03c6": r"\ensuremath{\varphi}",
+    "\u03c8": r"\ensuremath{\psi}",
+    "\u221e": r"\ensuremath{\infty}",
+    "\u2245": r"\ensuremath{\cong}",
+    "\u2295": r"\ensuremath{\oplus}",
 }
 
 
