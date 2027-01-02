@@ -88,8 +88,12 @@ def parse_register() -> dict:
     def items(part: str, prefix: str) -> list[dict]:
         out = []
         for row in table_rows(part, prefix):
-            if len(row) < 5:
-                continue
+            if len(row) != 5:
+                raise ValueError(
+                    f"register row {row[0]} has {len(row)} cells, expected 5; "
+                    "a raw | in math splits the markdown table. "
+                    "Use \\lvert ... \\rvert or escape the pipe as \\|."
+                )
             out.append(dict(id=row[0], question=row[1], source=row[2],
                             state=row[3], needed=row[4],
                             cls=classify_state(row[3])))
