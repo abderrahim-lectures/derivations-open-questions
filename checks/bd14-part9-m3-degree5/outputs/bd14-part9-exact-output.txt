@@ -1,0 +1,80 @@
+=== BD-14 PART 9: EXACT CHECKS FOR DISCONNECTED SUPPORTS OF SIZES 41..44 ===
+G46 rebuilt: symmetric 46-regular on 120 words
+chi_G46 exact; every nontrivial root r satisfies r^2 < 405
+left-S5 adjacency/fibre transport verified; 1200 deletion-sibling checks passed
+boundary extension certified: e11=84 e12=84 e13=87 and no 14-set with boundary <=86 (e14>=87)
+sharpened lower bound: e_c >= 101-c for every c >= 14
+survivor tables verified: 44,43 -> 1..6; 42,41 -> 1..7; e14 refinement removes c=20 at size 40
+120 partner-closed cores C_v rebuilt; 27 bridge words close C_0 to empty (15+9+5+2)
+27 common-line bridge records verified exactly on the full 59-word core-0 support
+exact Boolean SAT UNSAT for c=1 proper partner-closed components at sizes 41..44 (control size 17 SAT)
+c=1 component-rooted counts: {41: 75712786817953670879760, 42: 60939560121767588756880, 43: 46430141045156258100480, 44: 33472892381391720956160}
+c=1 pairwise-isolated overcounts/subtracted distinct counts: {41: 2212636648320, 42: 546093919680, 43: 118381391040, 44: 22274837880}
+c=1 distinct isolated-vertex support counts: {41: 75712786815741034231440, 42: 60939560121221494837200, 43: 46430141045037876709440, 44: 33472892381369446118280}
+c=2 endpoint simple-cross records verified: 12,12,8,8,7,10 endpoints
+  special cut certificate C=(0, 2): U=62, deficit=23, pairs=1006, low-flow pairs=158
+  special cut certificate C=(0, 6): U=62, deficit=23, pairs=1006, low-flow pairs=158
+  special cut certificate C=(0, 1): U=60, deficit=21, pairs=943, low-flow pairs=147
+  special cut certificate C=(0, 24): U=60, deficit=21, pairs=943, low-flow pairs=147
+  special cut certificate C=(0, 7): U=58, deficit=19, pairs=887, low-flow pairs=220
+  special cut certificate C=(0, 26): U=58, deficit=19, pairs=887, low-flow pairs=220
+  size 41 c=2: eligible supports=8335500075886922640, explicit residual supports=37080
+  size 42 c=2: eligible supports=4721938386679649280, explicit residual supports=8460
+  size 43 c=2: eligible supports=2498702381347241400, explicit residual supports=1080
+  size 44 c=2: eligible supports=1233257341123838820, explicit residual supports=60
+c=2 branch sizes 41..44 certified (connectivity/cut lemma, closure, endpoint or residual bridges)
+c=3 and c=4 connected censuses through boundary <=79: 204 and 299 orbits
+low-boundary censuses loaded: c=5 (147 orbits), c=6 (49 orbits), c=7 ext<=79 (4 orbits)
+exact Dinic vertex-connectivity caps passed for 703 orbits; nonadjacent pairs=254842
+12 parent-quad c=4 endpoint simple-cross records verified
+COUNT s=44 c=1 rooted_supports=33472892381391720956160 explicit_residual_bridged=0
+COUNT s=44 c=2 rooted_supports=1233257341123838820 explicit_residual_bridged=60
+COUNT s=44 c=3 rooted_supports=169523771047080 explicit_residual_bridged=4800
+COUNT s=44 c=4 rooted_supports=6197941151520 explicit_residual_bridged=5250
+COUNT s=44 c=5 rooted_supports=263615400 explicit_residual_bridged=0
+COUNT s=44 c=6 rooted_supports=93960 explicit_residual_bridged=0
+COUNT s=43 c=1 rooted_supports=46430141045156258100480 explicit_residual_bridged=0
+COUNT s=43 c=2 rooted_supports=2498702381347241400 explicit_residual_bridged=1080
+COUNT s=43 c=3 rooted_supports=507984626314440 explicit_residual_bridged=24000
+COUNT s=43 c=4 rooted_supports=19088885638920 explicit_residual_bridged=13440
+COUNT s=43 c=5 rooted_supports=1724058840 explicit_residual_bridged=120
+COUNT s=43 c=6 rooted_supports=1199760 explicit_residual_bridged=0
+COUNT s=42 c=1 rooted_supports=60939560121767588756880 explicit_residual_bridged=0
+COUNT s=42 c=2 rooted_supports=4721938386679649280 explicit_residual_bridged=8460
+COUNT s=42 c=3 rooted_supports=1388002770541680 explicit_residual_bridged=64000
+COUNT s=42 c=4 rooted_supports=53261658059520 explicit_residual_bridged=24840
+COUNT s=42 c=5 rooted_supports=9431895240 explicit_residual_bridged=480
+COUNT s=42 c=6 rooted_supports=11239500 explicit_residual_bridged=20
+COUNT s=42 c=7 rooted_supports=240 explicit_residual_bridged=0
+COUNT s=41 c=1 rooted_supports=75712786817953670879760 explicit_residual_bridged=0
+COUNT s=41 c=2 rooted_supports=8335500075886922640 explicit_residual_bridged=37080
+COUNT s=41 c=3 rooted_supports=3472132306739640 explicit_residual_bridged=102000
+COUNT s=41 c=4 rooted_supports=135277441314000 explicit_residual_bridged=46560
+COUNT s=41 c=5 rooted_supports=44040663000 explicit_residual_bridged=480
+COUNT s=41 c=6 rooted_supports=82386720 explicit_residual_bridged=0
+COUNT s=41 c=7 rooted_supports=8640 explicit_residual_bridged=0
+all c=3..7 closure/connectivity/bridge assignments verified
+exact component-rooted totals per size:
+  s=41: c1=75712786817953670879760 c2=8335500075886922640 c3=3472132306739640 c4=135277441314000 c5=44040663000 c6=82386720 c7=8640 ROOTED_TOTAL=75721125925483428914400
+  s=42: c1=60939560121767588756880 c2=4721938386679649280 c3=1388002770541680 c4=53261658059520 c5=9431895240 c6=11239500 c7=240 ROOTED_TOTAL=60944283501428140142340
+  s=43: c1=46430141045156258100480 c2=2498702381347241400 c3=507984626314440 c4=19088885638920 c5=1724058840 c6=1199760 ROOTED_TOTAL=46432640274612842553840
+  s=44: c1=33472892381391720956160 c2=1233257341123838820 c3=169523771047080 c4=6197941151520 c5=263615400 c6=93960 ROOTED_TOTAL=33474125814454820702940
+  size-40 c=2 obstruction: C=(0, 2) core=54 delete=(44, 46, 52, 53, 67, 68, 70, 76, 77, 91, 92, 94, 109, 113, 115, 119) T_words=['12403', '12430', '13402', '13420', '14023', '14032']... no simple-cross record
+  size-40 c=2 obstruction: C=(0, 6) core=54 delete=(37, 44, 46, 61, 68, 70, 79, 82, 83, 85, 88, 89, 92, 94, 117, 119) T_words=['03412', '03421', '12403', '12430', '13402', '13420']... no simple-cross record
+  size-40 c=2 obstruction: C=(0, 1) core=46 delete=(40, 41, 46, 47, 77, 91, 101, 115) no simple-cross record
+  size-40 c=2 obstruction: C=(0, 24) core=46 delete=(66, 68, 85, 87, 88, 89, 108, 110) no simple-cross record
+exact wall: sizes 41..44 are certified over every field; the first uncovered frontier is size 40 (survivors c=1..8 after e14>=87 removes c=20, with the four c=2 residual families above blocking the current simple-cross method)
+No claim is made for any support below size 40 or for other size-40 branches.
+=== ALL BD-14 PART-9 EXACT CHECKS PASSED (SIZES 41--44) ===
+README.md: OK
+verify_part9.py: OK
+boundary5.cpp: OK
+boundary_extend.cpp: OK
+boundary_levels.cpp: OK
+c34_connectivity.cpp: OK
+edge_orbits.cpp: OK
+low56_census.cpp: OK
+low_boundary.cpp: OK
+search_bridges.cpp: OK
+reproduce.sh: OK
+data/bridges.json: OK
