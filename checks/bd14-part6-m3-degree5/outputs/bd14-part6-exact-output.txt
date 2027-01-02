@@ -1,0 +1,49 @@
+=== BD-14 PART 6: EXACT CHECKER FOR SIZES >= 60 ===
+42-delta graph rebuilt from 38 templates and matched to adjacency.txt: 42-regular, symmetric
+42-delta connected pairs: 2520 min external 54 ; connected triples: 71320 min external 61
+42-delta characteristic polynomial and exact root bound |lambda|<18 verified
+new template delta 20314: 120x2 slice checks exact, det=1
+new template delta 02413: 120x2 slice checks exact, det=-1
+new template delta 13024: 120x2 slice checks exact, det=-1
+new template delta 03142: 120x2 slice checks exact, det=1
+46-delta graph built: symmetric, 46-regular; adjacency written
+46-delta characteristic polynomial verified; all nontrivial roots satisfy r^2 < 405 exactly
+mixing/enumeration: 631 mixing-admissible pairs; boundary minima leave c in {1,2} for 60<=s<=64, c=1 for 65<=s<=74, none for s>=75
+singleton-fibre lemma: every nonidentity member of a D_j-fibre of 01234 is a G42-neighbour
+15 integer dual vectors verified: y_z^T M = e_z on all 77 old common non-neighbours
+G46 common non-neighbour set has 73 vertices and retains 13 anchors; omitting <=9 leaves >=4
+iterated singleton closure of the 73-vertex G46 common non-neighbour set has size 15 (rounds 13+2); core 58
+depth 1 examined 120 connected 120 min_external 46 mask 0
+depth 2 examined 7140 connected 2760 min_external 56 mask 0 2
+depth 3 examined 280840 connected 81880 min_external 63 mask 0 1 24
+depth 4 examined 8214570 connected 2493390 min_external 64 mask 0 1 24 25
+depth 5 examined 190578024 connected 69851544 min_external 71 mask 0 1 2 24 25
+connected6 containing identity: 84753910 min_external 74 arg 0 1 2 4 24 25
+low-boundary sets: S6(<=81)=1071 S7(<=80)=224 min_external7=78
+connected8 extension minimum: 80 arg 0 1 3 4 24 25 26 29
+mu9 recursion: S6(<=84)=6001 S7(<=83)=1736 S8(<=82)=392 connected9 extension minimum=82 arg 0 1 6 7 24 25 31 49 54
+EXTERNAL BOUNDARY MINIMA mu6=74 mu7=78 mu8=80 mu9=82 VERIFIED
+H=Nbar46(identity) has 73 vertices; nonadjacent pairs checked 1455
+local vertex-connectivity lower bound >= 23 certified for every nonadjacent pair; min_flow_capped_at_23=23 witness_global_vertices 16 34
+H MINUS ANY <= 22 VERTICES IS CONNECTED (VERTEX CONNECTIVITY >= 23)
+size 64: pairs_used 120 ext_hist 56:120 supports 120 max_components 2 linkage_failures 0
+  component_signature 62002 count 120
+size 63: pairs_used 120 ext_hist 56:120 supports 7440 max_components 2 linkage_failures 0
+  component_signature 61002 count 7440
+size 62: pairs_used 240 ext_hist 56:120 58:120 supports 227040 max_components 2 linkage_failures 0
+  component_signature 60002 count 227040
+size 61: pairs_used 240 ext_hist 56:120 58:120 supports 4545600 max_components 2 linkage_failures 0
+  component_signature 59002 count 4545600
+size 60: pairs_used 420 ext_hist 56:120 58:120 60:180 supports 67153980 max_components 2 linkage_failures 0
+  component_signature 58002 count 67153980
+c=2 branch |S|=64: 120 supports certified, 0 linkage failures
+c=2 branch |S|=63: 7440 supports certified, 0 linkage failures
+c=2 branch |S|=62: 227040 supports certified, 0 linkage failures
+c=2 branch |S|=61: 4545600 supports certified, 0 linkage failures
+c=2 branch |S|=60: 67153980 supports certified, 0 linkage failures
+BD-14 PART 6: every support |S|>=60 is rigid over every field
+  s>=75: G46-connected; 60<=s<=74: G46-disconnected => c=1 or c=2;
+  c=1 covered by 15-element forced singleton closure + kappa(H)=23;
+  c=2 covered by exhaustive singleton-link certificates (71,934,180 supports).
+REMAINING WALL: disconnected supports of sizes 17..59 (sizes <=9 and >=60 now settled)
+=== ALL BD-14 PART-6 EXACT CHECKS PASSED ===
